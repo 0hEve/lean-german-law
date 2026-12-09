@@ -1,21 +1,17 @@
 lean: Lean (version 4.23.0, arm64-apple-darwin23.6.0, commit 50aaf682e9b74ab92880292a25c68baa1cc81c87, Release)
 jobs: 12
 shards: 9
-✔ [4/7] Built DeLaw.Definitions (1.3s)
-✔ [5/7] Built DeLaw.Rules (1.4s)
-✔ [6/7] Built DeLaw (136ms)
 Build completed successfully (7 jobs).
-tables built in 31 s
-PASS Gen/Enabling/E000.lean 2s 584MB
-PASS Gen/Enabling/E001.lean 3s 619MB
-PASS Gen/Enabling/E002.lean 2s 606MB
-PASS Gen/Enabling/E003.lean 2s 567MB
-PASS Gen/Enabling/E004.lean 2s 573MB
-PASS Gen/Enabling/E005.lean 3s 807MB
-PASS Gen/Enabling/E006.lean 3s 623MB
-PASS Gen/Enabling/E007.lean 0s 352MB
-PASS Gen/Enabling/V000.lean 5s 1014MB
-shards checked in 5 s; total 36 s
-peak shard RSS: 1014 MB
+tables built in 5 s
+PASS Gen/Enabling/E000.lean 3s 637MB
+PASS Gen/Enabling/E001.lean 3s 627MB
+PASS Gen/Enabling/E002.lean 2s 626MB
+PASS Gen/Enabling/E003.lean 2s 589MB
+PASS Gen/Enabling/E004.lean 2s 569MB
+PASS Gen/Enabling/E005.lean 3s 834MB
+PASS Gen/Enabling/E006.lean 2s 655MB
+PASS Gen/Enabling/E007.lean 0s 363MB
+PASS Gen/Enabling/V000.lean 5s 949MB
+shards checked in 5 s; total 10 s
+peak shard RSS: 949 MB
 BUILD-ENABLING DONE
-sh tools/build-enabling.sh 12  398.94s user 38.76s system 1214% cpu 36.053 total

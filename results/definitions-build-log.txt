@@ -1,20 +1,18 @@
 lean: Lean (version 4.23.0, arm64-apple-darwin23.6.0, commit 50aaf682e9b74ab92880292a25c68baa1cc81c87, Release)
 jobs: 11
 shards: 11
-✔ [5/7] Built DeLaw.Definitions (1.6s)
-✔ [6/7] Built DeLaw (223ms)
 Build completed successfully (7 jobs).
-PASS Gen/Definitions/D000.lean 30s 1972MB
-PASS Gen/Definitions/D001.lean 31s 2234MB
-PASS Gen/Definitions/D002.lean 28s 1704MB
-PASS Gen/Definitions/D003.lean 38s 3849MB
-PASS Gen/Definitions/D004.lean 29s 1701MB
-PASS Gen/Definitions/D005.lean 33s 2446MB
-PASS Gen/Definitions/D006.lean 25s 1631MB
-PASS Gen/Definitions/D007.lean 29s 1910MB
-PASS Gen/Definitions/D008.lean 29s 1550MB
-PASS Gen/Definitions/D009.lean 32s 2497MB
-PASS Gen/Definitions/D010.lean 1s 374MB
-total 40 s
-peak shard RSS: 3849 MB
+PASS Gen/Definitions/D000.lean 30s 1902MB
+PASS Gen/Definitions/D001.lean 30s 2104MB
+PASS Gen/Definitions/D002.lean 28s 1756MB
+PASS Gen/Definitions/D003.lean 35s 3861MB
+PASS Gen/Definitions/D004.lean 29s 1833MB
+PASS Gen/Definitions/D005.lean 32s 2438MB
+PASS Gen/Definitions/D006.lean 24s 1896MB
+PASS Gen/Definitions/D007.lean 29s 1786MB
+PASS Gen/Definitions/D008.lean 29s 1641MB
+PASS Gen/Definitions/D009.lean 32s 2310MB
+PASS Gen/Definitions/D010.lean 2s 425MB
+total 36 s
+peak shard RSS: 3861 MB
 BUILD-DEFINITIONS DONE

@@ -95,7 +95,7 @@ REL_START_WORDS = re.compile(r"Ziffer|Ziffern|Ziff\.")
 
 LABEL_RE = {
     "unit": re.compile(r"\d+(?:\.\d+[a-z]?)+(?![\wäöüß])"
-                       r"|\d+(?:(?!ff?(?![a-z]))[a-z]{1,2}|\s[a-eg-z](?![\wäöüß.)]))?"
+                       r"|\d+(?:(?!ff(?![a-z])|f\.)[a-z]{1,2}|\s[a-eg-z](?![\wäöüß.)]))?"
                        r"(?![\wäöüß])(?!\.\d)"
                        r"|[IVX]+(?![\wäöüß])"),
     "anlage": re.compile(r"\d+[a-z]?(?:\.\d+)*(?![\wäöüß])|[IVX]+(?:\s?[A-D]|[a-z])?(?![\wäöüß])"
