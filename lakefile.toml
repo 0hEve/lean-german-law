@@ -2,5 +2,13 @@ name = "lean-german-law"
 version = "0.1.0"
 defaultTargets = ["DeLaw"]
 
+# hand-written types and checks
 [[lean_lib]]
 name = "DeLaw"
+
+# generated designation tables (Gen/Tables/*.lean), imported by the
+# check shards Gen/Checks/*.lean, which tools/build-all.sh runs one
+# by one with `lake env lean`
+[[lean_lib]]
+name = "GenTables"
+roots = ["Gen.Tables"]
