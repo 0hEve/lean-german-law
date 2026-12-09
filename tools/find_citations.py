@@ -236,8 +236,9 @@ FORMER_RE = re.compile(
     r"(?:in\s+der\s+Fassung\s+(?:des|der)\s+(?:\w+\s+){0,2}(?:Gesetzes|Artikels|Verordnung|"
     r"Gesetzes\s+vom)[^;]{0,160}?\d{4}|"
     r"(?:in\s+)?der\s+(?:vorgenannten|vorstehend\s+genannten|bisherigen|früheren)\s+Fassung|"
+    r"in\s+der\s+in\s+(?:\S+\s+){1,6}genannten\s+Fassung|"
     r"in\s+(?:der|seiner|ihrer)\s+"
-    r"(?!jeweils\s+geltenden|jeweiligen|aktuellen|derzeit)(?:(?!Fassung)[^;]){0,160}?"
+    r"(?!jeweils\s+geltenden|jeweiligen|aktuellen|derzeit)(?:(?!Fassung)[^;]){0,260}?"
     r"(?:geltenden|gültigen|anzuwendenden|anwendbaren|maßgeblichen|maßgebenden|gültig\s+gewesenen|"
     r"geltend\s+gewesenen|bisherigen|früheren|alten)\s+Fassung|"
     r"a\.\s?F\.|aF(?![\wäöüß])|alter\s+Fassung|in\s+der\s+(?:bis|vor)\s))")
@@ -265,7 +266,7 @@ SENT_FORMER_RE = re.compile(
     r"in\s+der\s+(?:jeweils\s+)?(?:bis\s+(?:zum|einschließlich)|bis|am|vor\s+dem|ab\s+dem)\s"
     r"[^;]{0,280}?(?:geltenden|gültigen|anwendbaren|anzuwendenden)\s+Fassung"
     r"|\ba\.\s?F\.|in\s+der\s+(?:vorgenannten|bisherigen|früheren)\s+Fassung")
-FORMER_NEEDS_DATE = re.compile(r"vorgenannten|Fassung\s+(?:des|der|dieses|dieser)\s+(?:Artikel|Nummer|Gesetzes|"
+FORMER_NEEDS_DATE = re.compile(r"vorgenannten|genannten|Fassung\s+(?:des|der|dieses|dieser)\s+(?:Artikel|Nummer|Gesetzes|"
                                r"Verordnung|[A-ZÄÖÜ])|Datum|\d{4}|Inkrafttreten|Verkündung|Tag|bisherigen|früheren|"
                                r"alten|a\.\s?F\.|aF|alter|gewesenen")
 
