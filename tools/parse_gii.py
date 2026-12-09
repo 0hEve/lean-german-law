@@ -34,12 +34,24 @@ Unit:
   "title": "Schadensersatzpflicht" | null,
   "repealed": true|false,        title or text is "(weggefallen)" etc.
   "ctx": ["Buch 2", "Abschnitt 8", ...],   gliederung path
-  "anlageCtx": null | "Anlage 1"  set for units inside an Anlage
+  "anlageCtx": null | "Anlage 1" | "Art 229"   numbering context: set
+                                 for units inside an Anlage, and for §§
+                                 inside an Artikel heading when § numbers
+                                 restart per Artikel (EGBGB Art 229 § 6);
+                                 both: "Anlage 1 > Art 2"
   "absaetze": [ Abs, ... ],
   "footnotes": "plain text" | ""
 }
-Abs: {"label": "1" | "", "text": "...", "items": [Item, ...]}
-Item: {"label": "1" | "a" | "aa", "text": "...", "items": [...]}
+A <norm> that is a heading (<gliederungseinheit>) is a unit as well when
+it carries text or an <enbez>: "Art 3" of the EGBGB is printed as a
+heading with the article's text (unit "Art 3", title from the heading),
+"Art 229" + "§ 1" is a heading and the first § under it in one norm
+(unit "§ 1", the heading in its ctx).
+Abs: {"label": "1" | "", "labels": ["1"] | ["2","3","4"] | [],
+     "text": "...", "items": [Item, ...]}
+Item: {"label": "1" | "a" | "aa", "labels": ["1"] | ["3","4","5","6"],
+       "text": "...", "items": [...]}  ("3. bis 6. (weggefallen)" is one
+       item with label "3" and labels 3 to 6)
   "text" of an Abs or Item is its own text with nested list text
   removed; "fulltext" is everything, for citation search.
 """
@@ -49,8 +61,16 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
-WEGGEFALLEN = re.compile(r"^\s*\(?\s*(weggefallen|aufgehoben|gegenstandslos|"
-                         r"entfällt|-)\s*\)?\s*\.?\s*$", re.I)
+WEGGEFALLEN = re.compile(r"^\s*\(?\s*(weggefallen|wegefallen|aufgehoben|gegenstandslos|"
+                         r"entfällt|entfallen|gestrichen|-|–|—)\s*\)?\s*\.?\s*$", re.I)
+# the same marker as the last part of a title: "(zu § 32) (weggefallen)",
+# "Nährstoffvergleich (aufgehoben)"
+WEGGEFALLEN_TAIL = re.compile(r"\(\s*(weggefallen|wegefallen|aufgehoben|gegenstandslos|"
+                              r"entfallen|gestrichen)\s*\)\s*\.?\s*$", re.I)
+DASH_ONLY = re.compile(r"^[\s\-–—.]*$")
+# a gliederungsbez that is itself a unit designation
+HEADING_DESIG = re.compile(r"^(\(X+\)\s*)?(§§?|Artikel|Art\.?|Anlagen?|Anl\.)\s*\S")
+ART_HEADING = re.compile(r"^(Artikel|Art\.?|Unterartikel)\s+\S")
 
 
 def data_dir():
@@ -81,7 +101,12 @@ def norm_label(s):
     """'§ 823' -> '823', 'Art 74' -> '74', '§ 5a' -> '5a'."""
     s = re.sub(r"\s+", " ", s or "").strip()
     s = re.sub(r"^\(X+\)\s*", "", s)
-    s = re.sub(r"^(§§?|Art\.?|Artikel|Anlage|Anl\.?)\s*", "", s)
+    s = re.sub(r"^(§§?|Artikel|Art\.?|Anlagen|Anlage|Anl\.?)\s*", "", s)
+    # repeated prefixes inside ranges and lists: "1 bis Art 7" -> "1 bis 7"
+    s = re.sub(r"((?:\bbis|\bund|\bu\.|,)\s*)(§§?|Artikel|Art\.?|Anlagen|Anlage|Anl\.?)\s*"
+               r"(?=[0-9IVX])", r"\1", s)
+    # "Anlage 3 (zu § 5)": the parenthesis names the referring provision
+    s = re.sub(r"\s*\(zu\b[^)]*\)\s*$", "", s)
     return s.strip()
 
 
@@ -100,27 +125,88 @@ def unit_type(enbez):
         return "eingangsformel"
     if e2.startswith("Schlussformel"):
         return "schlussformel"
-    if e2.startswith("Inhaltsübersicht") or e2.startswith("Inhaltsverzeichnis"):
+    if re.match(r"^(Inhalt|Übersicht|Gliederung)", e2):
         return "inhalt"
     return "other"
 
 
+ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+
+
+def roman_value(s):
+    """'XIV' -> 14; None if s is not an upper-case Roman numeral."""
+    if not s or not re.fullmatch(r"[IVXLC]+", s):
+        return None
+    total = 0
+    for i, ch in enumerate(s):
+        v = ROMAN[ch]
+        total += -v if i + 1 < len(s) and ROMAN[s[i + 1]] > v else v
+    return total
+
+
+def to_roman(n):
+    out = ""
+    for v, r in ((100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"),
+                 (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= v:
+            out += r
+            n -= v
+    return out
+
+
+def expand_range(a, b):
+    """Labels covered by 'a bis b'. Integer ends: every integer. Ends with
+    a letter suffix ('67 bis 70b', '59a bis 61'): the ends plus every plain
+    integer between them (lettered units in between are unknown and not
+    listed). Same number ('10a bis 10c'): every letter. Roman ends: every
+    numeral. None if the ends are not understood."""
+    ma = re.fullmatch(r"(\d+)([a-z]?)", a)
+    mb = re.fullmatch(r"(\d+)([a-z]?)", b)
+    if ma and mb:
+        na, sa, nb, sb = int(ma.group(1)), ma.group(2), int(mb.group(1)), mb.group(2)
+        if na == nb:
+            if sa and sb and sa <= sb:
+                return [str(na) + chr(c) for c in range(ord(sa), ord(sb) + 1)]
+            if not sa and sb:
+                return [str(na)] + [str(na) + chr(c) for c in range(ord("a"), ord(sb) + 1)]
+            return None
+        if not 0 < nb - na <= 500:
+            return None
+        out = [a] + [str(k) for k in range(na + 1, nb + 1)]
+        if sb:
+            out.append(b)
+        return out
+    ra, rb = roman_value(a), roman_value(b)
+    if ra and rb and 0 < rb - ra <= 100:
+        return [to_roman(k) for k in range(ra, rb + 1)]
+    return None
+
+
 def expand_labels(enbez):
     """'§§ 3 bis 6' -> ['3','4','5','6']; '§§ 7, 8' -> ['7','8'];
-    '§ 5a' -> ['5a']; '§§ 10a bis 10c' -> ['10a','10b','10c']."""
+    '§ 5a' -> ['5a']; '§§ 10a bis 10c' -> ['10a','10b','10c'];
+    '§§ 48a, 49 und 49a' -> ['48a','49','49a']; '§§ 26 u. 27' -> ['26','27'];
+    'Art 1 bis Art 7' -> ['1',...,'7']; 'Art I bis Art III' -> ['I','II','III'];
+    '§§ 67 bis 70b' -> ['67','68','69','70','70b']."""
     lab = norm_label(enbez)
-    m = re.match(r"^(\d+)\s*(?:bis|-|–)\s*(\d+)$", lab)
-    if m:
-        a, b = int(m.group(1)), int(m.group(2))
-        if 0 <= b - a <= 500:
-            return [str(k) for k in range(a, b + 1)]
-    m = re.match(r"^(\d+)([a-z])\s*(?:bis|-|–)\s*(\d+)([a-z])$", lab)
-    if m and m.group(1) == m.group(3) and m.group(2) <= m.group(4):
-        return [m.group(1) + chr(c) for c in range(ord(m.group(2)), ord(m.group(4)) + 1)]
-    m = re.match(r"^(\d+[a-z]?)\s*(?:und|,)\s*(\d+[a-z]?)$", lab)
-    if m:
-        return [m.group(1), m.group(2)]
-    return [lab] if lab else []
+    if not lab:
+        return []
+    parts = [p.strip() for p in re.split(r"\s*(?:,|\bund\b|\bu\.)\s*", lab) if p.strip()]
+    out = []
+    for p in parts:
+        m = re.fullmatch(r"(\S+)\s*(?:bis|-|–)\s*(\S+)", p)
+        if m:
+            r = expand_range(m.group(1), m.group(2))
+            if r is None:
+                return [lab]
+            out.extend(r)
+        elif re.fullmatch(r"\d+[a-z]{0,2}|[IVXLC]+[a-z]?", p) and len(parts) > 1:
+            out.append(p)
+        elif len(parts) == 1:
+            out.append(p)
+        else:
+            return [lab]
+    return out or [lab]
 
 
 ITEM_LABEL = re.compile(r"^\s*([0-9]+[a-z]?|[a-z]{1,3}|[ivxlc]+)\s*[.)]?\s*$", re.I)
@@ -140,7 +226,28 @@ def parse_dl(dl):
             own, nested = split_nested(c)
             cur["text"] = own
             cur["items"] = nested
+            # "3." + "bis 6. (weggefallen)": one item covering 3 to 6
+            m = ITEM_RANGE.match(own)
+            if m and cur["label"]:
+                cur["labels"] = item_range(cur["label"], m.group(2)) or [cur["label"]]
+    for it in items:
+        it.setdefault("labels", [it["label"]] if it["label"] else [])
     return items
+
+
+ITEM_RANGE = re.compile(r"^(bis|-|–)\s*(\d+[a-z]{0,2}|[a-z]{1,3})\s*[.)]")
+
+
+def item_range(a, b):
+    """'3','6' -> 3..6; 'a','f' -> a..f; 'aa','cc' -> aa,bb,cc."""
+    r = expand_range(a, b)
+    if r:
+        return r
+    if re.fullmatch(r"[a-z]", a) and re.fullmatch(r"[a-z]", b) and a < b:
+        return [chr(c) for c in range(ord(a), ord(b) + 1)]
+    if re.fullmatch(r"([a-z])\1", a) and re.fullmatch(r"([a-z])\1", b) and a < b:
+        return [chr(c) * 2 for c in range(ord(a[0]), ord(b[0]) + 1)]
+    return None
 
 
 def split_nested(el):
@@ -165,11 +272,14 @@ def split_nested(el):
     return re.sub(r"\s+", " ", "".join(parts)).strip(), nested
 
 
-ABS_RE = re.compile(r"^\((\d+[a-z]?)\)\s*")
+ABS_RE = re.compile(r"^\((\d+[a-z]?)\)(?:\s*(bis|und|u\.|,|-|–)\s*\((\d+[a-z]?)\))?\s*")
 
 
 def parse_content(content):
-    """Content element -> list of Abs."""
+    """Content element -> list of Abs.
+    "(2) bis (4) (weggefallen)" is one Abs with label "2" and labels
+    ["2","3","4"]; an Absatz printed as its number only ("(1)" with no
+    text, text not reproduced) is kept with empty text."""
     out = []
     if content is None:
         return out
@@ -178,19 +288,26 @@ def parse_content(content):
             # tables, pre etc. are kept as unlabelled text
             t = text_of(p)
             if t:
-                out.append({"label": "", "text": t, "items": [], "fulltext": t})
+                out.append({"label": "", "labels": [], "text": t, "items": [], "fulltext": t})
             continue
         own, nested = split_nested(p)
         full = text_of(p)
         m = ABS_RE.match(own)
-        label = ""
+        label, labels = "", []
         if m:
             label = m.group(1)
+            labels = [label]
+            if m.group(3):
+                if m.group(2) in ("bis", "-", "–"):
+                    labels = expand_range(m.group(1), m.group(3)) or [label, m.group(3)]
+                else:
+                    labels = [label, m.group(3)]
             own = own[m.end():]
             full = ABS_RE.sub("", full, count=1)
-        if not own and not nested:
+        if not own and not nested and not label:
             continue
-        out.append({"label": label, "text": own, "items": nested, "fulltext": full})
+        out.append({"label": label, "labels": labels, "text": own, "items": nested,
+                    "fulltext": full})
     return out
 
 
@@ -205,9 +322,11 @@ def law_kind(title, jurabk):
     return "sonstige"
 
 
-def parse_file(path, slug):
-    tree = ET.parse(path)
-    root = tree.getroot()
+def parse_file(path, slug, root=None):
+    """Parse one GII XML file. root: an already parsed root element of
+    path (optional, saves a second parse for callers that need the XML)."""
+    if root is None:
+        root = ET.parse(path).getroot()
     norms = root.findall("norm")
     if not norms:
         raise RuntimeError("no norm")
@@ -229,37 +348,62 @@ def parse_file(path, slug):
     }
     law["kind"] = law_kind(law["title"], law["jurabk"])
     units = []
-    ctx = []  # list of (kennzahl, bez)
+    ctx = []  # list of (kennzahl, "bez title", bez)
     anlage = None
     for n in norms[1:]:
         md = n.find("metadaten")
         g = md.find("gliederungseinheit")
+        enbez = text_of(md.find("enbez"))
+        title = text_of(md.find("titel")) or None
+        unit_ctx = None
         if g is not None:
             kz = g.findtext("gliederungskennzahl") or ""
             bez = text_of(g.find("gliederungsbez"))
             tit = text_of(g.find("gliederungstitel"))
-            ctx = [c for c in ctx if kz.startswith(c[0]) and len(c[0]) < len(kz)]
-            ctx.append((kz, (bez + (" " + tit if tit else "")).strip()))
-            # a gliederungseinheit named Anlage opens an Anlage context
-            anlage = bez if re.match(r"^Anlage", bez or "") else (
-                anlage if any(c[1].startswith("Anlage") for c in ctx) else None)
-            continue
-        enbez = text_of(md.find("enbez"))
-        title = text_of(md.find("titel")) or None
+            has_text = bool(text_of(n.find("textdaten/text")))
+            # A § norm may repeat its enclosing Artikel as gliederungseinheit
+            # with the kennzahl of a heading already open (Rentenüberleitungs-
+            # gesetz: "Art 2" + kennzahl of "Erster Abschnitt" + "§ 2"). That
+            # is not a new heading.
+            repeat = bool(enbez) and any(c[0] == kz or c[2] == bez for c in ctx)
+            if not repeat:
+                ctx = [c for c in ctx if kz.startswith(c[0]) and len(c[0]) < len(kz)]
+                ctx.append((kz, (bez + (" " + tit if tit else "")).strip(), bez))
+                # a gliederungseinheit named Anlage opens an Anlage context
+                anlage = bez if re.match(r"^Anlage", bez or "") else (
+                    anlage if any(c[1].startswith("Anlage") for c in ctx) else None)
+            # A heading norm may carry text: EGBGB "Art 3" is a heading with
+            # the article's text, "Art 229" + "§ 1" is a heading and the
+            # first § under it in one norm. Such norms are units as well.
+            if not enbez and not has_text:
+                continue
+            if not enbez:
+                if HEADING_DESIG.match(bez or ""):
+                    enbez, title = bez, tit or None   # the heading is the unit
+                    unit_ctx = ctx[:-1]
+                else:
+                    title = (bez + (" " + tit if tit else "")).strip() or None
         content = n.find("textdaten/text/Content")
         absaetze = parse_content(content)
         if content is None:
             t = text_of(n.find("textdaten/text"))
             if t:
-                absaetze = [{"label": "", "text": t, "items": [], "fulltext": t}]
+                absaetze = [{"label": "", "labels": [], "text": t, "items": [],
+                             "fulltext": t}]
         body = " ".join(a["fulltext"] for a in absaetze).strip()
         repealed = bool(
             (title and WEGGEFALLEN.match(title) and len(body) < 80)
             or (not title and body and WEGGEFALLEN.match(body))
-            or (title is None and not body and enbez.startswith("(XXXX)")))
+            or (title is None and not body and enbez.startswith("(XXXX)"))
+            # a titled unit whose whole text is a repeal marker; a bare dash
+            # under a title marks text not reproduced, not a repeal
+            or (title and body and WEGGEFALLEN.match(body) and not DASH_ONLY.match(body))
+            or (title and WEGGEFALLEN_TAIL.search(title) and len(body) < 80))
         if title and WEGGEFALLEN.match(title) and not body:
             repealed = True
         ut = unit_type(enbez)
+        uctx = ctx if unit_ctx is None else unit_ctx
+        arts = [c[2] for c in uctx if ART_HEADING.match(c[2] or "")]
         u = {
             "id": len(units),
             "doknr": n.get("doknr"),
@@ -269,12 +413,28 @@ def parse_file(path, slug):
             "enbez": enbez,
             "title": title,
             "repealed": repealed,
-            "ctx": [c[1] for c in ctx],
+            "ctx": [c[1] for c in uctx],
             "anlageCtx": anlage if ut != "anlage" else None,
             "absaetze": absaetze,
             "footnotes": text_of(n.find("textdaten/fussnoten")),
+            "_art": arts[-1] if arts and ut == "para" else None,
         }
         units.append(u)
+    # §§ inside Artikel headings (EGBGB "Art 229 § 6", Mantelverordnungen
+    # "Art 2 § 1") restart their numbering in each Artikel. When labels
+    # collide across Artikel, the Artikel becomes the numbering context.
+    owners = {}
+    collide = False
+    for u in units:
+        if u["_art"]:
+            for lab in u["labels"]:
+                key = (u["anlageCtx"], lab)
+                if owners.setdefault(key, u["_art"]) != u["_art"]:
+                    collide = True
+    for u in units:
+        art = u.pop("_art")
+        if collide and art:
+            u["anlageCtx"] = (u["anlageCtx"] + " > " if u["anlageCtx"] else "") + art
     law["units"] = units
     return law
 
