@@ -632,6 +632,36 @@ def sample_rows(rows, seed, n=SAMPLE_N, census=30):
     return pick + rng.sample(ben, min(n, len(ben)))
 
 
+def precision(out):
+    """Precision from the hand-read verdicts (results/neuris-verdicts.json,
+    keyed by sampleId). A verdict counts only if its law and unit match the
+    current sample row, so a stale verdict file is reported, not used."""
+    vp = os.path.join(out, "neuris-verdicts.json")
+    if not os.path.exists(vp):
+        return None
+    with open(vp, encoding="utf-8") as f:
+        verdicts = json.load(f)["verdicts"]
+    res = {}
+    for cls in CLASSES:
+        sp = os.path.join(out, f"neuris-sample-{cls}.csv")
+        if not os.path.exists(sp):
+            continue
+        with open(sp, encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        st = {"candidate": Counter(), "benign": Counter()}
+        for r in rows:
+            part = st["candidate" if r["category"] == "candidate" else "benign"]
+            v = verdicts.get(r["sampleId"])
+            if not v or v.get("law") != (r["gii"] or r["neuris"]) or v.get("unit", "") != r["unit"]:
+                part["unjudged"] += 1
+                continue
+            part["n"] += 1
+            part["tp"] += v["verdict"] == "TP"
+            part["categoryCorrect"] += bool(v["categoryCorrect"])
+        res[cls] = {k: dict(c) for k, c in st.items() if c}
+    return res
+
+
 def write_csv(path, rows, fields):
     with open(path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
@@ -795,6 +825,7 @@ def main():
             summary["samples"][cls] = len(pick)
         elif os.path.exists(sp):
             os.remove(sp)
+    summary["precision"] = precision(a.out)
     with open(os.path.join(a.out, "neuris-summary.json"), "w", encoding="utf-8") as f:
         json.dump(summary, f, ensure_ascii=False, indent=1)
     print(json.dumps(summary["instruments"], ensure_ascii=False), file=sys.stderr)
