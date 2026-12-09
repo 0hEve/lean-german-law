@@ -159,6 +159,7 @@ class Table:
         ents = []
         self.ranges = []      # repealed range units: (ctx, kind, lo, hi, enbez)
         self.covered = 0
+        self.covered_keys = set()
         self.unit_info = {}   # unit id -> (ctx, kind, first label or None)
         self.key_units = defaultdict(list)   # key -> [(unit id, enbez)]
         for u in law["units"]:
@@ -231,7 +232,7 @@ class Table:
         """A cited designation inside a repealed range whose inner labels
         the model cannot list ("§§ 368 bis 376d (weggefallen)" covers
         § 368c): add it as a repealed entry. Returns True if added."""
-        if key in self.pos:
+        if key in self.pos or key in self.covered_keys:
             return False
         o = label_order(key[2])
         if o is None:
@@ -239,6 +240,7 @@ class Table:
         for ctx, kind, lo, hi, enbez in self.ranges:
             if ctx == key[0] and kind == key[1] and lo and hi and lo <= o <= hi:
                 self._ents.append((key, True, []))
+                self.covered_keys.add(key)
                 self.key_units[key].append(("range", enbez))
                 self.covered += 1
                 return True
