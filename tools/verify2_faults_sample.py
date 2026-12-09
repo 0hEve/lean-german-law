@@ -249,6 +249,7 @@ def cmd_summary():
             "unclear": vs["unclear"],
             "shareRealRaw": wilson(vs["real"], len(rows)),
             "shareRealWeighted": weighted(strata),
+            "census": len(rows) == sum(pops[name].values()),
             "byForm": forms,
             "realClasses": dict(classes.most_common()),
             "artefactCauses": [{"cause": c, "rows": len(ids), "example": ids[0],

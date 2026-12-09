@@ -1,0 +1,762 @@
+{
+ "seed": 20261214,
+ "reader": "independent verifier (verify-faults-2)",
+ "sources": "raw GII XML in $DELAW_DATA/raw/gii; gesetze-im-internet.de and buzer.de spot checks for S002, S005, S015, S036",
+ "rules": {
+  "real": "the cited unit, Absatz, Nummer or Buchstabe is absent from, or '(weggefallen)'/'----' in, the official consolidated GII text, read as the citation means it; or the designation is printed twice",
+  "artefact": "the cited text exists (in the target law, an Anhang document, or under an Artikel heading), or the row is not a reference to a provision in force (amendment machinery, enabling clause, explicitly dated former version, other instrument, not a citation)",
+  "absatzOmitted": "a citation that omits the Absatz, or cites 'Absatz 1' of a § without numbered Absaetze, counts as artefact when the cited text is there unambiguously (S058, S084, S085, S087, S089, S091); it counts as real when the cited content is gone (S055)",
+  "transitional": "transitional or 'gilt weiter' references to repealed provisions without an explicit version date count as real, class stale-historical; with an explicit version date ('in der Fassung vom ...', 'bisherigen') they count as artefact (pinned version)",
+  "predecessorLaw": "a citation of a replaced law under the same name (BBiG 1969, BBG 1953, SVG 1957, BRKG 1973, ...) that the resolver binds to the successor counts as real: the provision is not in the law of that name in force. An unrelated law with a similar name (CSCGKostO for the KostO, DMBilG 1990 for the DMBilG 1949) counts as artefact"
+ },
+ "classesReal": [
+  "stale-after-renumbering/repeal",
+  "stale-historical",
+  "drafting error",
+  "GII consolidation error",
+  "not yet in force",
+  "dangling-unknown"
+ ],
+ "verdicts": {
+  "S001": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Berlin clause cites § 112 of the BBiG 1969; the BBiG 2005 that replaced it ends at § 106."
+  },
+  "S002": {
+   "verdict": "real",
+   "class": "dangling-unknown",
+   "note": "AufAG § 1 (amended 24.7.2026) cites § 44c Abs. 4 SGB V; SGB V (Stand 6.10.2026) has no § 44c in the XML or on the GII site (404). Possibly a provision not yet in force or not yet consolidated."
+  },
+  "S003": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "UErgG 2 prints only §§ 22-28; Abschnitte I and II (incl. § 15) are not in the consolidated text. Citing text is a one-off 1965 transfer."
+  },
+  "S004": {
+   "verdict": "artefact",
+   "cause": "wrong target law: the name was resolved to an unrelated law",
+   "note": "'Kostenordnung' (KostO 1935/1957, repealed 2013) resolved to the Container-Kostenordnung CSCGKostO (§§ 1-3)."
+  },
+  "S005": {
+   "verdict": "real",
+   "class": "not yet in force",
+   "note": "AZRG has no § 6a; AZRG-DV Anlage already names the Registermodernisierungsbehoerde 'nach § 6a'. buzer.de shows § 6a AZRG amended by AZRWEG Art. 8 with entry into force still open (BMI announcement)."
+  },
+  "S006": {
+   "verdict": "real",
+   "class": "not yet in force",
+   "note": "Same table header '§§ 6 und 6a des AZR-Gesetzes'; § 6a AZRG not in the consolidated AZRG."
+  },
+  "S007": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "§ 180 Abs. 4 of the BBG 1953; BBG 2009 has no § 180. Transitional staff provision of 1972."
+  },
+  "S008": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "§§ 19a, 19d of the AMG 1961; AMG 1976 has neither. Transitional provision of 1972."
+  },
+  "S009": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "AktG §§ 339-393 (merger law) were removed in 1994 and are not printed; BBergG § 163 conversion rule for Gewerkschaften."
+  },
+  "S010": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "§ 55b of the SVG 1957; the SVG 2025 that replaced it has no § 55b."
+  },
+  "S011": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "BRRG Kapitel I (incl. § 8) is '(weggefallen)'; BeamtStG § 63 Abs. 4 interim rule is spent. Target is repealed rather than missing."
+  },
+  "S012": {
+   "verdict": "artefact",
+   "cause": "'Artikel N § M' designation keyed as an Artikel label; the § exists under the Artikel heading",
+   "note": "VAGEWGDG 3 Art 16 § 2 exists (Altbestand rule, Satz 2 on contracts until 31.12.1994)."
+  },
+  "S013": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "BGB § 361b (and § 361a) no longer exist; EGBGB Art 229 § 2 transitional rule of 2000."
+  },
+  "S014": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "BGB § 609a no longer exists (now § 489); EGBGB Art 232 § 8."
+  },
+  "S015": {
+   "verdict": "artefact",
+   "cause": "target lies in an Anhang that GII publishes as a separate document; the § exists there",
+   "note": "BinSchUO 2018 Anhang II (separate GII document binschuo2018anh_ii) has Teil III Kapitel 7 § 7.02 and § 7.03 with Nummer 2."
+  },
+  "S016": {
+   "verdict": "artefact",
+   "cause": "target lies in an Anhang that GII publishes as a separate document; the § exists there",
+   "note": "Same as S015: § 7.03 Nr. 2 of BinSchUO 2018 Anhang II exists."
+  },
+  "S017": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BMU delegation order (2005) cites § 87a BBG (old BBG; recourse claims now § 76 BBG 2009)."
+  },
+  "S018": {
+   "verdict": "artefact",
+   "cause": "wrong target law: the name was resolved to an unrelated law",
+   "note": "'Gemeinsame Geschaeftsordnung der Bundesministerien' (GGO, not in GII) resolved to the Geschaeftsordnung of the Vermittlungsausschuss (BTBRGGO)."
+  },
+  "S019": {
+   "verdict": "artefact",
+   "cause": "enabling clause (legal basis as at enactment) in a body unit",
+   "note": "'Auf Grund der §§ 172 und 174 Abs. 3 des BBG in der Fassung vom 22. Oktober 1965': states the legal basis at enactment."
+  },
+  "S020": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BEV delegation order (2005) cites § 18 BRKG; the BRKG 2005 has §§ 1-16."
+  },
+  "S021": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Einigungsvertrag Anlage I Kap III B II Nr. 2 (stand-alone Versorgungsausgleich rule) cites § 1587a BGB, repealed 2009."
+  },
+  "S022": {
+   "verdict": "artefact",
+   "cause": "'Artikel N § M' designation keyed as an Artikel label; the § exists under the Artikel heading",
+   "note": "IntBestG Art 2 § 2 (Bestechung auslaendischer Abgeordneter) exists."
+  },
+  "S023": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "HGB § 905 (sea insurance) removed in the 2013 reform; HGBEG Art 63 transitional."
+  },
+  "S024": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 33a WpHG (best execution) is pre-2018 numbering; WpHG has no § 33a now. KAPruefbV § 23 not updated."
+  },
+  "S025": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 34a WpHG is pre-2018 numbering; WpHG has no § 34a now."
+  },
+  "S026": {
+   "verdict": "artefact",
+   "cause": "wrong target law: the name was resolved to an unrelated law",
+   "note": "'Kostenordnung' resolved to CSCGKostO, as in S004."
+  },
+  "S027": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "§ 10a of the LuftGerPV 1998; LuftGerPV 2013 has § 10 only. Transitional rule of 2001."
+  },
+  "S028": {
+   "verdict": "artefact",
+   "cause": "Roman numeral written for an Arabic article number (Artikel I = Art. 1 GG)",
+   "note": "Coin description: 'Artikel I des Grundgesetzes' means Art. 1 GG, which exists."
+  },
+  "S029": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 11a VAG (Verantwortlicher Aktuar) is the VAG 1992 numbering; VAG 2016 has no § 11a. GII notes that Satzung changes are not consolidated."
+  },
+  "S030": {
+   "verdict": "real",
+   "class": "dangling-unknown",
+   "note": "No § 2.19 in BinSchUO 2018 or in any of its Anhang documents (Anhang II ends at § 2.13 in Kapitel 2)."
+  },
+  "S031": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SGB VI §§ 228a, 228b (Bezugsgroesse Ost) no longer exist; the 'solange' clause is spent."
+  },
+  "S032": {
+   "verdict": "real",
+   "class": "GII consolidation error",
+   "note": "'§ 45th Absatz 1 Satz 1 SGB XI': no § 45th; evidently § 45b (Entlastungsbetrag; SGB XI § 45b footnote points to this Bek.). Typo in the consolidated Bek."
+  },
+  "S033": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Reproduced 2009/2012 collective agreement cites § 6b WPflG (freiwilliger zusaetzlicher Wehrdienst), not in WPflG since 2011."
+  },
+  "S034": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Same as S033 (Anlage 32)."
+  },
+  "S035": {
+   "verdict": "artefact",
+   "cause": "in-force or expiry clause naming the provision it amends or removes",
+   "note": "EGStGB Art 326 Abs. 3 is the in-force clause for Art 19 'soweit ... § 361 Nr. 3 bis 5, 7 und 8 StGB aufgehoben wird'."
+  },
+  "S036": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 36a SGB IX (energy-cost aid) was in force 24.12.2022-29.12.2023 and is gone; StromPBG § 37a not updated."
+  },
+  "S037": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 26a WpHG (Stimmrechtsmitteilungen) is pre-2018 numbering; TrdV not updated."
+  },
+  "S038": {
+   "verdict": "artefact",
+   "cause": "wrong target law: the name was resolved to an unrelated law",
+   "note": "UErgG 3 means the D-Markbilanzgesetz of 1949 (footnote: §§ 57-59 repealed 1985); resolved to the DMBilG 1990, which ends at § 60."
+  },
+  "S039": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "§ 5a of the VVG 1908 (Widerspruchsrecht); VVG 2008 has no § 5a. Transitional rule for contracts until 1994."
+  },
+  "S040": {
+   "verdict": "artefact",
+   "cause": "citation names an explicitly dated former version (not flagged pinnedVersion)",
+   "note": "'auf Grund des bisherigen § 7a Abs. 3 des Verschollenheitsgesetzes in der Fassung der ... Verordnung vom 16. Dezember 1946': deliberate reference to a former version."
+  },
+  "S041": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "VersRuecklG § 6 Abs. 6 cites §§ 20a, 55a, 107 of the SVG 1957 numbering; SVG 2025 § 55 has no 55a."
+  },
+  "S042": {
+   "verdict": "artefact",
+   "cause": "unit wrongly inherited from the preceding citation",
+   "note": "Text is '§ 12 Absatz 1 Satz 1 Nummer 1 des Geldwaeschegesetzes'; the parser took '§ 290' from the FamFG citation before it."
+  },
+  "S043": {
+   "verdict": "artefact",
+   "cause": "in-force or expiry clause naming the provision it amends or removes",
+   "note": "AMWarnV § 3 '§ 2 tritt am 1. Juli 2023 ausser Kraft'; § 2 is gone as intended."
+  },
+  "S044": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BRRG Kapitel I (§§ 17, 18) '(weggefallen)'; § 123 BRRG (still in force) not updated."
+  },
+  "S045": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BRRG § 39 in repealed Kapitel I; § 124 not updated."
+  },
+  "S046": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "SchBauG prints only §§ 7 and 12; § 12 Abs. 3 cites §§ 5, 7 bis 9."
+  },
+  "S047": {
+   "verdict": "artefact",
+   "cause": "in-force or expiry clause naming the provision it amends or removes",
+   "note": "SGBSVVs Art II § 21 in-force clause: 'in Artikel II § 1 Nr. 1 Buchstabe b die § 1400 ... § 1405' are RVO provisions as amended, read as internal."
+  },
+  "S048": {
+   "verdict": "artefact",
+   "cause": "in-force or expiry clause naming the provision it amends or removes",
+   "note": "As S047 (§ 122, § 127 of another law amended by Art II § 2)."
+  },
+  "S049": {
+   "verdict": "artefact",
+   "cause": "in-force or expiry clause naming the provision it amends or removes",
+   "note": "As S047 (§ 113, § 155 of another law amended by Art II § 3)."
+  },
+  "S050": {
+   "verdict": "artefact",
+   "cause": "wrong target law: the name was resolved to an unrelated law",
+   "note": "'§§ 10, 22 der Ausfuehrungsbestimmungen' (to the Rennwett- und Lotteriegesetz) read as internal §§ of WettschVerstV."
+  },
+  "S051": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 2 Abs. 1-9 of the BArchG 1988; BArchG 2017 § 2 has no Absaetze. AEG § 5f not updated."
+  },
+  "S052": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "AMG § 2 Abs. 2 has no numbered list now (restructured); AMRadV not updated."
+  },
+  "S053": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "As S052 (AMVerkRV § 4)."
+  },
+  "S054": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "UmwRG § 4 Abs. 3 has no Nummer 2 now; BauGB § 3 Abs. 3 not updated."
+  },
+  "S055": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "LPartG § 1 is one paragraph about closure of new partnerships; the definition cited by 'Absatz 1 Satz 1' is gone."
+  },
+  "S056": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 8 Abs. 1 Nr. 1 of the BKAG 1997 (Beschuldigte); BKAG 2018 § 8 is Eigenschutz without Nummern."
+  },
+  "S057": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "§ 27 Abs. 3 Satz 1 of the BLV 2009 (Auswahlkommissionen); BLV 2026 § 27 has no Absaetze."
+  },
+  "S058": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "FreizuegG/EU § 8 Abs. 1 Nr. 1 Buchst. b exists; citation omits 'Abs. 1'."
+  },
+  "S059": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "FreizuegG/EU § 8 Abs. 1 Nr. 3 exists; citation omits 'Abs. 1'."
+  },
+  "S060": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "BSI-KritisV § 1 Abs. 1 Nr. 1 (Anlagen: Betriebsstaetten ...) exists and matches the quoted definition."
+  },
+  "S061": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "VSVgV § 31 Abs. 2 is now the Nachforderung rule without Nummern (V v. 2.9.2026); the exclusions are in Abs. 3. BwBBG 2026 § 9 Abs. 4 not updated."
+  },
+  "S062": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "DB delegation order 1976 cites § 9 Abs. 5 BRKG 1973; BRKG 2005 § 9 has Abs. 1-2."
+  },
+  "S063": {
+   "verdict": "real",
+   "class": "drafting error",
+   "note": "Wertpapierdienstleistungen are listed in WpIG § 2 Abs. 2 Nr. 1-10; EAEG § 1 cites Abs. 1."
+  },
+  "S064": {
+   "verdict": "artefact",
+   "cause": "reference to an executed amending article that GII does not reproduce",
+   "note": "ENeuOG Art 6 (amendments to other laws) is a bare heading in GII; Abs. 106 Nr. 4 was an executed amendment."
+  },
+  "S065": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "LFGB § 38 has Abs. 1-8 (with 2a, 7a); no Abs. 9. EGGenTDurchfG § 4 Abs. 3 not updated."
+  },
+  "S066": {
+   "verdict": "artefact",
+   "cause": "citation inside quoted amendment text (text inserted into another law)",
+   "note": "Einigungsvertrag Anlage I Kap III B II Nr. 1 quotes the new EGBGB Art 230 text."
+  },
+  "S067": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "StVZO § 67 has Abs. 1-8 since the 2017 rewrite; FzTV Anlage 1 cites Abs. 3 and 11."
+  },
+  "S068": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "WPO § 131b is now a different rule without Absaetze; HGBEG Art 26 transitional (1985)."
+  },
+  "S069": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BauGB § 246a (old transitional rule for the Beitrittsgebiet) is now a different one-sentence provision; InVorG § 18 cites Abs. 1 Satz 1 Nr. 6."
+  },
+  "S070": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "PflVG § 13 has Abs. 1-2; KfzUnfEntschV § 1 cites § 13 Abs. 4."
+  },
+  "S071": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "EnWG § 24a is now one paragraph (Bundeszuschuesse); KVBG § 55 Abs. 5 cites Abs. 2."
+  },
+  "S072": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "LuftVZO § 1 Abs. 4 has no Nummern now; LuftPersV § 45 cites Abs. 4 Satz 1 Nr. 1."
+  },
+  "S073": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "VwVfG § 73 has Abs. 1-4 after the 2026 reform (Eroerterungstermin now § 73b); LuftVG § 10 Abs. 2 Nr. 2 cites § 73 Abs. 6."
+  },
+  "S074": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BLV 2026 § 11 has Abs. 1-3; citation is BLV 2009 numbering."
+  },
+  "S075": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "AEntG 2009 § 3 has no Absaetze; citation is AEntG 1996 numbering."
+  },
+  "S076": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BPersVG 2021 § 69 is Datenschutz without Absaetze; the amending act of 9.4.2021 cited the old BPersVG."
+  },
+  "S077": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "MarkenG § 33 Abs. 1 has no Nummern since 2019; PatInfoZBek 2017 cites Nummer 2."
+  },
+  "S078": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SGB IV § 18 Abs. 3 (Beitrittsgebiet) gone; RUeG Art 2 transitional for pensions starting 1992-1996."
+  },
+  "S079": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Reproduced 1994/2007 collective agreement cites § 133 Abs. 2 Nr. 2 SGB VI; § 133 now has no Absaetze."
+  },
+  "S080": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "Fee ordinance of 2003 cites BetrSichV 2002 § 1 Abs. 2 Satz 1 Nr. 2; BetrSichV 2015 § 1 Abs. 2 is a different rule."
+  },
+  "S081": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "As S080 (Buchstabe e)."
+  },
+  "S082": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "SGB V § 291a has Abs. 1-7, no 1a; VVG § 193 Abs. 8 not updated."
+  },
+  "S083": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "WeinG § 22c has Abs. 1-3; WeinV § 20a heading cites Abs. 9 Satz 3."
+  },
+  "S084": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "InsO § 96 Abs. 1 Nr. 2-4 exist; citation omits 'Abs. 1' (Abs. 2 added later)."
+  },
+  "S085": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "KAGB § 184 is one paragraph; its Satz 3 lists Nr. 1-4 exactly as cited."
+  },
+  "S086": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "LadSchlG § 10 Abs. 1 has no Nummern now; § 14 Abs. 3 cites § 10 Abs. 1 Nr. 1."
+  },
+  "S087": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "LadSchlG § 3 is one paragraph; Satz 1 Nr. 1 'an Sonn- und Feiertagen' is the cited rule."
+  },
+  "S088": {
+   "verdict": "artefact",
+   "cause": "unit wrongly inherited from the preceding citation",
+   "note": "'nach § 29 Absatz 1 in Verbindung mit Satz 1 Nummer 1 ...': Satz 1 is § 45 Abs. 1 Satz 1 (own provision), not § 29."
+  },
+  "S089": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "SchAusrV 2026 § 4 is one paragraph; the requirements cited as 'Absatz 1' are there. Borderline: imprecise in a new ordinance."
+  },
+  "S090": {
+   "verdict": "artefact",
+   "cause": "parser missed an Absatz number printed after a list in the same paragraph element; the Absatz exists",
+   "note": "SGB V § 342 has Abs. 2a, 2b, 2c in the XML; '(2a)' follows a </DL> inside the same <P>."
+  },
+  "S091": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "ZVG § 10 Abs. 1 Nr. 4, 6, 8 exist; citation omits 'Abs. 1'."
+  },
+  "S092": {
+   "verdict": "artefact",
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "note": "ZVG § 10 Abs. 1 Nr. 1-3 exist; citation omits 'Abs. 1'."
+  },
+  "S093": {
+   "verdict": "artefact",
+   "cause": "numbered list printed as a table; the row exists",
+   "note": "BBhV § 43 Abs. 4 is a table with rows Nr. 1-3; row 2 exists."
+  },
+  "S094": {
+   "verdict": "artefact",
+   "cause": "relative citation that actually points into another instrument or an Anlage",
+   "note": "'die dort in Satz 2 Buchstabe c und d ... Satz 2 Buchstabe f und g' refers to Art. 69 Abs. 2 of Regulation (EU) 528/2012."
+  },
+  "S095": {
+   "verdict": "real",
+   "class": "drafting error",
+   "note": "HueSalmoV § 28 Abs. 3 'Abweichend von Satz 1 Nummer 1' means Abs. 1 Nr. 1 (Eintagskueken); Abs. 3 has one sentence and no Nummern."
+  },
+  "S096": {
+   "verdict": "artefact",
+   "cause": "parser missed an Absatz number printed after a list in the same paragraph element; the Absatz exists",
+   "note": "KlFzKV-BinSch § 14 Abs. 2 exists; '(2)' follows a </DL> and empty items 1., 2. in the same element, so the parser merged it into Abs. 1."
+  },
+  "S097": {
+   "verdict": "artefact",
+   "cause": "not a citation (a number value)",
+   "note": "'beginnend mit der Nummer 1': the first stall number."
+  },
+  "S098": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "SGB V § 139e has Abs. 1-13, no 4a; Abs. 12 cites 'Absaetze 1 bis 4a und 6 bis 10'."
+  },
+  "S099": {
+   "verdict": "artefact",
+   "cause": "relative citation that actually points into another instrument or an Anlage",
+   "note": "'in der Anlage 11 unter den Nummern 1 bis 8': numbers of Anlage 11, not of § 61."
+  },
+  "S100": {
+   "verdict": "artefact",
+   "cause": "relative citation that actually points into another instrument or an Anlage",
+   "note": "'die Nummer 14' is Art. 2 Nr. 14 of Directive 2014/40/EU."
+  },
+  "S101": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "ALG Anlage 1 '(weggefallen)'; BeitrLV 2005 fixes amounts for 2005."
+  },
+  "S102": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "AGB-DDR §§ 242, 243, 248, 249 '(weggefallen)'; Einigungsvertrag Anlage II continuation clause."
+  },
+  "S103": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "3. UeG §§ 1-15 printed as '----' (not in the consolidated text); Berlin clause."
+  },
+  "S104": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO §§ 407-413 '(weggefallen)'; GRG Art 70 keeps them applicable to pre-1989 regional Kassenverbaende."
+  },
+  "S105": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Berlin clause; 3. UeG § 14 not in the consolidated text."
+  },
+  "S106": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Berlin clause; 3. UeG § 14 not in the consolidated text."
+  },
+  "S107": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "HGB §§ 279-283 '(weggefallen)'; HGBEG Art 33 Beibehaltungswahlrecht after BilMoG."
+  },
+  "S108": {
+   "verdict": "artefact",
+   "cause": "'zuletzt geaendert durch Artikel N' amendment-history formula",
+   "note": "'zuletzt geaendert durch Artikel 279 des EGStGB vom 2. Maerz 1974'."
+  },
+  "S109": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Berlin clause; 3. UeG § 14 not in the consolidated text."
+  },
+  "S110": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Berlin clause; 3. UeG § 14 not in the consolidated text."
+  },
+  "S111": {
+   "verdict": "artefact",
+   "cause": "'zuletzt geaendert durch Artikel N' amendment-history formula",
+   "note": "Enabling clause 'zuletzt geaendert durch Artikel 33 des EGStGB vom 2. Maerz 1974'."
+  },
+  "S112": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 1254 in '(weggefallen)' range; Rentenanpassungsgesetz (spent)."
+  },
+  "S113": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "As S112."
+  },
+  "S114": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 575 in '(weggefallen)' range (accident insurance moved to SGB VII)."
+  },
+  "S115": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO §§ 1278, 1279 '(weggefallen)'; Rentenanpassungsgesetz."
+  },
+  "S116": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 1300 '(weggefallen)'; 'bleiben unberuehrt' in a Rentenanpassungsgesetz."
+  },
+  "S117": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO §§ 1278, 1279 '(weggefallen)'."
+  },
+  "S118": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 575 '(weggefallen)'."
+  },
+  "S119": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 1282 '(weggefallen)'; footnote confirms repeal 1992."
+  },
+  "S120": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SGB II § 77 '(weggefallen)'; Regelbedarf-Bek. for 2012."
+  },
+  "S121": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SGB XII §§ 53-60 '(weggefallen)'; SGB II § 83 refers to Eingliederungshilfe granted before 2020."
+  },
+  "S122": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Berlin clause; 3. UeG § 14 not in the consolidated text."
+  },
+  "S123": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "EnWG §§ 17a, 17b '(weggefallen)'; StromNEV § 3a Abs. 5 still cites them."
+  },
+  "S124": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "StVZO 2012 §§ 1-15l '(weggefallen)'; Einigungsvertrag Massgabe for the driver register."
+  },
+  "S125": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 298 in '(weggefallen)' range §§ 225-305; Saarland transition law 1957."
+  },
+  "S126": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 703 in '(weggefallen)' range §§ 537-1160."
+  },
+  "S127": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 896 in '(weggefallen)' range §§ 537-1160."
+  },
+  "S128": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 1066a in '(weggefallen)' range §§ 537-1160."
+  },
+  "S129": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RVO § 1343 '(weggefallen)'; footnote confirms."
+  },
+  "S130": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Berlin clause; 3. UeG § 14 not in the consolidated text."
+  },
+  "S131": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "GewStG §§ 12, 13 '(weggefallen)' (Gewerbekapitalsteuer); VerkFinG Art 7 still cites § 12."
+  },
+  "S132": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "BewG §§ 33-48a '(weggefallen)'; VStG § 3 still cites § 42."
+  },
+  "S133": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "AKG §§ 30-67 '(weggefallen)'; § 93 Abs. 3 still cites § 63."
+  },
+  "S134": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "GueKVO (DDR, partly continued) §§ 33, 35, 52 '(weggefallen)'; § 71 transitional until 1990."
+  },
+  "S135": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "GEEV § 17 '(weggefallen)'; § 39 Abs. 2 Nr. 17 still cites § 17 Abs. 1."
+  },
+  "S136": {
+   "verdict": "artefact",
+   "cause": "reference to an executed amending article that GII does not reproduce",
+   "note": "HStruktG 2 Art 2 § 1 (amendments to the BeamtVG) printed as '-'; § 2 refers to 'die Aenderungen in § 1 Nr. ...'."
+  },
+  "S137": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "InnAusV §§ 5, 7 '(weggefallen)'; § 14 still lists them."
+  },
+  "S138": {
+   "verdict": "artefact",
+   "cause": "citation names an explicitly dated former version (not flagged pinnedVersion)",
+   "note": "KStG § 34 Abs. 13: 'in den Faellen des § 40 Absatz 5 und 6 in der am 13. Dezember 2006 geltenden Fassung ... sind die §§ 38 und 40 Absatz 5 und 6 weiter anzuwenden'."
+  },
+  "S139": {
+   "verdict": "real",
+   "class": "stale-after-renumbering/repeal",
+   "note": "KStG § 40 '(weggefallen)'; § 38 Abs. 1 Satz 7 still cites § 40 Abs. 1 or 2."
+  },
+  "S140": {
+   "verdict": "artefact",
+   "cause": "citation names an explicitly dated former version (not flagged pinnedVersion)",
+   "note": "UmwG § 353 cites §§ 45 ff. 'des Umwandlungsgesetzes in der ... Fassung der Bekanntmachung vom 6. November 1969' (the predecessor law), read as internal."
+  },
+  "S141": {
+   "verdict": "real",
+   "class": "drafting error",
+   "note": "BSIG 2025 has two live § 66 (Anwendungsbestimmungen; Notifizierung und Akkreditierung). Probable drafting error in the amending act; BGBl not checked."
+  },
+  "S142": {
+   "verdict": "artefact",
+   "cause": "one Anlage printed as two GII norms (two parts of the same Anlage)",
+   "note": "BTGO 2025 Anlage 5 is printed as two GII norms (BTGO2025Anl 5/Bes and 5/Grds), both parts of one Anlage on immunity."
+  },
+  "S143": {
+   "verdict": "real",
+   "class": "drafting error",
+   "note": "EuAuskUebkG has two § 11 (Inkrafttreten; Berlin clause). Probable drafting error in a renumbering amendment; BGBl not checked."
+  },
+  "S144": {
+   "verdict": "real",
+   "class": "GII consolidation error",
+   "note": "KredWG prints '§§ 48a bis 48s (weggefallen)' and a live § 48a; the placeholder range was not narrowed."
+  },
+  "S145": {
+   "verdict": "real",
+   "class": "drafting error",
+   "note": "LmhFortbPruefV has two § 26 (Uebergangsvorschriften; Wiederholung der Pruefung). Probable drafting error; BGBl not checked."
+  },
+  "S146": {
+   "verdict": "real",
+   "class": "drafting error",
+   "note": "RueckAbzinsV has two § 8 (Inkrafttreten; Uebergangsvorschrift added 2016). Probable drafting error; BGBl not checked."
+  },
+  "S147": {
+   "verdict": "real",
+   "class": "drafting error",
+   "note": "UERV has two § 52 (Uebergangsregelung; Inkrafttreten). Probable drafting error; BGBl not checked."
+  },
+  "S148": {
+   "verdict": "real",
+   "class": "GII consolidation error",
+   "note": "ZHG prints § 12 '(weggefallen)' and a live § 12; the placeholder was not removed."
+  }
+ }
+}

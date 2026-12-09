@@ -1,0 +1,518 @@
+{
+ "seed": 20261214,
+ "verdictFile": "results/verify2-faults-verdicts.json",
+ "method": "share = rows judged real / rows read; 95 % Wilson interval; weighted = stratified by form with population weights",
+ "lists": {
+  "unit-missing": {
+   "population": 597,
+   "read": 50,
+   "real": 32,
+   "artefact": 18,
+   "unclear": 0,
+   "shareRealRaw": [
+    0.64,
+    0.5014,
+    0.7586
+   ],
+   "shareRealWeighted": [
+    0.6371,
+    0.5082,
+    0.7489
+   ],
+   "census": false,
+   "byForm": {
+    "external": {
+     "population": 496,
+     "read": 42,
+     "real": 29,
+     "artefact": 13,
+     "unclear": 0,
+     "shareReal": [
+      0.6905,
+      0.5397,
+      0.8093
+     ]
+    },
+    "internal": {
+     "population": 101,
+     "read": 8,
+     "real": 3,
+     "artefact": 5,
+     "unclear": 0,
+     "shareReal": [
+      0.375,
+      0.1368,
+      0.6943
+     ]
+    }
+   },
+   "realClasses": {
+    "stale-historical": 16,
+    "stale-after-renumbering/repeal": 11,
+    "dangling-unknown": 2,
+    "not yet in force": 2,
+    "GII consolidation error": 1
+   },
+   "artefactCauses": [
+    {
+     "cause": "wrong target law: the name was resolved to an unrelated law",
+     "rows": 5,
+     "example": "S004",
+     "exampleText": "auslschuldabkag § 89: § 26 der Kostenordnung",
+     "ids": [
+      "S004",
+      "S018",
+      "S026",
+      "S038",
+      "S050"
+     ]
+    },
+    {
+     "cause": "in-force or expiry clause naming the provision it amends or removes",
+     "rows": 5,
+     "example": "S035",
+     "exampleText": "stgbeg Art 326: § 361 Nr. 3 bis 5, 7 und 8 des Strafgesetzbuches",
+     "ids": [
+      "S035",
+      "S043",
+      "S047",
+      "S048",
+      "S049"
+     ]
+    },
+    {
+     "cause": "'Artikel N § M' designation keyed as an Artikel label; the § exists under the Artikel heading",
+     "rows": 2,
+     "example": "S012",
+     "exampleText": "berversv_2017 Anlage 2: Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG",
+     "ids": [
+      "S012",
+      "S022"
+     ]
+    },
+    {
+     "cause": "target lies in an Anhang that GII publishes as a separate document; the § exists there",
+     "rows": 2,
+     "example": "S015",
+     "exampleText": "binschpersv § 119: § 7.02 Nummer 2 und § 7.03 Nummer 2 der Binnenschiffsuntersuchungsordnung",
+     "ids": [
+      "S015",
+      "S016"
+     ]
+    },
+    {
+     "cause": "enabling clause (legal basis as at enactment) in a body unit",
+     "rows": 1,
+     "example": "S019",
+     "exampleText": "bvarkano I.: §§ 172 und 174 Abs. 3 des Bundesbeamtengesetzes",
+     "ids": [
+      "S019"
+     ]
+    },
+    {
+     "cause": "Roman numeral written for an Arabic article number (Artikel I = Art. 1 GG)",
+     "rows": 1,
+     "example": "S028",
+     "exampleText": "m_nz10dmbek_2001-07 (XXXX): Artikel I des Grundgesetzes",
+     "ids": [
+      "S028"
+     ]
+    },
+    {
+     "cause": "citation names an explicitly dated former version (not flagged pinnedVersion)",
+     "rows": 1,
+     "example": "S040",
+     "exampleText": "versch_ndg § 3: § 7a Abs. 3 des Verschollenheitsgesetzes",
+     "ids": [
+      "S040"
+     ]
+    },
+    {
+     "cause": "unit wrongly inherited from the preceding citation",
+     "rows": 1,
+     "example": "S042",
+     "exampleText": "zidpr_fv § 1: Satz 1 Nummer 1 des Geldwäschegesetzes",
+     "ids": [
+      "S042"
+     ]
+    }
+   ]
+  },
+  "path-missing": {
+   "population": 1589,
+   "read": 50,
+   "real": 31,
+   "artefact": 19,
+   "unclear": 0,
+   "shareRealRaw": [
+    0.62,
+    0.4815,
+    0.7414
+   ],
+   "shareRealWeighted": [
+    0.6711,
+    0.5658,
+    0.7616
+   ],
+   "census": false,
+   "byForm": {
+    "external": {
+     "population": 1189,
+     "read": 33,
+     "real": 28,
+     "artefact": 5,
+     "unclear": 0,
+     "shareReal": [
+      0.8485,
+      0.6908,
+      0.9335
+     ]
+    },
+    "internal": {
+     "population": 306,
+     "read": 9,
+     "real": 1,
+     "artefact": 8,
+     "unclear": 0,
+     "shareReal": [
+      0.1111,
+      0.0199,
+      0.435
+     ]
+    },
+    "relative": {
+     "population": 94,
+     "read": 8,
+     "real": 2,
+     "artefact": 6,
+     "unclear": 0,
+     "shareReal": [
+      0.25,
+      0.0715,
+      0.5907
+     ]
+    }
+   },
+   "realClasses": {
+    "stale-after-renumbering/repeal": 26,
+    "stale-historical": 3,
+    "drafting error": 2
+   },
+   "artefactCauses": [
+    {
+     "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+     "rows": 9,
+     "example": "S058",
+     "exampleText": "bpolzollv § 2: § 8 Nr. 1 Buchstabe b und Nr. 3 des Freizügigkeitsgesetzes/EU",
+     "ids": [
+      "S058",
+      "S059",
+      "S060",
+      "S084",
+      "S085",
+      "S087",
+      "S089",
+      "S091",
+      "S092"
+     ]
+    },
+    {
+     "cause": "relative citation that actually points into another instrument or an Anlage",
+     "rows": 3,
+     "example": "S094",
+     "exampleText": "gefstoffv_2010 § 4: Satz 2 Buchstabe f und g",
+     "ids": [
+      "S094",
+      "S099",
+      "S100"
+     ]
+    },
+    {
+     "cause": "parser missed an Absatz number printed after a list in the same paragraph element; the Absatz exists",
+     "rows": 2,
+     "example": "S090",
+     "exampleText": "sgb_5 § 348: § 342 Absatz 2a, 2b und 2c",
+     "ids": [
+      "S090",
+      "S096"
+     ]
+    },
+    {
+     "cause": "reference to an executed amending article that GII does not reproduce",
+     "rows": 1,
+     "example": "S064",
+     "exampleText": "ebkrg § 19: Artikel 6 Abs. 106 Nr. 4 des Eisenbahnneuordnungsgesetzes",
+     "ids": [
+      "S064"
+     ]
+    },
+    {
+     "cause": "citation inside quoted amendment text (text inserted into another law)",
+     "rows": 1,
+     "example": "S066",
+     "exampleText": "einigvtr Anlage I Kap III B II: § 616 Abs. 2 und 3 und die §§ 622 sowie 1706 bis 1710 des Bürgerlichen Gesetzbuchs",
+     "ids": [
+      "S066"
+     ]
+    },
+    {
+     "cause": "unit wrongly inherited from the preceding citation",
+     "rows": 1,
+     "example": "S088",
+     "exampleText": "messbg § 45: Satz 1 Nummer 1 Buchstabe c und Nummer 2 Buchstabe d, Nummer 3 Buchstabe c und Nummer 4 Buchstabe e",
+     "ids": [
+      "S088"
+     ]
+    },
+    {
+     "cause": "numbered list printed as a table; the row exists",
+     "rows": 1,
+     "example": "S093",
+     "exampleText": "bbhv § 43: Nummer 2",
+     "ids": [
+      "S093"
+     ]
+    },
+    {
+     "cause": "not a citation (a number value)",
+     "rows": 1,
+     "example": "S097",
+     "exampleText": "legregv § 2: Nummer 1",
+     "ids": [
+      "S097"
+     ]
+    }
+   ]
+  },
+  "repealed-target": {
+   "population": 2604,
+   "read": 40,
+   "real": 35,
+   "artefact": 5,
+   "unclear": 0,
+   "shareRealRaw": [
+    0.875,
+    0.7389,
+    0.9454
+   ],
+   "shareRealWeighted": [
+    0.8749,
+    0.7517,
+    0.9417
+   ],
+   "census": false,
+   "byForm": {
+    "external": {
+     "population": 2082,
+     "read": 32,
+     "real": 30,
+     "artefact": 2,
+     "unclear": 0,
+     "shareReal": [
+      0.9375,
+      0.7985,
+      0.9827
+     ]
+    },
+    "internal": {
+     "population": 522,
+     "read": 8,
+     "real": 5,
+     "artefact": 3,
+     "unclear": 0,
+     "shareReal": [
+      0.625,
+      0.3057,
+      0.8632
+     ]
+    }
+   },
+   "realClasses": {
+    "stale-historical": 28,
+    "stale-after-renumbering/repeal": 7
+   },
+   "artefactCauses": [
+    {
+     "cause": "'zuletzt geaendert durch Artikel N' amendment-history formula",
+     "rows": 2,
+     "example": "S108",
+     "exampleText": "hoheseeeinbrg § 12: Artikel 279 des Einführungsgesetzes zum Strafgesetzbuch",
+     "ids": [
+      "S108",
+      "S111"
+     ]
+    },
+    {
+     "cause": "citation names an explicitly dated former version (not flagged pinnedVersion)",
+     "rows": 2,
+     "example": "S138",
+     "exampleText": "kstg_1977 § 34: §§ 38 und 40 Absatz 5 und 6",
+     "ids": [
+      "S138",
+      "S140"
+     ]
+    },
+    {
+     "cause": "reference to an executed amending article that GII does not reproduce",
+     "rows": 1,
+     "example": "S136",
+     "exampleText": "hstruktg_2 § 2: § 1 Nr. 1 bis 5, 7, 11 bis 13",
+     "ids": [
+      "S136"
+     ]
+    }
+   ]
+  },
+  "duplicate-designation": {
+   "population": 8,
+   "read": 8,
+   "real": 7,
+   "artefact": 1,
+   "unclear": 0,
+   "shareRealRaw": [
+    0.875,
+    0.5291,
+    0.9776
+   ],
+   "shareRealWeighted": [
+    0.875,
+    0.5291,
+    0.9776
+   ],
+   "census": true,
+   "byForm": {
+    "all": {
+     "population": 8,
+     "read": 8,
+     "real": 7,
+     "artefact": 1,
+     "unclear": 0,
+     "shareReal": [
+      0.875,
+      0.5291,
+      0.9776
+     ]
+    }
+   },
+   "realClasses": {
+    "drafting error": 5,
+    "GII consolidation error": 2
+   },
+   "artefactCauses": [
+    {
+     "cause": "one Anlage printed as two GII norms (two parts of the same Anlage)",
+     "rows": 1,
+     "example": "S142",
+     "exampleText": "btgo_2025 Anlage 5 | Anlage 5: Anlage 5 | Anlage 5",
+     "ids": [
+      "S142"
+     ]
+    }
+   ]
+  }
+ },
+ "artefactCausesAll": [
+  {
+   "cause": "Absatz omitted, or Absatz 1 cited for a § without numbered Absaetze; the cited text exists unambiguously",
+   "rows": 9,
+   "example": "S058",
+   "exampleText": "bpolzollv § 2: § 8 Nr. 1 Buchstabe b und Nr. 3 des Freizügigkeitsgesetzes/EU"
+  },
+  {
+   "cause": "wrong target law: the name was resolved to an unrelated law",
+   "rows": 5,
+   "example": "S004",
+   "exampleText": "auslschuldabkag § 89: § 26 der Kostenordnung"
+  },
+  {
+   "cause": "in-force or expiry clause naming the provision it amends or removes",
+   "rows": 5,
+   "example": "S035",
+   "exampleText": "stgbeg Art 326: § 361 Nr. 3 bis 5, 7 und 8 des Strafgesetzbuches"
+  },
+  {
+   "cause": "citation names an explicitly dated former version (not flagged pinnedVersion)",
+   "rows": 3,
+   "example": "S040",
+   "exampleText": "versch_ndg § 3: § 7a Abs. 3 des Verschollenheitsgesetzes"
+  },
+  {
+   "cause": "relative citation that actually points into another instrument or an Anlage",
+   "rows": 3,
+   "example": "S094",
+   "exampleText": "gefstoffv_2010 § 4: Satz 2 Buchstabe f und g"
+  },
+  {
+   "cause": "'Artikel N § M' designation keyed as an Artikel label; the § exists under the Artikel heading",
+   "rows": 2,
+   "example": "S012",
+   "exampleText": "berversv_2017 Anlage 2: Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG"
+  },
+  {
+   "cause": "target lies in an Anhang that GII publishes as a separate document; the § exists there",
+   "rows": 2,
+   "example": "S015",
+   "exampleText": "binschpersv § 119: § 7.02 Nummer 2 und § 7.03 Nummer 2 der Binnenschiffsuntersuchungsordnung"
+  },
+  {
+   "cause": "unit wrongly inherited from the preceding citation",
+   "rows": 2,
+   "example": "S042",
+   "exampleText": "zidpr_fv § 1: Satz 1 Nummer 1 des Geldwäschegesetzes"
+  },
+  {
+   "cause": "parser missed an Absatz number printed after a list in the same paragraph element; the Absatz exists",
+   "rows": 2,
+   "example": "S090",
+   "exampleText": "sgb_5 § 348: § 342 Absatz 2a, 2b und 2c"
+  },
+  {
+   "cause": "reference to an executed amending article that GII does not reproduce",
+   "rows": 2,
+   "example": "S064",
+   "exampleText": "ebkrg § 19: Artikel 6 Abs. 106 Nr. 4 des Eisenbahnneuordnungsgesetzes"
+  },
+  {
+   "cause": "'zuletzt geaendert durch Artikel N' amendment-history formula",
+   "rows": 2,
+   "example": "S108",
+   "exampleText": "hoheseeeinbrg § 12: Artikel 279 des Einführungsgesetzes zum Strafgesetzbuch"
+  },
+  {
+   "cause": "enabling clause (legal basis as at enactment) in a body unit",
+   "rows": 1,
+   "example": "S019",
+   "exampleText": "bvarkano I.: §§ 172 und 174 Abs. 3 des Bundesbeamtengesetzes"
+  },
+  {
+   "cause": "Roman numeral written for an Arabic article number (Artikel I = Art. 1 GG)",
+   "rows": 1,
+   "example": "S028",
+   "exampleText": "m_nz10dmbek_2001-07 (XXXX): Artikel I des Grundgesetzes"
+  },
+  {
+   "cause": "citation inside quoted amendment text (text inserted into another law)",
+   "rows": 1,
+   "example": "S066",
+   "exampleText": "einigvtr Anlage I Kap III B II: § 616 Abs. 2 und 3 und die §§ 622 sowie 1706 bis 1710 des Bürgerlichen Gesetzbuchs"
+  },
+  {
+   "cause": "numbered list printed as a table; the row exists",
+   "rows": 1,
+   "example": "S093",
+   "exampleText": "bbhv § 43: Nummer 2"
+  },
+  {
+   "cause": "not a citation (a number value)",
+   "rows": 1,
+   "example": "S097",
+   "exampleText": "legregv § 2: Nummer 1"
+  },
+  {
+   "cause": "one Anlage printed as two GII norms (two parts of the same Anlage)",
+   "rows": 1,
+   "example": "S142",
+   "exampleText": "btgo_2025 Anlage 5 | Anlage 5: Anlage 5 | Anlage 5"
+  }
+ ]
+}
