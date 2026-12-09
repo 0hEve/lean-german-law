@@ -22,10 +22,15 @@ sample (results/definitions-sample-extraction.csv). Rules (`kind`):
               "T sind alle / diejenigen ...", "T bedeutet das ..."
   titled      "T ist|sind ..." as the first words of a unit whose title
               is a Begriffsbestimmung or the term itself (BGB § 13)
-  fiction     "Als T gilt ...", "... gilt als T" (Legalfiktion)
+  fiction     "Als T gilt ...", "... gilt als T" (Legalfiktion),
+              "Als T im Sinne dieses Gesetzes sind ... anzusehen"
   begriff     "Der Begriff T umfasst ..."
+  gehoeren    "Zu den Einkünften aus Kapitalvermögen gehören ...",
+              "Zur Besoldung im Sinne dieser Verordnung gehören ..."
   bracket     "(Kaufpreis)", "(Kreditgeschäft)": a parenthesised term
-              after the phrase it names (Klammerdefinition)
+              after the phrase it names (Klammerdefinition); only in §§
+              and Artikel, and only when the law uses the term outside
+              parentheses as well
   abbrev      "(KWG)", "(Bundesanstalt)"-style short names in capitals
   folgend     "(im Folgenden Bundesanstalt)", "– nachstehend „X“ genannt –"
 
@@ -47,7 +52,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import parse_gii  # noqa: E402
 import find_citations as fc  # noqa: E402
-from def_text import (ADJ_RE, ARTICLES, CONJ, LINKS, is_noun, np_forward,  # noqa: E402
+from def_text import (ADJ_RE, ARTICLES, CONJ, LINKS, canon_word, is_noun, np_forward,  # noqa: E402
                       phrase_words, sentences, term_keys)
 
 SKIP_UNIT_TYPES = {"inhalt", "eingangsformel", "schlussformel", "praeambel"}
@@ -129,6 +134,17 @@ REJECT_AFTER_VERB = re.compile(
     r"zulässig|unzulässig|anzuzeigen|unberührt|entsprechend|nichtig|unwirksam|wirksam|"
     r"zuständig\s+für|zu\s+\w+en\b|ausgeschlossen|frei\b|befreit|gleichgestellt|"
     r"vorbehalten|maßgebend|maßgeblich|erfüllt|gegeben|beizufügen|möglich|erforderlich)")
+NP_AFTER_VERB = re.compile(
+    r"^\s*(?:(?:der|die|das|den|dem|ein|eine|einer|eines|einem|einen|jede|jeder|jedes|jeden|"
+    r"alle|sämtliche|diejenige|diejenigen|derjenige|dasjenige|solche)\b|[A-ZÄÖÜ„]|"
+    r"[a-zäöüß][\wäöüß-]*(?:e|en|er|es|em)\s+(?:(?:und|oder|sowie)\s+[a-zäöüß][\wäöüß-]*\s+)?"
+    r"(?:[a-zäöüß][\wäöüß-]*(?:e|en|er|es|em)\s+)?[A-ZÄÖÜ])")
+R_GEHOEREN = re.compile(
+    r"^(?:Zu|Zum|Zur)\s+(?:den|dem|der|einem|einer)?\s*(?P<np>[^,;:()]{1,120}?)"
+    r"(?:\s+" + SCOPE + r")?\s+(?:gehören|gehört|zählen|zählt)\b", re.S)
+R_ALS_ANZUSEHEN = re.compile(
+    r"^Als\s+(?P<np>[^,;:()]{1,120}?)(?:\s+" + SCOPE + r")?\s+(?:ist|sind|gilt|gelten)\b"
+    r"[^.;]*\banzusehen\b", re.S)
 REJECT_END = re.compile(
     r"\b(?:zu\s+\w+(?:en|ern|eln)|\w+zu\w+(?:en|ern|eln)|befreit|verpflichtet|berechtigt|"
     r"zulässig|unzulässig|unberührt|ausgeschlossen|erlaubt|untersagt|verboten|anwendbar|"
@@ -306,12 +322,16 @@ class Extractor:
             if verb in ("gilt", "gelten") and pre != "Als":
                 # "T im Sinne des § 5 gilt entsprechend" is no definition
                 ok = ok and re.match(r"\s*(?:auch\s+|ferner\s+)?als\b", rest) is not None
-            if ok and (REJECT_AFTER_VERB.match(rest) or REJECT_END.search(rest)) \
-                    and pre not in ("Als", "Unter"):
+            if ok and pre not in ("Als", "Unter") and REJECT_AFTER_VERB.match(rest):
                 ok = False
-            if ok and not ACCEPT_AFTER_VERB.match(rest) and pre not in ("Als", "Unter") \
-                    and verb not in ("ist oder sind", "sind oder ist"):
-                ok = False
+            if ok and pre not in ("Als", "Unter") and not NP_AFTER_VERB.match(rest):
+                # the complement is not a noun phrase ("ist auch dann ...
+                # befreit"): only a definition if no rule-like ending
+                if REJECT_AFTER_VERB.match(rest) or REJECT_END.search(rest):
+                    ok = False
+                elif not ACCEPT_AFTER_VERB.match(rest) and \
+                        verb not in ("ist oder sind", "sind oder ist"):
+                    ok = False
             if ok:
                 kind = "fiction" if pre == "Als" else "scoped"
                 self.add(seg, np, kind, m.group("scope"), ss, off)
@@ -363,12 +383,18 @@ class Extractor:
             if ws and is_noun(ws[-1]) and np_valid(np) and is_noun(
                     next((w for w in ws if w.lower() not in ARTICLES), "")) or (
                     ws and np_valid(np) and any(is_noun(w) for w in ws)):
-                tail = ss[m.end():]
-                sm = re.match(r"\s*(im\s+Sinne\s+" + SCOPE_BODY + r"{1,200}?)(?=[,.;]|$|\s+(?:wenn|soweit|sofern))", tail)
+                tail = ss[_e:] if np0 else ss[m.end():]
+                sm = re.match(r"[^,;:]{0,80}?(im\s+Sinne\s+" + SCOPE_BODY + r"{1,200}?)(?=[,.;]|$|\s+(?:wenn|soweit|sofern))", tail)
                 kind = "fictionNeg" if "nicht" in m.group("neg") else "fiction"
                 np2 = re.sub(r"^(?:ein|eine|einer|eines|der|die|das)\s+", "", np)
                 if np_valid(np2):
                     self.add(seg, np2, kind, sm.group(1) if sm else None, ss, off + m.start("np"))
+        m = R_GEHOEREN.match(ss)
+        if m and np_valid(m.group("np")):
+            self.add(seg, m.group("np"), "gehoeren", m.groupdict().get("scope"), ss, off)
+        m = R_ALS_ANZUSEHEN.match(ss)
+        if m and np_valid(m.group("np")):
+            self.add(seg, m.group("np"), "fiction", m.groupdict().get("scope"), ss, off)
         m = R_UNTER.match(ss)
         if m and np_valid(m.group("np")):
             self.add(seg, m.group("np"), "scoped", m.groupdict().get("scope"), ss, off)
@@ -411,6 +437,10 @@ class Extractor:
                 continue   # "Kosten (Gebühren und Auslagen)": an explanation, not a name
             if kind == "abbrev" and t in self.abbrev_seen:
                 continue
+            if kind in ("bracket", "abbrev") and not self.reused(t, kind):
+                # a Klammerdefinition names something the law goes on to use;
+                # a name used nowhere else is a place, a taxon, a symbol
+                continue
             self.abbrev_seen.add(t)
             self.add(seg, t, kind, None, sentence_around(text, m.start()), m.start())
         for m in R_FOLGEND.finditer(text):
@@ -449,6 +479,7 @@ class Extractor:
         self.units = {u["id"]: u for u in law["units"]}
         self.list_intro = {}
         self.abbrev_seen = set()
+        self.outside = None
         segs = [s for s in fc.iter_segments(law)
                 if s["note"] is None and s["fieldPath"] != "title"
                 and s["unit"] is not None]
@@ -486,10 +517,36 @@ class Extractor:
                                          r"(?:folgende\s+Begriffe\s*)?[:…]\s*$", tail) \
                         and not self.intro_has_term(text):
                     self.gated_open.add((seg["unit"], fp))
-            self.bracket_rules(seg, text)
+            if u["type"] in ("para", "art"):
+                # in Anlagen and Anhänge, brackets are mostly table notes,
+                # place names, symbols: not read there
+                self.bracket_rules(seg, text)
         return self.out
 
     gated_open = None
+
+    def reused(self, t, kind):
+        """The bracketed term occurs in the law's text outside
+        parentheses (abbreviations: as a token; terms: their head word,
+        inflection-tolerant)."""
+        if self.outside is None:
+            words, toks = set(), set()
+            for s2 in fc.iter_segments(self.law):
+                if s2["note"] is not None:
+                    continue
+                txt = s2["text"] or ""
+                prev = None
+                while prev != txt:
+                    prev, txt = txt, re.sub(r"\([^()]*\)", " ", txt)
+                for w in re.findall(r"[\wÄÖÜäöüß]+(?:-[\wÄÖÜäöüß]+)*", txt):
+                    toks.add(w)
+                    words.add(canon_word(w))
+            self.outside = (words, toks)
+        words, toks = self.outside
+        if kind == "abbrev":
+            return t in toks
+        head = [w for w in phrase_words(t) if re.match(r"[\wÄÖÜäöüß]", w)]
+        return bool(head) and canon_word(head[-1]) in words
 
     def intro_has_term(self, text):
         """The intro states a term itself ("Bankgeschäfte sind …"):

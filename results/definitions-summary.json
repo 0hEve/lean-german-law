@@ -2,72 +2,73 @@
  "generatedBy": "tools/check_definitions.py (executable; the Lean lookup is tools/generate_definitions_lean.py)",
  "laws": 6153,
  "definitions": {
-  "total": 30412,
-  "enteredAtProvisionsStatedFor": 1037,
-  "laws": 3308,
+  "total": 20640,
+  "enteredAtProvisionsStatedFor": 1148,
+  "laws": 2614,
   "byKind": {
-   "abbrev": 2667,
+   "abbrev": 299,
    "begriff": 22,
-   "bracket": 14791,
+   "bracket": 6519,
    "determiner": 892,
-   "fiction": 2210,
-   "fictionNeg": 258,
-   "folgend": 33,
+   "fiction": 2264,
+   "fictionNeg": 257,
+   "folgend": 24,
+   "gehoeren": 672,
    "listItem": 5093,
    "scopeFirst": 37,
-   "scoped": 2370,
+   "scoped": 2522,
    "titled": 2039
   },
   "byScope": {
-   "implicit": 22963,
-   "law": 5296,
-   "other": 451,
-   "provisions": 1409,
-   "section": 153,
-   "unit": 140
+   "implicit": 12902,
+   "law": 5395,
+   "other": 467,
+   "provisions": 1569,
+   "section": 156,
+   "unit": 151
   }
  },
  "definitionReferences": {
   "total": 20973,
   "continued": 85,
   "byClass": {
-   "absent": 1026,
-   "absentDefTarget": 298,
+   "absent": 1007,
+   "absentDefTarget": 291,
    "chainCycle": 13,
-   "chainDeadEnd": 311,
-   "chainDefined": 60,
-   "defined": 4336,
-   "mentioned": 9413,
+   "chainDeadEnd": 298,
+   "chainDefined": 53,
+   "defined": 4569,
+   "mentioned": 9259,
    "nonNoun": 609,
    "notChecked": 3537,
-   "selfTarget": 1090,
+   "selfTarget": 1057,
    "targetMissing": 246,
    "wrongPath": 34
   },
   "targetRows": {
-   "defined": 5200,
+   "defined": 5516,
    "missing": 374,
    "noTerm": 182,
    "notChecked": 4214,
-   "undefined": 16588
+   "undefined": 16272
   },
   "chainLengths": {
-   "2": 363,
-   "3": 21
+   "2": 346,
+   "3": 18
   }
  },
  "instrumentScopeUsages": {
   "total": 1950,
   "byClass": {
-   "definedFamily": 26,
-   "definedLocal": 1450,
+   "definedFamily": 21,
+   "definedLocal": 1537,
    "noTerm": 5,
-   "undefinedElsewhere": 242,
+   "undefinedElsewhere": 186,
    "undefinedNonNoun": 75,
-   "undefinedNowhere": 152
+   "undefinedNowhere": 126
   },
-  "undefinedLocal": 495,
-  "undefinedFamily": 469
+  "undefinedLocal": 408,
+  "undefinedFamily": 387
  },
  "familyMap": {
   "instruments": 6153,
@@ -80,5 +81,5 @@
   },
   "lawsWithRegulations": 536
  },
- "seconds": 3.4
+ "seconds": 3.3
 }

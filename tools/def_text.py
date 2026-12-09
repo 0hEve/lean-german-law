@@ -70,8 +70,8 @@ def _strip(s, noun):
         # nominalised adjectives and participles: "Schutzberechtigter",
         # "Angehöriger", "Verantwortlicher", "Versicherter" lose -er like
         # "Schutzberechtigte"/"Schutzberechtigten" lose -e/-en; "Mieter",
-        # "Arbeiter", "Vertreter" keep it
-        m = re.match(r"^(.*(?:ig|lich|isch|[^ei]t))er$", s)
+        # "Arbeiter", "Vertreter", "Meister", "Zahlungsdienstleister" keep it
+        m = re.match(r"^(.*(?:ig|lich|isch|[^eis]t))er$", s)
         if m and len(m.group(1)) >= 5:
             return m.group(1)
     for _ in range(2):
