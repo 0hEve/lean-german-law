@@ -309,8 +309,20 @@ def resolve_by_date(text, pos, dates_by, laws_by_slug, structs):
     cands = dates_by.get(d, [])
     if not cands:
         return None
-    name = w[:m.start()]
-    ws = stems(name + " " + w[m.end():m.end() + 160])
+    name = re.sub(r"\s*(?:vom|v\.)\s*$", "", w[:m.start()])
+    generic = re.match(r"\s*(?:des|der)\s+(Gesetzes|Verordnung)\s*$", name)
+    # title words: the name; for "des Gesetzes vom ... über X", what follows
+    ws = stems(name + (" " + w[m.end():m.end() + 160] if generic else ""))
+    want = None
+    if re.search(r"gesetz(?:es|buch|buchs|buches)?\s*$", name.strip(), re.I):
+        want = "law"
+    elif re.search(r"(?:verordnung|ordnung)\s*$", name.strip(), re.I):
+        want = "regulation"
+    if want:
+        cands = [s_ for s_ in cands
+                 if (laws_by_slug[s_].get("kind") == "verordnung") == (want == "regulation")]
+        if not cands:
+            return None
     folded = re.sub(r"[^a-zäöüß]", "", lawnames.fold(re.sub(r"^\s*(?:des|der)\s+", "", name)))
     scored = []
     for s in cands:
@@ -323,7 +335,6 @@ def resolve_by_date(text, pos, dates_by, laws_by_slug, structs):
     scored.sort(reverse=True)
     if scored[0][0] >= 1 and (len(scored) == 1 or scored[1][0] < scored[0][0]):
         return scored[0][1]
-    generic = re.match(r"\s*(?:des|der)\s+(Gesetzes|Verordnung)\s*$", name)
     if generic:
         kind = "gesetz" if generic.group(1) == "Gesetzes" else "verordnung"
         same = [s for s in cands if laws_by_slug[s].get("kind") == kind]
@@ -614,6 +625,25 @@ def main():
                 row["leanType"] = t2["unitType"]
                 row["leanLabel"] = re.sub(r"\s+", "", t2["label"] or "")
                 row["leanPath"] = t2["path"]
+                uids = stt["keys"].get((t2.get("anlageCtx") or "", t2["unitType"],
+                                        fc.norm_unit_label(t2["label"] or ""))) or []
+                infos = [stt["units"][u] for u in uids if not stt["units"][u]["rep"]]
+                if status == "pathMissing" and row["leanPath"].startswith("abs:1") and infos and \
+                        not any(i["numbered"] for i in infos):
+                    # "§ 12 Abs. 1 Nr. 1" of a § that now has one Absatz, printed
+                    # without "(1)": its text is § 12 Satz 1 Nr. 1
+                    rest = row["leanPath"][len("abs:1"):].lstrip("/")
+                    if rest == "" or any(rest in i["paths"] for i in infos):
+                        status = "resolved"
+                        ex["pathNote"] = "singleAbsatz"
+                        row["leanPath"] = rest
+                if status == "pathMissing" and ex.get("pathNote") == "absOmitted":
+                    # "§ 23 Nummer 1" of a § that now has numbered Absätze: the
+                    # Nummer stands under one of them
+                    hits = sorted({x.split("/")[0][4:] for i in infos for x in i["paths"]
+                                   if x.endswith("/" + row["leanPath"])})
+                    if len(hits) == 1:
+                        row["absOmitted"] = hits[0]
                 row["verdict"] = status
                 row["repealedLevel"] = ex.get("repealedLevel", "")
                 row["pathNote"] = ex.get("pathNote", "")
@@ -698,6 +728,12 @@ def main():
             if row["cls"] in ("ok", "satz"):
                 ok_units[row["tslug"]].add(row["label"])
         for row in reg_rows:
+            if row["cls"] == "c" and row.get("absOmitted"):
+                row["renumber"] = {"label": row["label"], "abs": row["absOmitted"], "score": 1.0,
+                                   "stems": ["absOmitted: the § now numbers its Absätze"]}
+                row["clsBefore"] = row["cls"]
+                row["cls"] = "d"
+                continue
             if row["cls"] in ("b", "c") and row["type"] in ("para", "art"):
                 c = renum.candidate(row["tslug"], law["title"] + " " + (law.get("kurztitel") or ""),
                                     row["label"], row["path"], ok_units[row["tslug"]])
