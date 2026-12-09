@@ -25,6 +25,7 @@ measured by hand-read samples and stated next to every count.
 ```sh
 python3 tools/fetch_gii.py      # ~6,150 laws, free, into $DELAW_DATA
 python3 tools/parse_gii.py      # structural model
+python3 -I tools/find_citations.py   # citations: refs/, results/citations-*
 ```
 
 Further steps are added as the units land.

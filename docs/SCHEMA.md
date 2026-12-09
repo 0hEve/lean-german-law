@@ -40,29 +40,36 @@ Documented in the docstring of `tools/parse_gii.py`. Key points:
 ## Citations (layer 2 input), `refs/<slug>.jsonl`
 
 One JSON object per line, one per citation *target* (a range
-"§§ 3 bis 5" yields one row per target, with `range: true`).
+"§§ 3 bis 5" yields one row per target, with `range: true`; the
+inner targets also carry `rangeInner: true`; an inner number that is
+not a unit of the target law at all is not emitted).
 
 ```json
 {
-  "src":   {"slug": "bgb", "unit": 503, "label": "434",
-            "path": "abs:2", "fieldPath": "abs:2"},
+  "src":   {"slug": "bgb", "unit": 503, "label": "434", "type": "para",
+            "anlageCtx": null, "path": "abs:2", "fieldPath": "abs:2"},
   "text":  "Satz 1 Nummer 1",
   "ctx":   "… Zu der Beschaffenheit nach Satz 1 Nummer 1 gehören …",
+  "offset": 37,
   "form":  "relative" | "internal" | "external" | "unknown",
   "target": {
     "slug": "bgb" | null,
     "lawText": "des Bürgerlichen Gesetzbuchs" | null,
-    "unitType": "para" | "art" | "anlage" | null,
+    "unitType": "para" | "art" | "anlage" | "anhang" | null,
     "label": "434" | null,
+    "anlageCtx": "" | "Art 229" | "Anlage 1" | null,
     "path": "abs:2/nr:1" | "",
     "satz": "1" | null
   },
-  "range": false,
+  "range": false, "rangeInner": false, "ff": false,
   "status": "resolved" | "unitMissing" | "pathMissing"
           | "repealedTarget" | "satzMissing"
           | "lawUnresolved" | "outOfScope",
-  "outOfScopeClass": null | "eu" | "landesrecht" | "international"
-          | "repealedLaw" | "generic" | ...
+  "outOfScopeClass": null | "eu" | "international" | "landesrecht"
+          | "ddr" | "repealedLaw" | "datedAct" | "generic"
+          | "anaphoric" | "otherInstrument" | "unitTypeAbsent"
+          | "pinnedVersion" | "amendment" | "amendingArticle"
+          | "ambiguousContext" | "anlageText" | "unanchored" | "note"
 }
 ```
 
@@ -70,11 +77,47 @@ One JSON object per line, one per citation *target* (a range
   the target unit is the citing unit.
 - `internal`: a § of the same law ("§ 12 Abs. 3", "§ 5 dieses
   Gesetzes").
-- `external`: another federal law named by abbreviation or title
-  ("§ 823 BGB", "§ 5 des Einkommensteuergesetzes").
+- `external`: another instrument named by abbreviation or title
+  ("§ 823 BGB", "§ 5 des Einkommensteuergesetzes"), or found by
+  context (`attrBy` says how).
+- `unknown`: a generic or anaphoric name ("des Gesetzes", "des
+  genannten Gesetzes").
+- Target identity is the model's: key `(anlageCtx, unitType, label)`
+  as `unit_keys()` in tools/generate_lean.py, path as `unit_paths()`.
+  `target.anlageCtx` is the context the unit was found in ("" = the
+  body). "Artikel 229 § 6 EGBGB" is `unitType: para, label: 6,
+  anlageCtx: "Art 229"`. `anhang` targets are Anhang units (type
+  `anhang` in the model); Lean does not check them.
 - `status` is the executable verdict. The Lean layer re-proves the
   unit and path parts of it (see below); `satzMissing` and
   everything about law-name resolution stay executable.
+- Notes are never faults: citations in footnotes, in-text footnotes
+  and "(+++ ... +++)" notes have `status: outOfScope`,
+  `outOfScopeClass: note`, `noteKind`, and the verdict they would have
+  had in `noteStatus`. Other classified rows keep their would-be
+  verdict in `noteStatus` too.
+
+Optional fields (present only when they apply):
+
+| field | meaning |
+|---|---|
+| `pathChecked` | the path was compared with the model |
+| `pathUnchecked` | the cited path; only `target.path` (a prefix) is checked. Anlage paths, lists printed as tables (`pathNote: textLabel`), Absatz 1 printed without "(1)" (`implicitAbs1`) |
+| `pathNote` | `absOmitted` ("§ 5 Nr. 3" where § 5 has numbered Absätze), `letterUnit` ("Artikel 115 Buchstabe a" = Art. 115a), `nrInOtherAbs`, `textLabel`, `implicitAbs1` |
+| `repealedLevel: "path"` | the Absatz or Nummer, not the unit, is "(weggefallen)"; the model has no repeal flag below units, so Lean sees `ok` or `pathMissing` here |
+| `targetVia` | `heading` / `unlabelled` / `artPara`: the target exists only as a heading (Anlage I of the Einigungsvertrag) or as an unnumbered Anlage; not a key in Lean's table |
+| `targetUnits` | several units carry the key (duplicate designation) |
+| `satzCount`, `satzCountExact` | sentences counted (heuristic) or read from the official sentence numbers |
+| `attrBy` | `context:before/after/within/unit/ivm/lawTitle`, `treatyLaw`: the law was not named next to the citation |
+| `inherited` | the unit came from the citation before it ("§ 5 Abs. 1 in Verbindung mit Absatz 3") or from the previous list item (`"list"`) |
+| `attrNotShared` | "§ 93 Abs. 1a und § 4 des X": the name was taken to belong to the last § only |
+| `lawAmbiguous` | several laws share the name; the most recent was taken |
+| `pinnedVersion`, `citedDate` | the citation names a former or future version |
+| `contextNames`, `altTarget` | what made a row `ambiguousContext` |
+| `subdiv` | levels not in paths (Teil, Abschnitt, Spalte, Halbsatz, Alternative, ...) |
+
+`refs/laws-names.json` is the law-name table (tools/lawnames.py) with
+its coverage block.
 
 ## Lean (layer 2)
 

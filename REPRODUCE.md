@@ -19,8 +19,17 @@ Core Lean only (no Mathlib). Python 3.9 or later, standard library only.
 ```sh
 python3 tools/fetch_gii.py      # ~6,150 laws from gesetze-im-internet.de
 python3 tools/parse_gii.py      # model/<slug>.json + model/index.json
-python3 tools/find_citations.py # refs/<slug>.jsonl (unit C)
+python3 -I tools/find_citations.py   # refs/<slug>.jsonl, results/citations-summary.json,
+                                     # results/citations-faults.csv (unit C)
+python3 -I tools/cit_check_lean.py   # refs/ verdicts vs generate_lean.py verdicts
+python3 -I tools/cit_sample.py 20261210   # precision sample (results/citations-sample.csv)
+python3 -I tools/cit_remap.py        # sample rows in the current refs/
+python3 -I tools/cit_recall.py 30 20261211   # Absätze for the recall check
 ```
+
+`find_citations.py` reads `model/` (all laws are loaded, because
+targets need every law's structure) and runs on 16 processes
+(`DELAW_PROCS`); about 1 to 2 minutes on 18 cores.
 
 ## 2. Lean shards and fault lists (layer 2)
 
