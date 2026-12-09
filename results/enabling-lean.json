@@ -1,0 +1,56 @@
+{
+ "generatedBy": "tools/generate_enabling_lean.py",
+ "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data-v2",
+ "proved": "per regulation: check tables refs = <unitMissing, pathMissing, repealed, []> by decide +kernel (Gen/Enabling/E*.lean); Law.valid for tables not reused from Gen/Tables (Gen/Enabling/V*.lean)",
+ "regulations": 1774,
+ "theorems": 1780,
+ "basisTheorems": 1774,
+ "validTheorems": 6,
+ "refs": 4556,
+ "leanVerdicts": {
+  "ok": 4070,
+  "pathMissing": 162,
+  "repealedTarget": 230,
+  "unitMissing": 94
+ },
+ "regulationsWithLeanFault": 218,
+ "leanVsExecutable": {
+  "ok_vs_c/pathRepealed": 35,
+  "ok_vs_d/pathRepealed": 1,
+  "ok_vs_ok/": 3998,
+  "ok_vs_satz/satzMissing": 36,
+  "pathMissing_vs_c/pathMissing": 149,
+  "pathMissing_vs_d/pathMissing": 13,
+  "repealedTarget_vs_b/unitRepealed": 228,
+  "repealedTarget_vs_d/unitRepealed": 2,
+  "unitMissing_vs_b/unitMissing": 91,
+  "unitMissing_vs_d/unitMissing": 3
+ },
+ "skipped": {
+  "skip_cls_unchecked": 13,
+  "skip_noLaw": 447,
+  "skip_targetVia": 8,
+  "skip_version_dateMismatch": 5,
+  "skip_version_earlierLaw": 569,
+  "skip_version_formerVersion": 570
+ },
+ "tablesReusedFromGenTables": 464,
+ "tablesWrittenHere": 6,
+ "checkShards": [
+  "E000",
+  "E001",
+  "E002",
+  "E003",
+  "E004",
+  "E005",
+  "E006",
+  "E007"
+ ],
+ "validShards": [
+  "V000"
+ ],
+ "tableModules": [
+  "U000",
+  "U001"
+ ]
+}

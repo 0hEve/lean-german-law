@@ -1,0 +1,22 @@
+{
+ "generatedBy": "tools/enabling_powers.py",
+ "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data-v2",
+ "kind": "observation (executable heuristic), not a fault list",
+ "powers": 3662,
+ "federalPowers": 3268,
+ "landPowers": 394,
+ "federalCited": 934,
+ "federalNotCited": 2334,
+ "landCited": 8,
+ "lawsWithUncitedFederalPower": 614,
+ "federalNotCitedByKind": {
+  "noVisibleUser": 1615,
+  "regulationWithoutEingangsformelNamesLaw": 491,
+  "otherAbsatzCited": 228
+ },
+ "kinds": {
+  "otherAbsatzCited": "a regulation cites another Absatz of the same §",
+  "regulationWithoutEingangsformelNamesLaw": "a regulation whose text shows no Eingangsformel names the law in its title: it may be the user",
+  "noVisibleUser": "neither: no regulation in the index is seen to use it"
+ }
+}

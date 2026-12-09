@@ -72,6 +72,29 @@ back and fails if a sample row has no verdict. The shards import only
 `DeLaw.Definitions` (built by `lake build DeLaw`), each shard carries
 the definition tables it needs.
 
+## 2c. Enabling authority (unit E)
+
+```sh
+python3 -I tools/check_enabling.py          # results/enabling-*.csv, enabling-summary.json,
+                                            # $DELAW_DATA/enabling/{rows,regs}.jsonl
+python3 -I tools/generate_enabling_lean.py  # Gen/Enabling/*.lean, results/enabling-lean.{csv,json}
+python3 -I tools/enabling_powers.py         # results/enabling-unused-powers.csv (observation)
+sh tools/build-enabling.sh 12 > results/enabling-build-log.txt 2>&1
+python3 -I tools/enabling_sample.py 20261212   # results/enabling-sample-*.csv
+python3 -I tools/enabling_sample.py --score    # precision from results/enabling-verdicts.json
+```
+
+`check_enabling.py` reads every Eingangsformel of a regulation, masks the
+amendment notes in it, finds the citations with unit C's finder and
+checks each enabling citation against the current text (about 20 s).
+`generate_enabling_lean.py` writes one theorem per regulation: the exact
+lists of cited targets that are absent, or whose path is absent, or that
+are "(weggefallen)" in the cited law's designation table. It imports unit
+L's tables from Gen/Tables where their source is identical to what the
+current model gives, and writes the others to Gen/Enabling/Tables (lake
+lib `GenEnabling`); rerun it whenever Gen/Tables or the model changes.
+`build-enabling.sh` kernel-checks the shards (about 40 s).
+
 ## 3. Test on the hand-made fixture
 
 ```sh
