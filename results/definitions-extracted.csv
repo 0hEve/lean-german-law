@@ -3711,7 +3711,7 @@ binschpersv,para:106/abs:5,Schubleichter,schubleicht,scoped,provisions,im Sinne 
 binschpersv,para:109/abs:2,Maschinist,maschinist,scoped,provisions,im Sinne des Absatzes 1
 binschpersv,para:126/abs:5,Sportschifferzeugnisse,sportschifferzeugnis,bracket,implicit,
 binschpersv,para:136,Behördenschifferzeugnis,behordenschifferzeugnis,fiction,implicit,
-binschpersv,anhang:2 zu Anlage 23/nr:1,atemschutzgerättragende Person,atemschutzgerattragend perso;perso,determiner,implicit,
+binschpersv,anhang:2/nr:1,atemschutzgerättragende Person,atemschutzgerattragend perso;perso,determiner,implicit,
 binschprg,para:1,Schiffseigner,schiffseigner,scoped,law,im Sinne dieses Gesetzes
 binschprg,para:3/abs:2,Schiffsbesatzung,schiffsbesatzung,gehoeren,implicit,
 binschprg,para:4/abs:5,Schiff,schiff,fiction,unit,im Sinne dieser Vorschrift

@@ -138,6 +138,7 @@ DeLaw.GenDefs.r_l_advermig_1976.defs,advermig_1976,para:4/abs:2,advermig_1976,,p
 DeLaw.GenDefs.r_l_advermistankov.defs,advermistankov,para:3/nr:6,advermistankov,,para,2,abs:1/nr:2,oder Hinzutreten einer kooperierenden Stelle,oder hinzutret ein kooperierend stell,advermistankov#3#p:0/nr:6#66,mentioned
 DeLaw.GenDefs.r_l_adwirkg.defs,adwirkg,para:2/abs:1,adwirkg,,para,1,abs:1,Kind,kind,adwirkg#1#abs:1#82,mentioned
 DeLaw.GenDefs.r_l_adwirkg.defs,adwirkg,para:4/abs:1,adwirkg,,para,1,abs:2,ausländische Adoptionsentscheidung,auslandisch adoptionsentscheidung,adwirkg#3#abs:1#53,mentioned
+DeLaw.GenDefs.r_l_aeausglv.defs,aeausglv,para:1/abs:1,aeg,,para,6a,abs:1,Ausbildungsverkehr,ausbildungsverkehr,aeausglv#1#abs:1#32,mentioned
 DeLaw.GenDefs.r_l_aeausglv.defs,aeausglv,para:1/abs:1/nr:2/bst:d,bbig_2005,,para,26,,anderen Vertragsverhältnis,ander vertragsverhaltnis,aeausglv#1#abs:1/nr:2/bst:d#145,mentioned
 DeLaw.GenDefs.r_l_aeausglv.defs,aeausglv,para:1/abs:1/nr:2/bst:d,bbig_2005,,para,43,abs:2,betrieblichen Berufsausbildung,betrieblich berufsausbildung,aeausglv#1#abs:1/nr:2/bst:d#284,mentioned
 DeLaw.GenDefs.r_l_aeausglv.defs,aeausglv,para:1/abs:1/nr:2/bst:d,hwo,,para,36,abs:2,betrieblichen Berufsausbildung,betrieblich berufsausbildung,aeausglv#1#abs:1/nr:2/bst:d#284,mentioned
@@ -1519,6 +1520,7 @@ DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:10/abs:3/nr:1,baf_g,,para,2,abs:1/nr:6,A
 DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:10/abs:3/nr:1a,baf_g,,para,2,abs:1/nr:6,Akademie,akademi,baf_g#10#abs:3/nr:1a#151,mentioned
 DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:15/abs:2,baf_g,,para,2,abs:1/nr:6,Akademien,akademi,baf_g#18#abs:2#218,mentioned
 DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:15/abs:3/nr:3/bst:a,baf_g,,para,2,abs:1/nr:6,Akademien,akademi,baf_g#18#abs:3/nr:3/bst:a#47,mentioned
+DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:15/abs:3/nr:3/bst:b,baf_g,,para,15,abs:3/nr:3/bst:a,Selbstverwaltung der Studierenden an Ausbildungsstätten,selbstverwaltung der studierend an ausbildungsstatt,baf_g#18#abs:3/nr:3/bst:b#73,absent
 DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:15/abs:4,baf_g,,para,2,abs:1/nr:6,Akademien,akademi,baf_g#18#abs:4#86,mentioned
 DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:15/abs:4,baf_g,,para,15,abs:3,eingetretene Umstände,eingetreten umstand,baf_g#18#abs:4#515,absent
 DeLaw.GenDefs.r_l_baf_g.defs,baf_g,para:15/abs:5,baf_g,,para,2,abs:1/nr:6,Akademien,akademi,baf_g#18#abs:5#60,mentioned
@@ -2346,6 +2348,8 @@ DeLaw.GenDefs.r_l_betrinasg.defs,betrinasg,para:1/abs:4,bgb,,para,1880,,mittello
 DeLaw.GenDefs.r_l_betrinasg.defs,betrinasg,para:3/abs:2,vbvg_2023,,para,15,abs:2,Antragstellungen,antragstellung,betrinasg#2#abs:2#34,absent
 DeLaw.GenDefs.r_l_betrinasg.defs,betrinasg,para:4/abs:4,bgb,,para,1880,,mittellos,mittello,betrinasg#3#abs:4#40,nonNoun
 DeLaw.GenDefs.r_l_betrkv.defs,betrkv,para:2/nr:15/bst:c,tkg_2021,,para,3,nr:33,hoher Kapazität,hoh kapazitat,betrkv#1#p:0/nr:15/bst:c#150,mentioned
+DeLaw.GenDefs.r_l_betrkv.defs,betrkv,para:2/nr:4/bst:c,betrkv,,para,2,nr:4/bst:a,Anlagen,anlag,betrkv#1#p:0/nr:4/bst:c#81,mentioned
+DeLaw.GenDefs.r_l_betrkv.defs,betrkv,para:2/nr:5/bst:b,betrkv,,para,2,nr:5/bst:a,Anlagen,anlag,betrkv#1#p:0/nr:5/bst:b#86,mentioned
 DeLaw.GenDefs.r_l_betrpr_mdurchfg.defs,betrpr_mdurchfg,para:1/abs:2,mog,,para,1,abs:2/nr:4,Gesetz,gesetz,betrpr_mdurchfg#0#abs:2#42,mentioned
 DeLaw.GenDefs.r_l_betrpr_mdurchfg.defs,betrpr_mdurchfg,para:5a/abs:3,betrpr_mdurchfg,,para,5a,abs:2,Ausgleichsbetrag,ausgleichsbetrag,betrpr_mdurchfg#6#abs:3#34,mentioned
 DeLaw.GenDefs.r_l_betrpr_mdurchfgzuckv.defs,betrpr_mdurchfgzuckv,para:1/abs:1,betrpr_mdurchfg,,para,4,abs:2,erste Erhöhungsbetrag,erst erhohungsbetrag,betrpr_mdurchfgzuckv#1#abs:1#39,mentioned
@@ -2872,15 +2876,15 @@ DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,para:96/abs:1,binschuo_2018,,para
 DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,para:106/abs:5,binschpersv,,para,106,abs:4,sowie,sowi,binschpersv#107#abs:5#69,nonNoun
 DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,para:120,binschg,,para,7,abs:1,Ordnungswidrig,ordnungswidrig,binschpersv#121#p:0#28,mentioned
 DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,para:130/abs:2,binschpersv,,para,15,abs:5/nr:1,Personenbeförderung,personenbeforderung,binschpersv#131#abs:2#559,mentioned
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,binschpersv,,para,21,,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#314,mentioned
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,binschpersv,,para,22,,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#314,mentioned
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,rheinschpersv_2023,,para,4.01,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,rheinschpersv_2023,,para,4.01,nr:3,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,rheinschpersv_2023,,para,4.02,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,rheinschpersv_2023,,para,4.02,nr:3,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,rheinschpersv_2023,,para,7.01,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,rheinschpersv_2023,,para,8.01,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
-DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2 zu Anlage 6a,rheinschpersv_2023,,para,12.04,nr:2/bst:b,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,binschpersv,,para,21,,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#314,mentioned
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,binschpersv,,para,22,,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#314,mentioned
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,rheinschpersv_2023,,para,4.01,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,rheinschpersv_2023,,para,4.01,nr:3,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,rheinschpersv_2023,,para,4.02,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,rheinschpersv_2023,,para,4.02,nr:3,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,rheinschpersv_2023,,para,7.01,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,rheinschpersv_2023,,para,8.01,nr:2,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
+DeLaw.GenDefs.r_l_binschpersv.defs,binschpersv,anhang:2,rheinschpersv_2023,,para,12.04,nr:2/bst:b,Tauglichkeitsuntersuchungen,tauglichkeitsuntersuchung,binschpersv#155#p:5#373,absent
 DeLaw.GenDefs.r_l_binschprg.defs,binschprg,para:4/abs:1,binschprg,,para,4,abs:4,Wrackbeseitigung,wrackbeseitigung,binschprg#3#abs:1#234,mentioned
 DeLaw.GenDefs.r_l_binschprg.defs,binschprg,para:5/nr:1,hgb,,para,578,,einschließlich Ansprüchen auf Sondervergütung,einschliesslich anspruch auf sondervergutung,binschprg#4#p:0/nr:1#81,mentioned
 DeLaw.GenDefs.r_l_binschprg.defs,binschprg,para:5e/abs:1,binschprg,,para,5h,,Ansprüche,anspruch,binschprg#9#abs:1#214,mentioned
@@ -4538,6 +4542,7 @@ DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:25,enwg_2005,,para,20,abs:2,ist,
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:28k/abs:1,hgb,,para,264a,abs:1,oder Personenhandelsgesellschaft,oder personenhandelsgesellschaft,enwg_2005#132#abs:1#149,mentioned
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:28n/abs:5,enwg_2005,,para,28n,abs:1,einzelne Vorgaben,einzeln vorgab,enwg_2005#135#abs:5#546,absentDefTarget
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:28p/abs:3,windseeg,,para,3,nr:8,Energiegewinnungsbereichen,energiegewinnungsbereich,enwg_2005#137#abs:3#389,absent
+DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:28p/abs:3/nr:1,enwg_2005,,para,28q,abs:4/nr:4/bst:c,vorbereiteten Kraftwerken,vorbereitet kraftwerk,enwg_2005#137#abs:3/nr:1#189,mentioned
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:28q/abs:3,enwg_2005,,para,28q,abs:1,Wasserstoff-Kernnetz,wasserstoff-kernnetz,enwg_2005#138#abs:3#257,mentioned
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:28r/abs:3,hgb,,para,246,abs:1,Vermögensgegenstand,vermogensgegenstand,enwg_2005#139#abs:3#3493,mentioned
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:31/abs:1,enwg_2005,,para,31,abs:1,werden,werd,enwg_2005#143#abs:1#892,selfTarget
@@ -4656,7 +4661,6 @@ DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:102/abs:2,gvg,,para,113,,Handels
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:102/abs:2,gvg,,para,114,,Handelssachen,handelssach,enwg_2005#295#abs:2#57,defined
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:111/abs:2,enwg_2005,,para,111,abs:1,abschließende Regelungen,abschliessend regelung,enwg_2005#305#abs:2#145,mentioned
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:111/abs:3,enwg_2005,,para,20,abs:1,Netzzugangsentgelte,netzzugangsentgelt,enwg_2005#305#abs:3#290,mentioned
-DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:111a,enwg_2005,,para,13,,Beanstandungen von Verbrauchern,beanstandung von verbraucher,enwg_2005#306#p:0#152,absentDefTarget
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:111c/abs:3,enwg_2005,,para,6a,,wirtschaftlich sensibler Daten,wirtschaftlich sensibl dat,enwg_2005#308#abs:3#358,absent
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:111d/abs:2,enwg_2005,,para,111d,abs:1,Primäreigentümern,primareigentumer,enwg_2005#309#abs:2#158,chainDeadEnd
 DeLaw.GenDefs.r_l_enwg_2005.defs,enwg_2005,para:113a/abs:2,enwg_2005,,para,46,,Wegenutzungsverträge,wegenutzungsvertrag,enwg_2005#317#abs:2#95,mentioned
@@ -6941,7 +6945,7 @@ DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34c/abs:1/nr:4,bgb,,para,549,,Mietverhält
 DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34c/abs:3/nr:2,vvg_2008,,para,117,abs:2,Bestimmung der zuständigen Behörde,bestimmung der zustandig behord,gewo#47#abs:3/nr:2#231,absent
 DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34c/abs:5/nr:1,kredwg,,para,53b,abs:1,Zweigstellen von Unternehmen,zweigstell von unternehm,gewo#47#abs:5/nr:1#323,mentioned
 DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34c/abs:5/nr:1,wpig,,para,73,abs:1,vertraglich gebundene Vermittler von Wertpapierinstituten,vertraglich gebunden vermittler von wertpapierinstitut,gewo#47#abs:5/nr:1#471,mentioned
-DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34c/abs:5/nr:2,zpo,,para,481,,Teilzeitnutzung von Wohngebäuden,teilzeitnutzung von wohngebaud,gewo#47#abs:5/nr:2#63,absentDefTarget
+DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34c/abs:5/nr:2,bgb,,para,481,,Teilzeitnutzung von Wohngebäuden,teilzeitnutzung von wohngebaud,gewo#47#abs:5/nr:2#63,mentioned
 DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34d/abs:12,hinschg,,para,1,,Schutzmaßnahmen für hinweisgebende Personen,schutzmassnahm fur hinweisgebend perso,gewo#48#abs:12#533,mentioned
 DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34d/abs:13,gewo,,para,34d,abs:13,Gewerbetreibende,gewerbetreibend,gewo#48#abs:13#798,selfTarget
 DeLaw.GenDefs.r_l_gewo.defs,gewo,para:34d/abs:13,gewo,,para,34d,abs:13,Gewerbe,gewerb,gewo#48#abs:13#906,selfTarget
@@ -7816,6 +7820,7 @@ DeLaw.GenDefs.r_l_hwo.defs,hwo,para:25/abs:1,hwo,,para,49,abs:1,Prüfungen,prufu
 DeLaw.GenDefs.r_l_hwo.defs,hwo,para:25/abs:1,hwo,,para,51a,abs:5,Prüfungen,prufung,hwo#32#abs:1#623,mentioned
 DeLaw.GenDefs.r_l_hwo.defs,hwo,para:30/abs:1,bbig_2005,,para,11,abs:1/nr:2,betrieblichen Ausbildungsplan,betrieblich ausbildungspla,hwo#41#abs:1#355,absent
 DeLaw.GenDefs.r_l_hwo.defs,hwo,para:32,bbig_2005,,para,1,abs:3,berufliche Handlungsfähigkeit,beruflich handlungsfahigkeit,hwo#43#p:0#108,mentioned
+DeLaw.GenDefs.r_l_hwo.defs,hwo,para:49/abs:2/nr:2/bst:b,hwo,,para,49,abs:2/nr:2/bst:a,Jahr nach Erhalt des Zeugnisses,jahr nach erhalt des zeugnis,hwo#96#abs:2/nr:2/bst:b#195,mentioned
 DeLaw.GenDefs.r_l_hwo.defs,hwo,para:51a/abs:2,hwo,,para,51a,abs:1,oder Gewerbe,oder gewerb,hwo#102#abs:2#112,mentioned
 DeLaw.GenDefs.r_l_hwo.defs,hwo,para:63,hwo,,para,58,abs:1,Mitglieder der Handwerksinnung,mitglieder der handwerksinnung,hwo#120#p:0#95,mentioned
 DeLaw.GenDefs.r_l_hwo.defs,hwo,para:99,hwo,,para,90,abs:2,wahlberechtigten Arbeitnehmer,wahlberechtigt arbeitnehmer,hwo#157#p:0#114,mentioned
@@ -7867,6 +7872,8 @@ DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:35/abs:6,sgb_11,,para,72,,zugelassene Pfle
 DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:36/abs:10/nr:2/bst:a,ifsg,,para,36,abs:8,Beförderungen im Fall eines erhöhten Infektionsrisikos,beforderung im fall ein erhoht infektionsrisiko,ifsg#51#abs:10/nr:2/bst:a#68,mentioned
 DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:36/abs:6,ifsg,,para,36,abs:6,bedrohlicher übertragbarer Krankheiten,bedrohlich ubertragbar krankheit,ifsg#51#abs:6#896,selfTarget
 DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:36/abs:7,ifsg,,para,36,abs:7,Untersuchung auf Ausschluss einer bedrohlichen übertragbaren Krankheit,untersuchung auf ausschlu ein bedrohlich ubertragbar krankheit,ifsg#51#abs:7#903,selfTarget
+DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:36/abs:8,ifsg,,para,36,abs:8,Impfdokumentation,impfdokumentatio,ifsg#51#abs:8#795,selfTarget
+DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:36/abs:8,ifsg,,para,36,abs:8,Testergebnis,testergebnis,ifsg#51#abs:8#872,selfTarget
 DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:38/abs:2/nr:3,ifsg,,para,38,abs:2/nr:1,oder Badeteiches,oder badeteich,ifsg#53#abs:2/nr:3#166,mentioned
 DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:38/abs:2/nr:3,ifsg,,para,38,abs:2/nr:2,oder Badeteiches,oder badeteich,ifsg#53#abs:2/nr:3#166,mentioned
 DeLaw.GenDefs.r_l_ifsg.defs,ifsg,para:39/abs:2/nr:2,ifsg,,para,37,abs:1,menschlichen Gebrauch,menschlich gebrauch,ifsg#54#abs:2/nr:2#110,mentioned
@@ -8087,6 +8094,8 @@ DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:2,invzulg_1991,,para
 DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:2,invzulg_1991,,para,3,nr:4,Investitionen,investitio,invzulg_1991#4#abs:2#66,chainCycle
 DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:2/nr:1/bst:b,estg,,para,15,abs:1/nr:2,Gesellschaften,gesellschaft,invzulg_1991#4#abs:2/nr:1/bst:b#28,mentioned
 DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:2/nr:1/bst:b,estg,,para,15,abs:3,Gesellschaften,gesellschaft,invzulg_1991#4#abs:2/nr:1/bst:b#28,mentioned
+DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:2/nr:1/bst:b,invzulg_1991,,para,5,abs:2/nr:1/bst:a,Steuerpflichtigen,steuerpflichtig,invzulg_1991#4#abs:2/nr:1/bst:b#178,mentioned
+DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:2/nr:1/bst:c,invzulg_1991,,para,5,abs:2/nr:1/bst:a,Steuerpflichtige,steuerpflichtig,invzulg_1991#4#abs:2/nr:1/bst:c#141,mentioned
 DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:3,invzulg_1991,,para,3,nr:4,Investitionen,investitio,invzulg_1991#4#abs:3#66,chainCycle
 DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:4,invzulg_1991,,para,3,nr:4,Investitionen,investitio,invzulg_1991#4#abs:4#66,chainCycle
 DeLaw.GenDefs.r_l_invzulg_1991.defs,invzulg_1991,para:5/abs:4/nr:3,baunvo,,para,11,abs:3,Sondergebiet,sondergebiet,invzulg_1991#4#abs:4/nr:3#323,mentioned
@@ -9287,6 +9296,7 @@ DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:10,enwg_2005,,para,42
 DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:10,geng,,para,8,abs:2,Mitglieder,mitglieder,kstg_1977#6#abs:1/nr:10#1045,mentioned
 DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:10,kstg_1977,,para,5,abs:1/nr:9,Steuerpflichtigen,steuerpflichtig,kstg_1977#6#abs:1/nr:10#1318,absent
 DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:10,kstg_1977,,para,5,abs:1,Abschluss eines Vertrags,abschlu ein vertrag,kstg_1977#6#abs:1/nr:10#1488,selfTarget
+DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:10/bst:b,kstg_1977,,para,5,abs:1/nr:10/bst:a,Tätigkeit,tatigkeit,kstg_1977#6#abs:1/nr:10/bst:b#49,mentioned
 DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:16,vag_2016,,para,223,,Sicherungsfonds,sicherungsfond,kstg_1977#6#abs:1/nr:16#346,mentioned
 DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:16,vag_2016,,para,224,,Sicherungsfonds,sicherungsfond,kstg_1977#6#abs:1/nr:16#346,mentioned
 DeLaw.GenDefs.r_l_kstg_1977.defs,kstg_1977,para:5/abs:1/nr:16/bst:b,einsig,,para,61,,institutsbezogene Sicherungssysteme,institutsbezogen sicherungssystem,kstg_1977#6#abs:1/nr:16/bst:b#149,mentioned
@@ -10258,6 +10268,7 @@ DeLaw.GenDefs.r_l_milzbrbv.defs,milzbrbv,para:10,tiergesg,,para,32,abs:2/nr:4/bs
 DeLaw.GenDefs.r_l_min_lav.defs,min_lav,para:12,ensig_1975,,para,15,abs:1/nr:1,Ordnungswidrig,ordnungswidrig,min_lav#12#p:0#28,mentioned
 DeLaw.GenDefs.r_l_min_lbewv_1988.defs,min_lbewv_1988,para:1/abs:1/nr:3,min_lbewv_1988,,para,1,abs:1/nr:1,Handlungen,handlung,min_lbewv_1988#1#abs:1/nr:3#40,absentDefTarget
 DeLaw.GenDefs.r_l_min_lbewv_1988.defs,min_lbewv_1988,para:1/abs:1/nr:3,min_lbewv_1988,,para,1,abs:1/nr:2,Handlungen,handlung,min_lbewv_1988#1#abs:1/nr:3#40,absentDefTarget
+DeLaw.GenDefs.r_l_min_lbewv_1988.defs,min_lbewv_1988,para:9/abs:1/nr:3/bst:b,min_lbewv_1988,,para,9,abs:1/nr:3/bst:a,sie bewirtschaftete Produkte an Schiffe,sie bewirtschaftet produkt an schiff,min_lbewv_1988#9#abs:1/nr:3/bst:b#85,mentioned
 DeLaw.GenDefs.r_l_min_lbewv_1988.defs,min_lbewv_1988,para:10/abs:1,wisig_1965,,para,18,,Zuwiderhandlung,zuwiderhandlung,min_lbewv_1988#10#abs:1#75,mentioned
 DeLaw.GenDefs.r_l_min_ldatg.defs,min_ldatg,para:2/abs:4,min_ldatg,,para,2,abs:4,ausländischer Vorratspflichtiger,auslandisch vorratspflichtig,min_ldatg#1#abs:4#964,selfTarget
 DeLaw.GenDefs.r_l_min_tafelwv.defs,min_tafelwv,para:1/abs:2,min_tafelwv,,para,1,abs:1,sie Erzeugnisse,sie erzeugnis,min_tafelwv#1#abs:2#139,absent
@@ -10320,6 +10331,8 @@ DeLaw.GenDefs.r_l_minstg.defs,minstg,para:50/abs:2/nr:3,minstg,,para,50,abs:1,Ge
 DeLaw.GenDefs.r_l_minstg.defs,minstg,para:59/abs:2,minstg,,para,59,abs:2,Bezüge,bezug,minstg#60#abs:2#208,selfTarget
 DeLaw.GenDefs.r_l_minstg.defs,minstg,para:63/abs:5/nr:1,minstg,,para,4,abs:1,Unternehmensgruppe,unternehmensgrupp,minstg#64#abs:5/nr:1#177,mentioned
 DeLaw.GenDefs.r_l_minstg.defs,minstg,para:63/abs:5/nr:2,minstg,,para,4,abs:1,neue Unternehmensgruppe,neu unternehmensgrupp,minstg#64#abs:5/nr:2#219,mentioned
+DeLaw.GenDefs.r_l_minstg.defs,minstg,para:66/abs:2/nr:2/bst:b,minstg,,para,66,abs:2/nr:2/bst:a,Buchwerten,buchwert,minstg#67#abs:2/nr:2/bst:b#153,mentioned
+DeLaw.GenDefs.r_l_minstg.defs,minstg,para:66/abs:3/nr:2/bst:b,minstg,,para,66,abs:3/nr:2/bst:a,Buchwerten,buchwert,minstg#67#abs:3/nr:2/bst:b#153,mentioned
 DeLaw.GenDefs.r_l_minstg.defs,minstg,para:66/abs:5,umwg_1995,,para,1,,Umwandlung,umwandlung,minstg#67#abs:5#101,chainDeadEnd
 DeLaw.GenDefs.r_l_minstg.defs,minstg,para:67/abs:5/nr:3/bst:c,minstg,,para,18,nr:2,oder Verluste,oder verlust,minstg#68#abs:5/nr:3/bst:c#72,absent
 DeLaw.GenDefs.r_l_minstg.defs,minstg,para:73/abs:2,minstg,,para,73,abs:1/nr:1,ähnlichen Regelung,ahnlich regelung,minstg#74#abs:2#333,mentioned
@@ -12421,7 +12434,6 @@ DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:68/abs:1,sgb_11,,para,43a,,oder Räuml
 DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:68/abs:2,sgb_14,,para,68,abs:1,oder Räumlichkeiten,oder raumlichkeit,sgb_14#69#abs:2#124,chainDeadEnd
 DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:75/abs:3,sgb_11,,para,43a,,oder Räumlichkeiten,oder raumlichkeit,sgb_14#76#abs:3#61,mentioned
 DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:82/abs:3,schwbawv,,para,3,abs:1,Taubblindheit,taubblindheit,sgb_14#83#abs:3#52,absent
-DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:89/abs:6,sgb_14,,para,89,abs:6,Stelle des Nettoeinkommens,stell des nettoeinkomm,sgb_14#90#abs:6#219,selfTarget
 DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:89/abs:7,sgb_14,,para,89,abs:2,Fällen einer Rentenminderung,fall ein rentenminderung,sgb_14#90#abs:7#82,mentioned
 DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:91/nr:3,sgb_14,,para,89,abs:9,gemeinsamen Haushalt,gemeinsam haushalt,sgb_14#92#p:0/nr:3#220,mentioned
 DeLaw.GenDefs.r_l_sgb_14.defs,sgb_14,para:91/nr:4,sgb_14,,para,89,abs:8,Nachschaden,nachschad,sgb_14#92#p:0/nr:4#110,mentioned
@@ -12710,6 +12722,7 @@ DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:6/abs:1,sgb_6,,para,6,abs:1/nr:1,berufss
 DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:13/abs:1,sgb_9_2018,,para,8,,Wahlrechts des Versicherten,wahlrecht des versichert,sgb_6#13#abs:1#130,mentioned
 DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:15a/abs:3,sgb_6,,para,48,abs:3,Kinder,kinder,sgb_6#17#abs:3#43,mentioned
 DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:45/abs:2,sgb_6,,para,45,abs:2/nr:2,eine,ein,sgb_6#41#abs:2#264,selfTarget
+DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:48/abs:4/nr:2/bst:b,sgb_6,,para,48,abs:4/nr:2/bst:c,Ableistung eines freiwilligen Dienstes,ableistung ein freiwillig dienst,sgb_6#44#abs:4/nr:2/bst:b#277,mentioned
 DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:48/abs:4/nr:2/bst:c,estg,,para,32,abs:4/nr:2/bst:d,freiwilligen Dienst,freiwillig dienst,sgb_6#44#abs:4/nr:2/bst:c#39,mentioned
 DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:48/abs:5,sgb_6,,para,48,abs:4/nr:2/bst:c,Ableistung eines freiwilligen Dienstes,ableistung ein freiwillig dienst,sgb_6#44#abs:5#482,mentioned
 DeLaw.GenDefs.r_l_sgb_6.defs,sgb_6,para:48/abs:5,sgb_6,,para,48,abs:5,gleichgestellter Dienst,gleichgestellt dienst,sgb_6#44#abs:5#555,selfTarget
@@ -12789,6 +12802,7 @@ DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:29/abs:1,sgb_5,,para,35a,,Festbeträge,f
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:31/abs:1,sgb_5,,para,36,,Festbeträge,festbetrag,sgb_7#33#abs:1#417,mentioned
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:54/abs:1,alg,,para,1,abs:2,Unternehmen,unternehm,sgb_7#55#abs:1#90,mentioned
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:54/abs:2,alg,,para,1,abs:2,Unternehmen,unternehm,sgb_7#55#abs:2#91,mentioned
+DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:67/abs:3/nr:2/bst:b,sgb_7,,para,67,abs:3/nr:2/bst:c,Ableistung eines freiwilligen Dienstes,ableistung ein freiwillig dienst,sgb_7#69#abs:3/nr:2/bst:b#277,mentioned
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:67/abs:3/nr:2/bst:c,estg,,para,32,abs:4/nr:2/bst:d,freiwilligen Dienst,freiwillig dienst,sgb_7#69#abs:3/nr:2/bst:c#39,mentioned
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:67/abs:4,sgb_7,,para,67,abs:3/nr:2/bst:c,Ableistung eines Dienstes,ableistung ein dienst,sgb_7#69#abs:4#432,mentioned
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:67/abs:4,sgb_7,,para,67,abs:4,gleichgestellter Dienst,gleichgestellt dienst,sgb_7#69#abs:4#505,selfTarget
@@ -12804,6 +12818,7 @@ DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:94/abs:1/nr:3,svg_2025,,para,87,,besonde
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:96/abs:1,sgb_7,,para,96,abs:1,rechtzeitige Auszahlung,rechtzeitig auszahlung,sgb_7#99#abs:1#587,selfTarget
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:115/abs:1,sgb_7,,para,15,abs:1,Regelungen über Maßnahmen,regelung uber massnahm,sgb_7#118#abs:1#393,mentioned
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:121/abs:2/nr:5/bst:a,sgb_7,,para,121,abs:2/nr:4,Unternehmen,unternehm,sgb_7#125#abs:2/nr:5/bst:a#33,mentioned
+DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:121/abs:2/nr:5/bst:b,sgb_7,,para,121,abs:2/nr:5/bst:a,Unternehmen,unternehm,sgb_7#125#abs:2/nr:5/bst:b#33,chainDeadEnd
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:123/abs:2,sgb_7,,para,123,abs:1,Unternehmen,unternehm,sgb_7#127#abs:2#45,mentioned
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:125/abs:2/nr:3/bst:a,sgb_7,,para,125,abs:2/nr:2,Unternehmen,unternehm,sgb_7#129#abs:2/nr:3/bst:a#92,absent
 DeLaw.GenDefs.r_l_sgb_7.defs,sgb_7,para:128/abs:1/nr:2,sgb_8,,para,23,,geeignete Tagespflegepersonen,geeignet tagespflegeperso,sgb_7#132#abs:1/nr:2#239,mentioned
@@ -13652,6 +13667,7 @@ DeLaw.GenDefs.r_l_stvg.defs,stvg,para:6g/abs:4/nr:4,stvg,,para,6g,abs:3,näheren
 DeLaw.GenDefs.r_l_stvg.defs,stvg,para:8/nr:1,stvg,,para,1d,abs:2,Kraftfahrzeug mit autonomer Fahrfunktion,kraftfahrzeug mit autonom fahrfunktio,stvg#35#p:0/nr:1#247,defined
 DeLaw.GenDefs.r_l_stvg.defs,stvg,para:8/nr:1,ekfv,,para,1,abs:1,Kraftfahrzeug,kraftfahrzeug,stvg#35#p:0/nr:1#347,mentioned
 DeLaw.GenDefs.r_l_stvg.defs,stvg,para:19/abs:1,stvg,,para,1d,abs:2,Kraftfahrzeug mit autonomer Fahrfunktion,kraftfahrzeug mit autonom fahrfunktio,stvg#49#abs:1#810,defined
+DeLaw.GenDefs.r_l_stvg.defs,stvg,para:25/abs:3/nr:2/bst:b,stvg,,para,25,abs:3/nr:2/bst:a,keine Erklärung,kein erklarung,stvg#61#abs:3/nr:2/bst:b#49,mentioned
 DeLaw.GenDefs.r_l_stvg.defs,stvg,para:35/abs:1,stvg,,para,6g,abs:3,Rahmen einer internetbasierten Zulassung an Personen,rahm ein internetbasiert zulassung an perso,stvg#78#abs:1#229,mentioned
 DeLaw.GenDefs.r_l_stvg.defs,stvg,para:35/abs:1/nr:10,bfstrmg,,para,1,,mautpflichtiger Straßen,mautpflichtig stras,stvg#78#abs:1/nr:10#81,mentioned
 DeLaw.GenDefs.r_l_stvg.defs,stvg,para:36/abs:1/nr:2,stvg,,para,6g,abs:3,Rahmen einer internetbasierten Zulassung an Personen,rahm ein internetbasiert zulassung an perso,stvg#79#abs:1/nr:2#69,mentioned
@@ -14929,7 +14945,7 @@ DeLaw.GenDefs.r_l_vereinsgdv.defs,vereinsgdv,para:17/abs:1,vereinsg,,para,13,abs
 DeLaw.GenDefs.r_l_vereinsgdv.defs,vereinsgdv,para:23,vereinsg,,para,21,,Ordnungswidrig,ordnungswidrig,vereinsgdv#23#p:0#28,mentioned
 DeLaw.GenDefs.r_l_vergoldausbv.defs,vergoldausbv,para:4/abs:2,bbig_2005,,para,1,abs:2,Auszubildende zur Ausübung einer qualifizierten beruflichen Tätigkeit,auszubildend zur ausubung ein qualifiziert beruflich tatigkeit,vergoldausbv#4#abs:2#183,absent
 DeLaw.GenDefs.r_l_vergstatvo.defs,vergstatvo,para:7/abs:2,vergstatvo,,para,7,abs:1,statistischen Aufstellungen,statistisch aufstellung,vergstatvo#6#abs:2#45,mentioned
-DeLaw.GenDefs.r_l_verkfing.defs,verkfing,art:4/abs:4/nr:1,verkfing,,art,4,abs:1,Abgrenzung der Betriebe,abgrenzung der betrieb,verkfing#6#abs:4/nr:1#41,mentioned
+DeLaw.GenDefs.r_l_verkfing.defs,verkfing,Abschnitt III|art:4/abs:4/nr:1,verkfing,Abschnitt III,art,4,abs:1,Abgrenzung der Betriebe,abgrenzung der betrieb,verkfing#6#abs:4/nr:1#41,mentioned
 DeLaw.GenDefs.r_l_verkfing_1971.defs,verkfing_1971,Art 2|para:1/abs:4/nr:1,verkfing_1971,Art 2,para,1,abs:1,Abgrenzung der Betriebe,abgrenzung der betrieb,verkfing_1971#4#abs:4/nr:1#41,mentioned
 DeLaw.GenDefs.r_l_verkflberg.defs,verkflberg,para:1/abs:2,verkflberg,,para,1,abs:2/nr:2,vorübergehende Nutzung,vorubergehend nutzung,verkflberg#0#abs:2#87,selfTarget
 DeLaw.GenDefs.r_l_verkflberg.defs,verkflberg,para:2/abs:2/nr:3,aeg_1994,,para,2,abs:3,Flächen mit Eisenbahninfrastruktur,flach mit eisenbahninfrastruktur,verkflberg#1#abs:2/nr:3#48,wrongPath
@@ -15082,8 +15098,6 @@ DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:7/abs:2,vermbg_2,,para,2,abs:1/nr:
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:1/nr:1/bst:a,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:1/nr:1/bst:b,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:1/nr:1/bst:c,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
-DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:1/nr:1/bst:d,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
-DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:1/nr:1/bst:e,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:1/nr:1/bst:f,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:2,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:8/abs:4/nr:1,vermbg_2,,para,2,abs:3,Wertpapiere,wertpapier,vermbg_2#7#abs:4/nr:1#25,mentioned
@@ -15093,9 +15107,7 @@ DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:13/abs:5/nr:2,vermbg_2,,para,2,abs
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:13/abs:5/nr:2,vermbg_2,,para,2,abs:2,oder Rechte,oder recht,vermbg_2#12#abs:5/nr:2#107,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:13/abs:5/nr:2,vermbg_2,,para,2,abs:3,oder Rechte,oder recht,vermbg_2#12#abs:5/nr:2#107,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:13/abs:5/nr:2,vermbg_2,,para,2,abs:4,oder Rechte,oder recht,vermbg_2#12#abs:5/nr:2#107,mentioned
-DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:17/abs:4,vermbg_2,,para,17,abs:5,Grund eines Vertrags,grund ein vertrag,vermbg_2#17#abs:4#103,chainDeadEnd
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:17/abs:5,vermbg_2,,para,17,abs:3,Grund eines Vertrags,grund ein vertrag,vermbg_2#17#abs:5#99,mentioned
-DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:17/abs:5,vermbg_2,,para,17,abs:2,Grund eines Vertrags,grund ein vertrag,vermbg_2#17#abs:5#460,absent
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:18/abs:1,vermbg_2,,para,17,abs:3,Vertrag,vertrag,vermbg_2#18#abs:1#56,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:18/abs:2,vermbg_2,,para,17,abs:3/nr:2,Abschluß eines Vertrags,abschlu ein vertrag,vermbg_2#18#abs:2#82,mentioned
 DeLaw.GenDefs.r_l_vermbg_2.defs,vermbg_2,para:18/abs:3,vermbg_2,,para,17,abs:3/nr:3,Abschluß eines Vertrags,abschlu ein vertrag,vermbg_2#18#abs:3#82,mentioned
@@ -16174,7 +16186,6 @@ DeLaw.GenDefs.r_l_zollv.defs,zollv,para:21/abs:3,zollv,,para,21,abs:2,keine Betr
 DeLaw.GenDefs.r_l_zollv.defs,zollv,para:23/abs:1,zollvg,,para,1,abs:1,Einfuhrabgaben,einfuhrabgab,zollv#25#abs:1#28,mentioned
 DeLaw.GenDefs.r_l_zollv.defs,zollv,para:29/abs:1,zollvg,,para,1,abs:1,einfuhrabgabenpflichtige Waren,einfuhrabgabenpflichtig war,zollv#31#abs:1#48,mentioned
 DeLaw.GenDefs.r_l_zollv.defs,zollv,para:29/abs:1,zollv,,para,29,abs:1/nr:1,Reisenden,reisend,zollv#31#abs:1#291,selfTarget
-DeLaw.GenDefs.r_l_zollv.defs,zollv,para:29/abs:2,bierstg_2009,,para,1,abs:2,ausgenommen Bier,ausgenomm bier,zollv#31#abs:2#1082,mentioned
 DeLaw.GenDefs.r_l_zollv.defs,zollv,para:30/abs:1,ao_1977,,para,382,abs:1/nr:1,Ordnungswidrig,ordnungswidrig,zollv#34#abs:1#28,mentioned
 DeLaw.GenDefs.r_l_zollv.defs,zollv,para:30/abs:2,ao_1977,,para,382,abs:1/nr:2,Ordnungswidrig,ordnungswidrig,zollv#34#abs:2#28,mentioned
 DeLaw.GenDefs.r_l_zollv.defs,zollv,para:30/abs:3,ao_1977,,para,382,abs:1/nr:3,Ordnungswidrig,ordnungswidrig,zollv#34#abs:3#28,mentioned

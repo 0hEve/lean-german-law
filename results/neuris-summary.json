@@ -148,8 +148,8 @@
  ],
  "giiModel": {
   "source": "$DELAW_DATA/model",
-  "indexJsonMtime": "2026-12-09T11:24:32-0500",
-  "indexJsonBytes": 5971205
+  "indexJsonMtime": "2026-12-09T13:23:38-0500",
+  "indexJsonBytes": 5975619
  },
  "textCandidateKinds": {
   "digits-missing-in-neuris": 31

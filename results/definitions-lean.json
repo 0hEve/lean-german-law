@@ -3,21 +3,21 @@
  "tables": 2726,
  "tableEntries": 27549,
  "citingLaws": 2221,
- "refsChecked": 21788,
- "refsDefined": 5516,
- "refsUndefined": 16272,
+ "refsChecked": 21818,
+ "refsDefined": 5535,
+ "refsUndefined": 16283,
  "undefinedByClass": {
   "absent": 1221,
-  "absentDefTarget": 453,
+  "absentDefTarget": 451,
   "chainCycle": 20,
   "chainDeadEnd": 394,
   "chainDefined": 55,
   "defined": 494,
-  "mentioned": 11625,
+  "mentioned": 11637,
   "nonNoun": 751,
-  "selfTarget": 1223,
+  "selfTarget": 1224,
   "wrongPath": 36
  },
- "theorems": 4782,
+ "theorems": 4786,
  "shards": 11
 }

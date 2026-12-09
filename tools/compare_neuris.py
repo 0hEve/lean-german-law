@@ -131,6 +131,13 @@ def desig_norm(enbez):
 def anlage_norm(ctx):
     if not ctx:
         return ""
+    # parse_gii gives numbering that restarts per Abschnitt (VerkFinG)
+    # or per Anhang (LwAltschV) an "Abschnitt N" / "Anhang N" context
+    # where numbers would collide; the NeuRIS model has no such context
+    # and tells repeated designations apart by document order (the
+    # occurrence counter in keyed_units), so drop it for the match.
+    if ctx.startswith(("Abschnitt", "Anhang")):
+        return ""
     return desig_norm(re.sub(r"^Anl\.?\s", "Anlage ", ctx))
 
 
