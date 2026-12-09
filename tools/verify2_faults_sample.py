@@ -35,7 +35,7 @@ from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.environ.get("DELAW_DATA",
-                      os.path.expanduser("~/Documents/coding/lean-german-law-data-v2"))
+                      os.path.expanduser("~/Documents/coding/lean-german-law-data"))
 RES = os.path.join(ROOT, "results")
 LISTS = [("unit-missing", 50), ("path-missing", 50), ("repealed-target", 40)]
 MIN_PER_FORM = 8

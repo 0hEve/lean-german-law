@@ -1,6 +1,6 @@
 {
  "generatedBy": "tools/generate_enabling_lean.py",
- "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data-v2",
+ "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data",
  "proved": "per regulation: check tables refs = <unitMissing, pathMissing, repealed, []> by decide +kernel (Gen/Enabling/E*.lean); Law.valid for tables not reused from Gen/Tables (Gen/Enabling/V*.lean)",
  "regulations": 1774,
  "theorems": 1780,
