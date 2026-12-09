@@ -81,13 +81,14 @@ LEVEL_DEFS = [
     ("anstrich", r"Spiegelstrich|Anstrich|Gedankenstrich"),
     ("rn", r"Randnummer|Rn\."),
     ("regel", r"Regeln|Regel"),
+    ("gliedz", r"Gliederungsziffern|Gliederungsziffer|Gliederungsnummer|Gliederungspunkt"),
 ]
 LEVEL_RE = re.compile("|".join(f"(?P<{k}>{v})" for k, v in LEVEL_DEFS)
                       + r"(?![\w])")
 RANK = {"teil": 0.1, "kap": 0.15, "abschn": 0.2, "unterabschn": 0.25,
         "tabelle": 0.3, "abs": 1, "uabs": 1.5, "satz": 2, "nr": 3,
         "bst": 4, "dbst": 5, "tbst": 6, "anstrich": 6.5, "hs": 7, "alt": 8,
-        "spalte": 9, "zeile": 9.5, "rn": 9.8, "regel": 0.5, "lfdnr": 3}
+        "spalte": 9, "zeile": 9.5, "rn": 9.8, "regel": 0.5, "lfdnr": 3, "gliedz": 0.6}
 PATH_LEVELS = ("abs", "nr", "bst", "dbst", "tbst")
 REL_STARTERS = {"abs", "satz", "nr", "bst", "dbst", "tbst", "hs"}
 REL_START_WORDS = re.compile(r"Ziffer|Ziffern|Ziff\.")
@@ -129,6 +130,7 @@ MEASURE_RE = re.compile(
     r"Tonnen|Meter|Zentimeter|Millimeter|Kilometer|Liter|Hektar|Mal|Uhr|"
     r"Personen|Mitglieder|Stimmen|Punkte|Punkten|Grad|kg|g|m|cm|mm|km|t|l|ha|"
     r"Stück|Seiten|Exemplare|Prozentpunkte|DM|Mark)(?![\wäöüß])"
+    r"|\s+vom\s+\d{1,2}\.\s*(?:\d{1,2}\.|[A-ZÄ])"
     r"|\.\s*(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|"
     r"November|Dezember)\b|\.\d{1,2}\.\d{2,4}")
 
@@ -164,7 +166,7 @@ ANAPHORIC_RE = re.compile(
     r"((des|der)\s+(genannten|vorgenannten|vorstehend\s+genannten|"
     r"oben\s+genannten|vorbezeichneten|bezeichneten|betreffenden|jeweiligen|"
     r"jeweils\s+anzuwendenden|entsprechenden|einschlägigen|anzuwendenden|"
-    r"zugrunde\s+liegenden|ermächtigenden|in\s+(?:\S+\s+){1,4}(?:genannten|bezeichneten|"
+    r"zugrunde\s+liegenden|ermächtigenden|in\s+(?:\S+\s+){1,8}(?:genannten|bezeichneten|"
     r"geänderten|aufgeführten|erwähnten))|"
     r"desselben|derselben|jenes|jener)\s+"
     r"(Gesetzes|Verordnungen|Verordnung|Rechtsverordnungen|Rechtsverordnung|Anordnung|Vertrages|"
@@ -231,11 +233,12 @@ FORMER_RE = re.compile(
     r"(?:in\s+der\s+Fassung\s+(?:des|der)\s+(?:Artikels?\s+[\dIVX]+|Nummer\s+\S+|"
     r"[A-ZÄÖÜ][\wäöüß-]*(?:gesetzes|verordnung))(?=[\s,.;)])|in\s+der\s+Fassung\s+"
     r"(?:dieses|dieser)\s+(?:Gesetzes|Verordnung)|"
-    r"(?:in\s+der\s+Fassung\s+(?:des|der)\s+(?:Gesetzes|Artikels|Verordnung\s+vom|"
-    r"Gesetzes\s+vom)[^;]{0,80}?\d{4}|"
+    r"(?:in\s+der\s+Fassung\s+(?:des|der)\s+(?:\w+\s+){0,2}(?:Gesetzes|Artikels|Verordnung|"
+    r"Gesetzes\s+vom)[^;]{0,160}?\d{4}|"
+    r"(?:in\s+)?der\s+(?:vorgenannten|vorstehend\s+genannten|bisherigen|früheren)\s+Fassung|"
     r"in\s+(?:der|seiner|ihrer)\s+"
-    r"(?!jeweils|jeweiligen|aktuellen|derzeit)(?:(?!Fassung)[^;]){0,90}?"
-    r"(?:geltenden|gültigen|anzuwendenden|maßgeblichen|maßgebenden|gültig\s+gewesenen|"
+    r"(?!jeweils\s+geltenden|jeweiligen|aktuellen|derzeit)(?:(?!Fassung)[^;]){0,160}?"
+    r"(?:geltenden|gültigen|anzuwendenden|anwendbaren|maßgeblichen|maßgebenden|gültig\s+gewesenen|"
     r"geltend\s+gewesenen|bisherigen|früheren|alten)\s+Fassung|"
     r"a\.\s?F\.|aF(?![\wäöüß])|alter\s+Fassung|in\s+der\s+(?:bis|vor)\s))")
 MONTHS = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
@@ -258,7 +261,11 @@ BEK_AFTER_RE = re.compile(r"\s*,?\s*in\s+der\s+Fassung\s+der\s+Bekanntmachung\s+
 FORMER_BEFORE = re.compile(r"(?:in\s+der|die|der)\s+(?:am|bis\s+zum|bis|vor\s+dem)\s[^;]{0,60}?"
                            r"(?:geltenden|gültigen)\s+Fassung(?:en)?\s+(?:des|der|von)\s*$")
 TREATY_LAW_RE = re.compile(r"^(?:Gesetz|Verordnung)\s+zu\s+(?:dem|den|der)\s")
-FORMER_NEEDS_DATE = re.compile(r"Fassung\s+(?:des|der|dieses|dieser)\s+(?:Artikel|Nummer|Gesetzes|"
+SENT_FORMER_RE = re.compile(
+    r"in\s+der\s+(?:jeweils\s+)?(?:bis\s+(?:zum|einschließlich)|bis|am|vor\s+dem|ab\s+dem)\s"
+    r"[^;]{0,140}?(?:geltenden|gültigen|anwendbaren|anzuwendenden)\s+Fassung"
+    r"|\ba\.\s?F\.|in\s+der\s+(?:vorgenannten|bisherigen|früheren)\s+Fassung")
+FORMER_NEEDS_DATE = re.compile(r"vorgenannten|Fassung\s+(?:des|der|dieses|dieser)\s+(?:Artikel|Nummer|Gesetzes|"
                                r"Verordnung|[A-ZÄÖÜ])|Datum|\d{4}|Inkrafttreten|Verkündung|Tag|bisherigen|früheren|"
                                r"alten|a\.\s?F\.|aF|alter|gewesenen")
 
@@ -276,6 +283,11 @@ STARTER_RE = re.compile(
     r"Buchst\.|Doppelbuchstabe|Doppelbuchstaben|Doppelbuchst\.|"
     r"Dreifachbuchstabe|Halbsatz|Halbs\.)")
 IVM_BEFORE = re.compile(r"(?:in\s+Verbindung\s+mit|i\.\s?V\.\s?m\.)\s*(?:den|dem|der|des)?\s*$")
+CONTAINER_WORD = re.compile(r"(?<![\wäöüß])(?:Anlage|Anhang|Anhangs|Gebührenverzeichnis|"
+                            r"Kostenverzeichnis|Verzeichnis)(?![\wäöüß])")
+CONTAINER_AFTER = re.compile(r"(?<![\wäöüß])(?:der|des|zur|zum|in|im|aus)\s+(?:Anlage|Anhangs?|"
+                             r"Anhängen|Anlagen)(?![\wäöüß])|Gedankenstrich\s+(?:des|der)\s")
+SENT_END_RE = re.compile(r"[.;](?=\s+[A-ZÄÖÜ§„(]|\s*$)")
 LFD_ANY = re.compile(r"laufende[nr]?\s+Nummer|lfd\.\s?Nr\.")
 ABSCHNITT_BEFORE = re.compile(r"(?<![\wäöüß])(?:Abschnitt|Abschnitts|Teil|Teils|Kapitel|Kapitels|"
                               r"Unterabschnitt|Spalte|Tabelle|Position)\s+[\w.]{1,8}\s*$"
@@ -285,7 +297,8 @@ DOC_IMMEDIATE = re.compile(r"(?<![\wäöüß])(?:Gesetz|Gesetzes|Anordnung|Regel
                            r"Beschluss|Entscheidung|Empfehlung|Liste|Rundschreiben|"
                            r"Verfügung|Mitteilung|Verzeichnis|Formular|Merkblatt|"
                            r"Erlass|Tarifvertrag|Protokoll|Exemplare?|Exemplars|Aktivposten|"
-                           r"Passivposten|Posten|Unterposten|Formblatt|Formblattes)\s+$")
+                           r"Passivposten|Posten|Unterposten|Formblatt|Formblattes|Schlag|"
+                           r"Flurstück|Flurstücke|Flur|Parzelle|Gemarkung|Haus)\s+$")
 REL_CONTAINER_AFTER = re.compile(
     r"\s+(?:des|der)\s+(?!Anlage|Anhang|Absatz|Absatzes|Satz|Satzes|Nummer|Buchstabe|"
     r"Gesetzes\b|Verordnung\b|Vorschrift\b|Bestimmung\b)[A-ZÄÖÜ][\wäöüß-]+")
@@ -440,6 +453,7 @@ def iter_segments(law):
         if u["type"] == "inhalt":
             continue
         base = {"unit": u["id"], "label": u["label"], "utype": u["type"],
+                "urepealed": u["repealed"],
                 "anlageCtx": u["anlageCtx"]}
         if u.get("title"):
             yield dict(base, path=[], fieldPath="title", text=u["title"], note=None)
@@ -479,6 +493,12 @@ TEXT_BST = re.compile(r"(?:^|(?<=\s))([a-z]{1,3})\)(?=\s)")
 KINDS = ("para", "art", "anlage", "anhang")
 EMBEDDED_PARA = re.compile(r"(?:^|\s)§\s?(\d+)\s+(?!Abs\b|Absatz|Satz|Nr\b|Nummer)"
                            r"[A-ZÄÖÜ][a-zäöüß]{3,}(?![\wäöüß]*[A-Z])")
+
+
+def label_order(lab):
+    """'368c' -> (368, 'c'); None for labels that are not '<n><letters>'."""
+    m = re.fullmatch(r"(\d+)([a-z]{0,2})", lab or "")
+    return (int(m.group(1)), m.group(2)) if m else None
 
 
 def build_struct(law):
@@ -529,6 +549,9 @@ def build_struct(law):
                     continue
                 p = (prefix + "/" if prefix else "") + f"{lvl}:{it['label']}"
                 add(p)
+                for lab in it.get("labels") or []:
+                    if lab != it["label"] and item_level(lab) == lvl:
+                        add((prefix + "/" if prefix else "") + f"{lvl}:{lab}")
                 rep = parse_gii.WEGGEFALLEN.match(it["text"] or "") and not it["items"]
                 for lab in it.get("labels") or [it["label"]]:
                     q = (prefix + "/" if prefix else "") + f"{lvl}:{lab}"
@@ -541,6 +564,8 @@ def build_struct(law):
             prefix = f"abs:{a['label']}" if a["label"] else ""
             if a["label"]:
                 add(prefix)
+                for more in a.get("labels") or []:
+                    add(f"abs:{more}")
                 if parse_gii.WEGGEFALLEN.match(a["text"] or "") and not a["items"]:
                     for lab in a.get("labels") or [a["label"]]:
                         rpaths.add(f"abs:{lab}")
@@ -567,6 +592,28 @@ def build_struct(law):
                     embedsParas={"1", "2", "3", "4"} <= emb,
                     title=u.get("title") or "")
         units[u["id"]] = info
+    # designations printed only as headings (parse_gii "headings"), keyed
+    # as tools/generate_lean.py keys them: never a duplicate of a unit
+    for j, h in enumerate(law.get("headings") or []):
+        if h["type"] not in KINDS:
+            continue
+        hid = f"h{j}"
+        for lab in h.get("labels") or []:
+            k = (h.get("anlageCtx") or "", h["type"], norm_unit_label(lab))
+            if lab and k not in keys:
+                keys[k].append(hid)
+                units[hid] = {"rep": bool(h.get("repealed")), "type": h["type"],
+                              "ctx": h.get("anlageCtx") or "", "paths": set(),
+                              "rpaths": set(), "satz": {}, "numbered": False,
+                              "tlabels": {}, "satzExact": False, "implicit1": False,
+                              "embedsParas": False, "title": h.get("title") or "",
+                              "heading": True}
+    ranges = []
+    for u in law["units"]:
+        m = re.match(r"^(\d+[a-z]{0,2})\s*(?:bis|-|–)\s*(\d+[a-z]{0,2})$", u["label"] or "")
+        if m and u["repealed"] and u["type"] in KINDS:
+            ranges.append((u["anlageCtx"] or "", u["type"], label_order(m.group(1)),
+                           label_order(m.group(2)), u["id"]))
     neuf = None
     for st_ in law.get("stand") or []:
         m = re.search(r"Neugefasst\s+durch\s+Bek\.?\s+v\.\s*(\d{1,2})\.(\d{1,2})\.(\d{4})",
@@ -577,6 +624,7 @@ def build_struct(law):
             "units": units, "title": law["title"], "ctxAnlagen": ctx_anlagen,
             "unlabelled": unlabelled, "subAnlagen": sub_anlagen,
             "artCount": sum(1 for k in keys if k[1] == "art"),
+            "ranges": ranges,
             "artCtx": art_ctx,
             "hasKinds": sorted({k[1] for k in keys})}
 
@@ -586,6 +634,7 @@ def build_struct(law):
 class NameTable:
     def __init__(self, table):
         self.abbr = table["abbr"]
+        self.meta = table.get("meta", {})
         self.names = table["names"]
         self.rep_names = table["repealedNames"]
         self.rep_abbr = table["repealedAbbr"]
@@ -686,6 +735,7 @@ class Finder:
         self.is_vo = law["kind"] == "verordnung"
         self.unit_ctx = {}
         self.unit_last = {}
+        self.seg_mentions = {}
         self.title_mentions = []
         for t in (law.get("title"), law.get("kurztitel")):
             if t:
@@ -1046,6 +1096,11 @@ class Finder:
         of an older law of the same name can be told apart."""
         attr, end = self._read_attribution(text, pos)
         if attr and attr["kind"] == "law":
+            my = re.match(r"\s+((?:19|20)\d{2})(?![\d/])", text[end:end + 8])
+            if my and not any(my.group(1) in self.T.meta.get(sl, "") for sl in attr["slugs"]):
+                # "des Haushaltsgesetzes 2021" is not the Haushaltsgesetz 2026
+                return ({"kind": "unknownLaw", "text": attr["text"] + " " + my.group(1)},
+                        end + my.end())
             md = DATE_AFTER_RE.match(text, end)
             if md:
                 d = parse_date(md)
@@ -1088,7 +1143,8 @@ class Finder:
                     return ({"kind": "oos", "cls": "international", "text": m.group(0)},
                             p + m.end())
             elif (noun in ("Verordnung", "Rechtsverordnung") and self.law["kind"] == "gesetz") or \
-                    (noun.startswith("Gesetz") and self.law["kind"] == "verordnung"):
+                    (noun.startswith("Gesetz") and self.law["kind"] in (
+                        "verordnung", "bekanntmachung", "sonstige")):
                 # "dieser Verordnung" in a Gesetz points at a regulation named
                 # before it (often an EU act)
                 return {"kind": "demonstrative", "text": m.group(0)}, p + m.end()
@@ -1288,8 +1344,16 @@ class Finder:
             return out
         ukey = seg["unit"]
         uctx = self.unit_ctx.setdefault(ukey, [])
+        fpath = seg.get("fieldPath") or ""
+        parts = fpath.split("/")
+        lead = []
+        for i in range(1, len(parts)):
+            lead += self.seg_mentions.get((ukey, "/".join(parts[:i])), [])
         if not STARTER_QUICK.search(text):
-            uctx.extend(e for _, e in self.find_mentions(text))
+            ms = [e for _, e in self.find_mentions(text)]
+            uctx.extend(ms)
+            self.seg_mentions[(ukey, fpath)] = ms + (
+                [{"cls": "container", "text": "Anlage"}] if CONTAINER_WORD.search(text) else [])
             return out
         mentions = self.find_mentions(text)
         note_spans = [(m.start(), m.end()) for m in NOTE_SPAN_RE.finditer(text)]
@@ -1478,6 +1542,17 @@ class Finder:
                 if len(cl) >= 6:
                     break
             chain_text = text[s:end].strip()
+            mend = SENT_END_RE.search(text, end)
+            sent_after = text[end:mend.start() + 1 if mend else len(text)]
+            # "Nummer 10 Maler ... der Anlage A zur Handwerksordnung", "der
+            # Nummern 5 und 6 in Anhang IIA der Richtlinie": the relative
+            # part belongs to something named after it
+            container_after = bool(CONTAINER_AFTER.search(sent_after)) or any(
+                end <= p < end + len(sent_after) and ("slugs" in e or e.get("cls") in (
+                    "eu", "international", "repealedLaw", "unknownInstrument"))
+                for p, e in mentions)
+            mstart = max(text.rfind(". ", 0, s), text.rfind("; ", 0, s))
+            former_sentence = bool(SENT_FORMER_RE.search(text[max(0, mstart):end + len(sent_after)]))
             former = self.former_version(text, end)
             mpre = FORMER_BEFORE.search(text[max(0, s - 120):s])
             if not former and mpre:
@@ -1490,8 +1565,12 @@ class Finder:
                 out.append({"frame": fr, "text": chain_text, "ctx": ctx,
                             "offset": s, "former": former, "note": in_note,
                             "amend": in_amend, "possessive": possessive,
-                            "context": cl})
+                            "context": cl, "lead": lead,
+                            "containerAfter": container_after,
+                            "formerSentence": former_sentence})
         uctx.extend(e for _, e in mentions)
+        self.seg_mentions[(ukey, fpath)] = [e for _, e in mentions] + (
+            [{"cls": "container", "text": "Anlage"}] if CONTAINER_WORD.search(text) else [])
         if lfd_pos is not None:
             self.unit_lfd.add(ukey)
         return out
@@ -1584,7 +1663,7 @@ def init_worker(table, model_dir):
 
 
 NONPATH_LEVELS = {"teil", "kap", "abschn", "unterabschn", "tabelle", "spalte", "zeile",
-                  "anstrich", "rn", "uabs", "regel", "lfdnr"}
+                  "anstrich", "rn", "uabs", "regel", "lfdnr", "gliedz"}
 
 
 def make_row(seg, hit, law):
@@ -1639,16 +1718,23 @@ def make_row(seg, hit, law):
         "ff": bool(fr["ff"]),
         "_former": hit["former"], "_note": hit["note"], "_amend": hit["amend"],
         "_possessive": hit["possessive"], "_context": hit["context"],
+        "_lead": hit["lead"], "_containerAfter": hit["containerAfter"],
+        "_formerSentence": hit["formerSentence"],
     }
     if fr.get("inherited"):
         row["inherited"] = True
+    if seg.get("urepealed"):
+        row["srcRepealed"] = True       # the citing unit is itself repealed
+    if seg["utype"] == "eingangsformel":
+        row["enablingClause"] = True    # unit E checks these
     if relative:
         own = [k for k, _ in levels]
         ranks = [RANK[k] for k in own if k in PATH_LEVELS]
         decimal = any(k in ("nr", "abs") and re.match(r"\d+\.\d", v) for k, v in levels)
+        big = any(k == "nr" and re.match(r"\d{4,}", v) for k, v in levels)
         if fr.get("unanchored") or not any(k in PATH_LEVELS or k == "satz" for k in own) \
                 or ranks != sorted(ranks) or seg["fieldPath"] == "title" or (
-                    decimal and not seg.get("unitHasDecimal")
+                    (decimal and not seg.get("unitHasDecimal") or big)
                     and seg["utype"] in ("para", "art")):
             # "laufende Nummer 3", "Nummer 9 Abs. 3": not a part of this unit
             row["_unanchored"] = True
@@ -1761,6 +1847,13 @@ def find_unit(st, utype, label, src_ctx, same_law):
         first = next((v for kk, v in keys.items() if kk[0] == ctx), None)
         if first:
             return first, "", "heading"
+    o = label_order(lab)
+    if o:
+        for ctx, kind, lo, hi, uid in st["ranges"]:
+            if kind == utype and lo and hi and lo <= o <= hi and (
+                    ctx == "" or (same_law and ctx == src_ctx)):
+                # "§§ 368 bis 376d (weggefallen)" covers § 368c
+                return [uid], ctx, "rangeCover"
     return None
 
 
@@ -1838,6 +1931,11 @@ def check_target(st, utype, label, path, satz, src, same_law, relative):
                     all(w in i["tlabels"].get(pre, ()) for w in want) for i in infos):
                 # list labels printed in the text (a table used as a list)
                 ex.update(path2=pre, pathUnchecked=path, pathNote="textLabel")
+            elif re.search(r"nr:(\d+)([a-z])$", path) and re.sub(
+                    r"nr:(\d+)([a-z])$", r"nr:\1/bst:\2", path) in allp:
+                # "§ 10 Ziff. 1, 2, 3a und 3c": Nummer 3 Buchstabe c
+                ex.update(path2=re.sub(r"nr:(\d+)([a-z])$", r"nr:\1/bst:\2", path),
+                          pathNote="compoundItem")
             elif re.fullmatch(r"bst:[a-z]", path) and utype in ("para", "art") and \
                     find_unit(st, utype, (label or "") + path[-1], src["anlageCtx"], same_law):
                 # "Artikel 115 Buchstabe a des Grundgesetzes" = Artikel 115a
@@ -1931,6 +2029,18 @@ def resolve_row(row, structs, dates):
             status, ex = check(src_slug, True, rel=relative)
     elif attr["kind"] == "law":
         slug, amb = pick_law(attr["slugs"], dates)
+        if amb:
+            # several laws carry the name: the citing law itself if it is one
+            # of them, else the one where the target resolves, else the most
+            # recent (and then never a fault: see below)
+            if src_slug in attr["slugs"]:
+                slug = src_slug
+            else:
+                for cand in sorted(attr["slugs"], key=lambda x: dates.get(x) or "",
+                                   reverse=True):
+                    if cand in structs and check(cand, False)[0] == "resolved":
+                        slug = cand
+                        break
         tgt["slug"] = slug
         tgt["lawText"] = attr["text"]
         if amb:
@@ -1966,6 +2076,12 @@ def resolve_row(row, structs, dates):
                     tgt["lawText"] = None
                     row["form"] = "internal"
                     row["attrNotShared"] = True
+            if amb and status in FAULTS and slug != src_slug:
+                # "Anlage 2 oder 3 EBV": the name fits several laws and the
+                # target is in none of them
+                row["noteStatus"] = status
+                status = "lawUnresolved"
+                ex = {}
             law_date = dates.get(tgt["slug"]) or ""
             dated = attr.get("dated")
             bek = attr.get("bekDate")
@@ -1991,6 +2107,17 @@ def resolve_row(row, structs, dates):
         tgt["lawText"] = attr["text"]
         status, cls = "outOfScope", attr["cls"]
     chosen = ex
+    if relative and status in FAULTS and not row.get("_relAttr") and not row.get("_unanchored") \
+            and (row["_containerAfter"] or row["_lead"]):
+        # "Nummer 10 Maler und Lackierer … der Anlage A zur Handwerksordnung";
+        # a list whose lead-in names the instrument ("nach der Anlage
+        # Abschnitt A: … Nummer 7 Buchstabe b bis d")
+        row["_unanchoredCtx"] = True
+    if relative and row.get("_unanchoredCtx") and not row.get("_alt"):
+        row["noteStatus"] = status
+        status, cls = "outOfScope", "ambiguousContext"
+        row["contextNames"] = [c["text"] for c in (row["_lead"] or row["_context"])[:3]]
+        ex = {}
     if relative and (row.get("_relAttr") or row.get("_unanchored")):
         ra = row.get("_relAttr")
         row["noteStatus"] = status
@@ -2024,7 +2151,7 @@ def resolve_row(row, structs, dates):
                            path=apath, lawText=at["text"] if at else None)
                 row["form"] = "internal" if aslug == src_slug else "external"
                 row["inherited"] = "list"
-            elif status in ("unitMissing", "pathMissing"):
+            elif status in ("unitMissing", "pathMissing") or row.get("_unanchoredCtx"):
                 row["noteStatus"] = status
                 row["altTarget"] = f"{alt['unit'][0]} {alt['unit'][1]} {apath}".strip()
                 status, cls = "outOfScope", "ambiguousContext"
@@ -2032,7 +2159,17 @@ def resolve_row(row, structs, dates):
     # instrument named nearby ("die Vorschriften der Zivilprozessordnung
     # über Zustellungen (§§ 166 bis 190)", "§ 543 in Verbindung mit § 569
     # des Bürgerlichen Gesetzbuchs", the enabling law in an Eingangsformel)
+    if (attr and attr["kind"] == "internal" and status in ("unitMissing", "pathMissing")
+            and row["_context"] and not (src["type"] in ("anlage", "anhang") or src["anlageCtx"])):
+        # "§§ 44 und 44a dieses Gesetzes" in a Maßgabe to a law named at
+        # its start: try that law
+        bare = True
+    lead = [m for m in row["_lead"] if m.get("cls") != "container"]
     context_first = src["type"] == "eingangsformel" or row["_possessive"] or demonstrative
+    if status in FAULTS and row["_formerSentence"] and not row["_former"]:
+        # "… § 609 Absatz 7 … in der bis einschließlich 12. Oktober 2023
+        # geltenden Fassung": the sentence names a former version
+        row["_former"] = "sentence"
     if bare and (row["_former"] or row["_amend"]) and status in FAULTS:
         bare = False      # classified as pinned version / amendment below
     if bare and (status in FAULTS or context_first):
@@ -2053,7 +2190,7 @@ def resolve_row(row, structs, dates):
                 break
         else:
             keep_own = own_status in ("repealedTarget", "satzMissing", "resolved") \
-                and not context_first
+                and not context_first and not lead
             if keep_own:
                 pass
             elif row["_context"]:

@@ -66,6 +66,7 @@ def fold(s):
     s = s.replace("„", '"').replace("“", '"').replace("”", '"')
     s = re.sub(r"(?<=\w)-(?=\w)", "", s)          # Erneuerbare-Energien-Gesetz
     s = re.sub(r"([fmnlt])\1\1", r"\1\1", s)       # Schifffahrt = Schiffahrt
+    s = s.replace("gesetzesbuch", "gesetzbuch")     # "Gesetzesbuchs" (SprAuG § 28)
     s = re.sub(r"\s+", " ", s).strip().lower()
     return s
 
@@ -473,6 +474,10 @@ def build(laws):
         "abbr": abbr_res,
         "names": names,
         "repealedNames": repealed,
+        # every name and abbreviation of a law, to test "Haushaltsgesetz 2021"
+        "meta": {l["slug"]: " ".join(x for x in (l.get("jurabk"), l.get("amtabk"),
+                                                    l.get("title"), l.get("kurztitel")) if x)
+                 for l in laws},
         "repealedAbbr": rep_abbr,
         "euAbbr": sorted(EU_ABBRS),
         "intlAbbr": sorted(INTL_ABBRS),
