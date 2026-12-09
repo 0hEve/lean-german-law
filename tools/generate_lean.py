@@ -162,6 +162,22 @@ class Table:
         self.pos = {}
         for i, (k, _, _) in enumerate(ents):
             self.pos.setdefault(k, i)
+        # Cited labels arrive without whitespace (find_citations.py
+        # strips it: "40 b" -> "40b"), while a few model labels keep an
+        # inner space ("Anlage I A"). Map the space-free spelling back
+        # to the model's own key, but only when exactly one key has it,
+        # so distinct labels ("Kap I I", "Kap II") are never merged.
+        squeezed = defaultdict(set)
+        for k in self.pos:
+            squeezed[(k[0], k[1], re.sub(r"\s+", "", k[2]))].add(k)
+        self.nospace = {sk: next(iter(ks)) for sk, ks in squeezed.items()
+                        if len(ks) == 1 and next(iter(ks))[2] != sk[2]}
+
+    def canon(self, key):
+        """The model's key for a cited key (see `nospace`)."""
+        if key in self.pos:
+            return key
+        return self.nospace.get(key, key)
         stats["entries"] += len(ents)
         stats["entriesRepealed"] += sum(1 for e in ents if e[1])
         stats["paths"] += sum(len(e[2]) for e in ents)
@@ -385,7 +401,7 @@ def classify_ref(row, slug, tables, stats):
         ctx = info[0]
     else:
         ctx = ""
-    return form, tslug, (ctx, kind, label), path, site
+    return form, tslug, tables[tslug].canon((ctx, kind, label)), path, site
 
 
 # ---------------------------------------------------------------- main
