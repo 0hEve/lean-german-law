@@ -12,3 +12,10 @@ name = "DeLaw"
 [[lean_lib]]
 name = "GenTables"
 roots = ["Gen.Tables"]
+
+# unit E: designation tables of cited laws that are not (or no longer
+# identically) in Gen/Tables (tools/generate_enabling_lean.py); the
+# check shards Gen/Enabling/{V,E}*.lean are run by tools/build-enabling.sh
+[[lean_lib]]
+name = "GenEnabling"
+roots = ["Gen.Enabling.Tables"]

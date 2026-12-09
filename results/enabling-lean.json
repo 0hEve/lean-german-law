@@ -1,0 +1,59 @@
+{
+ "generatedBy": "tools/generate_enabling_lean.py",
+ "proved": "per regulation: check tables refs = <unitMissing, pathMissing, repealed, []> by decide +kernel (Gen/Enabling/E*.lean); Law.valid for tables not reused from Gen/Tables (Gen/Enabling/V*.lean)",
+ "regulations": 1791,
+ "theorems": 1848,
+ "basisTheorems": 1791,
+ "validTheorems": 57,
+ "refs": 4654,
+ "leanVerdicts": {
+  "ok": 4099,
+  "pathMissing": 200,
+  "repealedTarget": 189,
+  "unitMissing": 166
+ },
+ "regulationsWithLeanFault": 260,
+ "leanVsExecutable": {
+  "ok_vs_c/pathRepealed": 31,
+  "ok_vs_d/pathRepealed": 1,
+  "ok_vs_ok/": 4032,
+  "ok_vs_satz/satzMissing": 35,
+  "pathMissing_vs_c/pathMissing": 178,
+  "pathMissing_vs_c/pathRepealed": 1,
+  "pathMissing_vs_d/pathMissing": 21,
+  "repealedTarget_vs_b/unitRepealed": 187,
+  "repealedTarget_vs_d/unitRepealed": 2,
+  "unitMissing_vs_b/unitMissing": 160,
+  "unitMissing_vs_d/unitMissing": 6
+ },
+ "skipped": {
+  "skip_noLaw": 487,
+  "skip_targetVia": 7,
+  "skip_version_earlierLaw": 469,
+  "skip_version_formerVersion": 578
+ },
+ "tablesReusedFromGenTables": 419,
+ "tablesWrittenHere": 57,
+ "checkShards": [
+  "E000",
+  "E001",
+  "E002",
+  "E003",
+  "E004",
+  "E005",
+  "E006",
+  "E007"
+ ],
+ "validShards": [
+  "V000",
+  "V001"
+ ],
+ "tableModules": [
+  "U000",
+  "U001",
+  "U002",
+  "U003",
+  "U004",
+  "U005"
+ ]
+}
