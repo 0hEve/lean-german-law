@@ -48,6 +48,16 @@ without a content divergence; "candidate" rows are the ones left:
   designation          same unit, designation spelled differently
                        ("Schlußformel"/"Schlussformel", range vs. list)
   repealed-placeholder unit present in one source only, and repealed there
+  inside-other-work    (unmatched) GII consolidates a law that NeuRIS keeps
+                       inside the act that enacted it: same gazette page,
+                       and the GII long title heads a NeuRIS container
+                       with text. (NeuRIS VkENOG prints only the heading
+                       "Art 1 Gesetz zur Errichtung eines Fonds ..." with
+                       no text: that is not containment.)
+  same-title-other-date (unmatched, not benign) the other source has an
+                       instrument with the same title but another date:
+                       often a sibling in a series of identically named
+                       Bekanntmachungen, sometimes another edition
   punctuation          text equal after removing everything but letters
                        and digits
   order                the same words in a different order (a list placed
@@ -67,6 +77,7 @@ import os
 import random
 import re
 import sys
+import time
 import unicodedata
 from collections import Counter, OrderedDict, defaultdict
 
@@ -79,7 +90,7 @@ SAMPLE_N = 20
 CLASSES = ["unmatched", "stand", "law-title", "unit-presence", "repealed",
            "unit-title", "absatz", "gliederung", "text"]
 BENIGN = {"gii-model-gap", "stand-differs", "anlage", "designation",
-          "repealed-placeholder", "punctuation", "order", "toc", "other-edition"}
+          "repealed-placeholder", "punctuation", "order", "toc", "inside-other-work"}
 
 
 def data_dir():
@@ -168,13 +179,14 @@ def gii_headers(rawdir):
 
 
 def gii_raw_designations(path):
-    """Normalised (type, label) of every <enbez> in a raw GII file."""
+    """Counter of normalised (type, label) over every designation in a raw
+    GII file (<enbez>, and <gliederungsbez> that is a designation)."""
     with open(path, encoding="utf-8", errors="replace") as fh:
         s = fh.read()
-    out = set()
+    out = Counter()
     for e in re.findall(r"<enbez>(.*?)</enbez>", s, re.S):
         e = strip_tags(e)
-        out.update(unit_keys_for(e, None, "", e)[0])
+        out.update((x[1], x[2]) for x in unit_keys_for(e, None, "", e)[0])
     return out
 
 
@@ -190,6 +202,18 @@ class GiiSource:
             with open(p, encoding="utf-8") as f:
                 return json.load(f)
         return parse_gii.parse_file(os.path.join(self.raw, slug + ".xml"), slug)
+
+
+def gii_model_info(gsrc):
+    """Which GII model the numbers come from (the shared model/ is rebuilt
+    by other units; rerun this script after a rebuild)."""
+    p = os.path.join(gsrc.model, "index.json")
+    if not gsrc.use_model:
+        return {"source": "raw GII XML parsed with tools/parse_gii.py"}
+    st = os.stat(p)
+    return {"source": "$DELAW_DATA/model", "indexJsonMtime":
+            time.strftime("%Y-%m-%dT%H:%M:%S%z", time.localtime(st.st_mtime)),
+            "indexJsonBytes": st.st_size}
 
 
 def load_neuris(d):
@@ -375,9 +399,23 @@ def item_paths(absaetze):
             p = f"{base}/{lv}:{it['label']}" if base else f"{lv}:{it['label']}"
             paths.append(p)
             walk(it["items"], p)
+    cur = ""
     for a in absaetze:
-        walk(a["items"], f"abs:{a['label']}" if a["label"] else "")
+        # an unnumbered paragraph after a numbered one continues that
+        # Absatz (the GII model merges such paragraphs; NeuRIS often puts
+        # the list of "(2) ... :" in a paragraph of its own)
+        if a["label"]:
+            cur = f"abs:{a['label']}"
+        walk(a["items"], cur)
     return paths
+
+
+def abs_seq(absaetze):
+    """Absatz numbers in order; "(2) bis (4)" counts as 2, 3, 4."""
+    out = []
+    for a in absaetze:
+        out.extend(a.get("labels") or ([a["label"]] if a["label"] else []))
+    return out
 
 
 def canon_text(absaetze):
@@ -466,10 +504,26 @@ def stand_sets(gstand, nstand):
     return g, n, gh, nh
 
 
+ANLAGE_PREFIX = r"^(anhang|anlage|anl|muster|tabelle)"
+
+
+_HEADS = {}
+
+
+def host_headings(md, key):
+    """Letters and digits of every container heading of a NeuRIS law that
+    holds at least one unit with text."""
+    if key not in _HEADS:
+        law = neuris_law(md, key)
+        _HEADS[key] = [alnum(c) for u in law["units"] if canon_text(u["absaetze"])
+                       for c in u["ctx"]]
+    return _HEADS[key]
+
+
 def compare_pair(slug, key, g, n, gii_raw_path, stand_same, rows):
     gk, nk = keyed_units(g), keyed_units(n)
     base = {"gii": slug, "neuris": key, "standSame": stand_same}
-    raw_desig = None
+    raw_desig = model_desig = None
 
     def add(cls, cat, unit, gv, nv, detail=""):
         rows[cls].append(dict(base, cls=cls, category=cat, unit=unit,
@@ -480,7 +534,8 @@ def compare_pair(slug, key, g, n, gii_raw_path, stand_same, rows):
             return "stand-differs"
         if k[1] == "inhalt":
             return "toc"
-        if k[0] or k[1] == "anlage" or re.match(r"^(anhang|anlage|muster|tabelle)", k[2]):
+        if (re.match(ANLAGE_PREFIX, k[0]) or k[1] == "anlage"
+                or re.match(ANLAGE_PREFIX, k[2])):
             return "anlage"
         return None
 
@@ -494,8 +549,11 @@ def compare_pair(slug, key, g, n, gii_raw_path, stand_same, rows):
             cat = None
             if side == "neuris":
                 if raw_desig is None:
-                    raw_desig = {(x[1], x[2]) for x in gii_raw_designations(gii_raw_path)}
-                if (k[1], k[2]) in raw_desig:
+                    raw_desig = gii_raw_designations(gii_raw_path)
+                    model_desig = Counter((x[1], x[2]) for x in gk)
+                # the raw GII file has more units with this designation
+                # than the GII model: the model lost one
+                if raw_desig[(k[1], k[2])] > model_desig[(k[1], k[2])]:
                     cat = "gii-model-gap"
             cat = cat or common_cat(k)
             if not cat:
@@ -533,8 +591,7 @@ def compare_pair(slug, key, g, n, gii_raw_path, stand_same, rows):
         if gt != nt:
             cat = cc or ("punctuation" if alnum(gt) == alnum(nt) else "candidate")
             add("unit-title", cat, unit_name(k), gt, nt)
-        ga = [a["label"] for a in gu["absaetze"] if a["label"]]
-        na = [a["label"] for a in nu["absaetze"] if a["label"]]
+        ga, na = abs_seq(gu["absaetze"]), abs_seq(nu["absaetze"])
         if ga != na:
             add("absatz", cc or "candidate", unit_name(k), " ".join(ga), " ".join(na))
         gp, np_ = item_paths(gu["absaetze"]), item_paths(nu["absaetze"])
@@ -657,17 +714,33 @@ def main():
     g_by_title = defaultdict(list)
     for s in gh:
         g_by_title[fold(gh[s]["langue"])].append(s)
+    n_by_fund = defaultdict(list)
+    for k in nidx:
+        n_by_fund[neuris_fundkey(nidx[k]["eli"])].append(k)
     for s in sorted(g_left):
         h = gh[s]
         near = n_by_title.get(fold(h["langue"]), [])
-        rows["unmatched"].append({"cls": "unmatched", "category": "other-edition" if near else "candidate",
+        host = n_by_fund.get(gii_fundkey(h)) if gii_fundkey(h) else None
+        # same gazette page is not enough (several Verordnungen start on one
+        # page; an omnibus act may print only the heading "Art 1 Gesetz ..."
+        # of a law consolidated separately): the GII long title must head a
+        # NeuRIS container that holds units with text
+        if host:
+            t = alnum(h["langue"])[:80]
+            host = [k for k in host if nidx[k]["parsed"]
+                    and any(t in c for c in host_headings(md, k))]
+        cat = ("inside-other-work" if host else
+               "same-title-other-date" if near else "candidate")
+        near = host or near
+        rows["unmatched"].append({"cls": "unmatched", "category": cat,
                                   "gii": s, "neuris": " ".join(near[:3]), "unit": "",
                                   "standSame": "", "giiValue": f"{h['jurabk']} | {h['langue'][:150]} | {h['date']}",
                                   "neurisValue": "", "detail": "only in GII"})
     for k in sorted(n_left):
         x = nidx[k]
         near = g_by_title.get(fold(x["title"]), [])
-        rows["unmatched"].append({"cls": "unmatched", "category": "other-edition" if near else "candidate",
+        rows["unmatched"].append({"cls": "unmatched",
+                                  "category": "same-title-other-date" if near else "candidate",
                                   "gii": " ".join(near[:3]), "neuris": k, "unit": "",
                                   "standSame": "", "giiValue": "",
                                   "neurisValue": f"{x['abbreviation']} | {x['title'][:150]} | {x['date']}",
@@ -692,6 +765,11 @@ def main():
         "classes": {},
         "samples": {},
         "benignCategories": sorted(BENIGN),
+        "giiModel": gii_model_info(gsrc),
+        "textCandidateKinds": dict(Counter(
+            re.match(r"kind=([\w-]+)", r["detail"]).group(1)
+            for r in rows["text"] if r["category"] == "candidate"
+            and re.match(r"kind=([\w-]+)", r["detail"]))),
     }
     summary["neurisListing"] = {"mostRelevantOn": listing.get("mostRelevantOn"),
                                 "fetched": listing.get("fetched"),

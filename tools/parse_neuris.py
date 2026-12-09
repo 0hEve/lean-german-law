@@ -25,6 +25,10 @@ labelled by the same code. Differences in the law-level fields:
            standangabe (+ standDerDokumentarischenBearbeitung)
   "fullCitation": the API's full citation
 
+Text: footnote bodies (akn:authorialNote), footnote markers (akn:ref to
+a "...fnote..." target) and official sentence numbers (akn:sup
+refersTo="satzzahl-amtlich") are not part of the text.
+
 Mapping LegalDocML -> units:
   akn:article                 -> unit (enbez = akn:num, title = akn:heading)
   akn:paragraph               -> Abs (label from "(1)")
@@ -48,7 +52,10 @@ import sys
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from parse_gii import WEGGEFALLEN, expand_labels, norm_label, unit_type  # noqa: E402
+from parse_gii import (ABS_RE, ART_HEADING, DASH_ONLY, HEADING_DESIG, ITEM_RANGE,  # noqa: E402
+                       WEGGEFALLEN,
+                       WEGGEFALLEN_TAIL, expand_labels, expand_range, item_range,
+                       norm_label, unit_type)
 
 AKN = "{http://rechtsinformationen.bund.de/schema/norm/0.1}"
 CONTAINERS = {"book", "part", "chapter", "section", "subsection", "title", "subtitle",
@@ -68,6 +75,13 @@ def local(el):
     return el.tag.split("}", 1)[-1] if isinstance(el.tag, str) else ""
 
 
+def is_satz_number(e):
+    """<akn:sup refersTo="satzzahl-amtlich">2</akn:sup>: an official
+    sentence number, not legal text (parse_gii leaves GII's
+    <SUP class="Rec"> out of the text the same way)."""
+    return local(e) == "sup" and e.get("refersTo") == "satzzahl-amtlich"
+
+
 def is_fn_ref(e):
     """<akn:ref href="#..._amtlfnote-n1">2</akn:ref>: a footnote marker,
     not text (GII prints it as an empty <FnR/>)."""
@@ -84,6 +98,9 @@ def text_of(el, skip=("authorialNote",)):
     def walk(e):
         t = local(e)
         if t in skip or is_fn_ref(e):
+            return
+        if is_satz_number(e):
+            parts.append(" ")
             return
         if t == "br":
             parts.append(" ")
@@ -115,6 +132,9 @@ def own_and_items(el):
             return
         if (t in SKIP_TEXT and not top) or is_fn_ref(e):
             return
+        if is_satz_number(e):
+            parts.append(" ")
+            return
         if t == "br":
             parts.append(" ")
         if e.text:
@@ -139,13 +159,31 @@ def parse_list(bl):
         lab = text_of(num)
         m = ITEM_LABEL.match(lab)
         own, nested = own_and_items(it)
-        out.append({"label": (m.group(1) if m else lab).strip(), "rawLabel": lab,
+        label = (m.group(1) if m else lab).strip()
+        labels = [label] if label else []
+        mr = ITEM_RANGE.match(own)
+        if mr and label:
+            labels = item_range(label, mr.group(2)) or [label]
+        out.append({"label": label, "labels": labels, "rawLabel": lab,
                     "text": own, "items": nested})
     return out
 
 
-ABS_RE = re.compile(r"^\((\d+[a-z]?)\)\s*$")
-ABS_TEXT_RE = re.compile(r"^\((\d+[a-z]?)\)\s*")
+RANGE_REST = re.compile(r"^(bis|und|u\.|,|-|–)\s*\(\d+[a-z]?\)")
+
+
+def abs_labels(m):
+    """ABS_RE match -> (label, labels), as parse_gii.parse_content does."""
+    label = m.group(1)
+    labels = [label]
+    if m.group(3):
+        if m.group(2) in ("bis", "-", "–"):
+            labels = expand_range(m.group(1), m.group(3)) or [label, m.group(3)]
+        else:
+            labels = [label, m.group(3)]
+    return label, labels
+
+
 STATS = {"absLabelFromText": 0}
 
 
@@ -159,25 +197,37 @@ def parse_article_body(art):
         if t == "paragraph":
             lab = text_of(c.find(AKN + "num"))
             m = ABS_RE.match(lab)
+            if m and m.end() < len(lab):
+                m = None
             own, items = own_and_items(c)
             body = ET.Element("x")
             body.extend([x for x in c if local(x) != "num"])
             full = text_of(body)
-            label = m.group(1) if m else ""
+            label, labels = abs_labels(m) if m else ("", [])
+            if m and not m.group(3) and RANGE_REST.match(own):
+                # num "(5)", text "bis (7) (weggefallen)": GII reads the
+                # printed "(5) bis (7)" as one label covering 5 to 7
+                mj = ABS_RE.match(lab + " " + own)
+                if mj and mj.group(3):
+                    label, labels = abs_labels(mj)
+                    own = (lab + " " + own)[mj.end():]
+                    full = ABS_RE.sub("", lab + " " + full, count=1)
             if not m and lab:
                 own = (lab + " " + own).strip()
             if not lab:
                 # empty <num> but the text starts "(2) ...": label it from the
                 # text, the rule tools/parse_gii.py applies to every GII <P>
-                mt = ABS_TEXT_RE.match(own)
+                mt = ABS_RE.match(own)
                 if mt:
-                    label = mt.group(1)
+                    label, labels = abs_labels(mt)
                     own = own[mt.end():]
-                    full = ABS_TEXT_RE.sub("", full, count=1)
+                    full = ABS_RE.sub("", full, count=1)
                     STATS["absLabelFromText"] += 1
-            if not own and not items:
+            # a numbered Absatz with no text is kept, as in parse_gii
+            if not own and not items and not label:
                 continue
-            out.append({"label": label, "text": own, "items": items, "fulltext": full})
+            out.append({"label": label, "labels": labels, "text": own, "items": items,
+                        "fulltext": full})
         elif t == "blockList":
             items = parse_list(c)
             full = text_of(c)
@@ -211,16 +261,23 @@ def footnotes_for(art, notes):
 
 
 def make_unit(units, enbez, title, absaetze, ctx, anlage, footnotes, eid):
+    """ctx: list of (name, designation) of the enclosing containers."""
+    for a in absaetze:
+        a.setdefault("labels", [a["label"]] if a["label"] else [])
     body = " ".join(a["fulltext"] for a in absaetze).strip()
+    # the repeal test of parse_gii.parse_file, plus one NeuRIS case
     repealed = bool(
         (title and WEGGEFALLEN.match(title) and len(body) < 80)
         or (not title and body and WEGGEFALLEN.match(body))
         # GII marks an omitted, untitled, empty unit "(XXXX) §§ 329 bis 336";
         # NeuRIS prints the same unit without the marker and with no text.
-        or (title is None and not body and bool(enbez)))
+        or (title is None and not body and bool(enbez))
+        or (title and body and WEGGEFALLEN.match(body) and not DASH_ONLY.match(body))
+        or (title and WEGGEFALLEN_TAIL.search(title) and len(body) < 80))
     if title and WEGGEFALLEN.match(title) and not body:
         repealed = True
     ut = unit_type(enbez)
+    arts = [c[1] for c in ctx if ART_HEADING.match(c[1] or "")]
     units.append({
         "id": len(units),
         "eId": eid,
@@ -230,16 +287,36 @@ def make_unit(units, enbez, title, absaetze, ctx, anlage, footnotes, eid):
         "enbez": enbez,
         "title": title,
         "repealed": repealed,
-        "ctx": list(ctx),
+        "ctx": [c[0] for c in ctx],
         "anlageCtx": anlage if ut != "anlage" else None,
         "absaetze": absaetze,
         "footnotes": footnotes,
+        "_art": arts[-1] if arts and ut == "para" else None,
     })
 
 
-def walk_body(el, units, ctx, anlage, notes):
+def artikel_contexts(units):
+    """§§ inside Artikel containers that restart their numbering get the
+    Artikel as numbering context, by the rule of parse_gii.parse_file:
+    only when labels collide across Artikel."""
+    owners, collide = {}, False
+    for u in units:
+        if u["_art"]:
+            for lab in u["labels"]:
+                if owners.setdefault((u["anlageCtx"], lab), u["_art"]) != u["_art"]:
+                    collide = True
+    for u in units:
+        art = u.pop("_art")
+        if collide and art:
+            u["anlageCtx"] = (u["anlageCtx"] + " > " if u["anlageCtx"] else "") + art
+
+
+def walk_body(el, units, ctx, anlage, notes, own=None):
     """Articles -> units, containers -> ctx. Runs of text blocks
-    directly inside a container (no article) -> one undesignated unit."""
+    directly inside a container (no article) -> one undesignated unit;
+    the first run becomes the unit of the container itself when the
+    container's number is a designation (own = {"num", "head"}): GII prints
+    "Art 5 Inkrafttreten" with text as a heading that is a unit."""
     loose = []
 
     def flush():
@@ -248,7 +325,12 @@ def walk_body(el, units, ctx, anlage, notes):
             holder.extend(loose)
             ab = parse_article_body(holder)
             if ab:
-                make_unit(units, "", None, ab, ctx, anlage, "", loose[0].get("eId"))
+                if own and not own.get("used"):
+                    make_unit(units, own["num"], own["head"] or None, ab, ctx[:-1], anlage, "",
+                              loose[0].get("eId"))
+                    own["used"] = True
+                else:
+                    make_unit(units, "", None, ab, ctx, anlage, "", loose[0].get("eId"))
             del loose[:]
 
     for c in el:
@@ -267,7 +349,14 @@ def walk_body(el, units, ctx, anlage, notes):
             num = text_of(c.find(AKN + "num"))
             head = text_of(c.find(AKN + "heading"))
             name = (num + (" " + head if head else "")).strip()
-            walk_body(c, units, ctx + ([name] if name else []), anlage, notes)
+            if not name:
+                # an unnamed wrapper (NeuRIS: book "Art 4" > hcontainer > text):
+                # its text still belongs to the enclosing designated container
+                walk_body(c, units, ctx, anlage, notes, own=own)
+            else:
+                walk_body(c, units, ctx + [(name, num)], anlage, notes,
+                          own={"num": num, "head": head} if HEADING_DESIG.match(num or "")
+                          else None)
         elif t in TEXT_BLOCKS:
             loose.append(c)
     flush()
@@ -427,6 +516,7 @@ def parse_dir(d, key):
             continue
         parse_anlage(p, units)
     law["missingFiles"] = missing
+    artikel_contexts(units)
     law["units"] = units
     return law
 
