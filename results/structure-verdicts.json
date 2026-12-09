@@ -1,0 +1,3332 @@
+{
+ "abs-dup-001": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "asylvfg_1992",
+  "designation": "§ 31"
+ },
+ "abs-dup-002": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "fspersav",
+  "designation": "§ 30"
+ },
+ "abs-dup-003": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "insvv",
+  "designation": "§ 19"
+ },
+ "abs-dup-004": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "invstg_2018",
+  "designation": "§ 57"
+ },
+ "abs-dup-005": {
+  "verdict": "TP",
+  "note": "GII marks the second (5) as '(doppelt)'",
+  "slug": "sgb_12",
+  "designation": "§ 71"
+ },
+ "abs-dup-006": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "stvg",
+  "designation": "§ 65"
+ },
+ "abs-dup-007": {
+  "verdict": "FP",
+  "note": "two parallel versions of Abs. 2 for different occupation zones, each headed 'Text ... Kontrollgebiet:'",
+  "slug": "umstg",
+  "designation": "§ 27"
+ },
+ "abs-dup-008": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "wphg",
+  "designation": "§ 17"
+ },
+ "abs-dup-009": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "wpig",
+  "designation": "§ 2"
+ },
+ "abs-dup-010": {
+  "verdict": "TP",
+  "note": "the same Absatz number is printed twice in the unit",
+  "slug": "yugstrghg",
+  "designation": "§ 6"
+ },
+ "abs-empty-001": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "grg",
+  "designation": "Art 79"
+ },
+ "abs-empty-002": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "versch_ndg",
+  "designation": "Art 4 > § 5"
+ },
+ "abs-empty-003": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "luftr_ndv_2001",
+  "designation": "Art 4"
+ },
+ "abs-empty-004": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "mindlohn_bkg",
+  "designation": "§ 1"
+ },
+ "abs-empty-005": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "besvng_1",
+  "designation": "Art V > § 3"
+ },
+ "abs-empty-006": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "iao_bk118g",
+  "designation": "Art 4"
+ },
+ "abs-empty-007": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "kosterm_ndg",
+  "designation": "Art 34"
+ },
+ "abs-empty-008": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "leinfg",
+  "designation": "§ 25"
+ },
+ "abs-empty-009": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "_dzustg",
+  "designation": "§ 1"
+ },
+ "abs-empty-010": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "svabkpolg",
+  "designation": "Art 4"
+ },
+ "abs-empty-011": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "agb_ddr",
+  "designation": "§ 245"
+ },
+ "abs-empty-012": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "kfbg",
+  "designation": "Art 22"
+ },
+ "abs-empty-013": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "sgbsvvs",
+  "designation": "§ 21"
+ },
+ "abs-empty-014": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "kagg_gewoergg",
+  "designation": "Art 7"
+ },
+ "abs-empty-015": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "fischnat_bkg",
+  "designation": "Art 8"
+ },
+ "abs-empty-016": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "strabbo_1987",
+  "designation": "§ 65"
+ },
+ "abs-empty-017": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "zo-zahn_rzte",
+  "designation": "§ 53"
+ },
+ "abs-empty-018": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "sprengv_3",
+  "designation": "§ 7"
+ },
+ "abs-empty-019": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "dienstr_ndg_5",
+  "designation": "Art 8"
+ },
+ "abs-empty-020": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "gpatg",
+  "designation": "Art 17"
+ },
+ "abs-empty-021": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "strfing",
+  "designation": "Art 15"
+ },
+ "abs-empty-022": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "mindlohn_bkg",
+  "designation": "§ 2"
+ },
+ "abs-empty-023": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "gpatg",
+  "designation": "Art 1"
+ },
+ "abs-empty-024": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "kjhg",
+  "designation": "Art 10"
+ },
+ "abs-empty-025": {
+  "verdict": "TP",
+  "note": "the <P> holds only the Absatz number (checked: flurbg § 142, heilprgdv_1 § 7 pattern)",
+  "slug": "umstg",
+  "designation": "§ 21"
+ },
+ "abs-gap-001": {
+  "verdict": "TP",
+  "note": "Artikel of an amending act; Abs. 1 and 2 absent without marker, may be non-reproduced amendment text",
+  "slug": "wdneuog",
+  "designation": "Art IX"
+ },
+ "abs-gap-002": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "sgb_8",
+  "designation": "§ 10"
+ },
+ "abs-gap-003": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "zo-zahn_rzte",
+  "designation": "§ 37"
+ },
+ "abs-gap-004": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "gbvfg",
+  "designation": "§ 38"
+ },
+ "abs-gap-005": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "aufenthg_2004",
+  "designation": "§ 90"
+ },
+ "abs-gap-006": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "gbvfg",
+  "designation": "§ 33"
+ },
+ "abs-gap-007": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "gbvfg",
+  "designation": "§ 6"
+ },
+ "abs-gap-008": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "zo-_rzte",
+  "designation": "§ 37"
+ },
+ "abs-gap-009": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "geoitausbv",
+  "designation": "§ 15"
+ },
+ "abs-gap-010": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "emslotsv_2003",
+  "designation": "§ 1"
+ },
+ "abs-gap-011": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "indmechaausbv",
+  "designation": "§ 1"
+ },
+ "abs-gap-012": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "gbvfg",
+  "designation": "§ 26"
+ },
+ "abs-gap-013": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "natpjasmundv",
+  "designation": "§ 8"
+ },
+ "abs-gap-014": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "gr_ndstvtr_sl_rp",
+  "designation": "Art 1"
+ },
+ "abs-gap-015": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "g10_2001",
+  "designation": "§ 7"
+ },
+ "abs-gap-016": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "apobetro_1987",
+  "designation": "§ 23"
+ },
+ "abs-gap-017": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "gbvfg",
+  "designation": "§ 25"
+ },
+ "abs-gap-018": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "gbvfg",
+  "designation": "§ 25"
+ },
+ "abs-gap-019": {
+  "verdict": "TP",
+  "note": "number missing in the GII XML of the unit (checked: no '(n)' anywhere in the norm), no placeholder or note",
+  "slug": "natpvorpblv",
+  "designation": "§ 4"
+ },
+ "abs-unnumbered-first-001": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "kredanstwiag",
+  "designation": "§ 12"
+ },
+ "abs-unnumbered-first-002": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "atg",
+  "designation": "§ 57a"
+ },
+ "abs-unnumbered-first-003": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "mphg",
+  "designation": "§ 9"
+ },
+ "abs-unnumbered-first-004": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "hwreintrv",
+  "designation": "§ 2"
+ },
+ "abs-unnumbered-first-005": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "luftbodv_4",
+  "designation": "§ 3"
+ },
+ "abs-unnumbered-first-006": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "gbberg_1993",
+  "designation": "§ 9a"
+ },
+ "abs-unnumbered-first-007": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "_blg_5",
+  "designation": "§ 1"
+ },
+ "abs-unnumbered-first-008": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "azrg",
+  "designation": "§ 18e"
+ },
+ "abs-unnumbered-first-009": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "bverfgg",
+  "designation": "§ 35b"
+ },
+ "abs-unnumbered-first-010": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "lbg",
+  "designation": "§ 54"
+ },
+ "abs-unnumbered-first-011": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "ebv",
+  "designation": "§ 3"
+ },
+ "abs-unnumbered-first-012": {
+  "verdict": "TP",
+  "note": "first <P> of the norm carries no '(1)', the next is '(2)'",
+  "slug": "tiernebv",
+  "designation": "§ 11"
+ },
+ "amendment-not-executable-001": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "bkrfqg_2020",
+  "designation": "(head)"
+ },
+ "amendment-not-executable-002": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "membv",
+  "designation": "Eingangsformel"
+ },
+ "amendment-not-executable-003": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "de-mail-g",
+  "designation": "§ 4"
+ },
+ "amendment-not-executable-004": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "azrg",
+  "designation": "§ 6"
+ },
+ "amendment-not-executable-005": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "bzrg",
+  "designation": "§ 30c"
+ },
+ "amendment-not-executable-006": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "hgb",
+  "designation": "§ 335"
+ },
+ "amendment-not-executable-007": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "kvlg_1989",
+  "designation": "(head)"
+ },
+ "amendment-not-executable-008": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "eemd-zv",
+  "designation": "Eingangsformel"
+ },
+ "amendment-not-executable-009": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "zpo",
+  "designation": "(head)"
+ },
+ "amendment-not-executable-010": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "vibbestv",
+  "designation": "(head)"
+ },
+ "amendment-not-executable-011": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "sgb_5",
+  "designation": "§ 92b"
+ },
+ "amendment-not-executable-012": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "stvg",
+  "designation": "(head)"
+ },
+ "amendment-not-executable-013": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "vwvfg",
+  "designation": "§ 3a"
+ },
+ "amendment-not-executable-014": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "zpo",
+  "designation": "§ 130c"
+ },
+ "amendment-not-executable-015": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "fgo",
+  "designation": "§ 52c"
+ },
+ "amendment-not-executable-016": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "fev_2010",
+  "designation": "§ 64"
+ },
+ "amendment-not-executable-017": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "gwg_2017",
+  "designation": "§ 12"
+ },
+ "amendment-not-executable-018": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "bsizertv_2014",
+  "designation": "Eingangsformel"
+ },
+ "amendment-not-executable-019": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "sgb_5",
+  "designation": "Inhaltsübersicht"
+ },
+ "amendment-not-executable-020": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "enwg_2005",
+  "designation": "§ 13"
+ },
+ "amendment-not-executable-021": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "gewo",
+  "designation": "§ 150e"
+ },
+ "amendment-not-executable-022": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "gwg_2017",
+  "designation": "(head)"
+ },
+ "amendment-not-executable-023": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "bmg",
+  "designation": "§ 10"
+ },
+ "amendment-not-executable-024": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "eidkg",
+  "designation": "§ 9"
+ },
+ "amendment-not-executable-025": {
+  "verdict": "TP",
+  "note": "a GII note states that an amending instruction could not be carried out (reason given in the note)",
+  "slug": "bkag_2018",
+  "designation": "§ 33b"
+ },
+ "consolidation-incomplete-001": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "fstrbag",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-002": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "uag",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-003": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "rheinschpv_1994",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-004": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "wastrabg",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-005": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "kritisdachg",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-006": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "seelotg",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-007": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "flaggrg",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-008": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "amgrhdlbetrv",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-009": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "grestg_1983",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-010": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "bimschv_9",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-011": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "moselschpev_1997",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-012": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "seelotseigv",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-013": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "hebstprv",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-014": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "schsv_1998",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-015": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "odv",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-016": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "bimschv_5_1993",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-017": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "vwzg_2005",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-018": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "irg",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-019": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "aeg_1994",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-020": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "tvgdv",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-021": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "depv_2009",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-022": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "tiergesbu_g",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-023": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "aappo",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-024": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "weinv_1995",
+  "designation": "(head)"
+ },
+ "consolidation-incomplete-025": {
+  "verdict": "TP",
+  "note": "standangabe Hinweis: change 'textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet'",
+  "slug": "weinf_gewv",
+  "designation": "(head)"
+ },
+ "corrected-error-001": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "immowertv_2022",
+  "designation": "Anlage 4"
+ },
+ "corrected-error-002": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "wphg",
+  "designation": "§ 1"
+ },
+ "corrected-error-003": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "vag_2016",
+  "designation": "§ 348"
+ },
+ "corrected-error-004": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "eeg_2014",
+  "designation": "Anlage 1"
+ },
+ "corrected-error-005": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "eu-typ-bv",
+  "designation": "§ 5"
+ },
+ "corrected-error-006": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "malerlackausbv_2021",
+  "designation": "Anlage"
+ },
+ "corrected-error-007": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "hgb",
+  "designation": "§ 258"
+ },
+ "corrected-error-008": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "vag_2016",
+  "designation": "§ 245"
+ },
+ "corrected-error-009": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "gntdlsvvdv",
+  "designation": "§ 39"
+ },
+ "corrected-error-010": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "verstiermeldv_2013",
+  "designation": "Anlage"
+ },
+ "corrected-error-011": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "fdzgesv",
+  "designation": "§ 3"
+ },
+ "corrected-error-012": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "sportbootvermv-bin2000",
+  "designation": "§ 2"
+ },
+ "corrected-error-013": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 4.07"
+ },
+ "corrected-error-014": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "kredwg",
+  "designation": "§ 53b"
+ },
+ "corrected-error-015": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "bkag_2018",
+  "designation": "§ 66"
+ },
+ "corrected-error-016": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "offshorebergv",
+  "designation": "§ 63"
+ },
+ "corrected-error-017": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "amtsscherl",
+  "designation": "Muster"
+ },
+ "corrected-error-018": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "kspg",
+  "designation": "§ 4a"
+ },
+ "corrected-error-019": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "altlandpflschv_2015",
+  "designation": "§ 7"
+ },
+ "corrected-error-020": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "sazv",
+  "designation": "§ 23"
+ },
+ "corrected-error-021": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "vag_2016",
+  "designation": "§ 137"
+ },
+ "corrected-error-022": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "asylblg_3aabs4bek_2022",
+  "designation": "(XXXX)"
+ },
+ "corrected-error-023": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "gapinvekosv",
+  "designation": "§ 48"
+ },
+ "corrected-error-024": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "hgb",
+  "designation": "§ 8b"
+ },
+ "corrected-error-025": {
+  "verdict": "TP",
+  "note": "a GII note documents a correction of an obvious error (text deviates from the Gazette)",
+  "slug": "ausbaubausbv",
+  "designation": "Inhaltsübersicht"
+ },
+ "dup-designation-001": {
+  "verdict": "TP",
+  "note": "two units carry the same designation in one context (XML enbez checked)",
+  "slug": "bsig_2025",
+  "designation": "§ 66"
+ },
+ "dup-designation-002": {
+  "verdict": "TP",
+  "note": "Anlage 5 printed as two units (Beschluss and Grundsätze); both designated 'Anlage 5'",
+  "slug": "btgo_2025",
+  "designation": "Anlage 5"
+ },
+ "dup-designation-003": {
+  "verdict": "TP",
+  "note": "two units carry the same designation in one context (XML enbez checked)",
+  "slug": "euausk_bkg",
+  "designation": "§ 11"
+ },
+ "dup-designation-004": {
+  "verdict": "TP",
+  "note": "two units carry the same designation in one context (XML enbez checked)",
+  "slug": "lmhfortbpr_fv",
+  "designation": "§ 26"
+ },
+ "dup-designation-005": {
+  "verdict": "TP",
+  "note": "two units carry the same designation in one context (XML enbez checked)",
+  "slug": "r_ckabzinsv",
+  "designation": "§ 8"
+ },
+ "dup-designation-006": {
+  "verdict": "TP",
+  "note": "two units carry the same designation in one context (XML enbez checked)",
+  "slug": "uerv",
+  "designation": "§ 52"
+ },
+ "dup-designation-007": {
+  "verdict": "TP",
+  "note": "two units carry the same designation in one context (XML enbez checked)",
+  "slug": "zhg",
+  "designation": "§ 12"
+ },
+ "dup-range-overlap-001": {
+  "verdict": "TP",
+  "note": "range '§§ 48a bis 48s (weggefallen)' followed by a live § 48a",
+  "slug": "kredwg",
+  "designation": "(XXXX) §§ 48a bis 48s"
+ },
+ "dup-restart-context-001": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "lwaltschv",
+  "designation": "Anlage 3"
+ },
+ "dup-restart-context-002": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "verkfing",
+  "designation": "(XXXX) Art 1 bis 3"
+ },
+ "dup-restart-context-003": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "verkfing",
+  "designation": "(XXXX) Art 1 bis 3"
+ },
+ "dup-restart-context-004": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "lwaltschv",
+  "designation": "Anlage 1"
+ },
+ "dup-restart-context-005": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "verkfing",
+  "designation": "Art 5"
+ },
+ "dup-restart-context-006": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "lwaltschv",
+  "designation": "Anlage 2"
+ },
+ "dup-restart-context-007": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "verkfing",
+  "designation": "Art 4"
+ },
+ "dup-restart-context-008": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "lwaltschv",
+  "designation": "Anlage 4.1"
+ },
+ "dup-restart-context-009": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "lwaltschv",
+  "designation": "Anlage 4.2"
+ },
+ "dup-restart-context-010": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "verkfing",
+  "designation": "Art 6"
+ },
+ "dup-restart-context-011": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "verkfing",
+  "designation": "(XXXX) Art 1 bis 3"
+ },
+ "dup-restart-context-012": {
+  "verdict": "TP",
+  "note": "each copy sits in its own numbering context (own Abschnitt heading or own Anhang unit)",
+  "slug": "lwaltschv",
+  "designation": "Anlage 4.3"
+ },
+ "empty-placeholder-001": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "weinalkoabsv",
+  "designation": "§ 13"
+ },
+ "empty-placeholder-002": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "hbegleitg_1984",
+  "designation": "Art 4"
+ },
+ "empty-placeholder-003": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "bedggstv",
+  "designation": "§ 14"
+ },
+ "empty-placeholder-004": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "gbv_2011",
+  "designation": "§ 13"
+ },
+ "empty-placeholder-005": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "seefischg",
+  "designation": "§ 23"
+ },
+ "empty-placeholder-006": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "kosterm_ndg",
+  "designation": "Art 21"
+ },
+ "empty-placeholder-007": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "kosterm_ndg",
+  "designation": "Art 8"
+ },
+ "empty-placeholder-008": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "d_ngmprobv",
+  "designation": "§ 14"
+ },
+ "empty-placeholder-009": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "sprengv_2",
+  "designation": "§ 10"
+ },
+ "empty-placeholder-010": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "bthg",
+  "designation": "(XXXX) Art 20 bis 24"
+ },
+ "empty-placeholder-011": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "milchquotv",
+  "designation": "§ 59"
+ },
+ "empty-placeholder-012": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "wppg",
+  "designation": "§ 31"
+ },
+ "empty-placeholder-013": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "hbegleitg_1984",
+  "designation": "Art 37"
+ },
+ "empty-placeholder-014": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "saatv",
+  "designation": "§ 49"
+ },
+ "empty-placeholder-015": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "_blg_4",
+  "designation": "§ 4"
+ },
+ "empty-placeholder-016": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "kosterm_ndg",
+  "designation": "Art 5"
+ },
+ "empty-placeholder-017": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "asrg_1995",
+  "designation": "Art 47"
+ },
+ "empty-placeholder-018": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "hbegleitg_1984",
+  "designation": "Art 11"
+ },
+ "empty-placeholder-019": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "see-bav",
+  "designation": "§ 30"
+ },
+ "empty-placeholder-020": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "hbegleitg_1984",
+  "designation": "Art 21"
+ },
+ "empty-placeholder-021": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "_blg_4",
+  "designation": "§ 9"
+ },
+ "empty-placeholder-022": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "btm_ndv_21",
+  "designation": "Art 1"
+ },
+ "empty-placeholder-023": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "kosterm_ndg",
+  "designation": "Art 7"
+ },
+ "empty-placeholder-024": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "kosterm_ndg",
+  "designation": "Art 16"
+ },
+ "empty-placeholder-025": {
+  "verdict": "TP",
+  "note": "text is '-' or absent under an editorial or amending-article title",
+  "slug": "blauzungenschv_2006",
+  "designation": "§ 6"
+ },
+ "empty-unit-001": {
+  "verdict": "TP",
+  "note": "norm has an empty Content element, no IMG/FILE",
+  "slug": "binschowizustv_1974",
+  "designation": "§ 2"
+ },
+ "empty-unit-002": {
+  "verdict": "TP",
+  "note": "range §§ 46 bis 49 titled 'Fachliche Voraussetzungen' with empty <P/>, inside 'Unterabschnitt 4 (weggefallen)'",
+  "slug": "luftpersv",
+  "designation": "(XXXX) §§ 46 bis 49"
+ },
+ "empty-unit-003": {
+  "verdict": "TP",
+  "note": "norm has an empty Content element, no IMG/FILE",
+  "slug": "wastrl_he_bgv",
+  "designation": "§ 2"
+ },
+ "empty-unit-004": {
+  "verdict": "TP",
+  "note": "norm has an empty Content element, no IMG/FILE",
+  "slug": "wastroste_bgv",
+  "designation": "§ 2"
+ },
+ "expiry-passed-001": {
+  "verdict": "TP",
+  "note": "stated expiry date lies after the build date and before the fetch date; the file is still published",
+  "slug": "dhrv",
+  "designation": "(head)"
+ },
+ "expiry-passed-002": {
+  "verdict": "TP",
+  "note": "stated expiry date lies after the build date and before the fetch date; the file is still published",
+  "slug": "texmodn_herausbv",
+  "designation": "(head)"
+ },
+ "future-expiry-001": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "de-mail-g",
+  "designation": "(head)"
+ },
+ "future-expiry-002": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "fk_ausbv",
+  "designation": "(head)"
+ },
+ "future-expiry-003": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "dachdarbbv_13",
+  "designation": "(head)"
+ },
+ "future-expiry-004": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "ukraineaufenthfgv",
+  "designation": "(head)"
+ },
+ "future-expiry-005": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "ebanzv",
+  "designation": "(head)"
+ },
+ "future-expiry-006": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "heizkzuschg",
+  "designation": "(head)"
+ },
+ "future-expiry-007": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "bmvgverfwdo2025ubverfpaktv",
+  "designation": "(head)"
+ },
+ "future-expiry-008": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "tvmindestlohngeb_ude_2024",
+  "designation": "(head)"
+ },
+ "future-expiry-009": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "coronaimpfv_2021-09",
+  "designation": "(head)"
+ },
+ "future-expiry-010": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "luftvodv_226",
+  "designation": "(head)"
+ },
+ "future-expiry-011": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "emog",
+  "designation": "(head)"
+ },
+ "future-expiry-012": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "kfv",
+  "designation": "(head)"
+ },
+ "future-expiry-013": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "glprzhernev_2026",
+  "designation": "(head)"
+ },
+ "future-expiry-014": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "stromnev",
+  "designation": "(head)"
+ },
+ "future-expiry-015": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "lwausbv_1995",
+  "designation": "(head)"
+ },
+ "future-expiry-016": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "bmfstrubvfpaktv",
+  "designation": "(head)"
+ },
+ "future-expiry-017": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "modellbtechausbv",
+  "designation": "(head)"
+ },
+ "future-expiry-018": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "gasnev",
+  "designation": "(head)"
+ },
+ "future-expiry-019": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "binschstro2012abwv_7",
+  "designation": "(head)"
+ },
+ "future-expiry-020": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "lwausbsteignv",
+  "designation": "(head)"
+ },
+ "future-expiry-021": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "erpwiplang_2026",
+  "designation": "(head)"
+ },
+ "future-expiry-022": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "ksabg2025v",
+  "designation": "(head)"
+ },
+ "future-expiry-023": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "soldrehahomg",
+  "designation": "(head)"
+ },
+ "future-expiry-024": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "ukraineaufenth_v",
+  "designation": "(head)"
+ },
+ "future-expiry-025": {
+  "verdict": "TP",
+  "note": "standangabe states expiry on a date after the fetch date (last date in the note governs)",
+  "slug": "bmipaktermv",
+  "designation": "(head)"
+ },
+ "future-in-force-001": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "bttg",
+  "designation": "(head)"
+ },
+ "future-in-force-002": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "stiftrg",
+  "designation": "(XXXX) § 20"
+ },
+ "future-in-force-003": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "spof_g",
+  "designation": "§ 4"
+ },
+ "future-in-force-004": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "stiftrg",
+  "designation": "(XXXX) § 18"
+ },
+ "future-in-force-005": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "gewhg",
+  "designation": "§ 4"
+ },
+ "future-in-force-006": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "gewhg",
+  "designation": "§ 5"
+ },
+ "future-in-force-007": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "ervv",
+  "designation": "§ 1"
+ },
+ "future-in-force-008": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "pflfassaprv",
+  "designation": "§ 48"
+ },
+ "future-in-force-009": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "gewhg",
+  "designation": "(head)"
+ },
+ "future-in-force-010": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "gewhg",
+  "designation": "§ 3"
+ },
+ "future-in-force-011": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "pflfassg",
+  "designation": "§ 48"
+ },
+ "future-in-force-012": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "pflfassaprv",
+  "designation": "§ 47"
+ },
+ "future-in-force-013": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "pflfassaprv",
+  "designation": "§ 89"
+ },
+ "future-in-force-014": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "gewschg",
+  "designation": "§ 1a"
+ },
+ "future-in-force-015": {
+  "verdict": "TP",
+  "note": "note states entry into force on a date after the fetch date (2026-12-09)",
+  "slug": "bttg",
+  "designation": "§ 8"
+ },
+ "future-unit-001": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "stvollzg",
+  "designation": "§ 45"
+ },
+ "future-unit-002": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "gewschg",
+  "designation": "§ 1a"
+ },
+ "future-unit-003": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassg",
+  "designation": "(XXXX) §§ 53 und 54"
+ },
+ "future-unit-004": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) §§ 53 bis 60"
+ },
+ "future-unit-005": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "hnsg",
+  "designation": "§ 10"
+ },
+ "future-unit-006": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "stvollzg",
+  "designation": "§ 49"
+ },
+ "future-unit-007": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "gewhg",
+  "designation": "§ 5"
+ },
+ "future-unit-008": {
+  "verdict": "TP",
+  "note": "only part of the unit is marked (zukünftig in Kraft)",
+  "slug": "kritisdachg",
+  "designation": "§ 14"
+ },
+ "future-unit-009": {
+  "verdict": "TP",
+  "note": "only part of the unit is marked (zukünftig in Kraft)",
+  "slug": "stvollzg",
+  "designation": "§ 176"
+ },
+ "future-unit-010": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "stiftrg",
+  "designation": "(XXXX) § 20"
+ },
+ "future-unit-011": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) §§ 1 bis 10"
+ },
+ "future-unit-012": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "stiftrg",
+  "designation": "(XXXX) §§ 10 bis 14"
+ },
+ "future-unit-013": {
+  "verdict": "TP",
+  "note": "only Abs. 5 is marked (zukünftig in Kraft)",
+  "slug": "bttg",
+  "designation": "§ 8"
+ },
+ "future-unit-014": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "§ 89"
+ },
+ "future-unit-015": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) §§ 27 bis 32"
+ },
+ "future-unit-016": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) §§ 11 bis 26"
+ },
+ "future-unit-017": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "hnsg",
+  "designation": "§ 5"
+ },
+ "future-unit-018": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "stiftrg",
+  "designation": "(XXXX) § 18"
+ },
+ "future-unit-019": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) §§ 43 bis 46"
+ },
+ "future-unit-020": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) §§ 79 bis 85"
+ },
+ "future-unit-021": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "hnsg",
+  "designation": "§ 9"
+ },
+ "future-unit-022": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) Anlagen 1 bis 11"
+ },
+ "future-unit-023": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "hnsg",
+  "designation": "§ 1"
+ },
+ "future-unit-024": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassg",
+  "designation": "(XXXX) §§ 50 und 51"
+ },
+ "future-unit-025": {
+  "verdict": "TP",
+  "note": "unit printed as '(zukünftig in Kraft)'",
+  "slug": "pflfassaprv",
+  "designation": "(XXXX) §§ 49 bis 52"
+ },
+ "heading-dup-001": {
+  "verdict": "TP",
+  "note": "two different headings (different kennzahl) with the same designation under one parent",
+  "slug": "beg",
+  "designation": "7."
+ },
+ "heading-dup-002": {
+  "verdict": "TP",
+  "note": "two different headings (different kennzahl) with the same designation under one parent",
+  "slug": "luftpersv",
+  "designation": "Unterabschnitt 2"
+ },
+ "heading-dup-003": {
+  "verdict": "TP",
+  "note": "two different headings (different kennzahl) with the same designation under one parent",
+  "slug": "luftpersv",
+  "designation": "Unterabschnitt 4"
+ },
+ "heading-empty-001": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "zappro",
+  "designation": "Unterabschnitt 2a Erlaubnis nach § 13 Absatz 3b des Gesetzes über die Ausübung der Zahnheilkunde"
+ },
+ "heading-empty-002": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "uergg_2",
+  "designation": "Abschnitt I u. II"
+ },
+ "heading-empty-003": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "wastr_bgvtr",
+  "designation": "IV. ..."
+ },
+ "heading-empty-004": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "fl_hg",
+  "designation": "Abschnitt V Anwendung anderer Gesetze"
+ },
+ "heading-empty-005": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "bgsg",
+  "designation": "Siebenter Abschnitt Vorschriften für besondere Fälle"
+ },
+ "heading-empty-006": {
+  "verdict": "FP",
+  "note": "Art 102 ff. follow 'Dritter Teil' in document order; their kennzahl (102) is not numbered under the Teil (030), so the hierarchy reads empty",
+  "slug": "eginso",
+  "designation": "Dritter Teil Internationales Insolvenzrecht. Übergangs- und Schlußvorschriften"
+ },
+ "heading-empty-007": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "verkfing",
+  "designation": "Abschnitt VII"
+ },
+ "heading-empty-008": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "bgsg",
+  "designation": "Zweiter Abschnitt Befugnisse des Bundesgrenzschutzes"
+ },
+ "heading-empty-009": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "fang",
+  "designation": "III. Anpassung der Berliner Rentenversicherung"
+ },
+ "heading-empty-010": {
+  "verdict": "TP",
+  "note": "SGB I itself is published separately; the heading is reproduced without units",
+  "slug": "sgbat",
+  "designation": "Erstes Buch (I) Allgemeiner Teil"
+ },
+ "heading-empty-011": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "rvo",
+  "designation": "IIIa. Sonstige Hilfen"
+ },
+ "heading-empty-012": {
+  "verdict": "TP",
+  "note": "the next norm after the heading is a heading of the same or a higher level; no unit under it",
+  "slug": "bgsg",
+  "designation": "Dritter Abschnitt Schadensausgleich"
+ },
+ "heading-empty-article-001": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "fin_ndg_1967",
+  "designation": "Art 13 EWG-Anpassungsgesetz"
+ },
+ "heading-empty-article-002": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "vagewgdg_3",
+  "designation": "Art 1 bis 15"
+ },
+ "heading-empty-article-003": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "rdfunkauslg",
+  "designation": "Art 3"
+ },
+ "heading-empty-article-004": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "bgspersg",
+  "designation": "Art 4"
+ },
+ "heading-empty-article-005": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "kvwg",
+  "designation": "Art 1"
+ },
+ "heading-empty-article-006": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "notv_3",
+  "designation": "Art 5"
+ },
+ "heading-empty-article-007": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "lfz_kvr_ndg",
+  "designation": "Art 3"
+ },
+ "heading-empty-article-008": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "vstrg",
+  "designation": "Art 8"
+ },
+ "heading-empty-article-009": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "bgbeg",
+  "designation": "Art 49 (Änderung anderer Vorschriften)"
+ },
+ "heading-empty-article-010": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "hstruktg_2",
+  "designation": "Art 14 Gesetz zur Neuregelung der Altershilfe für Landwirte"
+ },
+ "heading-empty-article-011": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "vkenog",
+  "designation": "Art 2 Gesetz zur Regelung des Übergangs der Finanzierungs- und Handlungspflichten für die Entsorgung radioaktiver Abfäll"
+ },
+ "heading-empty-article-012": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "hstruktg",
+  "designation": "Art 14 Gesetz über die Gewährung einer jährlichen Sonderzuwendung"
+ },
+ "heading-empty-article-013": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "nehelg",
+  "designation": "Art 1 bis 11"
+ },
+ "heading-empty-article-014": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "pflnv",
+  "designation": "Art 2 bis 7"
+ },
+ "heading-empty-article-015": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "hstruktg",
+  "designation": "Art 11 Sechstes Gesetz zur Änderung des Soldatenversorgungsgesetzes"
+ },
+ "heading-empty-article-016": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "fin_ndg_1967",
+  "designation": "Art 18 Zweites Wohnungsbaugesetz"
+ },
+ "heading-empty-article-017": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "beamt_besr_ndg_5",
+  "designation": "Art XII bis Art XV"
+ },
+ "heading-empty-article-018": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "morvorschr_ndg",
+  "designation": "Art 1 u. 2"
+ },
+ "heading-empty-article-019": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "hstruktg",
+  "designation": "Art 32 Besatzungsschädenabgeltungsgesetz"
+ },
+ "heading-empty-article-020": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "st_ndg_1969",
+  "designation": "Art 7"
+ },
+ "heading-empty-article-021": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "hstruktg_2",
+  "designation": "Art 29 Drittes Vermögensbildungsgesetz"
+ },
+ "heading-empty-article-022": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "eneuog",
+  "designation": "Art 6"
+ },
+ "heading-empty-article-023": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "hstruktg",
+  "designation": "Art 36 Spar-Prämiengesetz"
+ },
+ "heading-empty-article-024": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "pflnv",
+  "designation": "Art 1 Verordnung zur Regelung der Krankenhauspflegesätze (Bundespflegesatzverordnung - BPflV)"
+ },
+ "heading-empty-article-025": {
+  "verdict": "TP",
+  "note": "Artikel heading of an amending act, no unit after it in document order",
+  "slug": "hstruktg",
+  "designation": "Art 4 Beamtenrechtsrahmengesetz"
+ },
+ "heading-kennzahl-001": {
+  "verdict": "TP",
+  "note": "the heading's kennzahl does not extend the preceding higher-level heading's kennzahl",
+  "slug": "energiestv",
+  "designation": "- Zu § 54 des Gesetzes"
+ },
+ "heading-kennzahl-002": {
+  "verdict": "TP",
+  "note": "the heading's kennzahl does not extend the preceding higher-level heading's kennzahl",
+  "slug": "geg",
+  "designation": "Unterabschnitt 1 Veränderungsverbot"
+ },
+ "heading-kennzahl-003": {
+  "verdict": "TP",
+  "note": "the heading's kennzahl does not extend the preceding higher-level heading's kennzahl",
+  "slug": "svwo_1997",
+  "designation": "Erster Abschnitt Wahl der Vorsitzenden der Vertreterversammlungen"
+ },
+ "item-dup-001": {
+  "verdict": "TP",
+  "note": "the same Nummer is printed twice as list label in the XML (DT sequence checked)",
+  "slug": "bpolg",
+  "designation": "§ 78"
+ },
+ "item-dup-002": {
+  "verdict": "TP",
+  "note": "the same Nummer is printed twice as list label in the XML (DT sequence checked)",
+  "slug": "bpolg",
+  "designation": "§ 85"
+ },
+ "item-dup-003": {
+  "verdict": "TP",
+  "note": "the same Nummer is printed twice as list label in the XML (DT sequence checked)",
+  "slug": "kagb",
+  "designation": "§ 165"
+ },
+ "item-dup-004": {
+  "verdict": "TP",
+  "note": "the same Nummer is printed twice as list label in the XML (DT sequence checked)",
+  "slug": "klfzkv-binsch",
+  "designation": "§ 14"
+ },
+ "item-dup-005": {
+  "verdict": "TP",
+  "note": "DT sequence 6., 7., 5.: a second Nr. 5 after Nr. 7",
+  "slug": "minstg",
+  "designation": "§ 81"
+ },
+ "item-gap-001": {
+  "verdict": "TP",
+  "note": "the missing number is absent from the norm's XML (no DT, not printed in the text), no placeholder",
+  "slug": "gvgeg",
+  "designation": "§ 14"
+ },
+ "item-gap-002": {
+  "verdict": "TP",
+  "note": "the missing number is absent from the norm's XML (no DT, not printed in the text), no placeholder",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 12.02"
+ },
+ "item-gap-003": {
+  "verdict": "TP",
+  "note": "the missing number is absent from the norm's XML (no DT, not printed in the text), no placeholder",
+  "slug": "uerv",
+  "designation": "§ 26"
+ },
+ "item-gap-004": {
+  "verdict": "TP",
+  "note": "the missing number is absent from the norm's XML (no DT, not printed in the text), no placeholder",
+  "slug": "wphg",
+  "designation": "§ 21"
+ },
+ "item-restart-001": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "prodsg_2021",
+  "designation": "§ 21"
+ },
+ "item-restart-002": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "mog",
+  "designation": "§ 8"
+ },
+ "item-restart-003": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "sgb_3",
+  "designation": "§ 153"
+ },
+ "item-restart-004": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "aregv",
+  "designation": "§ 11"
+ },
+ "item-restart-005": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "iz_v",
+  "designation": "§ 1"
+ },
+ "item-restart-006": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "papkuverarbindmeistprv",
+  "designation": "§ 5"
+ },
+ "item-restart-007": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "inhkontrollv",
+  "designation": "§ 15"
+ },
+ "item-restart-008": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "versstg",
+  "designation": "§ 1"
+ },
+ "item-restart-009": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "fkaustg",
+  "designation": "§ 19"
+ },
+ "item-restart-010": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "bpflv_1994",
+  "designation": "§ 2"
+ },
+ "item-restart-011": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "geg",
+  "designation": "§ 96"
+ },
+ "item-restart-012": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "weinkmstrv",
+  "designation": "§ 1"
+ },
+ "item-restart-013": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "bt_o",
+  "designation": "§ 4"
+ },
+ "item-restart-014": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "deuf_v",
+  "designation": "§ 4"
+ },
+ "item-restart-015": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "pfav",
+  "designation": "§ 27"
+ },
+ "item-restart-016": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "stvzo_2012",
+  "designation": "§ 57b"
+ },
+ "item-restart-017": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "wpostvtr2016g",
+  "designation": "Art 2"
+ },
+ "item-restart-018": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "see-bv",
+  "designation": "§ 5"
+ },
+ "item-restart-019": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "bbhv",
+  "designation": "§ 8"
+ },
+ "item-restart-020": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "ao_1977",
+  "designation": "§ 147"
+ },
+ "item-restart-021": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "ersatzbaustoffv",
+  "designation": "§ 3"
+ },
+ "item-restart-022": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "enwg_2005",
+  "designation": "§ 23c"
+ },
+ "item-restart-023": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "tiergesg",
+  "designation": "§ 27"
+ },
+ "item-restart-024": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "energiestv",
+  "designation": "§ 1b"
+ },
+ "item-restart-025": {
+  "verdict": "TP",
+  "note": "a second list in the same Absatz starts again at 1 / a (a new sentence's list)",
+  "slug": "beeg",
+  "designation": "§ 15"
+ },
+ "stated-error-001": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "agrstatg",
+  "designation": "§ 98"
+ },
+ "stated-error-002": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "fleimstrv_2012",
+  "designation": "§ 7"
+ },
+ "stated-error-003": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "binschstro_2012",
+  "designation": "§ 15.01"
+ },
+ "stated-error-004": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "binschstro_2012",
+  "designation": "§ 21.27"
+ },
+ "stated-error-005": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "werkstoffprausbv",
+  "designation": "Anlage 2"
+ },
+ "stated-error-006": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "stvzo_2012",
+  "designation": "§ 47"
+ },
+ "stated-error-007": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "d_mv_2012",
+  "designation": "Anlage 2"
+ },
+ "stated-error-008": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "azrg-dv",
+  "designation": "Anlage"
+ },
+ "stated-error-009": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "stvzo_2012",
+  "designation": "Anlage VIII"
+ },
+ "stated-error-010": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "kfzmechaausbv_2013",
+  "designation": "§ 10"
+ },
+ "stated-error-011": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "butt_k_seuaprv",
+  "designation": "§ 2"
+ },
+ "stated-error-012": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "hobamstrv",
+  "designation": "§ 7"
+ },
+ "stated-error-013": {
+  "verdict": "TP",
+  "note": "a GII note states the official text should read differently",
+  "slug": "behappmstrv",
+  "designation": "§ 8"
+ },
+ "toc-duplicate-001": {
+  "verdict": "TP",
+  "note": "BImSchG carries two Inhaltsübersicht norms; the first is an older version (e.g. § 31a 'Richtlinie 2010/75/EU' vs 'Industrieemissions-Richtlinie')",
+  "slug": "bimschg",
+  "designation": "Inhaltsübersicht"
+ },
+ "toc-entry-no-unit-001": {
+  "verdict": "TP",
+  "note": "TOC lists the designation; no norm with it in the body (enbez and gliederungsbez checked)",
+  "slug": "berversv_2017",
+  "designation": "§ 28"
+ },
+ "toc-entry-no-unit-002": {
+  "verdict": "TP",
+  "note": "TOC lists the designation; no norm with it in the body (enbez and gliederungsbez checked)",
+  "slug": "binschuo2018anh_iii",
+  "designation": "Anlage 1"
+ },
+ "toc-entry-no-unit-003": {
+  "verdict": "TP",
+  "note": "TOC lists the designation; no norm with it in the body (enbez and gliederungsbez checked)",
+  "slug": "btmg_1981",
+  "designation": "§ 18a"
+ },
+ "toc-entry-no-unit-004": {
+  "verdict": "TP",
+  "note": "TOC lists the designation; no norm with it in the body (enbez and gliederungsbez checked)",
+  "slug": "hwwahlo",
+  "designation": "Anlage C"
+ },
+ "toc-entry-no-unit-005": {
+  "verdict": "TP",
+  "note": "TOC lists the designation; no norm with it in the body (enbez and gliederungsbez checked)",
+  "slug": "sgb_11",
+  "designation": "§ 92d"
+ },
+ "toc-entry-no-unit-006": {
+  "verdict": "TP",
+  "note": "TOC lists the designation; no norm with it in the body (enbez and gliederungsbez checked)",
+  "slug": "sgb_11",
+  "designation": "§ 92e"
+ },
+ "toc-entry-no-unit-007": {
+  "verdict": "TP",
+  "note": "TOC lists the designation; no norm with it in the body (enbez and gliederungsbez checked)",
+  "slug": "sgb_11",
+  "designation": "§ 92f"
+ },
+ "toc-entry-no-unit-placeholder-001": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "bnatschg_2009",
+  "designation": "§ 41a"
+ },
+ "toc-entry-no-unit-placeholder-002": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "gewo",
+  "designation": "§§ 139c bis 139m"
+ },
+ "toc-entry-no-unit-placeholder-003": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "stvzo_2012",
+  "designation": "Anlage Vc"
+ },
+ "toc-entry-no-unit-placeholder-004": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "stvzo_2012",
+  "designation": "Anlage Vb"
+ },
+ "toc-entry-no-unit-placeholder-005": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "gromikv_2014",
+  "designation": "Anlage 8"
+ },
+ "toc-entry-no-unit-placeholder-006": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "enwg_2005",
+  "designation": "§ 121"
+ },
+ "toc-entry-no-unit-placeholder-007": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "bimschg",
+  "designation": "§ 31k"
+ },
+ "toc-entry-no-unit-placeholder-008": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "enwg_2005",
+  "designation": "§ 118c"
+ },
+ "toc-entry-no-unit-placeholder-009": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "sag",
+  "designation": "§ 152n"
+ },
+ "toc-entry-no-unit-placeholder-010": {
+  "verdict": "FP",
+  "note": "TOC range §§ 133a bis 139aa is not expanded (double-letter end); the body has §§ 133e bis 139aa, so most of the range is present",
+  "slug": "gewo",
+  "designation": "§§ 133a bis 139aa"
+ },
+ "toc-entry-no-unit-placeholder-011": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "bimschg",
+  "designation": "§ 31e"
+ },
+ "toc-entry-no-unit-placeholder-012": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "kredwg",
+  "designation": "§ 25n"
+ },
+ "toc-entry-no-unit-placeholder-013": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "bimschg",
+  "designation": "§ 31h"
+ },
+ "toc-entry-no-unit-placeholder-014": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "sgb_6",
+  "designation": "§ 319c"
+ },
+ "toc-entry-no-unit-placeholder-015": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "stromstv",
+  "designation": "§ 4a"
+ },
+ "toc-entry-no-unit-placeholder-016": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "aufenthg_2004",
+  "designation": "§ 91i"
+ },
+ "toc-entry-no-unit-placeholder-017": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "sgb_7",
+  "designation": "§ 224"
+ },
+ "toc-entry-no-unit-placeholder-018": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "bbergg",
+  "designation": "§ 64a"
+ },
+ "toc-entry-no-unit-placeholder-019": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "stvzo_2012",
+  "designation": "Anlage Va"
+ },
+ "toc-entry-no-unit-placeholder-020": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "hebstprv",
+  "designation": "Anlage 6a"
+ },
+ "toc-entry-no-unit-placeholder-021": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "bimschg",
+  "designation": "§ 31i"
+ },
+ "toc-entry-no-unit-placeholder-022": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "sgb_7",
+  "designation": "§ 149a"
+ },
+ "toc-entry-no-unit-placeholder-023": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "bewg",
+  "designation": "§§ 204 bis 217"
+ },
+ "toc-entry-no-unit-placeholder-024": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "estg",
+  "designation": "§ 126"
+ },
+ "toc-entry-no-unit-placeholder-025": {
+  "verdict": "TP",
+  "note": "TOC entry is a placeholder ((weggefallen)/(zukünftig)/(unbesetzt)); the body has no unit with that designation",
+  "slug": "owig_1968",
+  "designation": "§ 110e"
+ },
+ "toc-entry-not-reproduced-001": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "pflegevg",
+  "designation": "Artikel 15"
+ },
+ "toc-entry-not-reproduced-002": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 76"
+ },
+ "toc-entry-not-reproduced-003": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 103"
+ },
+ "toc-entry-not-reproduced-004": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "arbzrg",
+  "designation": "§ 19"
+ },
+ "toc-entry-not-reproduced-005": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "pflegevg",
+  "designation": "Artikel 38"
+ },
+ "toc-entry-not-reproduced-006": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "gsg",
+  "designation": "Artikel 34"
+ },
+ "toc-entry-not-reproduced-007": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "vreformg",
+  "designation": "Art 9"
+ },
+ "toc-entry-not-reproduced-008": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "gsg",
+  "designation": "Artikel 13"
+ },
+ "toc-entry-not-reproduced-009": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fang",
+  "designation": "Artikel 7"
+ },
+ "toc-entry-not-reproduced-010": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "gsg",
+  "designation": "Artikel 31"
+ },
+ "toc-entry-not-reproduced-011": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "wobaug2_ndg",
+  "designation": "Artikel VIII"
+ },
+ "toc-entry-not-reproduced-012": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 20"
+ },
+ "toc-entry-not-reproduced-013": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 5"
+ },
+ "toc-entry-not-reproduced-014": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 9"
+ },
+ "toc-entry-not-reproduced-015": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 24"
+ },
+ "toc-entry-not-reproduced-016": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "famr_ndg",
+  "designation": "Artikel 3"
+ },
+ "toc-entry-not-reproduced-017": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "pflegevg",
+  "designation": "Artikel 4"
+ },
+ "toc-entry-not-reproduced-018": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 75"
+ },
+ "toc-entry-not-reproduced-019": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "pflegevg",
+  "designation": "Artikel 36"
+ },
+ "toc-entry-not-reproduced-020": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "pflegevg",
+  "designation": "Artikel 37"
+ },
+ "toc-entry-not-reproduced-021": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 6"
+ },
+ "toc-entry-not-reproduced-022": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "famr_ndg",
+  "designation": "Artikel 4"
+ },
+ "toc-entry-not-reproduced-023": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "pflegevg",
+  "designation": "Artikel 34"
+ },
+ "toc-entry-not-reproduced-024": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "fgg-rg",
+  "designation": "Artikel 90"
+ },
+ "toc-entry-not-reproduced-025": {
+  "verdict": "TP",
+  "note": "Artikel/unit of an amending act listed in the TOC; GII does not reproduce it in the body (absent, or '-' without title)",
+  "slug": "bpersvwo",
+  "designation": "§ 49a"
+ },
+ "toc-live-marked-repealed-001": {
+  "verdict": "TP",
+  "note": "TOC row says (weggefallen); the body has a new § 46 with text (TOC not updated)",
+  "slug": "ebo",
+  "designation": "§ 46"
+ },
+ "toc-repealed-titled-001": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "alg",
+  "designation": "§ 83"
+ },
+ "toc-repealed-titled-002": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "ehv_2020",
+  "designation": "§ 13"
+ },
+ "toc-repealed-titled-003": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "svwo_1997",
+  "designation": "§ 85"
+ },
+ "toc-repealed-titled-004": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "bbhv",
+  "designation": "§ 57"
+ },
+ "toc-repealed-titled-005": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "zuv_2007",
+  "designation": "§ 15"
+ },
+ "toc-repealed-titled-006": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "bbesg",
+  "designation": "§ 46"
+ },
+ "toc-repealed-titled-007": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "depv_2009",
+  "designation": "§ 28"
+ },
+ "toc-repealed-titled-008": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "enwg_2005",
+  "designation": "§ 92"
+ },
+ "toc-repealed-titled-009": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "sgb_4",
+  "designation": "§ 125"
+ },
+ "toc-repealed-titled-010": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "gewstg",
+  "designation": "§ 8a"
+ },
+ "toc-repealed-titled-011": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "lag_ndg_14",
+  "designation": "§ 10"
+ },
+ "toc-repealed-titled-012": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "alg",
+  "designation": "§ 105"
+ },
+ "toc-repealed-titled-013": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "alg",
+  "designation": "§ 116"
+ },
+ "toc-repealed-titled-014": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "kartringfv_2001",
+  "designation": "§ 12"
+ },
+ "toc-repealed-titled-015": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 14.13"
+ },
+ "toc-repealed-titled-016": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "svwo_1997",
+  "designation": "§ 84"
+ },
+ "toc-repealed-titled-017": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "sgb_12",
+  "designation": "§ 100"
+ },
+ "toc-repealed-titled-018": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "svwo_1997",
+  "designation": "§ 29"
+ },
+ "toc-repealed-titled-019": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "mpdg",
+  "designation": "§ 87"
+ },
+ "toc-repealed-titled-020": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "pbzugv",
+  "designation": "§ 8"
+ },
+ "toc-repealed-titled-021": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "bgsneuregg",
+  "designation": "§ 13"
+ },
+ "toc-repealed-titled-022": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "ustdv_1980",
+  "designation": "§ 66"
+ },
+ "toc-repealed-titled-023": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 6.34"
+ },
+ "toc-repealed-titled-024": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "pflschg_2012",
+  "designation": "§ 56"
+ },
+ "toc-repealed-titled-025": {
+  "verdict": "TP",
+  "note": "unit is '(weggefallen)' in the body, the TOC row still gives the old title (TOC not updated)",
+  "slug": "alg",
+  "designation": "§ 114"
+ },
+ "toc-title-mismatch-001": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "kredwg",
+  "designation": "§ 44b"
+ },
+ "toc-title-mismatch-002": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "kredwg",
+  "designation": "§ 5"
+ },
+ "toc-title-mismatch-003": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "stvollzg",
+  "designation": "§ 184"
+ },
+ "toc-title-mismatch-004": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "bbergg",
+  "designation": "§ 150"
+ },
+ "toc-title-mismatch-005": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "ezulv_1976",
+  "designation": "§ 23i"
+ },
+ "toc-title-mismatch-006": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "see-bv",
+  "designation": "§ 10"
+ },
+ "toc-title-mismatch-007": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "bmg",
+  "designation": "§ 28"
+ },
+ "toc-title-mismatch-008": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "fkaustg",
+  "designation": "§ 3a"
+ },
+ "toc-title-mismatch-009": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "atvfv",
+  "designation": "§ 14a"
+ },
+ "toc-title-mismatch-010": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "weinv_1995",
+  "designation": "§ 46a"
+ },
+ "toc-title-mismatch-011": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "findag",
+  "designation": "§ 10b"
+ },
+ "toc-title-mismatch-012": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "s_g",
+  "designation": "§ 27"
+ },
+ "toc-title-mismatch-013": {
+  "verdict": "TP",
+  "note": "only Arbeitsvertrages/Arbeitsvertrags differs",
+  "slug": "asg",
+  "designation": "§ 1"
+ },
+ "toc-title-mismatch-014": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "messbg",
+  "designation": "§ 67b"
+ },
+ "toc-title-mismatch-015": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "gwb",
+  "designation": "§ 86"
+ },
+ "toc-title-mismatch-016": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "kwkg_2016",
+  "designation": "§ 26"
+ },
+ "toc-title-mismatch-017": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "moselschpv_1997",
+  "designation": "§ 3.15"
+ },
+ "toc-title-mismatch-018": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "energiestv",
+  "designation": "§ 23b"
+ },
+ "toc-title-mismatch-019": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "bpersvwo",
+  "designation": "§ 32"
+ },
+ "toc-title-mismatch-020": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "gwb",
+  "designation": "§ 33"
+ },
+ "toc-title-mismatch-021": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "rheinschpersv_2023",
+  "designation": "§ 13.03"
+ },
+ "toc-title-mismatch-022": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "kredwg",
+  "designation": "§ 4"
+ },
+ "toc-title-mismatch-023": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "bndg",
+  "designation": "§ 11e"
+ },
+ "toc-title-mismatch-024": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "bbesg",
+  "designation": "§ 69"
+ },
+ "toc-title-mismatch-025": {
+  "verdict": "TP",
+  "note": "TOC row and unit heading checked in the XML: the wording differs",
+  "slug": "rechkredv",
+  "designation": "§ 33"
+ },
+ "toc-title-prefix-001": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 7.03"
+ },
+ "toc-title-prefix-002": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 3.16"
+ },
+ "toc-title-prefix-003": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 3.12"
+ },
+ "toc-title-prefix-004": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "ewpbg",
+  "designation": "§ 37a"
+ },
+ "toc-title-prefix-005": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "bthg",
+  "designation": "Art 1"
+ },
+ "toc-title-prefix-006": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 3.22"
+ },
+ "toc-title-prefix-007": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 3.18"
+ },
+ "toc-title-prefix-008": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "egovg",
+  "designation": "§ 4"
+ },
+ "toc-title-prefix-009": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "gewo",
+  "designation": "§ 71b"
+ },
+ "toc-title-prefix-010": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "kagb",
+  "designation": "§ 39"
+ },
+ "toc-title-prefix-011": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 3.14"
+ },
+ "toc-title-prefix-012": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 11.07"
+ },
+ "toc-title-prefix-013": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 3.25"
+ },
+ "toc-title-prefix-014": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 3.32"
+ },
+ "toc-title-prefix-015": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "pauswg",
+  "designation": "§ 10"
+ },
+ "toc-title-prefix-016": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "luftbo",
+  "designation": "§ 14"
+ },
+ "toc-title-prefix-017": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "moselschpv_1997",
+  "designation": "§ 3.12"
+ },
+ "toc-title-prefix-018": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "energiestv",
+  "designation": "§ 49a"
+ },
+ "toc-title-prefix-019": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "binschpersv",
+  "designation": "§ 88"
+ },
+ "toc-title-prefix-020": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 3.10"
+ },
+ "toc-title-prefix-021": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "energiestv",
+  "designation": "§ 42a"
+ },
+ "toc-title-prefix-022": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "r_g",
+  "designation": "§ 18"
+ },
+ "toc-title-prefix-023": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "sgb_11",
+  "designation": "§ 43a"
+ },
+ "toc-title-prefix-024": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "grg",
+  "designation": "Art 1"
+ },
+ "toc-title-prefix-025": {
+  "verdict": "TP",
+  "note": "one title is the other plus extra words (image reference, added clause, singular/plural ending)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 3.17"
+ },
+ "toc-unit-unlisted-001": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "stbdv",
+  "designation": "§ 35"
+ },
+ "toc-unit-unlisted-002": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "stberg",
+  "designation": "§ 157c"
+ },
+ "toc-unit-unlisted-003": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "tabakerzv",
+  "designation": "§ 16a"
+ },
+ "toc-unit-unlisted-004": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 9.12"
+ },
+ "toc-unit-unlisted-005": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "jarbschg",
+  "designation": "§ 1a"
+ },
+ "toc-unit-unlisted-006": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "amwhv",
+  "designation": "§ 44"
+ },
+ "toc-unit-unlisted-007": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "rheinschpv_1994",
+  "designation": "§ 9.13"
+ },
+ "toc-unit-unlisted-008": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "apobetro_1987",
+  "designation": "§ 25a"
+ },
+ "toc-unit-unlisted-009": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "hkrndv",
+  "designation": "§ 42a"
+ },
+ "toc-unit-unlisted-010": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "uag",
+  "designation": "§ 10a"
+ },
+ "toc-unit-unlisted-011": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "gwg_2017",
+  "designation": "§ 28a"
+ },
+ "toc-unit-unlisted-012": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "bbergg",
+  "designation": "§ 171a"
+ },
+ "toc-unit-unlisted-013": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "krwaffkontrg",
+  "designation": "§ 12a"
+ },
+ "toc-unit-unlisted-014": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "bbesg",
+  "designation": "§ 69a"
+ },
+ "toc-unit-unlisted-015": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "azrg",
+  "designation": "§ 34a"
+ },
+ "toc-unit-unlisted-016": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "krwg",
+  "designation": "§ 35a"
+ },
+ "toc-unit-unlisted-017": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "pstg",
+  "designation": "§ 17a"
+ },
+ "toc-unit-unlisted-018": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "b_rszulv",
+  "designation": "§ 48a"
+ },
+ "toc-unit-unlisted-019": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "ifsg",
+  "designation": "§ 14a"
+ },
+ "toc-unit-unlisted-020": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "rennwlottg_2021",
+  "designation": "§ 64"
+ },
+ "toc-unit-unlisted-021": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "whg_2009",
+  "designation": "Anlage 3"
+ },
+ "toc-unit-unlisted-022": {
+  "verdict": "TP",
+  "note": "the TOC text contains no entry for the designation (raw TOC searched)",
+  "slug": "amwhv",
+  "designation": "§ 31a"
+ },
+ "toc-unit-unlisted-inactive-001": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "ebo",
+  "designation": "(XXXX) §§ 55 bis 61"
+ },
+ "toc-unit-unlisted-inactive-002": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "rheinschpv_1994",
+  "designation": "(XXXX) §§ 11.03 bis 11.05"
+ },
+ "toc-unit-unlisted-inactive-003": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "enwg_2005",
+  "designation": "§ 50h"
+ },
+ "toc-unit-unlisted-inactive-004": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "markeng",
+  "designation": "§ 164"
+ },
+ "toc-unit-unlisted-inactive-005": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "sgb_3",
+  "designation": "§ 76a"
+ },
+ "toc-unit-unlisted-inactive-006": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "estdv_1955",
+  "designation": "(XXXX) §§ 22 bis 28"
+ },
+ "toc-unit-unlisted-inactive-007": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "estdv_1955",
+  "designation": "(XXXX) §§ 2 und 3"
+ },
+ "toc-unit-unlisted-inactive-008": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "estdv_1955",
+  "designation": "(XXXX) §§ 31 bis 44"
+ },
+ "toc-unit-unlisted-inactive-009": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "luftpersv",
+  "designation": "§ 42a"
+ },
+ "toc-unit-unlisted-inactive-010": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "estdv_1955",
+  "designation": "(XXXX) §§ 62 bis 62c"
+ },
+ "toc-unit-unlisted-inactive-011": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "stgb",
+  "designation": "§ 220a"
+ },
+ "toc-unit-unlisted-inactive-012": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "luftpersv",
+  "designation": "(XXXX) §§ 54 bis 57"
+ },
+ "toc-unit-unlisted-inactive-013": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "stgb",
+  "designation": "§ 219c"
+ },
+ "toc-unit-unlisted-inactive-014": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "enwg_2005",
+  "designation": "§ 50g"
+ },
+ "toc-unit-unlisted-inactive-015": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "estdv_1955",
+  "designation": "(XXXX) §§ 45 bis 47"
+ },
+ "toc-unit-unlisted-inactive-016": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "luftpersv",
+  "designation": "(XXXX) §§ 58 bis 61"
+ },
+ "toc-unit-unlisted-inactive-017": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "r_g",
+  "designation": "§ 45"
+ },
+ "toc-unit-unlisted-inactive-018": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "bbesg",
+  "designation": "§ 79"
+ },
+ "toc-unit-unlisted-inactive-019": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "estdv_1955",
+  "designation": "§ 48"
+ },
+ "toc-unit-unlisted-inactive-020": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "akg",
+  "designation": "§ 85"
+ },
+ "toc-unit-unlisted-inactive-021": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "enwg_2005",
+  "designation": "§ 21c"
+ },
+ "toc-unit-unlisted-inactive-022": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "enwg_2005",
+  "designation": "§ 21d"
+ },
+ "toc-unit-unlisted-inactive-023": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "sgb_3",
+  "designation": "§ 37b"
+ },
+ "toc-unit-unlisted-inactive-024": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "bvo_2",
+  "designation": "(XXXX) §§ 1a bis 1d"
+ },
+ "toc-unit-unlisted-inactive-025": {
+  "verdict": "TP",
+  "note": "repealed or placeholder unit absent from the TOC",
+  "slug": "enwg_2005",
+  "designation": "§ 50e"
+ },
+ "unit-gap-001": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "gsg",
+  "designation": "Art 23"
+ },
+ "unit-gap-002": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bgbeg",
+  "designation": "Art 55"
+ },
+ "unit-gap-003": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "hstruktg",
+  "designation": "Art 46"
+ },
+ "unit-gap-004": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bgbeg",
+  "designation": "Art 104"
+ },
+ "unit-gap-005": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bpr_skldgbvgano",
+  "designation": "Art 3"
+ },
+ "unit-gap-006": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "wismutagabkg",
+  "designation": "Art 7"
+ },
+ "unit-gap-007": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "_appro_ndv_7",
+  "designation": "Art 4"
+ },
+ "unit-gap-008": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "baufordsig",
+  "designation": "§ 7"
+ },
+ "unit-gap-009": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "zustergg",
+  "designation": "§ 6"
+ },
+ "unit-gap-010": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bgbeg",
+  "designation": "Art 163"
+ },
+ "unit-gap-011": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "fin_ndg_1967",
+  "designation": "Art 15"
+ },
+ "unit-gap-012": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "brrg",
+  "designation": "(XXXX) §§ 139 und 140"
+ },
+ "unit-gap-013": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "amrnog",
+  "designation": "Art 8"
+ },
+ "unit-gap-014": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "wrv",
+  "designation": "Art 141"
+ },
+ "unit-gap-015": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "tvmindestlohn_vflughsik_4",
+  "designation": "§ 11"
+ },
+ "unit-gap-016": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "st_ndg_1966",
+  "designation": "Art 10"
+ },
+ "unit-gap-017": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "wwsuvtranl_i",
+  "designation": "Art 9"
+ },
+ "unit-gap-018": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "beamtvg",
+  "designation": "§ 84"
+ },
+ "unit-gap-019": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bgbeg",
+  "designation": "Art 217"
+ },
+ "unit-gap-020": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bgbeg",
+  "designation": "Art 225"
+ },
+ "unit-gap-021": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bgbeg",
+  "designation": "Art 89"
+ },
+ "unit-gap-022": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "schbaug",
+  "designation": "§ 12"
+ },
+ "unit-gap-023": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "gkvrefg_2000",
+  "designation": "Art 22"
+ },
+ "unit-gap-024": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "bgbeg",
+  "designation": "Art 76"
+ },
+ "unit-gap-025": {
+  "verdict": "TP",
+  "note": "no unit with the missing numbers in the XML, not even a placeholder",
+  "slug": "tabstg_2009",
+  "designation": "§ 30"
+ },
+ "unit-order-001": {
+  "verdict": "TP",
+  "note": "enbez order in the XML confirms the inversion",
+  "slug": "apobetro_1987",
+  "designation": "§ 9"
+ },
+ "unit-order-002": {
+  "verdict": "TP",
+  "note": "enbez order in the XML confirms the inversion",
+  "slug": "kredwg",
+  "designation": "§ 48a"
+ }
+}

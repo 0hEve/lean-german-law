@@ -1,0 +1,612 @@
+{
+ "unit": "S, structure (executable checks, not proofs)",
+ "reference_date": "2026-12-09",
+ "generator": "tools/check_structure.py",
+ "sample_seed": 20261209,
+ "verdict_rule": "TP: the condition the class states holds in the published GII XML, checked by reading the source in context. It does not establish that the promulgated text (BGBl) has the same defect. Faults need >= 90 % precision; observations are counted, not called faults.",
+ "laws_checked": 6153,
+ "parse_errors": {},
+ "units": 109342,
+ "laws_with_toc": 909,
+ "tocs_compared": 888,
+ "tocs_without_unit_entries": 21,
+ "toc_partial": [
+  "aktg: TOC lists 7 of 392 para units; treated as partial, not compared",
+  "amrnog: body has 4 of 7 art entries of the TOC; treated as not reproduced",
+  "arbzrg: body has 0 of 26 para entries of the TOC; treated as not reproduced",
+  "beg: TOC lists 17 of 277 para units; treated as partial, not compared",
+  "berlinfg: body has 0 of 6 art entries of the TOC; treated as not reproduced",
+  "besvng_2: body has 0 of 11 art entries of the TOC; treated as not reproduced",
+  "betrvg: TOC lists 2 of 148 para units; treated as partial, not compared",
+  "bfv_1980: TOC lists 6 of 13 para units; treated as partial, not compared",
+  "bgsneuregg: body has 1 of 3 art entries of the TOC; treated as not reproduced",
+  "binschstro_2012: TOC lists 30 of 708 para units; treated as partial, not compared",
+  "blg: TOC lists 4 of 97 para units; treated as partial, not compared",
+  "br_g: TOC lists 3 of 58 para units; treated as partial, not compared",
+  "brrg: TOC lists 2 of 39 para units; treated as partial, not compared",
+  "bverfggo_2015: TOC lists 2 of 73 para units; treated as partial, not compared",
+  "famr_ndg: body has 0 of 9 art entries of the TOC; treated as not reproduced",
+  "fang: body has 5 of 7 art entries of the TOC; treated as not reproduced",
+  "fgg-rg: body has 4 of 118 art entries of the TOC; treated as not reproduced",
+  "gsg: body has 11 of 35 art entries of the TOC; treated as not reproduced",
+  "hwo: TOC lists 1 of 5 anlage units; treated as partial, not compared",
+  "hwo: TOC lists 3 of 190 para units; treated as partial, not compared",
+  "hwwahlo: TOC lists 3 of 22 para units; treated as partial, not compared",
+  "lag: TOC lists 1 of 179 para units; treated as partial, not compared",
+  "lag_ndg_14: body has 0 of 2 art entries of the TOC; treated as not reproduced",
+  "luftvg: TOC lists 23 of 136 para units; treated as partial, not compared",
+  "luftvzo: TOC lists 1 of 99 para units; treated as partial, not compared",
+  "natotrstatvtrg: TOC lists 4 of 31 art units; treated as partial, not compared",
+  "pflegevg: body has 18 of 72 art entries of the TOC; treated as not reproduced",
+  "rdfunkauslg: body has 2 of 6 art entries of the TOC; treated as not reproduced",
+  "rvo: TOC lists 1 of 85 para units; treated as partial, not compared",
+  "sachenrberg: TOC lists 11 of 123 para units; treated as partial, not compared",
+  "schuldranpg: TOC lists 2 of 59 para units; treated as partial, not compared",
+  "sgg: TOC lists 1 of 227 para units; treated as partial, not compared",
+  "sprengv_1: body has 6 of 11 anlage entries of the TOC; treated as not reproduced",
+  "stgbeg: TOC lists 1 of 75 art units; treated as partial, not compared",
+  "svsaaranglg: TOC lists 3 of 34 para units; treated as partial, not compared",
+  "umwg_1995: TOC lists 15 of 376 para units; treated as partial, not compared",
+  "vwgo: TOC lists 2 of 216 para units; treated as partial, not compared",
+  "wobaug2_ndg: body has 2 of 10 art entries of the TOC; treated as not reproduced",
+  "wos_2002: TOC lists 1 of 60 para units; treated as partial, not compared",
+  "wospraug: TOC lists 4 of 42 para units; treated as partial, not compared",
+  "wpi-anzv: TOC lists 10 of 33 anlage units; treated as partial, not compared"
+ ],
+ "classes": {
+  "dup-designation": {
+   "group": "duplicates",
+   "kind": "fault",
+   "rows": 7,
+   "laws": 7,
+   "sample": {
+    "size": 7,
+    "judged": 7,
+    "TP": 7,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "dup-range-overlap": {
+   "group": "duplicates",
+   "kind": "fault",
+   "rows": 1,
+   "laws": 1,
+   "sample": {
+    "size": 1,
+    "judged": 1,
+    "TP": 1,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "dup-restart-context": {
+   "group": "duplicates",
+   "kind": "observation",
+   "rows": 12,
+   "laws": 2,
+   "sample": {
+    "size": 12,
+    "judged": 12,
+    "TP": 12,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "dup-other": {
+   "group": "duplicates",
+   "kind": "observation",
+   "rows": 0,
+   "laws": 0
+  },
+  "toc-duplicate": {
+   "group": "toc",
+   "kind": "fault",
+   "rows": 1,
+   "laws": 1,
+   "sample": {
+    "size": 1,
+    "judged": 1,
+    "TP": 1,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-entry-no-unit": {
+   "group": "toc",
+   "kind": "fault",
+   "rows": 7,
+   "laws": 5,
+   "sample": {
+    "size": 7,
+    "judged": 7,
+    "TP": 7,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-entry-no-unit-placeholder": {
+   "group": "toc",
+   "kind": "observation",
+   "rows": 63,
+   "laws": 35,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 24,
+    "FP": 1,
+    "precision": 0.96
+   }
+  },
+  "toc-entry-not-reproduced": {
+   "group": "toc",
+   "kind": "observation",
+   "rows": 302,
+   "laws": 33,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-unit-unlisted": {
+   "group": "toc",
+   "kind": "fault",
+   "rows": 22,
+   "laws": 20,
+   "sample": {
+    "size": 22,
+    "judged": 22,
+    "TP": 22,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-unit-unlisted-inactive": {
+   "group": "toc",
+   "kind": "observation",
+   "rows": 76,
+   "laws": 30,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-title-mismatch": {
+   "group": "toc",
+   "kind": "fault",
+   "rows": 196,
+   "laws": 127,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-title-minor": {
+   "group": "toc",
+   "kind": "observation",
+   "rows": 6,
+   "laws": 5
+  },
+  "toc-title-prefix": {
+   "group": "toc",
+   "kind": "observation",
+   "rows": 125,
+   "laws": 55,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-repealed-titled": {
+   "group": "toc",
+   "kind": "fault",
+   "rows": 32,
+   "laws": 24,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "toc-live-marked-repealed": {
+   "group": "toc",
+   "kind": "fault",
+   "rows": 1,
+   "laws": 1,
+   "sample": {
+    "size": 1,
+    "judged": 1,
+    "TP": 1,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "abs-gap": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 19,
+   "laws": 14,
+   "sample": {
+    "size": 19,
+    "judged": 19,
+    "TP": 19,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "abs-dup": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 10,
+   "laws": 10,
+   "sample": {
+    "size": 10,
+    "judged": 10,
+    "TP": 9,
+    "FP": 1,
+    "precision": 0.9
+   }
+  },
+  "abs-order": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 0,
+   "laws": 0
+  },
+  "abs-restart": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 0,
+   "laws": 0
+  },
+  "abs-unnumbered-first": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 12,
+   "laws": 12,
+   "sample": {
+    "size": 12,
+    "judged": 12,
+    "TP": 12,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "abs-empty": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 338,
+   "laws": 226,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "item-gap": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 4,
+   "laws": 4,
+   "sample": {
+    "size": 4,
+    "judged": 4,
+    "TP": 4,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "item-dup": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 5,
+   "laws": 4,
+   "sample": {
+    "size": 5,
+    "judged": 5,
+    "TP": 5,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "item-order": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 0,
+   "laws": 0
+  },
+  "item-restart": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 1167,
+   "laws": 470,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "item-isolated": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 4,
+   "laws": 4
+  },
+  "item-start": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 3,
+   "laws": 3
+  },
+  "item-unmarked": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 2,
+   "laws": 2
+  },
+  "unit-order": {
+   "group": "numbering",
+   "kind": "fault",
+   "rows": 2,
+   "laws": 2,
+   "sample": {
+    "size": 2,
+    "judged": 2,
+    "TP": 2,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "unit-restart": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 6,
+   "laws": 1
+  },
+  "unit-gap": {
+   "group": "numbering",
+   "kind": "observation",
+   "rows": 101,
+   "laws": 50,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "empty-unit": {
+   "group": "empty",
+   "kind": "fault",
+   "rows": 4,
+   "laws": 4,
+   "sample": {
+    "size": 4,
+    "judged": 4,
+    "TP": 4,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "empty-placeholder": {
+   "group": "empty",
+   "kind": "observation",
+   "rows": 283,
+   "laws": 156,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "amendment-not-executable": {
+   "group": "consolidation",
+   "kind": "fault",
+   "rows": 96,
+   "laws": 58,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "consolidation-incomplete": {
+   "group": "consolidation",
+   "kind": "observation",
+   "rows": 68,
+   "laws": 59,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "future-in-force": {
+   "group": "consolidation",
+   "kind": "observation",
+   "rows": 15,
+   "laws": 8,
+   "sample": {
+    "size": 15,
+    "judged": 15,
+    "TP": 15,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "future-expiry": {
+   "group": "consolidation",
+   "kind": "observation",
+   "rows": 74,
+   "laws": 74,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "expiry-passed": {
+   "group": "consolidation",
+   "kind": "fault",
+   "rows": 2,
+   "laws": 2,
+   "sample": {
+    "size": 2,
+    "judged": 2,
+    "TP": 2,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "future-unit": {
+   "group": "consolidation",
+   "kind": "observation",
+   "rows": 47,
+   "laws": 10,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "stated-error": {
+   "group": "editorial",
+   "kind": "fault",
+   "rows": 13,
+   "laws": 11,
+   "sample": {
+    "size": 13,
+    "judged": 13,
+    "TP": 13,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "corrected-error": {
+   "group": "editorial",
+   "kind": "observation",
+   "rows": 191,
+   "laws": 135,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "heading-empty": {
+   "group": "gliederung",
+   "kind": "fault",
+   "rows": 12,
+   "laws": 10,
+   "sample": {
+    "size": 12,
+    "judged": 12,
+    "TP": 11,
+    "FP": 1,
+    "precision": 0.917
+   }
+  },
+  "heading-empty-article": {
+   "group": "gliederung",
+   "kind": "observation",
+   "rows": 277,
+   "laws": 76,
+   "sample": {
+    "size": 25,
+    "judged": 25,
+    "TP": 25,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "heading-dup": {
+   "group": "gliederung",
+   "kind": "fault",
+   "rows": 3,
+   "laws": 2,
+   "sample": {
+    "size": 3,
+    "judged": 3,
+    "TP": 3,
+    "FP": 0,
+    "precision": 1.0
+   }
+  },
+  "heading-kennzahl": {
+   "group": "gliederung",
+   "kind": "fault",
+   "rows": 3,
+   "laws": 3,
+   "sample": {
+    "size": 3,
+    "judged": 3,
+    "TP": 3,
+    "FP": 0,
+    "precision": 1.0
+   }
+  }
+ },
+ "consolidation": {
+  "laws_change_not_finally_processed": 59,
+  "amendment_not_executable_laws": 58,
+  "amendment_not_executable_by_reason": {
+   "already in force when the amending act took effect": {
+    "notes": 46,
+    "laws": 27
+   },
+   "textual mismatch with the amended text": {
+    "notes": 24,
+    "laws": 13
+   },
+   "other reason": {
+    "notes": 11,
+    "laws": 8
+   },
+   "the amended provision no longer exists or was renumbered": {
+    "notes": 6,
+    "laws": 6
+   },
+   "the law has no official table of contents": {
+    "notes": 5,
+    "laws": 5
+   },
+   "Eingangsformel of a Verordnung cannot be amended later": {
+    "notes": 4,
+    "laws": 4
+   }
+  },
+  "laws_with_future_expiry": 74,
+  "laws_with_units_not_yet_in_force": 12
+ }
+}
