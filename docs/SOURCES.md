@@ -45,6 +45,45 @@ reported with every count.
   against GII unit by unit is this project's analogue of the
   Canadian English/French divergence check.
 
+### NeuRIS in this project (unit N)
+
+Fetch (`tools/fetch_neuris.py`):
+
+- API docs: https://docs.rechtsinformationen.bund.de/ ; OpenAPI:
+  https://docs.rechtsinformationen.bund.de/v3/api-docs .
+- Listing: `GET /v1/legislation?mostRelevantOn=<today>&sort=legislationIdentifier&size=300`.
+  `mostRelevantOn` returns exactly one expression per work: the one
+  in force on that day, else the next upcoming, else the most
+  recent. `size` is at most 300; paging is capped at 10,000 results
+  (the listing is below that). The test phase holds only currently
+  valid versions.
+- Per expression: the expression JSON (Stand notes, `hasPart`), the
+  main text `regelungstext-1.xml`, and every
+  `anlage-regelungstext-N.xml` the main text links to with
+  `akn:documentRef` (Anlagen are separate files in LegalDocML.de).
+  HTML, images and PDFs are not stored.
+- Politeness: at most 4 concurrent requests, at most 6 requests per
+  second (documented limit: about 600 per minute per IP), 429
+  answered by waiting `Retry-After`, other errors retried with
+  exponential backoff. User-Agent `lean-german-law/0.1 (research;
+  open-source; stdlib urllib)`.
+- TLS: the macOS system Python 3.9 (LibreSSL 2.8.3) fails the TLS
+  handshake with the NeuRIS host; run the fetcher with a Python
+  linked against OpenSSL (e.g. Homebrew `python3`). Parsing and
+  comparison run on the system Python.
+- A bulk ZIP of all legislation also exists (`GET /v1/bulk-zip-links`,
+  about 670 MB, XML plus HTML and images); it is not used, because
+  the per-file route stores only the XML and gives the listing
+  metadata with it.
+
+Parse (`tools/parse_neuris.py`): LegalDocML.de to the GII unit model
+(see its docstring for the element mapping). Designations, ranges and
+the "(weggefallen)" test use the same functions as `parse_gii.py`.
+
+Compare (`tools/compare_neuris.py`): instrument matching, unit
+comparison, benign/candidate categories, seeded samples. Its
+docstring defines every class and category.
+
 ## 3. Not used, and why
 
 - juris, beck-online: paid.
