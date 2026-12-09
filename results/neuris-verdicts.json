@@ -1,0 +1,1310 @@
+{
+ "about": "Hand-read verdicts for the NeuRIS/GII comparison samples (results/neuris-sample-<class>.csv), keyed by sampleId. Each row was checked against the raw XML of both sources (regelungstext-1.xml / anlage-*.xml from NeuRIS, <slug>.xml from GII), partly with small scripts that locate the differing letters and digits. verdict TP: the reported difference is real in the sources as described; FP: it is not (parser artefact or wrong match). categoryCorrect: the benign/candidate category and its explanation fit. 'census' holds classes with too few rows to sample, read in full.",
+ "judged": "2026-12-09",
+ "verdicts": {
+  "N-absatz-01": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig",
+   "unit": "Anlage 12",
+   "category": "anlage"
+  },
+  "N-absatz-02": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "egrecht_blv",
+   "unit": "anhang2",
+   "category": "anlage"
+  },
+  "N-absatz-03": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig",
+   "unit": "Anlage 32",
+   "category": "anlage"
+  },
+  "N-absatz-04": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "medienkfmausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-absatz-05": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig",
+   "unit": "Anlage 35",
+   "category": "anlage"
+  },
+  "N-absatz-06": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig",
+   "unit": "Anlage 37",
+   "category": "anlage"
+  },
+  "N-absatz-07": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig_2",
+   "unit": "Anlage 52",
+   "category": "anlage"
+  },
+  "N-absatz-08": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-absatz-09": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig",
+   "unit": "Anlage 4",
+   "category": "anlage"
+  },
+  "N-absatz-10": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "einigvtr",
+   "unit": "Anlage II Kap IV I",
+   "category": "anlage"
+  },
+  "N-absatz-11": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "svfangausbv_1997",
+   "unit": "Anlage 3",
+   "category": "anlage"
+  },
+  "N-absatz-12": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "lwlogausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-absatz-13": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "bbesg_bes_gbek",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-absatz-14": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sokasig",
+   "unit": "Anlage 6",
+   "category": "anlage"
+  },
+  "N-absatz-15": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "medfangausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-absatz-16": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "dialogmkfausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-absatz-17": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "musikfachhausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-absatz-18": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "avmedkfausbv",
+   "unit": "Anlage II",
+   "category": "anlage"
+  },
+  "N-absatz-19": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "marketkfmausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-absatz-20": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: both texts carry the same '(n)' markers and the same letters and digits (as a multiset). GII's parser labels any paragraph starting '(n)'; in NeuRIS the number is plain text of an akn:p inside the Anlage, which parse_neuris does not label. Markup only, no content difference.",
+   "law": "sport_fitnessausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-gliederung-01": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "deckregv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-gliederung-02": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "pwmausbv",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-03": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "hotelausbv",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-04": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "tpdesign_tsysplausbv",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-05": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "stvzo_2012",
+   "unit": "anhang",
+   "category": "anlage"
+  },
+  "N-gliederung-06": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "stvo_2013",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-gliederung-07": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "rohmilchg_tv",
+   "unit": "Anlage 3",
+   "category": "anlage"
+  },
+  "N-gliederung-08": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "gastroausbv",
+   "unit": "Anlage 4",
+   "category": "anlage"
+  },
+  "N-gliederung-09": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "indelausbv_2007",
+   "unit": "Anlage 4",
+   "category": "anlage"
+  },
+  "N-gliederung-10": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "binschkapausbv",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-11": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "bimschv_16",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-gliederung-12": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "reisekfmausbv_2011",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-13": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "stvo_2013",
+   "unit": "Anlage 3",
+   "category": "anlage"
+  },
+  "N-gliederung-14": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "indmetausbv_2007",
+   "unit": "Anlage 5",
+   "category": "anlage"
+  },
+  "N-gliederung-15": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "mechatronikerausbv",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-16": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "indmetausbv_2007",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-gliederung-17": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Inhaltsübersicht (navigation): the same letters and digits; GII parses its lines as a numbered list, NeuRIS as plain text.",
+   "law": "weing_1994",
+   "unit": "toc",
+   "category": "toc"
+  },
+  "N-gliederung-18": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "kstofftechausbv",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-19": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "qfuv",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-gliederung-20": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage (mostly Ausbildungsrahmenplan tables): the same letters and digits in both texts (as a multiset). NeuRIS marks the lists inside table cells as akn:blockList, so they become items; GII's parser keeps lists inside tables as plain text (the 'a)' labels are there as text). Parser/markup difference, no content difference.",
+   "law": "textilgestausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-text-01": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table cell '\"gut\"  =' (double space); GII '\"gut\" (2) ='. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "_appro_2002",
+   "unit": "§ 13",
+   "category": "candidate"
+  },
+  "N-text-02": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS '\"sehr gut\" = '; GII '\"sehr gut\" (1)='. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "aappo",
+   "unit": "§ 9",
+   "category": "candidate"
+  },
+  "N-text-03": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'nach der Gleichung  oder (2)' and two more 'Gleichung' references without their number; GII 'Gleichung (1)', '(3)', '(4)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "bimschv_24",
+   "unit": "§ 3",
+   "category": "candidate"
+  },
+  "N-text-04": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII prints '(5) (5) Zur Erfüllung …' (number doubled in the raw GII XML); NeuRIS has '(5)' once. Real divergence, error on the GII side. Checked in the raw XML of both sources; same Stand.",
+   "law": "bleg",
+   "unit": "§ 10",
+   "category": "candidate"
+  },
+  "N-text-05": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII '<BR/><BR/>(2) § 30 Absatz 2 …'; NeuRIS has the paragraph without '(2)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "ensig_1975",
+   "unit": "§ 29",
+   "category": "candidate"
+  },
+  "N-text-06": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'Sehr gut ,'; GII 'Sehr gut (1),'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "fahrlpr_fv",
+   "unit": "§ 19",
+   "category": "candidate"
+  },
+  "N-text-07": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "gfwtdbwvdv",
+   "unit": "§ 53",
+   "category": "candidate"
+  },
+  "N-text-08": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "gntvddvcsvdv",
+   "unit": "§ 9",
+   "category": "candidate"
+  },
+  "N-text-09": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "gtdbwvaprv",
+   "unit": "§ 32",
+   "category": "candidate"
+  },
+  "N-text-10": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "gtdfmeloaufklvdv",
+   "unit": "§ 55",
+   "category": "candidate"
+  },
+  "N-text-11": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "htdbwvaprv",
+   "unit": "§ 29",
+   "category": "candidate"
+  },
+  "N-text-12": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS lacks a '(2)' that GII prints after 'IPBES-Sekretariat in Bonn'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "ipbessekrvbgv",
+   "unit": "Art. 2",
+   "category": "candidate"
+  },
+  "N-text-13": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table cell 'gut' then '= eine erheblich …'; GII 'gut (2) = …'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "kfsachvv",
+   "unit": "§ 9",
+   "category": "candidate"
+  },
+  "N-text-14": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'sehr gut 15 bis 14 Punkte'; GII 'sehr gut (1) 15 bis 14 Punkte'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "lap-gbautdv",
+   "unit": "§ 26",
+   "category": "candidate"
+  },
+  "N-text-15": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'sehr gut 15 bis 14 Punkte'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "lap-hdbiblv",
+   "unit": "§ 17",
+   "category": "candidate"
+  },
+  "N-text-16": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'sehr gut 15 bis 14 Punkte'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "lap-mftdbwv",
+   "unit": "§ 32",
+   "category": "candidate"
+  },
+  "N-text-17": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'Nummer , (2), (6) oder Nummer (8)'; GII 'Nummer (1), (2), (6) …'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "lmidv",
+   "unit": "§ 5",
+   "category": "candidate"
+  },
+  "N-text-18": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "mdbndverfschvdv",
+   "unit": "§ 8",
+   "category": "candidate"
+  },
+  "N-text-19": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "mntdbwvvdv",
+   "unit": "§ 5",
+   "category": "candidate"
+  },
+  "N-text-20": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "mtdbwvvdv",
+   "unit": "§ 6",
+   "category": "candidate"
+  },
+  "N-text-21": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "mtdfmeloaufklvdv",
+   "unit": "§ 66",
+   "category": "candidate"
+  },
+  "N-text-22": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'mindestens der Note „ausreichend “'; GII '„ausreichend (4)“'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "pflaprv",
+   "unit": "§ 47",
+   "category": "candidate"
+  },
+  "N-text-23": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS '„sehr gut“ , wenn …'; GII '„sehr gut“ (1), wenn …'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "psychthappro",
+   "unit": "§ 54",
+   "category": "candidate"
+  },
+  "N-text-24": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table cell 'befriedigend<br/>'; GII 'befriedigend<BR/> (3)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "pta-aprv",
+   "unit": "§ 19",
+   "category": "candidate"
+  },
+  "N-text-25": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS coordinate list items with empty akn:num where GII prints '(1)' (twice). Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "schsihafv",
+   "unit": "§ 32",
+   "category": "candidate"
+  },
+  "N-text-26": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS '„sehr gut“ = 100 bis 92 Punkte'; GII '„sehr gut“ (1) = …'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "see-bav",
+   "unit": "§ 24",
+   "category": "candidate"
+  },
+  "N-text-27": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS table 'sehr gut' without '(1)'; GII 'sehr gut (1)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "stbapo_2022",
+   "unit": "§ 12",
+   "category": "candidate"
+  },
+  "N-text-28": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'Sehr gut ,'; GII 'Sehr gut (1),'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "strabblpv",
+   "unit": "§ 19",
+   "category": "candidate"
+  },
+  "N-text-29": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS '\"sehr gut\"  = eine hervorragende Leistung' (double space); GII '\"sehr gut\" (1) = …'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "tappv",
+   "unit": "§ 14",
+   "category": "candidate"
+  },
+  "N-text-30": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS '<akn:p> Ist im Aufenthaltsgebiet …'; GII '(1) Ist im Aufenthaltsgebiet …' (quoted § 1 text). Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "wertausglg",
+   "unit": "§ 30",
+   "category": "candidate"
+  },
+  "N-text-31": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS 'mit der Note „gut“' without '(2)'; GII 'gut (2)'. Checked in the raw XML of both sources; same Stand. NeuRIS lacks a parenthesised number that GII prints.",
+   "law": "zappro",
+   "unit": "§ 36",
+   "category": "candidate"
+  },
+  "N-text-32": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list (or the 'verordnet …' clause of an Eingangsformel) sits before the list in one source and after it in the other, within the same Absatz. Placement only.",
+   "law": "bmasernano_2025",
+   "unit": "eingangsformel",
+   "category": "order"
+  },
+  "N-text-33": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list sits in the Absatz's own text in GII and in an unnumbered paragraph after the list in NeuRIS (same Absatz). Placement only.",
+   "law": "ubgg",
+   "unit": "§ 15",
+   "category": "order"
+  },
+  "N-text-34": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "marketgestausbv",
+   "unit": "Anlage 2",
+   "category": "anlage"
+  },
+  "N-text-35": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list (or the 'verordnet …' clause of an Eingangsformel) sits before the list in one source and after it in the other, within the same Absatz. Placement only.",
+   "law": "rwbestv_2011",
+   "unit": "eingangsformel",
+   "category": "order"
+  },
+  "N-text-36": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "bbesg_bes_gbek_2024",
+   "unit": "anhang4(zunummer4)",
+   "category": "anlage"
+  },
+  "N-text-37": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "luftpersvdv_2",
+   "unit": "Anlage 16D",
+   "category": "anlage"
+  },
+  "N-text-38": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list (or the 'verordnet …' clause of an Eingangsformel) sits before the list in one source and after it in the other, within the same Absatz. Placement only.",
+   "law": "rav_1999",
+   "unit": "eingangsformel",
+   "category": "order"
+  },
+  "N-text-39": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "flugmechausbv_2013",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-text-40": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list (or the 'verordnet …' clause of an Eingangsformel) sits before the list in one source and after it in the other, within the same Absatz. Placement only.",
+   "law": "awaffv",
+   "unit": "§ 31",
+   "category": "order"
+  },
+  "N-text-41": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "luftpersvdv_2",
+   "unit": "Anlage 9C",
+   "category": "anlage"
+  },
+  "N-text-42": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "badv",
+   "unit": "Anlage 3",
+   "category": "anlage"
+  },
+  "N-text-43": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list (or the 'verordnet …' clause of an Eingangsformel) sits before the list in one source and after it in the other, within the same Absatz. Placement only.",
+   "law": "bfstrmg",
+   "unit": "§ 2",
+   "category": "order"
+  },
+  "N-text-44": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list (or the 'verordnet …' clause of an Eingangsformel) sits before the list in one source and after it in the other, within the same Absatz. Placement only.",
+   "law": "rav_11",
+   "unit": "eingangsformel",
+   "category": "order"
+  },
+  "N-text-45": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "strlschv_2018",
+   "unit": "Anlage 7",
+   "category": "anlage"
+  },
+  "N-text-46": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Same letters and digits. The clause that closes a list (or the 'verordnet …' clause of an Eingangsformel) sits before the list in one source and after it in the other, within the same Absatz. Placement only.",
+   "law": "rwbestv_2007",
+   "unit": "eingangsformel",
+   "category": "order"
+  },
+  "N-text-47": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "stvzo_2012",
+   "unit": "Anlage XXVI",
+   "category": "anlage"
+  },
+  "N-text-48": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "t_prkosto1992gebvumstv",
+   "unit": "anhangi",
+   "category": "anlage"
+  },
+  "N-text-49": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "luftpersvdv_2",
+   "unit": "Anlage 13D",
+   "category": "anlage"
+  },
+  "N-text-50": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "stvzo_2012",
+   "unit": "Anlage XXII",
+   "category": "anlage"
+  },
+  "N-text-51": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Anlage: the same letters and digits as a multiset; the differences are table reading order, lists in table cells and spacing (GII's parser glues table cells). No content difference found. Limit: a multiset check cannot see a swap of digits between table cells.",
+   "law": "invkg",
+   "unit": "Anlage 1",
+   "category": "anlage"
+  },
+  "N-unit-presence-01": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "AktG § 76 'Leitung der Aktiengesellschaft': NeuRIS body goes § 75 -> § 77. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "aktg",
+   "unit": "§ 76",
+   "category": "candidate"
+  },
+  "N-unit-presence-02": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "FamFG § 227: in NeuRIS's own Inhaltsübersicht, no article in the body. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "famfg",
+   "unit": "§ 227",
+   "category": "candidate"
+  },
+  "N-unit-presence-03": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "FMStFG § 3f: in NeuRIS ToC only, no article. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "fmstfg",
+   "unit": "§ 3f",
+   "category": "candidate"
+  },
+  "N-unit-presence-04": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "FStrPrivFinG § 5 Mautgebührenverordnung: no article in NeuRIS. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "fstrprivfing",
+   "unit": "§ 5",
+   "category": "candidate"
+  },
+  "N-unit-presence-05": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IfSG § 18: in NeuRIS ToC only, no article. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "ifsg",
+   "unit": "§ 18",
+   "category": "candidate"
+  },
+  "N-unit-presence-06": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IfSG § 39: in NeuRIS ToC only, no article. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "ifsg",
+   "unit": "§ 39",
+   "category": "candidate"
+  },
+  "N-unit-presence-07": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IfSG § 73 Bußgeldvorschriften: in NeuRIS ToC only, no article. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "ifsg",
+   "unit": "§ 73",
+   "category": "candidate"
+  },
+  "N-unit-presence-08": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IRegG § 1: no article in NeuRIS (6 IRegG §§ missing). Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "iregg",
+   "unit": "§ 1",
+   "category": "candidate"
+  },
+  "N-unit-presence-09": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IRegG § 14: no article in NeuRIS. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "iregg",
+   "unit": "§ 14",
+   "category": "candidate"
+  },
+  "N-unit-presence-10": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IRegG § 3: no article in NeuRIS. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "iregg",
+   "unit": "§ 3",
+   "category": "candidate"
+  },
+  "N-unit-presence-11": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IRegG § 33: no article in NeuRIS. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "iregg",
+   "unit": "§ 33",
+   "category": "candidate"
+  },
+  "N-unit-presence-12": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IRegG § 34: no article in NeuRIS. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "iregg",
+   "unit": "§ 34",
+   "category": "candidate"
+  },
+  "N-unit-presence-13": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "IRegG § 7: no article in NeuRIS. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "iregg",
+   "unit": "§ 7",
+   "category": "candidate"
+  },
+  "N-unit-presence-14": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "LFGB § 42: in NeuRIS ToC only, no article. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "lfgb",
+   "unit": "§ 42",
+   "category": "candidate"
+  },
+  "N-unit-presence-15": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "Art 3 (text on Stellungnahme of the Bundesministerium) is in GII; NeuRIS has only Art 1, Art 4, Art 5 (checked in regelungstext-1.xml). Same Stand.",
+   "law": "sozsichabkyugg",
+   "unit": "Art. 3",
+   "category": "candidate"
+  },
+  "N-unit-presence-16": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "USchadG § 12a: no article in NeuRIS. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "uschadg",
+   "unit": "§ 12a",
+   "category": "candidate"
+  },
+  "N-unit-presence-17": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "VerwfG Art. 1 § 2 'Laufbahnrechtliche Regelungen': NeuRIS Art. 1 has § 1, § 3, § 4 only; heading text absent from the XML. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "verwf_g",
+   "unit": "§ 2",
+   "category": "candidate"
+  },
+  "N-unit-presence-18": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "WiPrPrüfV § 36: in NeuRIS ToC only, no article. Checked: the designation is in no akn:num of regelungstext-1.xml and not in expression.json hasPart; GII has the § with text; same Stand.",
+   "law": "wiprpr_fv",
+   "unit": "§ 36",
+   "category": "candidate"
+  },
+  "N-unit-presence-19": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII prints Art 2 '(weggefallen)'; NeuRIS has no Art 2. Repealed placeholder dropped.",
+   "law": "sozsichabkyugg",
+   "unit": "Art. 2",
+   "category": "repealed-placeholder"
+  },
+  "N-unit-presence-20": {
+   "verdict": "TP",
+   "categoryCorrect": false,
+   "note": "Repealed '§§ 1 und 2' without text: GII files it under Art 4 ('(XXXX) §§ 1 und 2' before Art 4 § 3), NeuRIS at the end of Art 3. Benign (a repealed placeholder) is right, but the label 'designation' is not: it is a different Artikel context.",
+   "law": "versch_ndg",
+   "unit": "[art4] § 2",
+   "category": "designation"
+  },
+  "N-unit-presence-21": {
+   "verdict": "TP",
+   "categoryCorrect": false,
+   "note": "Repealed '§§ 1 und 2' without text: GII files it under Art 4 ('(XXXX) §§ 1 und 2' before Art 4 § 3), NeuRIS at the end of Art 3. Benign (a repealed placeholder) is right, but the label 'designation' is not: it is a different Artikel context.",
+   "law": "versch_ndg",
+   "unit": "[art4] § 1",
+   "category": "designation"
+  },
+  "N-unit-presence-22": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII prints § 7 '(weggefallen)'; NeuRIS has no § 7. Repealed placeholder dropped.",
+   "law": "aeg_1994",
+   "unit": "§ 7",
+   "category": "repealed-placeholder"
+  },
+  "N-unit-presence-23": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII prints § 20a '(weggefallen)'; NeuRIS goes § 20 -> § 20c. Repealed placeholder dropped.",
+   "law": "ifsg",
+   "unit": "§ 20a",
+   "category": "repealed-placeholder"
+  },
+  "N-unit-presence-24": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS PflSchG has an empty akn:preamble, no Inhaltsübersicht; GII prints one. Navigation only.",
+   "law": "pflschg_2012",
+   "unit": "toc",
+   "category": "toc"
+  },
+  "N-unit-presence-25": {
+   "verdict": "TP",
+   "categoryCorrect": false,
+   "note": "Repealed '§§ 1 und 2' without text: GII files it under Art 4 ('(XXXX) §§ 1 und 2' before Art 4 § 3), NeuRIS at the end of Art 3. Benign (a repealed placeholder) is right, but the label 'designation' is not: it is a different Artikel context.",
+   "law": "versch_ndg",
+   "unit": "[art3] § 1 (#2)",
+   "category": "designation"
+  },
+  "N-unit-presence-26": {
+   "verdict": "TP",
+   "categoryCorrect": false,
+   "note": "Repealed '§§ 1 und 2' without text: GII files it under Art 4 ('(XXXX) §§ 1 und 2' before Art 4 § 3), NeuRIS at the end of Art 3. Benign (a repealed placeholder) is right, but the label 'designation' is not: it is a different Artikel context.",
+   "law": "versch_ndg",
+   "unit": "[art3] § 2 (#2)",
+   "category": "designation"
+  },
+  "N-unit-presence-27": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII prints § 20b '(weggefallen)'; NeuRIS goes § 20 -> § 20c. Repealed placeholder dropped.",
+   "law": "ifsg",
+   "unit": "§ 20b",
+   "category": "repealed-placeholder"
+  },
+  "N-unit-presence-28": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "NeuRIS TabakerzG has an empty akn:preamble, no Inhaltsübersicht; GII prints one. Navigation only.",
+   "law": "tabakerzg",
+   "unit": "toc",
+   "category": "toc"
+  },
+  "N-unmatched-01": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "itfg",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-02": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "natsgvessertalv",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-03": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "regzenserpg",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-04": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. Keyword hits (GeldWNOG, UmstGeldInstV, UmstBauSparkV) are other instruments; the Umstellungsgesetz 1948 itself is not listed. A coverage gap of the test phase, not a defect of the law.",
+   "law": "umstg",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-05": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "heilvfv_2020",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-06": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. Other LuftVODV numbers are listed; No. 162 is not. A coverage gap of the test phase, not a defect of the law.",
+   "law": "luftvodv_162",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-07": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. NeuRIS lists the first AltersVersErhV (1974) only; the Zweite Verordnung (1977) is not listed. A coverage gap of the test phase, not a defect of the law.",
+   "law": "altersverserhv_2",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-08": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. NeuRIS lists GAPKondV (the Verordnung), not GAPKondG (the Gesetz). A coverage gap of the test phase, not a defect of the law.",
+   "law": "gapkondg",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-09": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. NeuRIS VkENOG (same gazette page, BGBl. I 2017 S. 114) prints only the heading 'Art 1 Gesetz zur Errichtung eines Fonds …' with no text; no NeuRIS work holds the EntsorgFondsG text. A coverage gap of the test phase, not a defect of the law.",
+   "law": "entsorgfondsg",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-10": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. NeuRIS VkENOG prints only the heading 'Art 2 Gesetz zur Regelung des Übergangs …' with no text; no NeuRIS work holds the EntsorgÜG text. A coverage gap of the test phase, not a defect of the law.",
+   "law": "entsorg_g",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-11": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "fmstfv",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-12": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "gemfinrefg",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-13": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "chembioziddv",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-14": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "gng",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-15": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "eginso",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-16": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. Reichsversicherungsordnung not listed; GKAR only cites it in its title. A coverage gap of the test phase, not a defect of the law.",
+   "law": "rvo",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-17": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. EndlSiAnfV/EndlSiUntV are other instruments; AtEV not listed. A coverage gap of the test phase, not a defect of the law.",
+   "law": "atev",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-18": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. Handelsregisterverordnung not listed (title search 'Handelsregister' finds only HRegGebV). A coverage gap of the test phase, not a defect of the law.",
+   "law": "hdlregvfg",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-19": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "vkfv_ndbek_2022",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-20": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS test-phase listing of 2026-12-09. No NeuRIS work found by keyword search on the two longest title words, by abbreviation, by title overlap or by gazette page. A coverage gap of the test phase, not a defect of the law.",
+   "law": "pfandmeldev",
+   "unit": "",
+   "category": "candidate"
+  },
+  "N-unmatched-21": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "orgerl1998",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-22": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bpr_samtsbezano_1973-09",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-23": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "ordenerl_2022",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-24": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bpr_samtsbezano_1979-03",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-25": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bpr_samtsbezano_1969-08",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-26": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "wzg_4utrechtbek",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-27": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bkorgerl_1994",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-28": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "patg_41abs2bek_96",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-29": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bkorgerl1999bek",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-30": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bkorgerl1998bek",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-31": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bpr_samtsbezano_1958-10-06",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-32": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "johordennferl_1994",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-33": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "chemg_28bek95",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-34": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bbig_84ano_2",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-35": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "versorgausglumrfaktorbek_2022",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-36": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bpr_samtsbezano_1991",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-37": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "bkorgerl1997bek",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-38": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "markeng_8bek_99-07-20",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-39": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "aug_1abs2bek_03-1988",
+   "unit": "",
+   "category": "same-title-other-date"
+  },
+  "N-unmatched-40": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "In GII, not in the NeuRIS listing. The same-title NeuRIS works are other members of a series of identically titled instruments (other dates and abbreviations), not this instrument; the category says exactly that and is not counted as benign.",
+   "law": "wzg_4upaepbek",
+   "unit": "",
+   "category": "same-title-other-date"
+  }
+ },
+ "census": {
+  "stand|bapo": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII: zuletzt geändert durch Art. 2 G v. 22.7.2026; NeuRIS: Art. 8 Abs. 3a G v. 27.9.2021 (file generated 2026-07-29). Different consolidation dates."
+  },
+  "stand|bmvi-ws-bgebv": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII: Art. 3 V v. 18.11.2026; NeuRIS: Art. 4 V v. 7.9.2026. GII newer."
+  },
+  "stand|bnetzabgebv": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII: Art. 2 G v. 21.7.2026; NeuRIS: Art. 2 V v. 17.2.2025. GII newer."
+  },
+  "stand|tiergesbu_g": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII (build 2026-05-06) has no Stand note; NeuRIS: geändert durch Art. 4 G v. 4.3.2026. NeuRIS newer."
+  },
+  "unit-title|bes_v2bek_1992-03-09|eingangsformel": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII title '-', NeuRIS no title. Trivial."
+  },
+  "unit-title|stbgebv|toc": {
+   "verdict": "TP",
+   "categoryCorrect": true,
+   "note": "GII titles the Inhaltsübersicht 'Inhaltsübersicht', NeuRIS has no title. Navigation."
+  }
+ }
+}
