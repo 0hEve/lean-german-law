@@ -60,6 +60,8 @@ def d_l_lfgb : DefTable := ⟨"lfgb", d_l_lfgb.t1⟩
 theorem d_l_lfgb.valid : DefTable.valid d_l_lfgb = true := by decide +kernel
 def d_l_owig_1968 : DefTable := ⟨"owig_1968", (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, "ordnungswidrigkeit", "abs:1"⟩ .leaf) ⟨⟨"", .para, "110a"⟩, "behord", "abs:4"⟩ .leaf) ⟨⟨"", .para, "115"⟩, "gefangener", "abs:2"⟩ (.node 0 .leaf ⟨⟨"", .para, "130"⟩, "aufsichtsmassnahm", "abs:1"⟩ .leaf)) ⟨⟨"", .para, "130"⟩, "betrieb oder unternehm", "abs:1"⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "130"⟩, "betrieb oder unternehm", "abs:2"⟩ .leaf) ⟨⟨"", .para, "130"⟩, "erforderlich aufsichtsmassnahm", "abs:1"⟩ (.node 0 .leaf ⟨⟨"", .para, "130"⟩, "unternehm", "abs:1"⟩ .leaf))) ⟨⟨"", .para, "130"⟩, "unternehm", "abs:2"⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "131"⟩, "verwaltungsbehord", "abs:1"⟩ .leaf) ⟨⟨"", .para, "33"⟩, "gesetzlich verjahrungsfrist", "abs:3"⟩ (.node 0 .leaf ⟨⟨"", .para, "33"⟩, "verjahrungsfrist", "abs:3"⟩ .leaf)) ⟨⟨"", .para, "36"⟩, "verwaltungsbehord", "abs:1/nr:1"⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "68"⟩, "wohnort", "abs:3/nr:2"⟩ .leaf) ⟨⟨"", .para, "80"⟩, "rechtsbeschwerd", "abs:3"⟩ (.node 0 .leaf ⟨⟨"", .para, "80"⟩, "vorsorglich eingelegt rechtsbeschwerd", "abs:3"⟩ .leaf))))⟩
 theorem d_l_owig_1968.valid : DefTable.valid d_l_owig_1968 = true := by decide +kernel
+def d_l_sgb_1 : DefTable := ⟨"sgb_1", (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "11"⟩, "sozialleistung", ""⟩ .leaf) ⟨⟨"", .para, "12"⟩, "leistungstrager", ""⟩ .leaf) ⟨⟨"", .para, "33b"⟩, "lebenspartnerschaft", ""⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "35"⟩, "drittstaat", "abs:7"⟩ .leaf) ⟨⟨"", .para, "35"⟩, "sozialgeheimnis", "abs:1"⟩ .leaf)) ⟨⟨"", .para, "56"⟩, "elter", "abs:1/nr:3"⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "56"⟩, "elter", "abs:3"⟩ .leaf) ⟨⟨"", .para, "56"⟩, "haushaltsfuhrer", "abs:1/nr:4"⟩ .leaf) ⟨⟨"", .para, "56"⟩, "haushaltsfuhrer", "abs:4"⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "56"⟩, "kinder", "abs:1/nr:2"⟩ .leaf) ⟨⟨"", .para, "56"⟩, "kinder", "abs:2"⟩ .leaf)))⟩
+theorem d_l_sgb_1.valid : DefTable.valid d_l_sgb_1 = true := by decide +kernel
 def d_l_tehg_2025.t3 : Tree DefEntry :=
   (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "11"⟩, "beleihung", "abs:4"⟩ .leaf) ⟨⟨"", .para, "14"⟩, "berechtigt prufstell", "abs:1"⟩ (.node 0 .leaf ⟨⟨"", .para, "14"⟩, "prufstell", "abs:1"⟩ .leaf)) ⟨⟨"", .para, "29"⟩, "treibstoffverbrauch", "abs:1"⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "29"⟩, "treibstoffverbrauch ein luftfahrzeug", "abs:1"⟩ .leaf) ⟨⟨"", .para, "3"⟩, "anlag", "nr:1"⟩ .leaf)) ⟨⟨"", .para, "3"⟩, "anlagenbetreiber", "nr:2"⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, "auktionsverordnung", "nr:11"⟩ .leaf) ⟨⟨"", .para, "3"⟩, "berechtigung", "nr:3"⟩ .leaf) ⟨⟨"", .para, "3"⟩, "betreiber", "nr:4"⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, "betrieb", "nr:5"⟩ .leaf) ⟨⟨"", .para, "3"⟩, "betrieb des schiff", "nr:5"⟩ .leaf)))
 def d_l_tehg_2025.t4 : Tree DefEntry :=
@@ -113,6 +115,14 @@ def d_l_zvalg : DefTable := ⟨"zvalg", (.node 1 (.node 0 .leaf ⟨⟨"", .para,
 theorem d_l_zvalg.valid : DefTable.valid d_l_zvalg = true := by decide +kernel
 def d_l_zvg : DefTable := ⟨"zvg", (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "105"⟩, "beteiligt", "abs:2"⟩ .leaf) ⟨⟨"", .para, "107"⟩, "mas", "abs:1"⟩ .leaf) ⟨⟨"", .para, "163"⟩, "beteiligt", "abs:3"⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "166"⟩, "beteiligt", "abs:2"⟩ .leaf) ⟨⟨"", .para, "173"⟩, "beschlagnahm", ""⟩ .leaf)) ⟨⟨"", .para, "41"⟩, "beteiligt", "abs:3"⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "49"⟩, "bargebot", "abs:1"⟩ .leaf) ⟨⟨"", .para, "63"⟩, "gesamtausgebot", "abs:2"⟩ .leaf) ⟨⟨"", .para, "74a"⟩, "verkehrswert", "abs:5"⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "88"⟩, "beteiligt", ""⟩ .leaf) ⟨⟨"", .para, "9"⟩, "beteiligt", ""⟩ .leaf)))⟩
 theorem d_l_zvg.valid : DefTable.valid d_l_zvg = true := by decide +kernel
+-- zrbg: ZRBG
+def r_l_zrbg.tables : List DefTable := [d_l_sgb_1]
+def r_l_zrbg.defsRefs : List DRef := [⟨"para:5/abs:1", 0, ⟨"", .para, "44"⟩, "abs:1", [⟨"falligkeitszeitpunkt", 5, 5⟩]⟩]
+theorem r_l_zrbg.defs : dcheck r_l_zrbg.tables r_l_zrbg.defsRefs = ⟨[("para:5/abs:1", "sgb_1", ⟨"", .para, "44"⟩, "abs:1", "falligkeitszeitpunkt")], []⟩ := by decide +kernel
+-- zsg: ZSG
+def r_l_zsg.tables : List DefTable := [d_l_owig_1968]
+def r_l_zsg.defsRefs : List DRef := [⟨"para:30/abs:4", 0, ⟨"", .para, "36"⟩, "abs:1/nr:1", [⟨"verwaltungsbehord", 12, 13⟩]⟩]
+theorem r_l_zsg.defs : dcheck r_l_zsg.tables r_l_zsg.defsRefs = ⟨[], []⟩ := by decide +kernel
 -- zshg: ZSHG
 def r_l_zshg.tables : List DefTable := [d_l_gg]
 def r_l_zshg.defsRefs : List DRef := [⟨"para:5/abs:1", 0, ⟨"", .art, "116"⟩, "", [⟨"deutsch", 18, 18⟩]⟩]

@@ -53,6 +53,58 @@ namespace DeLaw.Gen
 open DeLaw
 noncomputable section
 
+-- hadvdv: HADVDV Verordnung über den Vorbereitungsdienst für den höheren Auswärtigen Dienst
+theorem l_hadvdv.valid : Law.valid l_hadvdv = true := by decide +kernel
+theorem l_hadvdv.duplicates_eq : Law.duplicates l_hadvdv = [] := by decide +kernel
+def l_hadvdv.relTables : List Law := [l_hadvdv]
+def l_hadvdv.relRefs : List Ref := [⟨"para:3/abs:2", 0, ⟨"", .para, "3"⟩, "abs:1/nr:4", 21, 4⟩, ⟨"para:4/abs:5", 0, ⟨"", .para, "4"⟩, "abs:3", 22, 2⟩, ⟨"para:7/abs:2", 0, ⟨"", .para, "7"⟩, "abs:2/nr:4", 25, 5⟩, ⟨"para:7/abs:2", 0, ⟨"", .para, "7"⟩, "abs:2/nr:5", 25, 6⟩, ⟨"para:11/abs:3/nr:2", 0, ⟨"", .para, "11"⟩, "abs:3/nr:1", 2, 3⟩, ⟨"para:11/abs:3/nr:2", 0, ⟨"", .para, "11"⟩, "abs:3/nr:2/bst:c", 2, 14⟩, ⟨"para:12/abs:3", 0, ⟨"", .para, "12"⟩, "abs:2", 3, 1⟩, ⟨"para:13/abs:3", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:19/abs:4", 0, ⟨"", .para, "19"⟩, "abs:3", 10, 2⟩, ⟨"para:19/abs:6", 0, ⟨"", .para, "19"⟩, "abs:3", 10, 2⟩, ⟨"para:19/abs:6", 0, ⟨"", .para, "19"⟩, "abs:1", 10, 0⟩, ⟨"para:19/abs:6", 0, ⟨"", .para, "19"⟩, "abs:2", 10, 1⟩, ⟨"para:23/abs:1", 0, ⟨"", .para, "23"⟩, "abs:4", 15, 3⟩, ⟨"para:23/abs:3", 0, ⟨"", .para, "23"⟩, "abs:1", 15, 0⟩, ⟨"para:28/abs:2", 0, ⟨"", .para, "28"⟩, "abs:1", 20, 0⟩]
+theorem l_hadvdv.rel : check l_hadvdv.relTables l_hadvdv.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_hadvdv.intTables : List Law := [l_hadvdv]
+def l_hadvdv.intRefs : List Ref := [⟨"para:14/abs:2", 0, ⟨"", .para, "17"⟩, "", 8, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "18"⟩, "", 9, 0⟩, ⟨"para:22/abs:3", 0, ⟨"", .para, "17"⟩, "abs:6", 8, 17⟩, ⟨"para:22/abs:3", 0, ⟨"", .para, "18"⟩, "abs:2", 9, 3⟩, ⟨"para:24/abs:1", 0, ⟨"", .para, "23"⟩, "", 15, 0⟩, ⟨"para:24/abs:2", 0, ⟨"", .para, "21"⟩, "abs:4", 13, 10⟩]
+theorem l_hadvdv.int : check l_hadvdv.intTables l_hadvdv.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_hadvdv.extTables : List Law := [l_gad]
+def l_hadvdv.extRefs : List Ref := [⟨"para:2/abs:2", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:2/abs:2", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
+theorem l_hadvdv.ext : check l_hadvdv.extTables l_hadvdv.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
+
+-- hafenlogausbv: HafenlogAusbV Verordnung über die Berufsausbildung zur Fachkraft für Hafenlogistik
+theorem l_hafenlogausbv.valid : Law.valid l_hafenlogausbv = true := by decide +kernel
+theorem l_hafenlogausbv.duplicates_eq : Law.duplicates l_hafenlogausbv = [] := by decide +kernel
+def l_hafenlogausbv.relTables : List Law := [l_hafenlogausbv]
+def l_hafenlogausbv.relRefs : List Ref := [⟨"para:3", 0, ⟨"", .para, "3"⟩, "", 4, 0⟩]
+theorem l_hafenlogausbv.rel : check l_hafenlogausbv.relTables l_hafenlogausbv.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_hafenlogausbv.intTables : List Law := [l_hafenlogausbv]
+def l_hafenlogausbv.intRefs : List Ref := [⟨"para:3", 0, ⟨"", .para, "8"⟩, "", 9, 0⟩, ⟨"para:3", 0, ⟨"", .para, "9"⟩, "", 10, 0⟩, ⟨"para:5", 0, ⟨"", .para, "4"⟩, "", 5, 0⟩, ⟨"anlage", 0, ⟨"", .para, "5"⟩, "", 6, 0⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:1", 5, 0⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:2", 5, 4⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:3", 5, 5⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:4", 5, 6⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:5", 5, 7⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:6", 5, 8⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:7", 5, 9⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:8", 5, 10⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:9", 5, 11⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:10", 5, 1⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:11", 5, 2⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:12", 5, 3⟩]
+theorem l_hafenlogausbv.int : check l_hafenlogausbv.intTables l_hafenlogausbv.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_hafenlogausbv.extTables : List Law := [l_bbig_2005]
+def l_hafenlogausbv.extRefs : List Ref := [⟨"para:3", 0, ⟨"", .para, "1"⟩, "abs:3", 0, 2⟩]
+theorem l_hafenlogausbv.ext : check l_hafenlogausbv.extTables l_hafenlogausbv.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
+
+-- hafenschausbv: HafenSchAusbV Verordnung über die Berufsausbildung zum Hafenschiffer/zur Hafenschifferin
+theorem l_hafenschausbv.valid : Law.valid l_hafenschausbv = true := by decide +kernel
+theorem l_hafenschausbv.duplicates_eq : Law.duplicates l_hafenschausbv = [] := by decide +kernel
+def l_hafenschausbv.relTables : List Law := [l_hafenschausbv]
+def l_hafenschausbv.relRefs : List Ref := [⟨"para:3", 0, ⟨"", .para, "3"⟩, "", 5, 0⟩]
+theorem l_hafenschausbv.rel : check l_hafenschausbv.relTables l_hafenschausbv.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_hafenschausbv.intTables : List Law := [l_hafenschausbv]
+def l_hafenschausbv.intRefs : List Ref := [⟨"para:3", 0, ⟨"", .para, "8"⟩, "", 10, 0⟩, ⟨"para:3", 0, ⟨"", .para, "9"⟩, "", 11, 0⟩, ⟨"para:5", 0, ⟨"", .para, "4"⟩, "", 6, 0⟩, ⟨"para:10", 0, ⟨"", .para, "11"⟩, "", 2, 0⟩, ⟨"anlage", 0, ⟨"", .para, "5"⟩, "", 7, 0⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:1", 6, 0⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:2", 6, 4⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:3", 6, 5⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:4", 6, 6⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:5", 6, 7⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:6", 6, 8⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:7", 6, 9⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:8", 6, 10⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:9", 6, 11⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:10", 6, 1⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:11", 6, 2⟩, ⟨"anlage", 0, ⟨"", .para, "4"⟩, "nr:12", 6, 3⟩]
+theorem l_hafenschausbv.int : check l_hafenschausbv.intTables l_hafenschausbv.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_hafenschausbv.extTables : List Law := [l_bbig_2005]
+def l_hafenschausbv.extRefs : List Ref := [⟨"para:3", 0, ⟨"", .para, "1"⟩, "abs:3", 0, 2⟩]
+theorem l_hafenschausbv.ext : check l_hafenschausbv.extTables l_hafenschausbv.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
+
+-- haftpflg: HaftPflG Haftpflichtgesetz
+theorem l_haftpflg.valid : Law.valid l_haftpflg = true := by decide +kernel
+theorem l_haftpflg.duplicates_eq : Law.duplicates l_haftpflg = [] := by decide +kernel
+def l_haftpflg.relTables : List Law := [l_haftpflg]
+def l_haftpflg.relRefs : List Ref := [⟨"para:2/abs:2", 0, ⟨"", .para, "2"⟩, "abs:1", 6, 0⟩, ⟨"para:2/abs:3", 0, ⟨"", .para, "2"⟩, "abs:1", 6, 0⟩, ⟨"para:2/abs:3/nr:1", 0, ⟨"", .para, "2"⟩, "abs:1", 6, 0⟩, ⟨"para:2/abs:3/nr:2", 0, ⟨"", .para, "2"⟩, "abs:1", 6, 0⟩, ⟨"para:13/abs:2", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:13/abs:3", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:13/abs:3", 0, ⟨"", .para, "13"⟩, "abs:2", 4, 1⟩, ⟨"para:13/abs:4", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:13/abs:4", 0, ⟨"", .para, "13"⟩, "abs:3", 4, 2⟩]
+theorem l_haftpflg.rel : check l_haftpflg.relTables l_haftpflg.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_haftpflg.intTables : List Law := [l_haftpflg]
+def l_haftpflg.intRefs : List Ref := [⟨"para:5/abs:1", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:5/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:5/abs:1", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:6", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:6", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:6", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:7", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:7", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:7", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:8/abs:1", 0, ⟨"", .para, "5"⟩, "abs:2", 9, 1⟩, ⟨"para:9", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:10/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:13/abs:1", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:13/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:13/abs:2", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:13/abs:2", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:13/abs:3", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:13/abs:4", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"para:13/abs:4", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩]
+theorem l_haftpflg.int : check l_haftpflg.intTables l_haftpflg.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_haftpflg.extTables : List Law := [l_bgb]
+def l_haftpflg.extRefs : List Ref := [⟨"para:4", 0, ⟨"", .para, "254"⟩, "", 1647, 0⟩, ⟨"para:8/abs:2", 0, ⟨"", .para, "843"⟩, "abs:2", 2600, 1⟩, ⟨"para:8/abs:2", 0, ⟨"", .para, "843"⟩, "abs:4", 2600, 3⟩]
+theorem l_haftpflg.ext : check l_haftpflg.extTables l_haftpflg.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
+
 -- hag: HAG Heimarbeitsgesetz
 theorem l_hag.valid : Law.valid l_hag = true := by decide +kernel
 theorem l_hag.duplicates_eq : Law.duplicates l_hag = [] := by decide +kernel

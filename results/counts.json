@@ -13,8 +13,8 @@
     "schlussformel": 1152
   },
   "repealedUnits": 4113,
-  "designations": 108171,
-  "designationsRepealed": 10366,
+  "designations": 108172,
+  "designationsRepealed": 10367,
   "absaetze": 218974,
   "nummern": 238628,
   "buchstaben": 78403,
@@ -22,98 +22,98 @@
   "dreifachbuchstaben": 535,
   "paths": 497276,
   "lawsWithRefs": 6153,
-  "refRows": 685066,
+  "refRows": 688035,
   "refsChecked": {
-    "relative": 127760,
-    "internal": 212111,
-    "external": 110388
+    "relative": 127751,
+    "internal": 213302,
+    "external": 111252
   },
   "refsSkipped": {
-    "eingangsformel": 6901,
-    "form_unknown": 4430,
-    "lawUnresolved": 4189,
-    "outOfScope_ambiguousContext": 7292,
+    "eingangsformel": 6928,
+    "form_unknown": 4438,
+    "lawUnresolved": 4192,
+    "outOfScope_ambiguousContext": 7284,
     "outOfScope_amendingArticle": 1085,
-    "outOfScope_amendment": 2141,
-    "outOfScope_anaphoric": 381,
-    "outOfScope_anlageText": 4406,
-    "outOfScope_datedAct": 6878,
+    "outOfScope_amendment": 2144,
+    "outOfScope_anaphoric": 382,
+    "outOfScope_anlageText": 4409,
+    "outOfScope_datedAct": 6879,
     "outOfScope_ddr": 109,
-    "outOfScope_eu": 37753,
+    "outOfScope_eu": 37769,
     "outOfScope_generic": 6,
     "outOfScope_international": 6252,
     "outOfScope_landesrecht": 172,
-    "outOfScope_note": 49646,
+    "outOfScope_note": 49872,
     "outOfScope_otherInstrument": 1739,
-    "outOfScope_pinnedVersion": 8452,
-    "outOfScope_repealedLaw": 2546,
+    "outOfScope_pinnedVersion": 8686,
+    "outOfScope_repealedLaw": 2564,
     "outOfScope_unanchored": 4612,
     "outOfScope_unitTypeAbsent": 982,
     "pinnedOrRepealedSource": 7,
-    "rangeInner": 76861,
+    "rangeInner": 77252,
     "relativeFromUndesignated": 6189,
     "targetNotDesignation": 1778
   },
   "verdicts": {
     "relative": {
-      "ok": 127666,
+      "ok": 127657,
       "unitMissing": 0,
       "pathMissing": 94,
       "repealedTarget": 0
     },
     "internal": {
-      "ok": 211182,
-      "unitMissing": 101,
-      "pathMissing": 306,
-      "repealedTarget": 522
+      "ok": 212366,
+      "unitMissing": 102,
+      "pathMissing": 308,
+      "repealedTarget": 526
     },
     "external": {
-      "ok": 106621,
-      "unitMissing": 496,
-      "pathMissing": 1189,
-      "repealedTarget": 2082
+      "ok": 107462,
+      "unitMissing": 499,
+      "pathMissing": 1193,
+      "repealedTarget": 2098
     }
   },
   "faults": {
-    "unitMissing": 597,
-    "pathMissing": 1589,
-    "repealedTarget": 2604,
+    "unitMissing": 601,
+    "pathMissing": 1595,
+    "repealedTarget": 2624,
     "duplicateDesignation": 8
   },
   "leanVsExecutable": {
-    "pathMissing_vs_pathMissing": 1585,
+    "pathMissing_vs_pathMissing": 1591,
     "pathMissing_vs_resolved": 4,
-    "repealedTarget_vs_repealedTarget": 2604,
-    "resolved_vs_repealedTarget": 372,
-    "resolved_vs_resolved": 444664,
+    "repealedTarget_vs_repealedTarget": 2624,
+    "resolved_vs_repealedTarget": 388,
+    "resolved_vs_resolved": 446664,
     "resolved_vs_satzMissing": 433,
     "unitMissing_vs_resolved": 3,
-    "unitMissing_vs_unitMissing": 594
+    "unitMissing_vs_unitMissing": 598
   },
   "faultsByClass": {
     "unitMissing": {
-      "external": 496,
-      "internal": 101
+      "external": 499,
+      "internal": 102
     },
     "pathMissing": {
-      "external": 1189,
-      "internal": 306,
+      "external": 1193,
+      "internal": 308,
       "relative": 94
     },
     "repealedTarget": {
-      "external": 2082,
-      "internal": 522
+      "external": 2098,
+      "internal": 526
     }
   },
   "lawsWithDuplicates": 8,
-  "theorems": 24037,
+  "theorems": 24038,
   "tableModules": 57,
   "checkShards": 96,
-  "refsDir": "$DELAW_DATA/refs",
+  "refsDir": "../lean-german-law-data-v2/refs",
   "refsSnapshot": {
     "files": 6153,
-    "bytes": 458972483,
-    "newest": "2026-12-09T18:32:47Z"
+    "bytes": 461246878,
+    "newest": "2026-12-09T18:46:32Z"
   },
   "modelSnapshot": {
     "files": 6154,

@@ -36,6 +36,10 @@ namespace DeLaw.Gen
 open DeLaw
 noncomputable section
 
+-- luftvodv_194: LuftVODV 194 Hundertvierundneunzigste Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Instrumentenflugregeln zum und vom Verkeh
+theorem l_luftvodv_194.valid : Law.valid l_luftvodv_194 = true := by decide +kernel
+theorem l_luftvodv_194.duplicates_eq : Law.duplicates l_luftvodv_194 = [] := by decide +kernel
+
 -- luftvodv_195: LuftVODV 195 Hundertfünfundneunzigste Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Instrumentenflugregeln zum und vom Verkeh
 theorem l_luftvodv_195.valid : Law.valid l_luftvodv_195 = true := by decide +kernel
 theorem l_luftvodv_195.duplicates_eq : Law.duplicates l_luftvodv_195 = [] := by decide +kernel
@@ -2260,13 +2264,6 @@ theorem l_m_nz50eurobek_2022_09_12.duplicates_eq : Law.duplicates l_m_nz50eurobe
 def l_m_nz50eurobek_2022_09_12.extTables : List Law := [l_m_nzg_2002]
 def l_m_nz50eurobek_2022_09_12.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "2"⟩, "", 5, 0⟩, ⟨"other", 0, ⟨"", .para, "4"⟩, "", 7, 0⟩, ⟨"other", 0, ⟨"", .para, "5"⟩, "", 8, 0⟩]
 theorem l_m_nz50eurobek_2022_09_12.ext : check l_m_nz50eurobek_2022_09_12.extTables l_m_nz50eurobek_2022_09_12.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
-
--- m_nz50eurobek_2023-10-06: Münz50EuroBek 2023-10-06 Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Ernährung“)
-theorem l_m_nz50eurobek_2023_10_06.valid : Law.valid l_m_nz50eurobek_2023_10_06 = true := by decide +kernel
-theorem l_m_nz50eurobek_2023_10_06.duplicates_eq : Law.duplicates l_m_nz50eurobek_2023_10_06 = [] := by decide +kernel
-def l_m_nz50eurobek_2023_10_06.extTables : List Law := [l_m_nzg_2002]
-def l_m_nz50eurobek_2023_10_06.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "2"⟩, "", 5, 0⟩, ⟨"other", 0, ⟨"", .para, "4"⟩, "", 7, 0⟩, ⟨"other", 0, ⟨"", .para, "5"⟩, "", 8, 0⟩]
-theorem l_m_nz50eurobek_2023_10_06.ext : check l_m_nz50eurobek_2023_10_06.extTables l_m_nz50eurobek_2023_10_06.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 end
 end DeLaw.Gen

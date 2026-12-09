@@ -186,7 +186,7 @@ DeLaw.Gen.l_awzrovanl.ext,awzrovanl,external,anlage,windseeg,,para,48,abs:4,0,,�
 DeLaw.Gen.l_azg.ext,azg,external,para:9,_blg_3,,para,12,abs:1,8,9,§ 12 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_azg.ext,azg,external,para:9,_blg_3,,para,14,,8,9,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_b_rsg_2007.int,b_rsg_2007,internal,para:50/abs:2/nr:22,b_rsg_2007,,para,26e,,72,50,§ 26e Satz 1,repealedTarget
-DeLaw.Gen.l_b_rsg_2007.int,b_rsg_2007,internal,para:50a/abs:2,b_rsg_2007,,para,26e,,73,50a,"§§ 4, 4a, 4b, 5, 6, 26c, 26d, 26e",repealedTarget
+DeLaw.Gen.l_b_rsg_2007.int,b_rsg_2007,internal,para:50a/abs:2,b_rsg_2007,,para,26e,,73,50a,"§§ 4, 4a, 4b, 5, 6, 26c, 26d, 26e, 26f und 26g",repealedTarget
 DeLaw.Gen.l_b_rsg_2007.int,b_rsg_2007,internal,para:53,b_rsg_2007,,para,26e,,76,53,§ 26e,repealedTarget
 DeLaw.Gen.l_b_rszulv.int,b_rszulv,internal,para:72a/abs:1,b_rszulv,,para,44,,27,72a,§ 44 dieser Verordnung,repealedTarget
 DeLaw.Gen.l_babrigeschwv_1978.ext,babrigeschwv_1978,external,para:3,_blg_3,,para,14,,3,3,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -208,6 +208,8 @@ DeLaw.Gen.l_baupgp_zanerkv.int,baupgp_zanerkv,internal,para:5/abs:1,baupgp_zaner
 DeLaw.Gen.l_bbergg.int,bbergg,internal,para:169/abs:1/nr:2,bbergg,,para,130,,193,169,§§ 126 bis 130,repealedTarget
 DeLaw.Gen.l_bbergg.int,bbergg,internal,para:176/abs:4,bbergg,,para,175,,202,176,Absatz 1 oder § 175,repealedTarget
 DeLaw.Gen.l_bbergg.ext,bbergg,external,para:104/abs:2,zpo,,para,791,,123,104,"§§ 731, 767 bis 770, 785, 786 und 791 der Zivilprozeßordnung",repealedTarget
+DeLaw.Gen.l_beamtstg.ext,beamtstg,external,para:63/abs:1,brrg,,para,56,,64,63,§§ 25 und 26 Abs. 3 sowie die §§ 56 bis 56f des Beamtenrechtsrahmengesetzes,repealedTarget
+DeLaw.Gen.l_beamtstg.ext,beamtstg,external,para:63/abs:1,brrg,,para,56f,,64,63,§§ 25 und 26 Abs. 3 sowie die §§ 56 bis 56f des Beamtenrechtsrahmengesetzes,repealedTarget
 DeLaw.Gen.l_beamtvg_43abs3v.ext,beamtvg_43abs3v,external,para:10,_blg_3,,para,14,,10,10,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_beamtvg_ndg.ext,beamtvg_ndg,external,art:19,_blg_3,,para,13,abs:1,5,19,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_becv.ext,becv,external,para:6/abs:2,eeg_2014,,para,64,abs:5,7,6,§ 64 Absatz 5 Satz 3 und 4 des Erneuerbare-Energien-Gesetzes,repealedTarget
@@ -563,14 +565,19 @@ DeLaw.Gen.l_eheschlrwirkgg.ext,eheschlrwirkgg,external,para:1/abs:1/nr:3,bgb,,pa
 DeLaw.Gen.l_eidkg.ext,eidkg,external,para:11,pauswg,,para,13,,12,11,§§ 12 und 13 des Personalausweisgesetzes,repealedTarget
 DeLaw.Gen.l_eigv.int,eigv,internal,para:42/abs:1,eigv,,para,38,abs:1,54,42,§ 38 Absatz 1,repealedTarget
 DeLaw.Gen.l_eigv.int,eigv,internal,para:43,eigv,,para,38,,55,43,§ 38,repealedTarget
+DeLaw.Gen.l_eigzulg.ext,eigzulg,external,para:19/abs:2,estg,,para,10h,,18,19,"§§ 10e, 10h und 34f des Einkommensteuergesetzes",repealedTarget
 DeLaw.Gen.l_eigzulg.ext,eigzulg,external,para:19/abs:2,estg,,para,10h,,18,19,§ 10e Abs. 1 bis 5 oder § 10h des Einkommensteuergesetzes,repealedTarget
 DeLaw.Gen.l_eigzulg.ext,eigzulg,external,para:19/abs:2,estg,,para,10h,,18,19,§ 10e Abs. 6 oder § 10h Satz 3 des Einkommensteuergesetzes,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,art:25/abs:2,treuhg,,para,4,abs:2,25,25,§ 4 Abs. 2 des Treuhandgesetzes,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1706,,69,I Kap III B II,§ 616 Abs. 2 und 3 und die §§ 622 sowie 1706 bis 1710 des Bürgerlichen Gesetzbuchs,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1710,,69,I Kap III B II,§ 616 Abs. 2 und 3 und die §§ 622 sowie 1706 bis 1710 des Bürgerlichen Gesetzbuchs,repealedTarget
+DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1615f,abs:1,69,I Kap III B II,§ 1615f Abs. 1 Satz 2 des Bürgerlichen Gesetzbuchs,repealedTarget
+DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1615f,abs:2,69,I Kap III B II,§ 1615f Abs. 2 des Bürgerlichen Gesetzbuchs,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1897,,69,I Kap III B II,"§§ 1791b, 1897 Satz 1 des Bürgerlichen Gesetzbuchs",repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:2,zpo,,para,628,abs:1,69,I Kap III B II,§ 628 Abs. 1 der Zivilprozeßordnung,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II/nr:7/nr:7,bewg,,para,125,,83,I Kap IV B II,§ 125 des Bewertungsgesetzes,repealedTarget
+DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II/nr:16/bst:k,estdv_1955,,para,76,,83,I Kap IV B II,"§§ 7c, 7f, 7g, 7k und 10e dieses Gesetzes, die §§ 76, 78, 82a und 82f der Einkommensteuer-Durchführungsverordnung sowie die §§ 7 und 12 Abs. 3 des Schutzbaugesetzes",repealedTarget
+DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II/nr:16/bst:k,estdv_1955,,para,78,,83,I Kap IV B II,"§§ 7c, 7f, 7g, 7k und 10e dieses Gesetzes, die §§ 76, 78, 82a und 82f der Einkommensteuer-Durchführungsverordnung sowie die §§ 7 und 12 Abs. 3 des Schutzbaugesetzes",repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II/nr:16/bst:k,estdv_1955,,para,82d,,83,I Kap IV B II,"§§ 7b und 7d dieses Gesetzes sowie die §§ 81, 82d, 82g und 82i der Einkommensteuer-Durchführungsverordnung",repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II/nr:16/bst:k,bewg,,para,125,,83,I Kap IV B II,§ 125 des Bewertungsgesetzes,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II/nr:1,bewg,,para,50,,83,I Kap IV B II,"§§ 10, 11 Abs. 1 und 2 und Abs. 3 Satz 2, §§ 50 bis 53 des Bewertungsgesetzes",repealedTarget
@@ -668,9 +675,13 @@ DeLaw.Gen.l_estg.int0,estg,internal,para:10g/abs:2,estg,,para,10i,,51,10g,"§ 10
 DeLaw.Gen.l_estg.int0,estg,internal,para:37/abs:3,estg,,para,10h,,109,37,§ 10e Absatz 1 und 2 und § 10h,repealedTarget
 DeLaw.Gen.l_estg.int0,estg,internal,para:37/abs:3,estg,,para,10h,,109,37,§ 10e Absatz 6 und § 10h Satz 3,repealedTarget
 DeLaw.Gen.l_estg.int0,estg,internal,para:37/abs:3,estg,,para,10i,,109,37,§ 10i,repealedTarget
+DeLaw.Gen.l_estg.int0,estg,internal,para:39a/abs:1/nr:5/bst:a,estg,,para,10h,,116,39a,"§ 10d Absatz 2, §§ 10e, 10f, 10g, 10h, 10i",repealedTarget
+DeLaw.Gen.l_estg.int0,estg,internal,para:39a/abs:1/nr:5/bst:a,estg,,para,10i,,116,39a,"§ 10d Absatz 2, §§ 10e, 10f, 10g, 10h, 10i",repealedTarget
 DeLaw.Gen.l_estg.int0,estg,internal,para:39a/abs:4/nr:2,estg,,para,10i,,116,39a,§ 10e oder § 10i,repealedTarget
 DeLaw.Gen.l_estg.int1,estg,internal,para:52/abs:8c,estg,,para,4j,,169,52,§ 4j,repealedTarget
-DeLaw.Gen.l_estg.int1,estg,internal,para:57/abs:1,estg,,para,7c,,176,57,§§ 7c,repealedTarget
+DeLaw.Gen.l_estg.int1,estg,internal,para:57/abs:1,estg,,para,7c,,176,57,"§§ 7c, 7f, 7g, 7k und 10e dieses Gesetzes, die §§ 76, 78, 82a und 82f der Einkommensteuer-Durchführungsverordnung sowie die §§ 7 und 12 Absatz 3 des Schutzbaugesetzes",repealedTarget
+DeLaw.Gen.l_estg.int1,estg,internal,para:57/abs:1,estg,,para,7f,,176,57,"§§ 7c, 7f, 7g, 7k und 10e dieses Gesetzes, die §§ 76, 78, 82a und 82f der Einkommensteuer-Durchführungsverordnung sowie die §§ 7 und 12 Absatz 3 des Schutzbaugesetzes",repealedTarget
+DeLaw.Gen.l_estg.int1,estg,internal,para:57/abs:1,estg,,para,7k,,176,57,"§§ 7c, 7f, 7g, 7k und 10e dieses Gesetzes, die §§ 76, 78, 82a und 82f der Einkommensteuer-Durchführungsverordnung sowie die §§ 7 und 12 Absatz 3 des Schutzbaugesetzes",repealedTarget
 DeLaw.Gen.l_estg.int1,estg,internal,para:57/abs:2,estg,,para,7d,,176,57,"§§ 7b und 7d dieses Gesetzes sowie die §§ 81, 82d, 82g und 82i der Einkommensteuer-Durchführungsverordnung",repealedTarget
 DeLaw.Gen.l_estg.ext,estg,external,para:14a/abs:1/nr:1,bewg,,para,46,,62,14a,§ 46 des Bewertungsgesetzes,repealedTarget
 DeLaw.Gen.l_estg.ext,estg,external,para:52/abs:22b,bewg,,para,51a,,169,52,§ 51a des Bewertungsgesetzes,repealedTarget
@@ -680,6 +691,8 @@ DeLaw.Gen.l_estg.ext,estg,external,para:55/abs:2,bewg,,para,34,abs:2,174,55,§ 3
 DeLaw.Gen.l_estg.ext,estg,external,para:55/abs:2,bewg,,para,40,abs:3,174,55,§ 40 Absatz 3 des Bewertungsgesetzes,repealedTarget
 DeLaw.Gen.l_estg.ext,estg,external,para:55/abs:2/nr:3,bewg,,para,57,,174,55,§ 39 Absatz 1 Satz 3 und § 57 Bewertungsgesetz,repealedTarget
 DeLaw.Gen.l_estg.ext,estg,external,para:55/abs:2/nr:5,bewg,,para,40,abs:3,174,55,§ 40 Absatz 3 des Bewertungsgesetzes,repealedTarget
+DeLaw.Gen.l_estg.ext,estg,external,para:57/abs:1,estdv_1955,,para,76,,176,57,"§§ 7c, 7f, 7g, 7k und 10e dieses Gesetzes, die §§ 76, 78, 82a und 82f der Einkommensteuer-Durchführungsverordnung sowie die §§ 7 und 12 Absatz 3 des Schutzbaugesetzes",repealedTarget
+DeLaw.Gen.l_estg.ext,estg,external,para:57/abs:1,estdv_1955,,para,78,,176,57,"§§ 7c, 7f, 7g, 7k und 10e dieses Gesetzes, die §§ 76, 78, 82a und 82f der Einkommensteuer-Durchführungsverordnung sowie die §§ 7 und 12 Absatz 3 des Schutzbaugesetzes",repealedTarget
 DeLaw.Gen.l_estg.ext,estg,external,para:57/abs:2,estdv_1955,,para,82d,,176,57,"§§ 7b und 7d dieses Gesetzes sowie die §§ 81, 82d, 82g und 82i der Einkommensteuer-Durchführungsverordnung",repealedTarget
 DeLaw.Gen.l_ethylenoxidv.ext,ethylenoxidv,external,para:3,_blg_3,,para,14,,3,3,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_etwstbefrv.ext,etwstbefrv,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -894,9 +907,14 @@ DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:24/abs:2,hgb,,para,280,abs:1,16,24,"§�
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:24/abs:2,hgb,,para,280,abs:2,16,24,"§§ 252, 253 Abs. 1, 3 und 4, §§ 254, 255 Abs. 1 und 2, §§ 256, 279 Abs. 1 Satz 1, Abs. 2, § 280 Abs. 1 und 2 des Handelsgesetzbuchs",repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:24/abs:2/nr:1,hgb,,para,279,abs:2,16,24,"§ 253 Abs. 3, §§ 254, 279 Abs. 2, § 280 Abs. 2 des Handelsgesetzbuchs",repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:24/abs:2/nr:1,hgb,,para,280,abs:2,16,24,"§ 253 Abs. 3, §§ 254, 279 Abs. 2, § 280 Abs. 2 des Handelsgesetzbuchs",repealedTarget
+DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:26/abs:1,wipro,,para,131f,abs:2,18,26,§ 131f Abs. 2 der Wirtschaftsprüferordnung,repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:1,hgb,,para,279,,24,31,"§ 240 Abs. 3 und 4, §§ 252, 253 Abs. 1 und 2, §§ 254, 255, 279, 280 Abs. 1 und 2 sowie § 340e des Handelsgesetzbuchs",repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:1,hgb,,para,280,abs:1,24,31,"§ 240 Abs. 3 und 4, §§ 252, 253 Abs. 1 und 2, §§ 254, 255, 279, 280 Abs. 1 und 2 sowie § 340e des Handelsgesetzbuchs",repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:1,hgb,,para,280,abs:2,24,31,"§ 240 Abs. 3 und 4, §§ 252, 253 Abs. 1 und 2, §§ 254, 255, 279, 280 Abs. 1 und 2 sowie § 340e des Handelsgesetzbuchs",repealedTarget
+DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:2,hgb,,para,279,abs:1,24,31,"§§ 252, 253 Abs. 1 und 3, §§ 254, 255 Abs. 1 und 2, §§ 256, 279 Abs. 1 Satz 1, Abs. 2, § 280 Abs. 1 und 2 sowie § 340f Abs. 1 Satz 1 des Handelsgesetzbuchs",repealedTarget
+DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:2,hgb,,para,279,abs:2,24,31,"§§ 252, 253 Abs. 1 und 3, §§ 254, 255 Abs. 1 und 2, §§ 256, 279 Abs. 1 Satz 1, Abs. 2, § 280 Abs. 1 und 2 sowie § 340f Abs. 1 Satz 1 des Handelsgesetzbuchs",repealedTarget
+DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:2,hgb,,para,280,abs:1,24,31,"§§ 252, 253 Abs. 1 und 3, §§ 254, 255 Abs. 1 und 2, §§ 256, 279 Abs. 1 Satz 1, Abs. 2, § 280 Abs. 1 und 2 sowie § 340f Abs. 1 Satz 1 des Handelsgesetzbuchs",repealedTarget
+DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:2,hgb,,para,280,abs:2,24,31,"§§ 252, 253 Abs. 1 und 3, §§ 254, 255 Abs. 1 und 2, §§ 256, 279 Abs. 1 Satz 1, Abs. 2, § 280 Abs. 1 und 2 sowie § 340f Abs. 1 Satz 1 des Handelsgesetzbuchs",repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:2/nr:1,hgb,,para,279,abs:2,24,31,"§ 253 Abs. 3, §§ 254, 279 Abs. 2, § 280 Abs. 2 des Handelsgesetzbuchs",repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:31/abs:2/nr:1,hgb,,para,280,abs:2,24,31,"§ 253 Abs. 3, §§ 254, 279 Abs. 2, § 280 Abs. 2 des Handelsgesetzbuchs",repealedTarget
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:33/abs:1,hgb,,para,279,,26,33,"§ 240 Abs. 3 und 4, §§ 252, 253 Abs. 1 und 2, §§ 254, 255, 279, 280 Abs. 1 und 2 sowie §§ 341b bis 341d des Handelsgesetzbuchs",repealedTarget
@@ -1117,6 +1135,8 @@ DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:4/abs:1,rvo,,para,198,,6,4,§ 198 
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:4/abs:2,rvo,,para,198,,6,4,§ 198 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:4/abs:2,rvo,,para,198,,6,4,§ 198 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:4/abs:3,rvo,,para,205a,,6,4,§ 205a der Reichsversicherungsordnung,repealedTarget
+DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:5/abs:1,rvo,,para,368f,abs:3,7,5,§ 368f Abs. 3 der Reichsversicherungsordnung,repealedTarget
+DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:5/abs:2,rvo,,para,368f,abs:6,7,5,§ 368f Abs. 6 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:7,rvo,,para,205,abs:1,9,7,§ 205 Abs. 1 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:8,rvo,,para,187,nr:1/bst:b,10,8,§ 187 Nr. 1 Buchstabe b der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:9,rvo,,para,368g,abs:4,11,9,§ 368g Abs. 4 der Reichsversicherungsordnung,repealedTarget
@@ -2363,7 +2383,7 @@ DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:274/abs:1,umwg_1995,,para,229,
 DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:283/abs:1,umwg_1995,,para,229,,304,283,"§§ 229 und 230 Abs. 2 Satz 1 und 2, § 231 Satz 1 und § 260 Abs. 1",repealedTarget
 DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:292/abs:1,umwg_1995,,para,229,,313,292,"§§ 229 und 230 Abs. 2 Satz 1 und 2, § 231 Satz 1 und § 260 Abs. 1",repealedTarget
 DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,45,,374,353,"§§ 45, 133 Abs. 1, 3 bis 5, §§ 157, 167, 173, 224, 237, 249 und 257",repealedTarget
-DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,45,,374,353,"§§ 45, 49 Abs. 4, §§ 56",repealedTarget
+DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,45,,374,353,"§§ 45, 49 Abs. 4, §§ 56, 56f Abs. 2, § 57 Abs. 2 und § 58 Abs. 2 des Umwandlungsgesetzes",repealedTarget
 DeLaw.Gen.l_umwrg.ext,umwrg,external,para:8/abs:2b,bnatschg_2009,,para,64,,7,8,§ 64 des Bundesnaturschutzgesetzes,repealedTarget
 DeLaw.Gen.l_umwstg_1995.ext,umwstg_1995,external,para:16,kstg_1977,,para,40,abs:2,15,16,§ 40 Abs. 2 Satz 3 des Körperschaftsteuergesetzes,repealedTarget
 DeLaw.Gen.l_umwstg_2006.int,umwstg_2006,internal,para:9,umwstg_2006,,para,10,,9,9,§§ 3 bis 8 und 10,repealedTarget

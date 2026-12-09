@@ -562,6 +562,7 @@ DeLaw.Gen.l_enefg.int,enefg,internal,para:19/abs:1/nr:2,enefg,,para,9,abs:1,19,1
 DeLaw.Gen.l_enefg.int,enefg,internal,para:19/abs:1/nr:3,enefg,,para,9,abs:2,19,19,§ 9 Absatz 2 Satz 1,pathMissing
 DeLaw.Gen.l_enfg.ext,enfg,external,para:51/abs:7,kwkg_2016,,para,26,abs:3,51,51,§ 26 Absatz 3 des Kraft-Wärme-Kopplungsgesetzes,pathMissing
 DeLaw.Gen.l_enfg.ext,enfg,external,para:57,kwkg_2016,,para,26,abs:3,57,57,§ 26 Absatz 3 des Kraft-Wärme-Kopplungsgesetzes,pathMissing
+DeLaw.Gen.l_enfg.ext,enfg,external,para:67/abs:1,enwg_2005,,para,17f,abs:5,68,67,§ 17f Absatz 5 Satz 2 des Energiewirtschaftsgesetzes,pathMissing
 DeLaw.Gen.l_entschfinv.ext,entschfinv,external,anlage:1/nr:2,kredwg,,para,53c,abs:1/nr:2/bst:a,37,1,§ 53c Absatz 1 Nummer 2 Buchstabe a bis Buchstabe c des Kreditwesengesetzes,pathMissing
 DeLaw.Gen.l_entschfinv.ext,entschfinv,external,anlage:1/nr:2,kredwg,,para,53c,abs:1/nr:2/bst:c,37,1,§ 53c Absatz 1 Nummer 2 Buchstabe a bis Buchstabe c des Kreditwesengesetzes,pathMissing
 DeLaw.Gen.l_enwg_2005.int,enwg_2005,internal,para:11b/abs:3,enwg_2005,,para,11a,abs:2/nr:2,38,11b,Absatz 2 Nummer 2,pathMissing
@@ -622,7 +623,6 @@ DeLaw.Gen.l_finberg_ddr.ext,finberg_ddr,external,para:5/abs:2,einigvtr,,art,3,ab
 DeLaw.Gen.l_findag.ext,findag,external,para:15/abs:1/nr:10/bst:a,zag_2018,,para,21,abs:2/nr:3,30,15,§ 21 Absatz 2 Satz 2 Nummer 3 des Zahlungsdiensteaufsichtsgesetzes,pathMissing
 DeLaw.Gen.l_findag.ext,findag,external,para:16e/abs:3/nr:4,wpig,,para,3,abs:3,36,16e,"§ 3 Absatz 1 Satz 1 Nummer 1, 2, 4 bis 6, 8 bis 12, 14 bis 21 und Absatz 3 des Wertpapierinstitutsgesetzes",pathMissing
 DeLaw.Gen.l_findagebv.ext,findagebv,external,anlage,wp_g,,para,28,abs:1,6,,§ 28 Absatz 1 des Wertpapiererwerbs- und Übernahmegesetzes,pathMissing
-DeLaw.Gen.l_findagebv.ext,findagebv,external,anlage,kredwg,,para,2d,abs:3,6,,Absatz 3 KWG,pathMissing
 DeLaw.Gen.l_findagebv.ext,findagebv,external,anlage,solvv_2014,,para,18,abs:3,6,,§ 18 Absatz 3 SolvV,pathMissing
 DeLaw.Gen.l_findagebv.ext,findagebv,external,anlage,solvv_2014,,para,21,abs:3,6,,§ 21 Absatz 3 SolvV,pathMissing
 DeLaw.Gen.l_findagebv.ext,findagebv,external,anlage,kagb,,para,297,abs:10,6,,"§ 165 Absatz 2 Nummer 4, des § 297 Absatz 1, 3 und 5 bis 10, des § 298 Absatz 1, der §§ 301, 302, 303, 304, 305 KAGB",pathMissing
@@ -1018,6 +1018,8 @@ DeLaw.Gen.l_pf_ndfreigrbek_2005.ext,pf_ndfreigrbek_2005,external,other,zpo,,para
 DeLaw.Gen.l_pf_ndfreigrbek_2007.ext,pf_ndfreigrbek_2007,external,other,zpo,,para,850c,abs:2a,0,,§ 850c Abs. 2a Satz 2 der Zivilprozessordnung,pathMissing
 DeLaw.Gen.l_pf_ndfreigrbek_2009.ext,pf_ndfreigrbek_2009,external,other,zpo,,para,850c,abs:2a,0,,§ 850c Absatz 2a Satz 2 der Zivilprozessordnung,pathMissing
 DeLaw.Gen.l_pf_ndfreigrbek_2011.ext,pf_ndfreigrbek_2011,external,other,zpo,,para,850c,abs:2a,0,,§ 850c Absatz 2a Satz 2 der Zivilprozessordnung,pathMissing
+DeLaw.Gen.l_pf_ndfreigrbek_2015.ext,pf_ndfreigrbek_2015,external,other,zpo,,para,850c,abs:2a,0,,§ 850c Absatz 2a Satz 2 und des § 850f Absatz 3 Satz 4 der Zivilprozessordnung,pathMissing
+DeLaw.Gen.l_pf_ndfreigrbek_2017.ext,pf_ndfreigrbek_2017,external,other,zpo,,para,850c,abs:2a,0,,§ 850c Absatz 2a Satz 2 und des § 850f Absatz 3 Satz 4 der Zivilprozessordnung,pathMissing
 DeLaw.Gen.l_pfandbg.int,pfandbg,internal,para:46/abs:1,pfandbg,,para,14,abs:1,60,46,§ 14 Abs. 1,pathMissing
 DeLaw.Gen.l_pfandbg.int,pfandbg,internal,para:46/abs:2,pfandbg,,para,14,abs:2,60,46,§ 14 Abs. 2 und § 30 Abs. 3 Satz 4,pathMissing
 DeLaw.Gen.l_pfandbg.int,pfandbg,internal,para:46/abs:2,pfandbg,,para,14,abs:1,60,46,§ 14 Abs. 1,pathMissing
@@ -1154,8 +1156,8 @@ DeLaw.Gen.l_sgb_3.ext,sgb_3,external,para:444/abs:2,sgb_6,,para,276b,abs:1,386,4
 DeLaw.Gen.l_sgb_3.ext,sgb_3,external,para:444/abs:2,sgb_6,,para,276b,abs:2,386,444,§ 276b Absatz 2 des Sechsten Buches,pathMissing
 DeLaw.Gen.l_sgb_5.rel1,sgb_5,relative,para:139e/abs:12,sgb_5,,para,139e,abs:4a,320,139e,Absätze 1 bis 4a und 6 bis 10,pathMissing
 DeLaw.Gen.l_sgb_5.int1,sgb_5,internal,para:242/abs:1,sgb_5,,para,263,abs:1/nr:2,454,242,§ 263 Absatz 1 Satz 1 Nummer 2,pathMissing
-DeLaw.Gen.l_sgb_5.int1,sgb_5,internal,para:337/abs:2,sgb_5,,para,342,abs:2a,590,337,§ 342 Absatz 2a bis 2c,pathMissing
-DeLaw.Gen.l_sgb_5.int1,sgb_5,internal,para:337/abs:2,sgb_5,,para,342,abs:2c,590,337,§ 342 Absatz 2a bis 2c,pathMissing
+DeLaw.Gen.l_sgb_5.int2,sgb_5,internal,para:337/abs:2,sgb_5,,para,342,abs:2a,590,337,§ 342 Absatz 2a bis 2c,pathMissing
+DeLaw.Gen.l_sgb_5.int2,sgb_5,internal,para:337/abs:2,sgb_5,,para,342,abs:2c,590,337,§ 342 Absatz 2a bis 2c,pathMissing
 DeLaw.Gen.l_sgb_5.int2,sgb_5,internal,para:343/abs:1a/nr:11,sgb_5,,para,342,abs:2a,598,343,"§ 342 Absatz 2a, 2b und 2c",pathMissing
 DeLaw.Gen.l_sgb_5.int2,sgb_5,internal,para:343/abs:1a/nr:11,sgb_5,,para,342,abs:2b,598,343,"§ 342 Absatz 2a, 2b und 2c",pathMissing
 DeLaw.Gen.l_sgb_5.int2,sgb_5,internal,para:343/abs:1a/nr:11,sgb_5,,para,342,abs:2c,598,343,"§ 342 Absatz 2a, 2b und 2c",pathMissing
@@ -1278,6 +1280,8 @@ DeLaw.Gen.l_strlschg.ext,strlschg,external,para:88/abs:2,atg,,para,11,abs:1/nr:6
 DeLaw.Gen.l_strlschv_2018.ext,strlschv_2018,external,para:1/abs:23,strlschg,,para,33,abs:3,1,1,§ 33 Absatz 3 Satz 1 des Strahlenschutzgesetzes,pathMissing
 DeLaw.Gen.l_strlschv_2018.ext,strlschv_2018,external,para:138/abs:2,strlschg,,para,31,abs:4/nr:6,139,138,§ 31 Absatz 4 Nummer 6 des Strahlenschutzgesetzes,pathMissing
 DeLaw.Gen.l_stromnev.ext,stromnev,external,para:3a/abs:5,enwg_2005,,para,12b,abs:1/nr:7,5,3a,§ 12b Absatz 1 Satz 3 Nummer 7 des Energiewirtschaftsgesetzes,pathMissing
+DeLaw.Gen.l_stromnev.ext,stromnev,external,para:3a/abs:5,enwg_2005,,para,17f,abs:5,5,3a,§ 17f Absatz 5 Satz 1 und 2 des Energiewirtschaftsgesetzes,pathMissing
+DeLaw.Gen.l_stromnev.ext,stromnev,external,para:3a/abs:5,enwg_2005,,para,17f,abs:5,5,3a,§ 17f Absatz 5 Satz 1 und 2 des Energiewirtschaftsgesetzes,pathMissing
 DeLaw.Gen.l_strrehag.ext,strrehag,external,para:1/abs:1/nr:1/bst:c,stgb,,para,106,abs:1/nr:4,0,1,"§ 106 Abs. 1 Nr. 1 bis 4, Abs. 2 und 3 des Strafgesetzbuches",pathMissing
 DeLaw.Gen.l_strrehag.ext,strrehag,external,para:1/abs:1/nr:1/bst:e,stgb,,para,213,abs:1,0,1,"§ 213 Abs. 1, 2, 3 Satz 2 Nr. 3 bis 6, oder Abs. 4 des Strafgesetzbuches",pathMissing
 DeLaw.Gen.l_strrehag.ext,strrehag,external,para:1/abs:1/nr:1/bst:e,stgb,,para,213,abs:2,0,1,"§ 213 Abs. 1, 2, 3 Satz 2 Nr. 3 bis 6, oder Abs. 4 des Strafgesetzbuches",pathMissing
@@ -1422,6 +1426,8 @@ DeLaw.Gen.l_uerv.int,uerv,internal,para:20/nr:9,uerv,,para,29,abs:2,21,20,§ 29 
 DeLaw.Gen.l_uhvorschg.ext,uhvorschg,external,para:2/abs:2,estg,,para,65,abs:1,1,2,§ 65 Abs. 1 des Einkommensteuergesetzes oder § 4 Abs. 1 des Bundeskindergeldgesetzes,pathMissing
 DeLaw.Gen.l_uhvorschg.ext,uhvorschg,external,para:2/abs:2,bkgg_1996,,para,4,abs:1,1,2,§ 65 Abs. 1 des Einkommensteuergesetzes oder § 4 Abs. 1 des Bundeskindergeldgesetzes,pathMissing
 DeLaw.Gen.l_ums_vo.ext,ums-vo,external,para:3/abs:1,whg_2009,,para,61i,abs:5,3,3,§ 61i Absatz 5 Satz 1 des Wasserhaushaltsgesetzes,pathMissing
+DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,49,abs:4,374,353,"§§ 45, 49 Abs. 4, §§ 56, 56f Abs. 2, § 57 Abs. 2 und § 58 Abs. 2 des Umwandlungsgesetzes",pathMissing
+DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,57,abs:2,374,353,"§§ 45, 49 Abs. 4, §§ 56, 56f Abs. 2, § 57 Abs. 2 und § 58 Abs. 2 des Umwandlungsgesetzes",pathMissing
 DeLaw.Gen.l_umwg_1995.ext,umwg_1995,external,para:346/abs:1/nr:1,hgb,,para,331,nr:1,367,346,§ 331 Nr. 1 oder Nr. 1a des Handelsgesetzbuchs,pathMissing
 DeLaw.Gen.l_umwg_1995.ext,umwg_1995,external,para:346/abs:1/nr:1,hgb,,para,331,nr:1a,367,346,§ 331 Nr. 1 oder Nr. 1a des Handelsgesetzbuchs,pathMissing
 DeLaw.Gen.l_urag.ext,urag,external,anlage:1/nr:7,strlschv_2018,,para,62,abs:2,15,1,§ 62 Abs. 2 Strahlenschutzverordnung,pathMissing
