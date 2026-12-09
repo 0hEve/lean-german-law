@@ -1,6 +1,6 @@
 {
  "generatedBy": "tools/check_enabling.py",
- "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data-v2",
+ "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data",
  "note": "executable counts (heuristic); the kernel-proved lists are in Gen/Enabling, see results/enabling-lean.json",
  "laws": 6153,
  "regulations": 2931,

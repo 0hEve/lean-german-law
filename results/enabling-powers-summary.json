@@ -1,6 +1,6 @@
 {
  "generatedBy": "tools/enabling_powers.py",
- "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data-v2",
+ "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data",
  "kind": "observation (executable heuristic), not a fault list",
  "powers": 3662,
  "federalPowers": 3268,

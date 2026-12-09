@@ -1,7 +1,7 @@
 {
  "seed": "20261212",
  "drawnBy": "python3 -I tools/enabling_sample.py 20261212",
- "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data-v2",
+ "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data",
  "readBy": "unit E (hand-read, 2026-12-09/10)",
  "criteria": {
   "law-gone-listed": "correct if the row is an enabling citation (basis or 'in Verbindung mit') of a law that is no longer in force and not in the federal index",

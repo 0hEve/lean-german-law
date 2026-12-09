@@ -109,7 +109,7 @@
   "theorems": 24038,
   "tableModules": 57,
   "checkShards": 96,
-  "refsDir": "../lean-german-law-data-v2/refs",
+  "refsDir": "../lean-german-law-data/refs",
   "refsSnapshot": {
     "files": 6153,
     "bytes": 461246878,
