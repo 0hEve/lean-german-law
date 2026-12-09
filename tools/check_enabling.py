@@ -292,26 +292,43 @@ def no_basis_class(law, segs, text):
 # ---------------------------------------------------------------- main
 
 def resolve_by_date(text, pos, dates_by, laws_by_slug, structs):
-    """'des Gesetzes vom 22. Juni 1954 über den Beitritt ...': the law of
-    that date whose title shares words with the text. Returns slug or
-    None."""
+    """'des Gesetzes vom 22. Juni 1954 über den Beitritt ...', 'des
+    Einlagensicherungs- und Anlegerentschädigungsgesetzes vom 16. Juli
+    1998': the law of the index with exactly that Ausfertigung date
+    (a renamed law keeps it) whose title shares a word with the cited
+    name, or whose GII directory name starts like it ("geschmmg" for the
+    Geschmacksmustergesetz, now Designgesetz); for a bare "des Gesetzes
+    vom ..." / "der Verordnung vom ...", the only law or regulation of
+    that date. Returns slug or None."""
     w = text[pos:pos + 300]
     m = DATE_G.search(w)
-    if not m:
+    if not m or m.start() > 220 or re.search(r"Fassung\s+(?:der\s+Bekanntmachung\s+)?vom\s*$",
+                                             w[:m.start()]):
         return None
     d = iso(m)
     cands = dates_by.get(d, [])
     if not cands:
         return None
-    ws = stems(w)
+    name = w[:m.start()]
+    ws = stems(name + " " + w[m.end():m.end() + 160])
+    folded = re.sub(r"[^a-zäöüß]", "", lawnames.fold(re.sub(r"^\s*(?:des|der)\s+", "", name)))
     scored = []
     for s in cands:
         t = laws_by_slug[s]["title"] or ""
-        k = len(ws & stems(t))
+        k = len(ws & stems(t + " " + (laws_by_slug[s].get("kurztitel") or "")))
+        base = re.sub(r"[^a-zäöüß]", "", re.sub(r"_\d+$", "", s))
+        if len(base) >= 4 and folded.startswith(base[:min(len(base), 6)]):
+            k += 2
         scored.append((k, s))
     scored.sort(reverse=True)
-    if scored[0][0] >= 2 and (len(scored) == 1 or scored[1][0] < scored[0][0]):
+    if scored[0][0] >= 1 and (len(scored) == 1 or scored[1][0] < scored[0][0]):
         return scored[0][1]
+    generic = re.match(r"\s*(?:des|der)\s+(Gesetzes|Verordnung)\s*$", name)
+    if generic:
+        kind = "gesetz" if generic.group(1) == "Gesetzes" else "verordnung"
+        same = [s for s in cands if laws_by_slug[s].get("kind") == kind]
+        if len(same) == 1:
+            return same[0]
     return None
 
 
@@ -355,7 +372,8 @@ class TitleIndex:
             return None
         if n.count(" ") < 3 and not re.search(r"\w{6,}(gesetz|ordnung|verordnung)\b", n):
             return None
-        hits = {s for t, s in self.items if t == n or t.startswith(n + " ")}
+        hits = {s for t, s in self.items if t == n or t.startswith(n + " ")
+                or (len(n) >= 40 and t.startswith(n))}
         if len(hits) == 1:
             return hits.pop()
         return None
@@ -410,8 +428,17 @@ def attribute(r, t, f, own_slug, c):
     if attr and attr.get("kind") == "law":
         # in an Eingangsformel the name after "§ 1 Abs. 1 und des § 2 des X"
         # belongs to every § before it (unit C's attrNotShared does not apply)
-        slug = tgt["slug"] if tgt.get("slug") in c.structs else fc.pick_law(attr["slugs"], c.dates)[0]
-        return slug, None, "explicit", law_text, chain_end
+        slugs = [x for x in attr["slugs"] if x != own_slug] or attr["slugs"]
+        if len(slugs) > 1 and re.search(r"gesetz(?:es|buch|buchs|buches)?$", attr.get("text") or ""):
+            # "des Waffengesetzes": the law, not a regulation named after it
+            laws_only = [x for x in slugs if c.by_slug[x].get("kind") != "verordnung"]
+            slugs = laws_only or slugs
+        slug = tgt["slug"] if tgt.get("slug") in slugs else fc.pick_law(slugs, c.dates)[0]
+        # the dates follow this frame's name, which may stand before the end of
+        # a chain that names several laws ("§ 22 des ALG, des § 2 des FELEG ...")
+        p = t.find(attr.get("text") or "\0", r["offset"])
+        tail = p + len(attr["text"]) if p >= 0 else chain_end
+        return slug, None, "explicit", law_text, tail
     if attr and attr.get("kind") == "oos" and attr.get("cls") == "repealedLaw":
         return None, "repealedListed", "explicit", law_text, chain_end
     if attr and attr.get("kind") == "internal":
@@ -539,7 +566,7 @@ def main():
                 # "nach § 1 Absatz 1 dieser Verordnung": not a basis
                 stat["role_self"] += 1
                 continue
-            if law_text and not date_tail(t, tail_pos):
+            if law_text and not date_tail(t, tail_pos) and how != "explicit":
                 # the name stands after a later chain ("§ 25 Abs. 1 in
                 # Verbindung mit Abs. 2 des BBiG vom 14. August 1969")
                 p2 = t.find(law_text, chain_end)
@@ -558,7 +585,17 @@ def main():
                 "fassAct": tail.get("fassAct") or "",
                 "ctx": t[max(0, r["offset"] - 60):chain_end + 120],
             }
-            if gone == "noLawNamed":
+            if gone == "notFound" and re.match(r"\s*(?:des|der)\s+(?:Gesetzes|Verordnung|"
+                                               r"Bekanntmachung)\s+vom\s+\d", law_text or ""):
+                # "Artikel 28 des Gesetzes vom 16. Juli 1998": an article of an
+                # amending or omnibus act; such acts are not consolidated as
+                # such, so their absence from the index says nothing
+                row_unchecked = "datedActNotInIndex"
+            else:
+                row_unchecked = None
+            if row_unchecked:
+                row["cls"], row["sub"] = "unchecked", row_unchecked
+            elif gone == "noLawNamed":
                 # no law named after the chain and none before it: not read
                 row["cls"], row["sub"] = "unattributed", gone
             elif gone:
@@ -584,25 +621,54 @@ def main():
                 if row["type"] not in ("para", "art", "anlage", "anhang"):
                     status = "notDesignation"
                     row["verdict"] = status
+                elif status == "unitMissing" and row["type"] in ("art", "para") and \
+                        row["type"] not in stt["hasKinds"] and not (
+                            row["type"] == "art" and stt["artCtx"]):
+                    # "Artikel 12 des Gesetzes zur Erleichterung des Übergangs
+                    # ...": an Artikel of an omnibus act whose consolidated text
+                    # (here: the Vorruhestandsgesetz) has §§ only; the Artikel
+                    # cannot be looked up in it; "§ 3 der besonderen Bestimmungen
+                    # (Anlage I ...) im Einigungsvertrag": the Vertrag has no §§
+                    status = "unitTypeAbsent"
+                    row["verdict"] = status
                 law_date = dates.get(tslug) or ""
                 neuf = stt.get("neuf") or ""
                 ausf, bek, fact = row["ausf"], row["bek"], row["fassAct"]
                 version = "current"
+                # is the index date the Ausfertigung of a new law? GII gives
+                # some laws the date of a re-promulgation (GWB: 26.8.1998);
+                # a new law of an old name is marked "Ersetzt G ..." or has a
+                # year in its GII name (bbig_2005)
+                new_law = bool(re.search(r"_\d{4}$", tslug)) or any(
+                    "Ersetzt" in (x.get("text") or "") for x in structs.law(tslug).get("stand") or [])
                 if ausf and law_date and ausf < law_date:
-                    version = "earlierLaw"
+                    version = "earlierLaw" if new_law else "formerVersion"
                 elif bek and law_date and bek < law_date:
-                    version = "earlierLaw"
+                    version = "earlierLaw" if new_law else "formerVersion"
                 elif bek and neuf and bek < neuf:
                     version = "formerVersion"
                 elif fact and neuf and fact < neuf:
                     version = "formerVersion"
                 elif ausf and law_date and ausf > law_date and not bek:
+                    # "des Bundesgrenzschutzgesetzes vom 19. Oktober 1994" read as
+                    # the BGSG of 1972: a later law of that name, not in the
+                    # index under it
                     version = "dateMismatch"
+                elif law_date and law["date"] and law["date"] < law_date and new_law:
+                    # the regulation is older than the law of that name in the
+                    # index: it cannot have cited it ("Bundeslaufbahnverordnung"
+                    # in a regulation of 2023, BLV of 2026)
+                    version = "earlierLaw"
+                    row["earlierBy"] = "regulationOlder"
                 row["version"] = version
                 row["lawDate"] = law_date
                 row["neuf"] = neuf
                 if version == "earlierLaw":
                     row["cls"], row["sub"] = "a", "earlierLaw"
+                elif version == "dateMismatch":
+                    row["cls"], row["sub"] = "unchecked", "dateMismatch"
+                elif status == "unitTypeAbsent":
+                    row["cls"], row["sub"] = "unchecked", status
                 elif version == "formerVersion":
                     row["cls"], row["sub"] = "e", status
                 elif status in ("unitMissing",):

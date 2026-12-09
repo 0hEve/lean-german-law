@@ -143,6 +143,8 @@ RESUME = re.compile(r"(?:,\s*|\s+)(?:auch\s+|jeweils\s+|sowie\s+|und\s+)*(?:in\s
                     r"i\.\s?V\.\s?m\.|auf\s*Grund|aufgrund|verordne[tn]?|wird|werden|"
                     r"im\s+Einvernehmen|mit\s+Zustimmung|nach\s+Anhörung)(?![\wäöüß])"
                     r"|\s[–-]\s+(?:des|der|den|dem)\s|;")
+FASSUNG_ART = re.compile(r"in\s+der\s+Fassung\s+(?:des|der)\s+(?:Artikels?|Art\.|§|Nummer|Nr\.)\s"
+                         r"[^;:]{0,250}?vom\s+" + DATE_RX)
 PAREN_RE = re.compile(r"\((?:[^()]|\([^()]*\))*\)")
 PAREN_HIST = re.compile(r"BGBl|Bundesgesetzbl|Gesetzbl|RGBl|Reichsgesetzbl|GBl|BAnz|"
                         r"Bundesanzeiger|Amtsbl|VkBl|\bS\.\s*\d|"
@@ -169,6 +171,10 @@ def history_spans(text):
         else:
             end = m.end() + len(tail)
         spans.append((m.start(), end))
+    # "in der Fassung des Artikels 3 des Gesetzes über ... vom 16. Juli
+    # 1957": the version the citation refers to, not a basis
+    for m in FASSUNG_ART.finditer(text):
+        spans.append((m.start(), m.end()))
     # relative clauses ending in "worden ist/sind": all of it
     for m in REL_START.finditer(text):
         pos = m.end()

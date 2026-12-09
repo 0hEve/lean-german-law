@@ -99,8 +99,15 @@ def unit_view(law, label, typ, path):
                     continue
                 t.append(f"    ({a['label']}) {(a.get('fulltext') or a['text'])[:700]}")
             return "\n".join(t)
-    near = [u["label"] for u in law["units"] if u["type"] == typ][:400]
-    return f"  [{typ} {label}] not in the law; labels: {' '.join(near[:200])}"
+    labs = [(u["label"], u["repealed"]) for u in law["units"] if u["type"] == typ]
+    num = re.match(r"\d+", label or "")
+    if num:
+        n = int(num.group(0))
+        near = [f"{l}{'(w)' if rep else ''}" for l, rep in labs
+                if re.match(r"\d+", l) and abs(int(re.match(r"\d+", l).group(0)) - n) <= 3]
+    else:
+        near = [l for l, _ in labs[:30]]
+    return f"  [{typ} {label}] not in the law; nearby labels: {' '.join(near)} (of {len(labs)})"
 
 
 def show(name, samples):
@@ -114,7 +121,7 @@ def show(name, samples):
         for it in (it for u in reg["units"] if u["type"] == "eingangsformel"
                    for a in u["absaetze"] for it in a["items"]):
             ef += " | " + it["text"]
-        print("EF:", ef[:1500])
+        print("EF:", ef[:1100])
         print(f"ROW: role={r['role']} how={r['how']} chain=«{r['chain']}» law=«{r['lawText']}» "
               f"-> {r['tslug']} {r['type']} {r['label']} {r['path']} | ausf={r['ausf']} "
               f"bek={r['bek']} lawDate={r.get('lawDate')} neuf={r.get('neuf')} -> {r['cls']}/"
