@@ -1,0 +1,127 @@
+{
+ "per_law": {
+  "gg": {
+   "rules": 117,
+   "units_covered": 26,
+   "units_in_law": 202,
+   "by_kind": {
+    "definition": 1,
+    "duty": 18,
+    "exception": 1,
+    "limitation": 30,
+    "permission": 1,
+    "power": 11,
+    "principle": 3,
+    "procedural": 7,
+    "prohibition": 6,
+    "right": 36,
+    "sanction": 2,
+    "saving": 1
+   },
+   "edges": 123,
+   "edges_internal": 104,
+   "edges_out_of_slice_provision": 13,
+   "edges_other_target": 6,
+   "edges_explicit": 87,
+   "edges_by_rel": {
+    "abweichend": 3,
+    "ausgestaltung": 2,
+    "ausnahme": 11,
+    "beschraenkt": 3,
+    "entsprechend": 3,
+    "ewigkeit": 8,
+    "gesetzesvorbehalt": 7,
+    "nachMassgabe": 1,
+    "qualifiziert": 22,
+    "schrankenSchranke": 4,
+    "unbeschadet": 2,
+    "verfassungsschranke": 10,
+    "verweis": 35,
+    "verwirkung": 8,
+    "vorbehaltlich": 4
+   },
+   "quotes_verified": 117,
+   "edge_words_verified": 123,
+   "satz_verified": 117,
+   "fact_units": 36
+  },
+  "bgb": {
+   "rules": 19,
+   "units_covered": 7,
+   "units_in_law": 2549,
+   "by_kind": {
+    "duty": 6,
+    "exception": 8,
+    "limitation": 3,
+    "right": 2
+   },
+   "edges": 37,
+   "edges_internal": 36,
+   "edges_out_of_slice_provision": 0,
+   "edges_other_target": 1,
+   "edges_explicit": 13,
+   "edges_by_rel": {
+    "abweichend": 1,
+    "ausnahme": 5,
+    "beschraenkt": 3,
+    "entsprechend": 2,
+    "fiktion": 1,
+    "haftungsausschluss": 12,
+    "rechtsfolge": 10,
+    "verweis": 1,
+    "vorbehaltlich": 2
+   },
+   "quotes_verified": 19,
+   "edge_words_verified": 37,
+   "satz_verified": 19,
+   "fact_units": 8
+  },
+  "stgb": {
+   "rules": 17,
+   "units_covered": 8,
+   "units_in_law": 562,
+   "by_kind": {
+    "definition": 3,
+    "exception": 2,
+    "excuse": 4,
+    "justification": 2,
+    "limitation": 2,
+    "sanction": 3,
+    "saving": 1
+   },
+   "edges": 23,
+   "edges_internal": 10,
+   "edges_out_of_slice_provision": 4,
+   "edges_other_target": 9,
+   "edges_explicit": 19,
+   "edges_by_rel": {
+    "ausnahme": 4,
+    "beschraenkt": 3,
+    "entschuldigt": 4,
+    "rechtfertigt": 2,
+    "strafmilderung": 4,
+    "unbeschadet": 1,
+    "verweis": 5
+   },
+   "quotes_verified": 17,
+   "edge_words_verified": 23,
+   "satz_verified": 17,
+   "fact_units": 9
+  }
+ },
+ "problems": [],
+ "kernel": {
+  "GG": {
+   "seconds": 9.2,
+   "ok": true
+  },
+  "BGB": {
+   "seconds": 0.7,
+   "ok": true
+  },
+  "StGB": {
+   "seconds": 0.6,
+   "ok": true
+  }
+ }
+}
