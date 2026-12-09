@@ -276,8 +276,8 @@
   "abs-unnumbered-first": {
    "group": "numbering",
    "kind": "fault",
-   "rows": 12,
-   "laws": 12,
+   "rows": 11,
+   "laws": 11,
    "sample": {
     "size": 12,
     "judged": 12,
@@ -353,8 +353,8 @@
   "item-start": {
    "group": "numbering",
    "kind": "observation",
-   "rows": 3,
-   "laws": 3
+   "rows": 2,
+   "laws": 2
   },
   "item-unmarked": {
    "group": "numbering",

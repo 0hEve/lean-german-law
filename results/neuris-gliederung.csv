@@ -1,0 +1,78 @@
+cls,category,gii,neuris,unit,standSame,giiValue,neurisValue,detail
+gliederung,anlage,agozv_2018,bgbl-1_2018_s1964,Anlage 1,True,,nr:1 nr:2 nr:3 nr:4 nr:5 nr:6 nr:7 nr:8 nr:9 nr:10 nr:11 nr:12,paths GII=0 NeuRIS=23
+gliederung,anlage,arbmdfangausbv,bgbl-1_2012_s1206,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:a bst:b bst:a bst:b,paths GII=0 NeuRIS=88
+gliederung,toc,auslschuldabkag,bgbl-1_1953_s1003,toc,True,bst:a bst:b bst:c rom:I rom:II rom:III bst:a bst:b rom:I rom:II rom:III bst:c,,paths GII=20 NeuRIS=0
+gliederung,anlage,bbfverfv,bgbl-1_2024_346,Anlage 2,True,,nr:1 nr:2 nr:3,paths GII=0 NeuRIS=3
+gliederung,anlage,bbfverfv,bgbl-1_2024_346,Anlage 3,True,,nr:1 nr:2 nr:3 nr:4 nr:1 nr:2 nr:3,paths GII=0 NeuRIS=7
+gliederung,anlage,bedggstv,bgbl-1_1992_s866,Anlage 14,True,,bst:a bst:b bst:i dbst:ii bst:a bst:b,paths GII=0 NeuRIS=6
+gliederung,anlage,bimschv_16,bgbl-1_1990_s1036,Anlage 2,True,,,"paths GII=22 NeuRIS=32; same set, different order or duplicates"
+gliederung,anlage,binschkapausbv,bgbl-1_2022_s271,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:l,paths GII=0 NeuRIS=195
+gliederung,anlage,bwo_1985,bgbl-1_1985_s1769,Anlage 9,True,,nr:1 nr:2,paths GII=0 NeuRIS=2
+gliederung,anlage,deckregv,bgbl-1_2006_s2074,Anlage 2,True,,bst:a bst:b bst:c bst:a bst:b,paths GII=0 NeuRIS=5
+gliederung,anlage,deckregv,bgbl-1_2006_s2074,Anlage 3,True,,bst:a bst:b bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=6
+gliederung,anlage,ebo,bgbl-2_1967_s1563,Anlage 5,True,,,"paths GII=8 NeuRIS=15; same set, different order or duplicates"
+gliederung,anlage,emslotsv_2003,banz_2003_41-3702,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:a bst:b,paths GII=0 NeuRIS=15
+gliederung,anlage,famgkg,bgbl-1_2008_s2666,Anlage 1,True,,nr:1 nr:1/bst:a nr:1/bst:b nr:1/bst:c nr:2 nr:3 nr:4 nr:1 nr:1/bst:a nr:1/bst:b nr:2 nr:3,paths GII=0 NeuRIS=56
+gliederung,anlage,flugfunkv_2008,bgbl-1_2008_s1742,Anlage 2,True,,bst:a bst:b bst:c bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:a bst:b,paths GII=0 NeuRIS=19
+gliederung,anlage,flugmechausbv_2013,bgbl-1_2013_s1890,Anlage 1,True,,,"paths GII=44 NeuRIS=136; same set, different order or duplicates"
+gliederung,anlage,fotomedfachausbv,bgbl-1_2008_s457,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:d bst:e bst:a,paths GII=0 NeuRIS=116
+gliederung,anlage,gastroausbv,bgbl-1_2022_s349,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:a,paths GII=0 NeuRIS=104
+gliederung,anlage,gastroausbv,bgbl-1_2022_s349,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:a,paths GII=0 NeuRIS=139
+gliederung,anlage,gastroausbv,bgbl-1_2022_s349,Anlage 3,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:a,paths GII=0 NeuRIS=141
+gliederung,anlage,gastroausbv,bgbl-1_2022_s349,Anlage 4,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=17
+gliederung,anlage,geoitausbv,bgbl-1_2010_s694,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:a bst:b,paths GII=0 NeuRIS=113
+gliederung,anlage,geoitausbv,bgbl-1_2010_s694,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:a bst:b,paths GII=0 NeuRIS=106
+gliederung,anlage,gkg_2004,bgbl-1_2004_s718,Anlage 1,True,,nr:1 nr:1/bst:a nr:1/bst:b nr:1/bst:c nr:1/bst:d nr:1/bst:e nr:2 nr:3 nr:4 nr:1 nr:1/bst:a nr:1/bst:b,paths GII=0 NeuRIS=187
+gliederung,anlage,holzmechausbv_2015,bgbl-1_2015_s738,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:f bst:g,paths GII=0 NeuRIS=183
+gliederung,anlage,holzmechausbv_2015,bgbl-1_2015_s738,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=22
+gliederung,anlage,hotelausbv,bgbl-1_2022_s314,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:a,paths GII=0 NeuRIS=177
+gliederung,anlage,hotelausbv,bgbl-1_2022_s314,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:a,paths GII=0 NeuRIS=184
+gliederung,anlage,hotelausbv,bgbl-1_2022_s314,Anlage 3,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=17
+gliederung,anlage,indelausbv_2007,bgbl-1_2007_s1678,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:a bst:b bst:c,paths GII=0 NeuRIS=89
+gliederung,anlage,indelausbv_2007,bgbl-1_2007_s1678,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:a bst:b bst:c,paths GII=0 NeuRIS=223
+gliederung,anlage,indelausbv_2007,bgbl-1_2007_s1678,Anlage 3,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:a bst:b bst:c bst:d bst:e,paths GII=0 NeuRIS=237
+gliederung,anlage,indelausbv_2007,bgbl-1_2007_s1678,Anlage 4,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:a bst:b bst:c bst:d bst:e,paths GII=0 NeuRIS=212
+gliederung,anlage,indelausbv_2007,bgbl-1_2007_s1678,Anlage 5,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:f bst:g,paths GII=0 NeuRIS=207
+gliederung,anlage,indelausbv_2007,bgbl-1_2007_s1678,Anlage 6,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:d bst:e bst:f,paths GII=0 NeuRIS=202
+gliederung,anlage,indelausbv_2007,bgbl-1_2007_s1678,Anlage 7,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:a bst:b,paths GII=0 NeuRIS=37
+gliederung,anlage,indmetausbv_2007,bgbl-1_2007_s1599,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=214
+gliederung,anlage,indmetausbv_2007,bgbl-1_2007_s1599,Anlage 3,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:a bst:b bst:c bst:d bst:e,paths GII=0 NeuRIS=269
+gliederung,anlage,indmetausbv_2007,bgbl-1_2007_s1599,Anlage 4,True,,bst:a bst:b bst:c bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c,paths GII=0 NeuRIS=249
+gliederung,anlage,indmetausbv_2007,bgbl-1_2007_s1599,Anlage 5,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=242
+gliederung,anlage,indmetausbv_2007,bgbl-1_2007_s1599,Anlage 6,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:d bst:a bst:b,paths GII=0 NeuRIS=203
+gliederung,anlage,indmetausbv_2007,bgbl-1_2007_s1599,Anlage 7,True,,bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c,paths GII=0 NeuRIS=43
+gliederung,anlage,kfbaumechausbv,bgbl-1_2023_120,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:d bst:e bst:f,paths GII=0 NeuRIS=341
+gliederung,anlage,kfbaumechausbv,bgbl-1_2023_120,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=12
+gliederung,anlage,kochausbv_2022,bgbl-1_2022_s398,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=158
+gliederung,anlage,kochausbv_2022,bgbl-1_2022_s398,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g,paths GII=0 NeuRIS=7
+gliederung,anlage,kstofftechausbv,bgbl-1_2023_151,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:d bst:e bst:f,paths GII=0 NeuRIS=313
+gliederung,anlage,kstofftechausbv,bgbl-1_2023_151,Anlage 2,True,,bst:a bst:b bst:c bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:d bst:e,paths GII=0 NeuRIS=13
+gliederung,anlage,kstofftechausbv,bgbl-1_2023_151,Anlage 3,True,,bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:a bst:b bst:c bst:d bst:e,paths GII=0 NeuRIS=12
+gliederung,anlage,mechatronikerausbv,bgbl-1_2011_s1516,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:a bst:b bst:c,paths GII=0 NeuRIS=165
+gliederung,anlage,mechatronikerausbv,bgbl-1_2011_s1516,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:a bst:b,paths GII=0 NeuRIS=50
+gliederung,anlage,musikfachhausbv,bgbl-1_2009_s654,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:a bst:b bst:c,paths GII=0 NeuRIS=181
+gliederung,toc,patg,hist_1936_0505-420-1,toc,True,nr:1 nr:2 nr:3 nr:1 nr:2 nr:3 nr:4,,paths GII=7 NeuRIS=0
+gliederung,anlage,persdienstlausbv,bgbl-1_2008_s233,Anlage 1,True,,bst:a bst:b bst:c bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=104
+gliederung,anlage,prodtechausbv,bgbl-1_2008_s1034,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:f bst:a,paths GII=0 NeuRIS=135
+gliederung,anlage,prodtechausbv,bgbl-1_2008_s1034,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:a bst:b bst:c,paths GII=0 NeuRIS=134
+gliederung,anlage,pwmausbv,bgbl-1_2018_s414,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:l,paths GII=0 NeuRIS=156
+gliederung,anlage,pwmausbv,bgbl-1_2018_s414,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:f bst:g,paths GII=0 NeuRIS=15
+gliederung,anlage,qfuv,bgbl-1_2024_24,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:a bst:b,paths GII=0 NeuRIS=60
+gliederung,anlage,reisekfmausbv_2011,bgbl-1_2011_s953,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:a,paths GII=0 NeuRIS=157
+gliederung,anlage,rohmilchg_tv,bgbl-1_2021_s47,Anlage 3,True,,,"paths GII=37 NeuRIS=74; same set, different order or duplicates"
+gliederung,anlage,sportbootvermv-bin2000,bgbl-1_2000_s572,Anlage 5,True,,nr:1 nr:2 nr:3 nr:4 nr:5 nr:1 nr:2 nr:3 nr:1 nr:2 nr:3 nr:4,paths GII=0 NeuRIS=22
+gliederung,anlage,stfachangausbv_2023,bgbl-1_2022_s1390,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:i bst:j bst:k bst:l,paths GII=0 NeuRIS=102
+gliederung,anlage,stvo_2013,bgbl-1_2013_s367,Anlage 2,True,,nr:1 nr:2 nr:3 nr:3/bst:a nr:3/bst:b nr:4 nr:1 nr:2 nr:1 nr:2 nr:3 nr:1,paths GII=0 NeuRIS=99
+gliederung,anlage,stvo_2013,bgbl-1_2013_s367,Anlage 3,True,,nr:1 nr:2 nr:1 nr:2 nr:2/bst:a nr:2/bst:b nr:2/bst:c nr:2/bst:d nr:2/bst:e nr:2/bst:f nr:3 nr:3/bst:a,paths GII=0 NeuRIS=59
+gliederung,anlage,stvo_2013,bgbl-1_2013_s367,Anlage 4,True,,nr:1 nr:2,paths GII=0 NeuRIS=2
+gliederung,anlage,stvzo_2012,bgbl-1_2012_s679,Anlage XXII,True,,,"paths GII=84 NeuRIS=99; same set, different order or duplicates"
+gliederung,anlage,stvzo_2012,bgbl-1_2012_s679,anhang,True,,bst:a bst:a bst:b bst:a bst:a bst:b bst:c bst:a bst:b bst:c bst:d bst:e,paths GII=0 NeuRIS=316
+gliederung,anlage,textilgestausbv,bgbl-1_2011_s1178,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:g bst:h bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=180
+gliederung,anlage,textilgestausbv,bgbl-1_2011_s1178,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:f bst:g,paths GII=0 NeuRIS=17
+gliederung,anlage,tpdesign_tsysplausbv,bgbl-1_2011_s1215,Anlage 1,True,,,"paths GII=113 NeuRIS=140; same set, different order or duplicates"
+gliederung,anlage,trinkwv_2023,bgbl-1_2023_159-2,Anlage 5,True,,bst:a bst:b,paths GII=0 NeuRIS=2
+gliederung,anlage,verkehkflausbv,bgbl-1_2017_s458,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:d bst:e bst:f,paths GII=0 NeuRIS=102
+gliederung,anlage,verkehkflausbv,bgbl-1_2017_s458,Anlage 2,True,,bst:a bst:b bst:c bst:d bst:e bst:f bst:a bst:b bst:c bst:d bst:e bst:f,paths GII=0 NeuRIS=177
+gliederung,toc,weing_1994,bgbl-1_1994_s1467,toc,True,nr:1 nr:2 nr:3 nr:4 nr:5 nr:6 nr:7 nr:8 nr:9 nr:10 nr:11,,paths GII=11 NeuRIS=0
+gliederung,anlage,werkstoffprausbv,bgbl-1_2013_s1693,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:d bst:a bst:b bst:c bst:d,paths GII=0 NeuRIS=219
+gliederung,anlage,weser_jadelotsv_2003,banz_2003_41-3703,Anlage 1,True,,bst:a bst:b bst:c bst:d bst:e bst:a bst:b bst:c bst:d bst:e bst:a bst:b,paths GII=0 NeuRIS=35

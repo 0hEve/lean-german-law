@@ -1,0 +1,721 @@
+{
+ "seed": 20261212,
+ "perFile": 40,
+ "minPerForm": 8,
+ "note": "shareReal counts unclear rows as not real; wilson95 is the 95 % Wilson score interval of the sample share. Per-file shares are unweighted sample shares; 'weightedShareReal' reweights the form strata to the population sizes.",
+ "files": {
+  "unit-missing": {
+   "population": {
+    "external": 1201,
+    "internal": 710
+   },
+   "all": {
+    "n": 40,
+    "real": 17,
+    "artefact": 23,
+    "unclear": 0,
+    "shareReal": 0.425,
+    "wilson95": [
+     0.285,
+     0.578
+    ],
+    "shareRealOfDecided": 0.425,
+    "wilson95OfDecided": [
+     0.285,
+     0.578
+    ]
+   },
+   "byForm": {
+    "internal": {
+     "n": 15,
+     "real": 0,
+     "artefact": 15,
+     "unclear": 0,
+     "shareReal": 0.0,
+     "wilson95": [
+      0.0,
+      0.204
+     ],
+     "shareRealOfDecided": 0.0,
+     "wilson95OfDecided": [
+      0.0,
+      0.204
+     ]
+    },
+    "external": {
+     "n": 25,
+     "real": 17,
+     "artefact": 8,
+     "unclear": 0,
+     "shareReal": 0.68,
+     "wilson95": [
+      0.484,
+      0.828
+     ],
+     "shareRealOfDecided": 0.68,
+     "wilson95OfDecided": [
+      0.484,
+      0.828
+     ]
+    }
+   },
+   "weightedShareReal": 0.427,
+   "realClasses": {
+    "stale-historical": 10,
+    "stale-law-replaced": 5,
+    "dangling-unknown": 1,
+    "stale-renumbered": 1
+   }
+  },
+  "path-missing": {
+   "population": {
+    "external": 1444,
+    "relative": 520,
+    "internal": 360
+   },
+   "all": {
+    "n": 40,
+    "real": 20,
+    "artefact": 20,
+    "unclear": 0,
+    "shareReal": 0.5,
+    "wilson95": [
+     0.352,
+     0.648
+    ],
+    "shareRealOfDecided": 0.5,
+    "wilson95OfDecided": [
+     0.352,
+     0.648
+    ]
+   },
+   "byForm": {
+    "internal": {
+     "n": 8,
+     "real": 6,
+     "artefact": 2,
+     "unclear": 0,
+     "shareReal": 0.75,
+     "wilson95": [
+      0.409,
+      0.929
+     ],
+     "shareRealOfDecided": 0.75,
+     "wilson95OfDecided": [
+      0.409,
+      0.929
+     ]
+    },
+    "external": {
+     "n": 24,
+     "real": 14,
+     "artefact": 10,
+     "unclear": 0,
+     "shareReal": 0.583,
+     "wilson95": [
+      0.388,
+      0.755
+     ],
+     "shareRealOfDecided": 0.583,
+     "wilson95OfDecided": [
+      0.388,
+      0.755
+     ]
+    },
+    "relative": {
+     "n": 8,
+     "real": 0,
+     "artefact": 8,
+     "unclear": 0,
+     "shareReal": 0.0,
+     "wilson95": [
+      0.0,
+      0.324
+     ],
+     "shareRealOfDecided": 0.0,
+     "wilson95OfDecided": [
+      0.0,
+      0.324
+     ]
+    }
+   },
+   "weightedShareReal": 0.479,
+   "realClasses": {
+    "stale-renumbered": 10,
+    "stale-historical": 5,
+    "drafting-error": 2,
+    "dangling-unknown": 1,
+    "not-yet-in-force": 1,
+    "stale-law-replaced": 1
+   }
+  },
+  "repealed-target": {
+   "population": {
+    "external": 2098,
+    "internal": 629,
+    "relative": 3
+   },
+   "all": {
+    "n": 40,
+    "real": 35,
+    "artefact": 5,
+    "unclear": 0,
+    "shareReal": 0.875,
+    "wilson95": [
+     0.739,
+     0.945
+    ],
+    "shareRealOfDecided": 0.875,
+    "wilson95OfDecided": [
+     0.739,
+     0.945
+    ]
+   },
+   "byForm": {
+    "internal": {
+     "n": 8,
+     "real": 6,
+     "artefact": 2,
+     "unclear": 0,
+     "shareReal": 0.75,
+     "wilson95": [
+      0.409,
+      0.929
+     ],
+     "shareRealOfDecided": 0.75,
+     "wilson95OfDecided": [
+      0.409,
+      0.929
+     ]
+    },
+    "external": {
+     "n": 29,
+     "real": 29,
+     "artefact": 0,
+     "unclear": 0,
+     "shareReal": 1.0,
+     "wilson95": [
+      0.883,
+      1.0
+     ],
+     "shareRealOfDecided": 1.0,
+     "wilson95OfDecided": [
+      0.883,
+      1.0
+     ]
+    },
+    "relative": {
+     "n": 3,
+     "real": 0,
+     "artefact": 3,
+     "unclear": 0,
+     "shareReal": 0.0,
+     "wilson95": [
+      0.0,
+      0.561
+     ],
+     "shareRealOfDecided": 0.0,
+     "wilson95OfDecided": [
+      0.0,
+      0.561
+     ]
+    }
+   },
+   "weightedShareReal": 0.941,
+   "realClasses": {
+    "stale-historical": 27,
+    "stale-repeal": 8
+   }
+  },
+  "duplicate-designation": {
+   "population": {
+    "": 38
+   },
+   "all": {
+    "n": 38,
+    "real": 7,
+    "artefact": 31,
+    "unclear": 0,
+    "shareReal": 0.184,
+    "wilson95": [
+     0.092,
+     0.334
+    ],
+    "shareRealOfDecided": 0.184,
+    "wilson95OfDecided": [
+     0.092,
+     0.334
+    ]
+   },
+   "byForm": {
+    "-": {
+     "n": 38,
+     "real": 7,
+     "artefact": 31,
+     "unclear": 0,
+     "shareReal": 0.184,
+     "wilson95": [
+      0.092,
+      0.334
+     ],
+     "shareRealOfDecided": 0.184,
+     "wilson95OfDecided": [
+      0.092,
+      0.334
+     ]
+    }
+   },
+   "weightedShareReal": 0.184,
+   "realClasses": {
+    "duplicate-numbering": 5,
+    "gii-consolidation": 2
+   },
+   "byDistinctKey": {
+    "n": 20,
+    "real": 7,
+    "artefact": 13,
+    "shareReal": 0.35,
+    "wilson95": [
+     0.181,
+     0.567
+    ]
+   }
+  }
+ },
+ "populationIndicators": {
+  "unit-missing": {
+   "rows": 1911,
+   "targetEinigVtrAnlage": 642,
+   "citingEingangsformel": 198,
+   "executableResolved": 730
+  },
+  "path-missing": {
+   "rows": 2324,
+   "targetEinigVtrAnlage": 0,
+   "citingEingangsformel": 205,
+   "executableResolved": 4
+  },
+  "repealed-target": {
+   "rows": 2730,
+   "targetEinigVtrAnlage": 0,
+   "citingEingangsformel": 169,
+   "executableResolved": 16
+  }
+ },
+ "faultKindWrong": [
+  "P06",
+  "U28",
+  "U29",
+  "U30",
+  "U34",
+  "U35",
+  "U36"
+ ],
+ "artefactCausesCitations": [
+  {
+   "cause": "einigvtr-anlage-heading",
+   "count": 11,
+   "rows": [
+    "U02",
+    "U03",
+    "U04",
+    "U05",
+    "U06",
+    "U07",
+    "U08",
+    "U09",
+    "U25",
+    "U31",
+    "U33"
+   ],
+   "byFile": {
+    "unit-missing": 11
+   },
+   "example": {
+    "id": "U02",
+    "law": "einigvtr",
+    "site": "art:11",
+    "text": "Anlage I",
+    "note": "EinigVtr Art 11 cites Anlage I. Anlage I exists; GII splits it into chapter norms (\"Anlage I Kap I\" ...), so the model has no key \"Anlage I\"."
+   }
+  },
+  {
+   "cause": "eingangsformel-historical",
+   "count": 6,
+   "rows": [
+    "P11",
+    "P15",
+    "P22",
+    "P24",
+    "P25",
+    "U40"
+   ],
+   "byFile": {
+    "path-missing": 5,
+    "unit-missing": 1
+   },
+   "example": {
+    "id": "P11",
+    "law": "atav_2009",
+    "site": "eingangsformel",
+    "text": "§ 11 Absatz 1 Nummer 6 und Absatz 2 des Atomgesetzes",
+    "note": "AtAV 2009 Eingangsformel cites \"§ 11 Absatz 1 Nummer 6 ... des Atomgesetzes, der durch Artikel 1 Nummer 10 des Gesetzes vom 6. April 1998 eingefügt wurde\". AtG § 11 Abs 1 now ends at Nr 4. An enabling clause states the legal basis at the time of enactment (and here even names the version); not a loose end of the operative law."
+   }
+  },
+  {
+   "cause": "pinned-version-missed",
+   "count": 6,
+   "rows": [
+    "P20",
+    "P31",
+    "P32",
+    "R08",
+    "U15",
+    "U27"
+   ],
+   "byFile": {
+    "path-missing": 3,
+    "repealed-target": 1,
+    "unit-missing": 2
+   },
+   "example": {
+    "id": "P20",
+    "law": "hdlregvfg",
+    "site": "para:9/abs:5",
+    "text": "§ 8a Abs. 3 oder Abs. 4 des Handelsgesetzbuchs",
+    "note": "HdlRegVfg § 9 Abs 5 cites \"§ 8a Abs. 3 oder Abs. 4 HGB in der bis zum Inkrafttreten des Gesetzes über elektronische Handelsregister ... am 1. Januar 2007 geltenden Fassung\": explicit reference to a former version."
+   }
+  },
+  {
+   "cause": "relative-belongs-to-named-instrument",
+   "count": 5,
+   "rows": [
+    "P33",
+    "P34",
+    "P35",
+    "P36",
+    "P39"
+   ],
+   "byFile": {
+    "path-missing": 5
+   },
+   "example": {
+    "id": "P33",
+    "law": "gpsgv_2",
+    "site": "para:16/abs:1",
+    "text": "Nummer 2",
+    "note": "GPSGV 2 § 16 Abs 1: \"Modul B, Nummer 2, zweiter Gedankenstrich des Beschlusses Nr. 768/2008/EG\". The Nummer belongs to the EU decision named after it, not to § 16 of the citing ordinance."
+   }
+  },
+  {
+   "cause": "duplicate-designation-wrong-unit",
+   "count": 3,
+   "rows": [
+    "R38",
+    "R39",
+    "R40"
+   ],
+   "byFile": {
+    "repealed-target": 3
+   },
+   "example": {
+    "id": "R38",
+    "law": "verkfing",
+    "site": "art:4/abs:4/nr:1",
+    "text": "Absatzes 1",
+    "note": "VerkFinG Art 4 (Abschnitt III) Abs 4 Nr 1: \"Betriebe im Sinne des Absatzes 1\" refers to its own Abs 1, which exists. VerkFinG restarts Art numbering per Abschnitt (Art 4 occurs in Abschnitt II as \"-\", III and IV); the key (art, 4) resolves to the repealed Abschnitt II unit."
+   }
+  },
+  {
+   "cause": "anlage-suffix-designation",
+   "count": 2,
+   "rows": [
+    "U13",
+    "U14"
+   ],
+   "byFile": {
+    "unit-missing": 2
+   },
+   "example": {
+    "id": "U13",
+    "law": "sprengv_2",
+    "site": "anhang/nr:4.1",
+    "text": "Anlagen 6 und 7",
+    "note": "2. SprengV Anhang 4.1 cites \"Anlagen 6 und 7\"; they exist as \"Anlage 6 zum Anhang\" / \"Anlage 7 zum Anhang\". The model does not key them as Anlage 6/7."
+   }
+  },
+  {
+   "cause": "dieses-gesetzes-other-law",
+   "count": 2,
+   "rows": [
+    "U10",
+    "U11"
+   ],
+   "byFile": {
+    "unit-missing": 2
+   },
+   "example": {
+    "id": "U10",
+    "law": "fin_ndg_1967",
+    "site": "art:12/nr:1",
+    "text": "§§ 44 und 44a dieses Gesetzes",
+    "note": "FinÄndG 1967 Art 12 is a Maßgabe to the Bundesrückerstattungsgesetz named at its start; \"§§ 44 und 44a dieses Gesetzes\" means BRüG §§ 44, 44a, not the FinÄndG."
+   }
+  },
+  {
+   "cause": "law-misattributed",
+   "count": 2,
+   "rows": [
+    "U22",
+    "U32"
+   ],
+   "byFile": {
+    "unit-missing": 2
+   },
+   "example": {
+    "id": "U22",
+    "law": "ersatzbaustoffv",
+    "site": "anlage:8",
+    "text": "Anlage 2 oder 3 EBV",
+    "note": "ErsatzbaustoffV Anlage 8 form cites \"Anlage 2 oder 3 EBV\", meaning the ErsatzbaustoffV itself (informal short form). The resolver mapped EBV to EntgBV (lawAmbiguous ebv/entgbv). ErsatzbaustoffV Anlage 2 and 3 exist."
+   }
+  },
+  {
+   "cause": "non-citation-number",
+   "count": 2,
+   "rows": [
+    "P38",
+    "P40"
+   ],
+   "byFile": {
+    "path-missing": 2
+   },
+   "example": {
+    "id": "P38",
+    "law": "natpm_ritzv",
+    "site": "para:2/abs:2/nr:1/bst:k",
+    "text": "Nr. 3138",
+    "note": "NatPMüritzV § 2 Abs 2 Nr 1 k: \"bis zum Schlag Nr. 3138\" is a field (Schlag) number of an LPG in a boundary description, not a provision."
+   }
+  },
+  {
+   "cause": "article-with-paras-heading",
+   "count": 1,
+   "rows": [
+    "U39"
+   ],
+   "byFile": {
+    "unit-missing": 1
+   },
+   "example": {
+    "id": "U39",
+    "law": "zag_2018",
+    "site": "para:60/abs:2",
+    "text": "§§ 675c bis 676c des Bürgerlichen Gesetzbuchs oder Artikel 248 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche",
+    "note": "ZAG § 60 cites Artikel 248 EGBGB. Art 248 EGBGB exists: GII prints it as a heading over its §§ 1 to 19 (Informationspflichten bei Zahlungsdiensten); the model keeps it only as anlageCtx \"Art 248\", not as an Art key."
+   }
+  },
+  {
+   "cause": "citing-text-repealed",
+   "count": 1,
+   "rows": [
+    "P17"
+   ],
+   "byFile": {
+    "path-missing": 1
+   },
+   "example": {
+    "id": "P17",
+    "law": "einigvtr",
+    "site": "anlage:II Kap III D I/abs:2/nr:2/bst:b",
+    "text": "§ 243 Abs. 1 oder 2, §§ 244, 245, 246, 247 Abs. 1 oder 2, §§ 248, 249 Abs. 1 Satz 1 oder Abs. 3, § 250 Abs. 1 Satz 1 oder Abs. 2 oder § 251 des Handelsgesetzbuchs",
+    "note": "EinigVtr Anlage II Kap III D I Nr 2 cites HGB § 249 Abs 3 (repealed 2009). The GII footnote says this part (Abschn. I Nr. 2, printed in italics) was itself repealed by G v. 30.1.2002. The citing text is no longer law, so this is not a loose end in force."
+   }
+  },
+  {
+   "cause": "compound-item-label-misread",
+   "count": 1,
+   "rows": [
+    "P01"
+   ],
+   "byFile": {
+    "path-missing": 1
+   },
+   "example": {
+    "id": "P01",
+    "law": "_blg_1",
+    "site": "para:21a/abs:2",
+    "text": "§ 10 Ziff. 1, 2, 3a und 3c",
+    "note": "ÜblG 1 § 21a Abs 2 cites \"§ 10 Ziff. 1, 2, 3a und 3c\". § 10 has Nr. 1, 2, 3 with Buchstaben a to c under Nr. 3; \"3c\" means Nr. 3 Buchst. c, which exists. The parser read it as an item \"3c\"."
+   }
+  },
+  {
+   "cause": "indirect-law-naming",
+   "count": 1,
+   "rows": [
+    "P07"
+   ],
+   "byFile": {
+    "path-missing": 1
+   },
+   "example": {
+    "id": "P07",
+    "law": "npbefvmvk",
+    "site": "para:10",
+    "text": "§ 6 Abs. 4 Nr. 12, § 8",
+    "note": "NPBefVMVK § 10 repeals \"§ 6 Abs. 4 Nr. 12, § 8 der in § 1 Abs. 1 Nr. 3 genannten Verordnung\": the target is another Verordnung named indirectly via § 1 Abs 1 Nr 3, not this Verordnung. Taken as internal."
+   }
+  },
+  {
+   "cause": "law-name-not-recognised",
+   "count": 1,
+   "rows": [
+    "U12"
+   ],
+   "byFile": {
+    "unit-missing": 1
+   },
+   "example": {
+    "id": "U12",
+    "law": "spraug",
+    "site": "para:28/abs:1",
+    "text": "§ 126a Absatz 2",
+    "note": "SprAuG § 28 Abs 1 cites \"§ 126a Absatz 2 des Bürgerlichen Gesetzesbuchs\" (typo in the official text for Gesetzbuchs). The parser did not recognise the misspelt name and took it as internal. BGB § 126a Abs. 2 exists. (The typo itself is a real drafting slip, but the cited target exists.)"
+   }
+  },
+  {
+   "cause": "law-named-in-list-lead-in",
+   "count": 1,
+   "rows": [
+    "R06"
+   ],
+   "byFile": {
+    "repealed-target": 1
+   },
+   "example": {
+    "id": "R06",
+    "law": "strsaareg",
+    "site": "para:45/abs:1/nr:3/bst:k",
+    "text": "§ 31 Abs. 3 Ziff. 3",
+    "note": "StRSaarEG § 45 Abs 1 Nr 3 k: \"der in § 31 Abs. 3 Ziff. 3 bezeichnete Betrag\". Nr 3 is headed \"Vorschriften der Lohnsteuer-Durchführungsverordnung in der für 1959 geltenden Fassung\", so the target is LStDV 1959 § 31, not StRSaarEG § 31 (which is inside the repealed range §§ 9 to 41)."
+   }
+  },
+  {
+   "cause": "omitted-articles-placeholder",
+   "count": 1,
+   "rows": [
+    "U01"
+   ],
+   "byFile": {
+    "unit-missing": 1
+   },
+   "example": {
+    "id": "U01",
+    "law": "bausfamtg",
+    "site": "art:7",
+    "text": "Artikel 3 und 4",
+    "note": "BAusfAmtG Art 7 cites Art 3 and 4 of the same Mantelgesetz. GII prints them as the textless placeholder \"Art 2 bis 6\" (spent amending articles not reproduced). They exist in the law; the model drops the textless range heading."
+   }
+  },
+  {
+   "cause": "pinned-version-flag-ignored",
+   "count": 1,
+   "rows": [
+    "P21"
+   ],
+   "byFile": {
+    "path-missing": 1
+   },
+   "example": {
+    "id": "P21",
+    "law": "hgbeg",
+    "site": "art:68",
+    "text": "§ 285 Nummer 9, § 286 Absatz 5 Satz 1, § 289 Absatz 2 Nummer 5, § 314 Absatz 1 Nummer 6, Absatz 2 und § 315 Absatz 2 Nummer 4 des Handelsgesetzbuchs",
+    "note": "HGBEG Art 68 cites \"§ 289 Absatz 2 Nummer 5 HGB in der Fassung des Gesetzes zur Angemessenheit der Vorstandsvergütung vom 31. Juli 2009\". The parser set pinnedVersion, but the row was still checked against the current HGB (status pathMissing, not skipped)."
+   }
+  },
+  {
+   "cause": "relative-prefix-dropped",
+   "count": 1,
+   "rows": [
+    "P37"
+   ],
+   "byFile": {
+    "path-missing": 1
+   },
+   "example": {
+    "id": "P37",
+    "law": "karbv",
+    "site": "para:13/abs:3",
+    "text": "Nummer 3 Buchstabe b",
+    "note": "KARBV § 13 Abs 3: \"dem Posten unter Absatz 1 Gliederungsziffer I Nummer 3 Buchstabe b\". The target (Abs 1, I, Nr 3 b \"Mittelabflüsse aus Anteilschein-Rücknahmen\") exists; the parser dropped \"Absatz 1 Gliederungsziffer I\" and resolved \"Nummer 3 Buchstabe b\" against the citing Absatz 3."
+   }
+  }
+ ],
+ "artefactCausesDuplicates": [
+  {
+   "cause": "numbering-restart-context",
+   "count": 30,
+   "rows": [
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D14",
+    "D15",
+    "D16",
+    "D17",
+    "D18",
+    "D19",
+    "D20",
+    "D21",
+    "D22",
+    "D23",
+    "D24",
+    "D25",
+    "D26",
+    "D27",
+    "D28",
+    "D29",
+    "D30",
+    "D31",
+    "D32",
+    "D33",
+    "D34",
+    "D35",
+    "D36",
+    "D37"
+   ],
+   "byFile": {
+    "duplicate-designation": 30
+   },
+   "example": {
+    "id": "D06",
+    "law": "lwaltschv",
+    "site": "",
+    "text": "Anlage 1 | Anlage 1",
+    "note": "LwAltschV has two Anhänge (Kalenderjahr / Wirtschaftsjahr), each followed by its own Anlagen 1, 2, 3, 4.1, 4.2, 4.3. \"Anlage 1\" restarts per Anhang; the model has no Anhang context for these Anlagen."
+   }
+  },
+  {
+   "cause": "gii-split-unit",
+   "count": 1,
+   "rows": [
+    "D02"
+   ],
+   "byFile": {
+    "duplicate-designation": 1
+   },
+   "example": {
+    "id": "D02",
+    "law": "btgo_2025",
+    "site": "",
+    "text": "Anlage 5 | Anlage 5",
+    "note": "BTGO 2025 Anlage 5 is one Anlage (Immunitätsangelegenheiten) in two parts, the Beschluss and the Grundsätze; GII publishes them as two documents \"Anlage 5\" with texts \"BTGO2025Anl 5/Bes\" and \"5/Grds\". Not two Anlagen with the same number."
+   }
+  }
+ ],
+ "unclear": []
+}

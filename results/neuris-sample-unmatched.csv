@@ -1,0 +1,41 @@
+sampleId,cls,category,gii,neuris,unit,standSame,giiValue,neurisValue,detail
+N-unmatched-01,unmatched,candidate,itfg,,,,ITFG | Gesetz zur Errichtung eines Sondervermögens „Investitions- und Tilgungsfonds“ | 2009-03-02,,only in GII
+N-unmatched-02,unmatched,candidate,natsgvessertalv,,,,NatSGVessertalV | Verordnung über die Festsetzung von Naturschutzgebieten und einem Landschaftsschutzgebiet von zentraler Bedeutung mit der Gesamtbezeichnung &quot;Bios | 1990-09-12,,only in GII
+N-unmatched-03,unmatched,candidate,regzenserpg,,,,RegZensErpG | Gesetz zur Erprobung von Verfahren eines Registerzensus | 2021-06-09,,only in GII
+N-unmatched-04,unmatched,candidate,umstg,,,,UmstG | Drittes Gesetz zur Neuordnung des Geldwesens | 1948-06-20,,only in GII
+N-unmatched-05,unmatched,candidate,heilvfv_2020,,,,HeilVfV 2020 | Verordnung über die Durchführung von Heilverfahren nach § 33 des Beamtenversorgungsgesetzes | 2020-11-09,,only in GII
+N-unmatched-06,unmatched,candidate,luftvodv_162,,,,LuftVODV 162 | Hundertzweiundsechzigste Durchführungsverordnung zur Luftverkehrs-Ordnung (Festlegung von Flugverfahren für An- und Abflüge nach Instrumentenflugregel | 1995-12-29,,only in GII
+N-unmatched-07,unmatched,candidate,altersverserhv_2,,,,AltersVersErhV 2 | Zweite Verordnung zur Durchführung einer Erhebung über Arten und Umfang der betrieblichen Altersversorgung | 1977-04-06,,only in GII
+N-unmatched-08,unmatched,candidate,gapkondg,,,,GAPKondG | Gesetz zur Durchführung der im Rahmen der Gemeinsamen Agrarpolitik geltenden Konditionalität | 2021-07-16,,only in GII
+N-unmatched-09,unmatched,candidate,entsorgfondsg,,,,EntsorgFondsG | Gesetz zur Errichtung eines Fonds zur Finanzierung der kerntechnischen Entsorgung | 2017-01-27,,only in GII
+N-unmatched-10,unmatched,candidate,entsorg_g,,,,EntsorgÜG | Gesetz zur Regelung des Übergangs der Finanzierungs- und Handlungspflichten für die Entsorgung radioaktiver Abfälle der Betreiber von Kernkraftwerken | 2017-01-27,,only in GII
+N-unmatched-11,unmatched,candidate,fmstfv,,,,FMStFV | Verordnung zur Durchführung des Stabilisierungsfondsgesetzes | 2008-10-20,,only in GII
+N-unmatched-12,unmatched,candidate,gemfinrefg,,,,GemFinRefG | Gesetz zur Neuordnung der Gemeindefinanzen | 1969-09-08,,only in GII
+N-unmatched-13,unmatched,candidate,chembioziddv,,,,ChemBiozidDV | Verordnung über die Meldung und die Abgabe von Biozid-Produkten sowie zur Durchführung der Verordnung (EU) Nr. 528/2012 | 2021-08-18,,only in GII
+N-unmatched-14,unmatched,candidate,gng,,,,GNG | Gesetz über die Neuordnung zentraler Einrichtungen des Gesundheitswesens | 1994-06-24,,only in GII
+N-unmatched-15,unmatched,candidate,eginso,,,,EGInsO | Einführungsgesetz zur Insolvenzordnung | 1994-10-05,,only in GII
+N-unmatched-16,unmatched,candidate,rvo,,,,RVO | Reichsversicherungsordnung | 1911-07-19,,only in GII
+N-unmatched-17,unmatched,candidate,atev,,,,AtEV | Verordnung über Anforderungen und Verfahren zur Entsorgung radioaktiver Abfälle | 2018-11-29,,only in GII
+N-unmatched-18,unmatched,candidate,hdlregvfg,,,,HdlRegVfg | Verordnung über die Einrichtung und Führung des Handelsregisters | 1937-08-12,,only in GII
+N-unmatched-19,unmatched,candidate,vkfv_ndbek_2022,,,,VKFVÄndBek 2022 | Bekanntmachung der Änderung des Kostensatzes nach § 20 der Verwaltungskostenfeststellungsverordnung | 2021-12-21,,only in GII
+N-unmatched-20,unmatched,candidate,pfandmeldev,,,,PfandMeldeV | Verordnung über pfandbriefrechtliche Meldungen | 2022-10-04,,only in GII
+N-unmatched-21,unmatched,same-title-other-date,orgerl1998,bgbl-1_1977_s128 bgbl-1_1981_s1057 bgbl-1_1984_s1689,,,OrgErl1998 | Organisationserlass des Bundeskanzlers | 1998-10-27,,only in GII
+N-unmatched-22,unmatched,same-title-other-date,bpr_samtsbezano_1973-09,bgbl-1_1966_s324 bgbl-1_1967_s627 bgbl-1_1969_s2186,,,BPräsAmtsbezAnO 1973-09 | Anordnung des Bundespräsidenten über die Festsetzung einer Amtsbezeichnung | 1973-09-26,,only in GII
+N-unmatched-23,unmatched,same-title-other-date,ordenerl_2022,bgbl-1_2013_s2232,,,OrdenErl 2022 | Erlass über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen | 2022-09-01,,only in GII
+N-unmatched-24,unmatched,same-title-other-date,bpr_samtsbezano_1979-03,bgbl-1_1966_s324 bgbl-1_1967_s627 bgbl-1_1969_s2186,,,BPräsAmtsbezAnO 1979-03 | Anordnung des Bundespräsidenten über die Festsetzung einer Amtsbezeichnung | 1979-03-30,,only in GII
+N-unmatched-25,unmatched,same-title-other-date,bpr_samtsbezano_1969-08,bgbl-1_1966_s324 bgbl-1_1967_s627 bgbl-1_1969_s2186,,,BPräsAmtsbezAnO 1969-08 | Anordnung des Bundespräsidenten über die Festsetzung einer Amtsbezeichnung | 1969-08-04,,only in GII
+N-unmatched-26,unmatched,same-title-other-date,wzg_4utrechtbek,bgbl-1_1962_s480 bgbl-1_1963_s781 bgbl-1_1964_s288,,,WZG§4UTRECHTBek | Bekanntmachung zu § 4 des Warenzeichengesetzes | 1968-03-01,,only in GII
+N-unmatched-27,unmatched,same-title-other-date,bkorgerl_1994,bgbl-1_1977_s128 bgbl-1_1981_s1057 bgbl-1_1984_s1689,,,BKOrgErl 1994 | Organisationserlaß des Bundeskanzlers | 1994-11-17,,only in GII
+N-unmatched-28,unmatched,same-title-other-date,patg_41abs2bek_96,bgbl-1_1995_s25 bgbl-1_1995_s534,,,PatG§41Abs2Bek 96 | Bekanntmachung zu § 41 Abs. 2 des Patentgesetzes | 1996-05-28,,only in GII
+N-unmatched-29,unmatched,same-title-other-date,bkorgerl1999bek,bgbl-1_1995_s1085 bgbl-1_1995_s281,,,BKOrgErl1999Bek | Bekanntmachung des Organisationserlasses des Bundeskanzlers | 1999-07-16,,only in GII
+N-unmatched-30,unmatched,same-title-other-date,bkorgerl1998bek,bgbl-1_1995_s1085 bgbl-1_1995_s281,,,BKOrgErl1998Bek | Bekanntmachung des Organisationserlasses des Bundeskanzlers | 1998-10-27,,only in GII
+N-unmatched-31,unmatched,same-title-other-date,bpr_samtsbezano_1958-10-06,bgbl-1_1958_s561 bgbl-1_1958_s771 bgbl-1_1961_s1920,,,BPräsAmtsbezAnO 1958-10-06 | Anordnung des Bundespräsidenten über die Festsetzung von Amtsbezeichnungen | 1958-10-06,,only in GII
+N-unmatched-32,unmatched,same-title-other-date,johordennferl_1994,bgbl-1_1971_s1543,,,JohOrdenNFErl 1994 | Erlaß über die Genehmigung der Neufassung der Satzung des Johanniterordens | 1994-04-19,,only in GII
+N-unmatched-33,unmatched,same-title-other-date,chemg_28bek95,bgbl-1_1994_s2858 bgbl-1_1994_s3968,,,ChemG§28Bek95 | Bekanntmachung zu § 28 des Chemikaliengesetzes | 1995-05-29,,only in GII
+N-unmatched-34,unmatched,same-title-other-date,bbig_84ano_2,bgbl-1_1971_s1841 bgbl-1_1978_s1548 bgbl-1_1978_s440,,,BBiG§84AnO 2 | Anordnung über die Bestimmung der zuständigen Stelle nach § 84 des Berufsbildungsgesetzes | 1971-12-16,,only in GII
+N-unmatched-35,unmatched,same-title-other-date,versorgausglumrfaktorbek_2022,bgbl-1_2011_s2798 bgbl-1_2012_s2464 bgbl-1_2013_s4314,,,VersorgAusglUmrFaktorBek 2022 | Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung | 2021-12-06,,only in GII
+N-unmatched-36,unmatched,same-title-other-date,bpr_samtsbezano_1991,bgbl-1_1966_s324 bgbl-1_1967_s627 bgbl-1_1969_s2186,,,BPräsAmtsbezAnO 1991 | Anordnung des Bundespräsidenten über die Festsetzung einer Amtsbezeichnung | 1991-07-30,,only in GII
+N-unmatched-37,unmatched,same-title-other-date,bkorgerl1997bek,bgbl-1_1995_s1085 bgbl-1_1995_s281,,,BKOrgErl1997Bek | Bekanntmachung des Organisationserlasses des Bundeskanzlers | 1997-12-17,,only in GII
+N-unmatched-38,unmatched,same-title-other-date,markeng_8bek_99-07-20,bgbl-1_1995_s1587 bgbl-1_1996_s1358 bgbl-1_1996_s747,,,MarkenG§8Bek 99-07-20 | Bekanntmachung zu § 8 des Markengesetzes | 1999-07-20,,only in GII
+N-unmatched-39,unmatched,same-title-other-date,aug_1abs2bek_03-1988,bgbl-1_1987_s2381 bgbl-1_1988_s1041 bgbl-1_1988_s1784,,,AUG§1Abs2Bek 03-1988 | Bekanntmachung über die Feststellung der Gegenseitigkeit gemäß § 1 Abs. 2 des Auslandsunterhaltsgesetzes | 1988-03-14,,only in GII
+N-unmatched-40,unmatched,same-title-other-date,wzg_4upaepbek,bgbl-1_1962_s480 bgbl-1_1963_s781 bgbl-1_1964_s288,,,WZG§4UpaepBek | Bekanntmachung zu § 4 des Warenzeichengesetzes | 1991-08-22,,only in GII

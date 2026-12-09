@@ -1,0 +1,29 @@
+sampleId,cls,category,gii,neuris,unit,standSame,giiValue,neurisValue,detail
+N-unit-presence-01,unit-presence,candidate,aktg,bgbl-1_1965_s1089,§ 76,True,§ 76,,only in gii; title='Leitung der Aktiengesellschaft'; repealed=False
+N-unit-presence-02,unit-presence,candidate,famfg,bgbl-1_2008_s2587,§ 227,True,§ 227,,only in gii; title='Sonstige Abänderungen'; repealed=False
+N-unit-presence-03,unit-presence,candidate,fmstfg,bgbl-1_2008_s1982,§ 3f,True,§ 3f,,only in gii; title='Verordnungsermächtigung'; repealed=False
+N-unit-presence-04,unit-presence,candidate,fstrprivfing,bgbl-1_1994_s2243,§ 5,True,§ 5,,only in gii; title='Mautgebührenverordnung'; repealed=False
+N-unit-presence-05,unit-presence,candidate,ifsg,bgbl-1_2000_s1045,§ 18,True,§ 18,,"only in gii; title='Behördlich angeordnete Maßnahmen zur Desinfektion und zur Bekämpfung von Gesundheitsschädlingen, Krätzmilben und Kopfläusen; Verordnungsermächtigung'; repealed=False"
+N-unit-presence-06,unit-presence,candidate,ifsg,bgbl-1_2000_s1045,§ 39,True,§ 39,,"only in gii; title='Untersuchungen, Maßnahmen der zuständigen Behörde'; repealed=False"
+N-unit-presence-07,unit-presence,candidate,ifsg,bgbl-1_2000_s1045,§ 73,True,§ 73,,only in gii; title='Bußgeldvorschriften'; repealed=False
+N-unit-presence-08,unit-presence,candidate,iregg,bgbl-1_2019_s2494,§ 1,True,§ 1,,only in gii; title='Bezeichnung und Zweck'; repealed=False
+N-unit-presence-09,unit-presence,candidate,iregg,bgbl-1_2019_s2494,§ 14,True,§ 14,,only in gii; title='Produktdatenbank'; repealed=False
+N-unit-presence-10,unit-presence,candidate,iregg,bgbl-1_2019_s2494,§ 3,True,§ 3,,only in gii; title='Registerstelle'; repealed=False
+N-unit-presence-11,unit-presence,candidate,iregg,bgbl-1_2019_s2494,§ 33,True,§ 33,,only in gii; title='Finanzierung durch Gebühren; Verordnungsermächtigung'; repealed=False
+N-unit-presence-12,unit-presence,candidate,iregg,bgbl-1_2019_s2494,§ 34,True,§ 34,,only in gii; title='Vergütung der verantwortlichen Gesundheitseinrichtungen'; repealed=False
+N-unit-presence-13,unit-presence,candidate,iregg,bgbl-1_2019_s2494,§ 7,True,§ 7,,only in gii; title='Geschäftsstelle; Aufgaben der Geschäftsstelle'; repealed=False
+N-unit-presence-14,unit-presence,candidate,lfgb,bgbl-1_2005_s2618,§ 42,True,§ 42,,only in gii; title='Durchführung der Überwachung'; repealed=False
+N-unit-presence-15,unit-presence,candidate,sozsichabkyugg,bgbl-2_1969_s1437,Art. 3,True,Art 3,,only in gii; title=None; repealed=False
+N-unit-presence-16,unit-presence,candidate,uschadg,bgbl-1_2007_s666,§ 12a,True,§ 12a,,only in gii; title='Vorbereitung der Berichterstattung an die Europäische Kommission'; repealed=False
+N-unit-presence-17,unit-presence,candidate,verwf_g,bgbl-1_1992_s2091,§ 2,True,§ 2,,only in gii; title='Laufbahnrechtliche Regelungen'; repealed=False
+N-unit-presence-18,unit-presence,candidate,wiprpr_fv,bgbl-1_2004_s1707,§ 36,True,§ 36,,only in gii; title='Behandlung schwebender Verfahren'; repealed=False
+N-unit-presence-19,unit-presence,repealed-placeholder,sozsichabkyugg,bgbl-2_1969_s1437,Art. 2,True,Art 2,,only in gii; title=None; repealed=True
+N-unit-presence-20,unit-presence,designation,versch_ndg,bgbl-1_1951_s59,[art4] § 2,True,(XXXX) §§ 1 und 2,,only in gii; title=None; repealed=True
+N-unit-presence-21,unit-presence,designation,versch_ndg,bgbl-1_1951_s59,[art4] § 1,True,(XXXX) §§ 1 und 2,,only in gii; title=None; repealed=True
+N-unit-presence-22,unit-presence,repealed-placeholder,aeg_1994,bgbl-1_1993_s2396,§ 7,True,§ 7,,only in gii; title='(weggefallen)'; repealed=True
+N-unit-presence-23,unit-presence,repealed-placeholder,ifsg,bgbl-1_2000_s1045,§ 20a,True,§ 20a,,only in gii; title='(weggefallen)'; repealed=True
+N-unit-presence-24,unit-presence,toc,pflschg_2012,bgbl-1_2012_s148,toc,True,Inhaltsübersicht,,only in gii; title=None; repealed=False
+N-unit-presence-25,unit-presence,designation,versch_ndg,bgbl-1_1951_s59,[art3] § 1 (#2),True,,§§ 1 und 2,only in neuris; title=None; repealed=True
+N-unit-presence-26,unit-presence,designation,versch_ndg,bgbl-1_1951_s59,[art3] § 2 (#2),True,,§§ 1 und 2,only in neuris; title=None; repealed=True
+N-unit-presence-27,unit-presence,repealed-placeholder,ifsg,bgbl-1_2000_s1045,§ 20b,True,§ 20b,,only in gii; title='(weggefallen)'; repealed=True
+N-unit-presence-28,unit-presence,toc,tabakerzg,bgbl-1_2016_s569,toc,True,Inhaltsübersicht,,only in gii; title=None; repealed=False
