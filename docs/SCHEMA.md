@@ -31,6 +31,16 @@ Documented in the docstring of `tools/parse_gii.py`. Key points:
 - `labels` expands a range designation: "(XXXX) §§ 3 bis 6" with
   title "(weggefallen)" covers § 3, § 4, § 5, § 6, all repealed.
 - `repealed` is true for "(weggefallen)" / "(aufgehoben)" units.
+- `headings`: designations printed only as headings, without own
+  text (EGBGB "Art 248" over its §§, a placeholder "Art 2 bis 6" for
+  spent amending articles, "Anlage I" of the Einigungsvertrag, which
+  GII prints as chapter norms). They are designations that exist:
+  find_citations and generate_lean key them like units, never as a
+  duplicate of a unit.
+- Numbering that restarts gets a context where designations collide
+  (S: §§ per Artikel, "Art 229"; C: Artikel per Abschnitt in the
+  VerkFinG, "Abschnitt II"; Anlagen per Anhang in the LwAltschV,
+  "Anhang #1").
 - Subdivision path strings, used by every later layer:
   `abs:2`, `abs:2/nr:1`, `abs:2/nr:1/bst:a`, `abs:2/nr:1/bst:a/dbst:aa`.
   A unit without numbered Absätze has its lists directly under it:
@@ -115,6 +125,16 @@ Optional fields (present only when they apply):
 | `pinnedVersion`, `citedDate` | the citation names a former or future version |
 | `contextNames`, `altTarget` | what made a row `ambiguousContext` |
 | `subdiv` | levels not in paths (Teil, Abschnitt, Spalte, Halbsatz, Alternative, ...) |
+| `enablingClause` | the citing unit is the Eingangsformel: the legal basis as it stood at enactment. Kept in refs/; the Lean fault lists skip these rows (unit E checks them) |
+| `srcRepealed` | the citing unit is itself repealed; the Lean fault lists skip these rows |
+
+The Lean fault lists also skip every row with `pinnedVersion` or
+`citedDate`, whatever its status. A cited § inside a repealed range
+whose inner labels the model cannot list ("§§ 368 bis 376d
+(weggefallen)" covers § 368c) is a repealed entry in the Lean table
+(`targetVia: rangeCover` here). Among equal keys the live unit comes
+first, so a reference to a designation printed twice (a repealed
+placeholder and a live unit) is checked against the live one.
 
 `refs/laws-names.json` is the law-name table (tools/lawnames.py) with
 its coverage block.

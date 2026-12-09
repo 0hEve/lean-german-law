@@ -1,0 +1,2034 @@
+{
+ "meta": {
+  "what": "Fix cycle 1: every row of results/verify-faults-sample.csv (158 rows, verdicts in results/verify-faults-verdicts.json) located again in the regenerated lists (results/faults-*.csv) and refs/ ($DELAW_DATA=lean-german-law-data-v2).",
+  "rejudge": {
+   "fixed": "verifier artefact; the row is no longer in any kernel-proved fault list (status in refs/ given)",
+   "still-artefact": "verifier artefact still listed",
+   "still-real": "verifier real; still listed",
+   "still-real (kind fixed)": "verifier real with wrong fault kind; now listed under the right kind",
+   "real-kind-moved-to-refs": "verifier real; no longer in a Lean list because the Lean table cannot state it (see note)"
+  },
+  "tally": {
+   "fixed": 77,
+   "still-real": 72,
+   "still-real (kind fixed)": 6,
+   "real-kind-moved-to-refs": 1,
+   "still-artefact": 2
+  },
+  "byFile": {
+   "unit-missing": {
+    "fixed": 23,
+    "still-real": 11,
+    "still-real (kind fixed)": 6
+   },
+   "path-missing": {
+    "fixed": 19,
+    "still-real": 19,
+    "real-kind-moved-to-refs": 1,
+    "still-artefact": 1
+   },
+   "repealed-target": {
+    "still-real": 35,
+    "fixed": 5
+   },
+   "duplicate-designation": {
+    "still-real": 7,
+    "still-artefact": 1,
+    "fixed": 30
+   }
+  },
+  "matching": "automatic by law, source unit, target slug, label, path and citation text, checked by hand for every row whose outcome changed"
+ },
+ "rows": {
+  "U01": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "omitted-articles-placeholder",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "bausfamtg art 3",
+   "flags": {},
+   "note": "textless heading 'Art 2 bis 6' is now a heading designation (model 'headings', Lean key)"
+  },
+  "U02": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U03": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U04": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U05": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U06": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U07": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U08": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U09": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage II",
+   "flags": {},
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U10": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "dieses-gesetzes-other-law",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "br_g para 44a",
+   "flags": {
+    "attrBy": "context:before"
+   },
+   "note": "'dieses Gesetzes' that fails in the citing law is resolved against the law named in the provision (U10 -> BRüG) or, in a Bekanntmachung, read as naming another law (U11, ambiguousContext)"
+  },
+  "U11": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "dieses-gesetzes-other-law",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "ambiguousContext",
+   "target": "schanpgart11abs2abek art 6",
+   "flags": {
+    "contextNames": [
+     "Seeschiffahrtsanpassungsgesetzes",
+     "SG"
+    ],
+    "noteStatus": "unitMissing"
+   },
+   "note": "'dieses Gesetzes' that fails in the citing law is resolved against the law named in the provision (U10 -> BRüG) or, in a Bekanntmachung, read as naming another law (U11, ambiguousContext)"
+  },
+  "U12": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "law-name-not-recognised",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "bgb para 126a abs:2",
+   "flags": {},
+   "note": "misspelt 'Gesetzesbuchs' now matches the BGB"
+  },
+  "U13": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "anlage-suffix-designation",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "sprengv_2 anlage 6",
+   "flags": {},
+   "note": "'Anlage 6 zum Anhang' keyed as Anlage 6"
+  },
+  "U14": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "anlage-suffix-designation",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "sprengv_2 anlage 7",
+   "flags": {},
+   "note": "'Anlage 6 zum Anhang' keyed as Anlage 6"
+  },
+  "U15": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "pinnedVersion",
+   "target": "wphg para 30i abs:3",
+   "flags": {
+    "pinnedVersion": "der vorgenannten Fassung",
+    "noteStatus": "unitMissing"
+   },
+   "note": "former-version phrase recognised (longer phrases, 'jeweils bis zum', 'vorgenannten Fassung', 'in der in Satz 1 genannten Fassung', 'in der Fassung des Sechsten Gesetzes ... vom', sentence-level after the citation)"
+  },
+  "U16": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "bbesg para 48a abs:3",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U17": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-law-replaced",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "bbg_2009 para 174 abs:3",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U18": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-law-replaced",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "bsig_2025 para 5b",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U19": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-law-replaced",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "bbg_2009 para 174 abs:3",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U20": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-law-replaced",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "bbg_2009 para 174",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U21": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "hwo para 128",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U22": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "law-misattributed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "lawUnresolved",
+   "cls": null,
+   "target": "entgbv anlage 3",
+   "flags": {
+    "lawAmbiguous": [
+     "ebv",
+     "entgbv"
+    ],
+    "noteStatus": "unitMissing"
+   },
+   "note": "ambiguous abbreviation never yields a fault (U22 -> lawUnresolved); a year after a name the law does not carry makes it another law (U32 'Haushaltsgesetz 2021' -> lawUnresolved)"
+  },
+  "U23": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "bbesg para 41a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U24": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "dangling-unknown",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "hgb para 289g",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U25": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {
+    "attrBy": "context:before"
+   },
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U26": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "aktg para 383",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U27": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "pinnedVersion",
+   "target": "rvo para 565",
+   "flags": {
+    "pinnedVersion": "in der Fassung des Sechsten Gesetzes über Änderungen in der Unfallversicherung vom 9. März 1942",
+    "noteStatus": "repealedTarget"
+   },
+   "note": "former-version phrase recognised (longer phrases, 'jeweils bis zum', 'vorgenannten Fassung', 'in der in Satz 1 genannten Fassung', 'in der Fassung des Sechsten Gesetzes ... vom', sentence-level after the citation)"
+  },
+  "U28": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real (kind fixed)",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 575 abs:2",
+   "flags": {},
+   "note": "RVO '§§ 537 bis 1160 (weggefallen)' now expanded (cap 500 -> 5000) or covered as a repealed range: listed as repealed-target, the right kind"
+  },
+  "U29": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real (kind fixed)",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 627",
+   "flags": {},
+   "note": "RVO '§§ 537 bis 1160 (weggefallen)' now expanded (cap 500 -> 5000) or covered as a repealed range: listed as repealed-target, the right kind"
+  },
+  "U30": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real (kind fixed)",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1153",
+   "flags": {},
+   "note": "RVO '§§ 537 bis 1160 (weggefallen)' now expanded (cap 500 -> 5000) or covered as a repealed range: listed as repealed-target, the right kind"
+  },
+  "U31": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage II",
+   "flags": {
+    "enablingClause": true,
+    "attrBy": "context:after"
+   },
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U32": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "law-misattributed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "lawUnresolved",
+   "cls": null,
+   "target": "None para 12a",
+   "flags": {},
+   "note": "ambiguous abbreviation never yields a fault (U22 -> lawUnresolved); a year after a name the law does not carry makes it another law (U32 'Haushaltsgesetz 2021' -> lawUnresolved)"
+  },
+  "U33": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "einigvtr anlage I",
+   "flags": {
+    "attrBy": "context:after"
+   },
+   "note": "'Anlage I'/'Anlage II' of the EinigVtr are heading designations derived from the chapter norms"
+  },
+  "U34": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real (kind fixed)",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 701",
+   "flags": {},
+   "note": "RVO '§§ 537 bis 1160 (weggefallen)' now expanded (cap 500 -> 5000) or covered as a repealed range: listed as repealed-target, the right kind"
+  },
+  "U35": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real (kind fixed)",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 704",
+   "flags": {},
+   "note": "RVO '§§ 537 bis 1160 (weggefallen)' now expanded (cap 500 -> 5000) or covered as a repealed range: listed as repealed-target, the right kind"
+  },
+  "U36": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real (kind fixed)",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1081",
+   "flags": {},
+   "note": "RVO '§§ 537 bis 1160 (weggefallen)' now expanded (cap 500 -> 5000) or covered as a repealed range: listed as repealed-target, the right kind"
+  },
+  "U37": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-law-replaced",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "svg_2025 para 55a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U38": {
+   "file": "unit-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "unit-missing"
+   ],
+   "status": "unitMissing",
+   "cls": null,
+   "target": "viehverkv_2007 para 19b",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "U39": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "article-with-paras-heading",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "bgbeg art 248",
+   "flags": {},
+   "note": "EGBGB 'Art 248' heading over its §§ is a heading designation"
+  },
+  "U40": {
+   "file": "unit-missing",
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 368c abs:1",
+   "flags": {
+    "enablingClause": true
+   },
+   "note": "Eingangsformel rows flagged enablingClause and skipped by the Lean fault lists (unit E's list)"
+  },
+  "P01": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "compound-item-label-misread",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "_blg_1 para 10 nr:1",
+   "flags": {},
+   "note": "'Ziff. 3c' read as Nummer 3 Buchstabe c when that path exists"
+  },
+  "P02": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "drafting-error",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "_bprv para 10 abs:3/nr:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P03": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "bmg para 3 abs:2/nr:11",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P04": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "dangling-unknown",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "bt_o para 15a abs:1/nr:1/bst:a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P05": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "enefg para 9 abs:2",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P06": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "real-kind-moved-to-refs",
+   "leanLists": [],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "hwo para 7 abs:6",
+   "flags": {
+    "repealedLevel": "path"
+   },
+   "note": "HwO § 7 '(4) bis (6) (weggefallen)': abs:5 and abs:6 now reach Lean's path table, so Lean says ok; the repeal below unit level stays in refs/ (status repealedTarget, repealedLevel: path) and results/citations-faults.csv. Lean's table has no repeal flag below units."
+  },
+  "P07": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "indirect-law-naming",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "anaphoric",
+   "target": "None para 6 abs:4/nr:12",
+   "flags": {},
+   "note": "'der in § 1 Abs. 1 Nr. 3 genannten Verordnung' read as anaphoric (not checked)"
+  },
+  "P08": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "not-yet-in-force",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "pflfassg para 11 abs:2",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P09": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "alg para 32 abs:6/nr:2",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P10": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "sgb_12 para 11 abs:4/nr:3",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P11": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "atg para 11 abs:1/nr:6",
+   "flags": {
+    "enablingClause": true
+   },
+   "note": "Eingangsformel rows flagged enablingClause and skipped by the Lean fault lists (unit E's list)"
+  },
+  "P12": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "drafting-error",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "seeschstro_1971 para 3 nr:4",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P13": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "awv_2013 para 76a nr:2",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P14": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-law-replaced",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "lsv_2026 para 2 nr:8",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P15": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "stvg para 6 abs:1/nr:2/bst:k",
+   "flags": {
+    "enablingClause": true
+   },
+   "note": "Eingangsformel rows flagged enablingClause and skipped by the Lean fault lists (unit E's list)"
+  },
+  "P16": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "bgb para 556a abs:7",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P17": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "citing-text-repealed",
+   "rejudge": "still-artefact",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "hgb para 249 abs:3",
+   "flags": {},
+   "note": "Not fixed: the citing text (EinigVtr Anlage II Kap III D I Nr. 2) was repealed; GII marks it only by italics in the list item and a footnote, not on the reproduced text. Needs a model flag for 'Kursivdruck' parts."
+  },
+  "P18": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "sgb_5 para 313 abs:10/bst:a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P19": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "preisstatg para 6 abs:1/nr:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P20": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "pinnedVersion",
+   "target": "hgb para 8a abs:3",
+   "flags": {
+    "pinnedVersion": "in der bis zum Inkrafttreten des Gesetzes über elektronische Handelsregister und Genossenschaftsregister sowie das Unternehmensregister vom 10. November 2006 (BGBl. I S. 2553) am 1. Januar 2007 geltenden Fassung",
+    "noteStatus": "pathMissing"
+   },
+   "note": "former-version phrase recognised (longer phrases, 'jeweils bis zum', 'vorgenannten Fassung', 'in der in Satz 1 genannten Fassung', 'in der Fassung des Sechsten Gesetzes ... vom', sentence-level after the citation)"
+  },
+  "P21": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "pinned-version-flag-ignored",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "pinnedVersion",
+   "target": "hgb para 289 abs:2/nr:5",
+   "flags": {
+    "pinnedVersion": "in der Fassung des Gesetzes zur Angemessenheit der Vorstandsvergütung vom 31. Juli 2009",
+    "noteStatus": "pathMissing"
+   },
+   "note": "'Die bis zum 4. August 2009 geltenden Fassungen der § …' (former version before the chain, capitalised) now pinned; generator also skips any row carrying pinnedVersion"
+  },
+  "P22": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "lag para 351 abs:3",
+   "flags": {
+    "enablingClause": true
+   },
+   "note": "Eingangsformel rows flagged enablingClause and skipped by the Lean fault lists (unit E's list)"
+  },
+  "P23": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "findag para 4d abs:3",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P24": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "owig_1968 para 110b abs:4",
+   "flags": {
+    "enablingClause": true
+   },
+   "note": "Eingangsformel rows flagged enablingClause and skipped by the Lean fault lists (unit E's list)"
+  },
+  "P25": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "sgb_2 para 46 abs:7a",
+   "flags": {
+    "enablingClause": true
+   },
+   "note": "Eingangsformel rows flagged enablingClause and skipped by the Lean fault lists (unit E's list)"
+  },
+  "P26": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "sgb_4 para 18 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P27": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "sgb_4 para 18 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P28": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "sgb_4 para 18 abs:2",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P29": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "sgb_5 para 291a abs:1a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P30": {
+   "file": "path-missing",
+   "verdict": "real",
+   "cause": "stale-renumbered",
+   "rejudge": "still-real",
+   "leanLists": [
+    "path-missing"
+   ],
+   "status": "pathMissing",
+   "cls": null,
+   "target": "weing_1994 para 22c abs:9",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "P31": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "pinnedVersion",
+   "target": "rpflg_1969 para 20 nr:17",
+   "flags": {
+    "pinnedVersion": "in der jeweils bis zum 1. Januar 1999 geltenden Fassung",
+    "noteStatus": "pathMissing"
+   },
+   "note": "former-version phrase recognised (longer phrases, 'jeweils bis zum', 'vorgenannten Fassung', 'in der in Satz 1 genannten Fassung', 'in der Fassung des Sechsten Gesetzes ... vom', sentence-level after the citation)"
+  },
+  "P32": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "pinnedVersion",
+   "target": "zpo para 609 abs:7",
+   "flags": {
+    "pinnedVersion": "sentence",
+    "noteStatus": "pathMissing"
+   },
+   "note": "former-version phrase recognised (longer phrases, 'jeweils bis zum', 'vorgenannten Fassung', 'in der in Satz 1 genannten Fassung', 'in der Fassung des Sechsten Gesetzes ... vom', sentence-level after the citation)"
+  },
+  "P33": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "ambiguousContext",
+   "target": "gpsgv_2 para 16 abs:1/nr:2",
+   "flags": {
+    "contextNames": [
+     "768/2008/EG",
+     "Produktsicherheitsgesetz"
+    ],
+    "noteStatus": "pathMissing"
+   },
+   "note": "relative Nummer followed in the sentence by an Anlage/Anhang/instrument or under a list lead-in naming one -> ambiguousContext"
+  },
+  "P34": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "ambiguousContext",
+   "target": "hwoua_g para 1 abs:4/nr:10",
+   "flags": {
+    "contextNames": [
+     "Handwerksordnung"
+    ],
+    "noteStatus": "pathMissing"
+   },
+   "note": "relative Nummer followed in the sentence by an Anlage/Anhang/instrument or under a list lead-in naming one -> ambiguousContext"
+  },
+  "P35": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "ambiguousContext",
+   "target": "hwoua_g para 1 abs:4/nr:44",
+   "flags": {
+    "contextNames": [
+     "Handwerksordnung"
+    ],
+    "noteStatus": "pathMissing"
+   },
+   "note": "relative Nummer followed in the sentence by an Anlage/Anhang/instrument or under a list lead-in naming one -> ambiguousContext"
+  },
+  "P36": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "ambiguousContext",
+   "target": "kagb para 30a abs:1/nr:6",
+   "flags": {
+    "contextNames": [
+     "Richtlinie 2011/61"
+    ],
+    "noteStatus": "pathMissing"
+   },
+   "note": "relative Nummer followed in the sentence by an Anlage/Anhang/instrument or under a list lead-in naming one -> ambiguousContext"
+  },
+  "P37": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "relative-prefix-dropped",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "karbv para 13 abs:1",
+   "flags": {},
+   "note": "'Gliederungsziffer' is a level; the path stops at the Absatz"
+  },
+  "P38": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "non-citation-number",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "(no longer read as a citation)",
+   "note": "'Nr. 55 vom 9. Juli 1949', 'Schlag Nr. 3138': numbers of a named thing are no longer Nummern"
+  },
+  "P39": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "ambiguousContext",
+   "target": "stmstbausbv para 5 nr:7/bst:d",
+   "flags": {
+    "contextNames": [
+     "Anlage"
+    ],
+    "noteStatus": "pathMissing"
+   },
+   "note": "relative Nummer followed in the sentence by an Anlage/Anhang/instrument or under a list lead-in naming one -> ambiguousContext"
+  },
+  "P40": {
+   "file": "path-missing",
+   "verdict": "artefact",
+   "cause": "non-citation-number",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "umstbausparkv para 6 abs:1",
+   "flags": {},
+   "note": "'Nr. 55 vom 9. Juli 1949', 'Schlag Nr. 3138': numbers of a named thing are no longer Nummern"
+  },
+  "R01": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "besvng_1 para 6",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R02": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "bimschv_38_2017 para 11 abs:2",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R03": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "enwg_2005 para 50a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R04": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "lag para 254 abs:3",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R05": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rheinmaindonschstrg para 1 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R06": {
+   "file": "repealed-target",
+   "verdict": "artefact",
+   "cause": "law-named-in-list-lead-in",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "ambiguousContext",
+   "target": "strsaareg para 31 abs:3/nr:3",
+   "flags": {
+    "contextNames": [
+     "Lohnsteuer-Durchführungsverordnung",
+     "Einkommensteuer-Durchführungsverordnung",
+     "Einkommensteuergesetzes"
+    ],
+    "noteStatus": "repealedTarget"
+   },
+   "note": "list lead-in mentions are context: a repealed internal target under a lead-in naming another law is ambiguousContext"
+  },
+  "R07": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "stvzo_2012 anlage V",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R08": {
+   "file": "repealed-target",
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "outOfScope",
+   "cls": "pinnedVersion",
+   "target": "tierschnutztv para 13b",
+   "flags": {
+    "pinnedVersion": "in der bis zum Ablauf des 31. März 2012 anwendbaren Fassung",
+    "noteStatus": "repealedTarget"
+   },
+   "note": "former-version phrase recognised (longer phrases, 'jeweils bis zum', 'vorgenannten Fassung', 'in der in Satz 1 genannten Fassung', 'in der Fassung des Sechsten Gesetzes ... vom', sentence-level after the citation)"
+  },
+  "R09": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 14",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R10": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "plansig para 3 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R11": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "agb_ddr para 249",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R12": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 14",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R13": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "zpo para 761",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R14": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 14",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R15": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 205a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R16": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "lag para 268",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R17": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 12 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R18": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "lag para 254",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R19": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 13 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R20": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 13 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R21": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1279",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R22": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1278",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R23": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1279",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R24": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1278",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R25": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1278",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R26": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1278",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R27": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1278",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R28": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "rvo para 1300",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R29": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 14",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R30": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 13 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R31": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "mpg para 13 abs:1",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R32": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "energiestg para 55",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R33": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "enwg_2005 para 17a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R34": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-repeal",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "enwg_2005 para 17c",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R35": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "_blg_3 para 14",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R36": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "ersdig para 47a",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R37": {
+   "file": "repealed-target",
+   "verdict": "real",
+   "cause": "stale-historical",
+   "rejudge": "still-real",
+   "leanLists": [
+    "repealed-target"
+   ],
+   "status": "repealedTarget",
+   "cls": null,
+   "target": "zpo para 621 abs:1/nr:5",
+   "flags": {},
+   "note": "still listed; real per verifier"
+  },
+  "R38": {
+   "file": "repealed-target",
+   "verdict": "artefact",
+   "cause": "duplicate-designation-wrong-unit",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "verkfing art 4 abs:1",
+   "flags": {},
+   "note": "restart contexts (VerkFinG Abschnitt) and live-twin-first lookup (ZHG § 12)"
+  },
+  "R39": {
+   "file": "repealed-target",
+   "verdict": "artefact",
+   "cause": "duplicate-designation-wrong-unit",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "verkfing art 4 abs:1",
+   "flags": {},
+   "note": "restart contexts (VerkFinG Abschnitt) and live-twin-first lookup (ZHG § 12)"
+  },
+  "R40": {
+   "file": "repealed-target",
+   "verdict": "artefact",
+   "cause": "duplicate-designation-wrong-unit",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "status": "resolved",
+   "cls": null,
+   "target": "zhg para 12 abs:1",
+   "flags": {},
+   "note": "restart contexts (VerkFinG Abschnitt) and live-twin-first lookup (ZHG § 12)"
+  },
+  "D01": {
+   "file": "duplicate-designation",
+   "verdict": "real",
+   "cause": "duplicate-numbering",
+   "rejudge": "still-real",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "still listed; real per verifier"
+  },
+  "D02": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "gii-split-unit",
+   "rejudge": "still-artefact",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "Not faked: BTGO 2025 Anlage 5 is published by GII as two documents; the model keeps both. Noted here, listed as a duplicate designation."
+  },
+  "D03": {
+   "file": "duplicate-designation",
+   "verdict": "real",
+   "cause": "duplicate-numbering",
+   "rejudge": "still-real",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "still listed; real per verifier"
+  },
+  "D04": {
+   "file": "duplicate-designation",
+   "verdict": "real",
+   "cause": "gii-consolidation",
+   "rejudge": "still-real",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "still listed; real per verifier"
+  },
+  "D05": {
+   "file": "duplicate-designation",
+   "verdict": "real",
+   "cause": "duplicate-numbering",
+   "rejudge": "still-real",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "still listed; real per verifier"
+  },
+  "D06": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D07": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D08": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D09": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D10": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D11": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D12": {
+   "file": "duplicate-designation",
+   "verdict": "real",
+   "cause": "duplicate-numbering",
+   "rejudge": "still-real",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "still listed; real per verifier"
+  },
+  "D13": {
+   "file": "duplicate-designation",
+   "verdict": "real",
+   "cause": "duplicate-numbering",
+   "rejudge": "still-real",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "still listed; real per verifier"
+  },
+  "D14": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D15": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D16": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D17": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D18": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D19": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D20": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D21": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D22": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D23": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D24": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D25": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D26": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D27": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D28": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D29": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D30": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D31": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D32": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D33": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D34": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D35": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D36": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D37": {
+   "file": "duplicate-designation",
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "rejudge": "fixed",
+   "leanLists": [],
+   "note": "restart contexts: VerkFinG Artikel per Abschnitt, LwAltschV Anlagen per Anhang"
+  },
+  "D38": {
+   "file": "duplicate-designation",
+   "verdict": "real",
+   "cause": "gii-consolidation",
+   "rejudge": "still-real",
+   "leanLists": [
+    "duplicate-designation"
+   ],
+   "note": "still listed; real per verifier"
+  }
+ }
+}
