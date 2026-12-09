@@ -1,0 +1,84 @@
+{
+ "generatedBy": "tools/check_definitions.py (executable; the Lean lookup is tools/generate_definitions_lean.py)",
+ "laws": 6153,
+ "definitions": {
+  "total": 30412,
+  "enteredAtProvisionsStatedFor": 1037,
+  "laws": 3308,
+  "byKind": {
+   "abbrev": 2667,
+   "begriff": 22,
+   "bracket": 14791,
+   "determiner": 892,
+   "fiction": 2210,
+   "fictionNeg": 258,
+   "folgend": 33,
+   "listItem": 5093,
+   "scopeFirst": 37,
+   "scoped": 2370,
+   "titled": 2039
+  },
+  "byScope": {
+   "implicit": 22963,
+   "law": 5296,
+   "other": 451,
+   "provisions": 1409,
+   "section": 153,
+   "unit": 140
+  }
+ },
+ "definitionReferences": {
+  "total": 20973,
+  "continued": 85,
+  "byClass": {
+   "absent": 1026,
+   "absentDefTarget": 298,
+   "chainCycle": 13,
+   "chainDeadEnd": 311,
+   "chainDefined": 60,
+   "defined": 4336,
+   "mentioned": 9413,
+   "nonNoun": 609,
+   "notChecked": 3537,
+   "selfTarget": 1090,
+   "targetMissing": 246,
+   "wrongPath": 34
+  },
+  "targetRows": {
+   "defined": 5200,
+   "missing": 374,
+   "noTerm": 182,
+   "notChecked": 4214,
+   "undefined": 16588
+  },
+  "chainLengths": {
+   "2": 363,
+   "3": 21
+  }
+ },
+ "instrumentScopeUsages": {
+  "total": 1950,
+  "byClass": {
+   "definedFamily": 26,
+   "definedLocal": 1450,
+   "noTerm": 5,
+   "undefinedElsewhere": 242,
+   "undefinedNonNoun": 75,
+   "undefinedNowhere": 152
+  },
+  "undefinedLocal": 495,
+  "undefinedFamily": 469
+ },
+ "familyMap": {
+  "instruments": 6153,
+  "withEnablingLaw": 2208,
+  "byKindWithEnablingLaw": {
+   "verordnung": 2062,
+   "gesetz": 121,
+   "bekanntmachung": 8,
+   "sonstige": 17
+  },
+  "lawsWithRegulations": 536
+ },
+ "seconds": 3.4
+}

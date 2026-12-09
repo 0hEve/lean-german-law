@@ -79,6 +79,8 @@ KINDS = ("para", "art", "anlage")
 MISSING = ("unitMissing", "pathMissing", "repealedTarget")
 CHECKABLE = ("resolved", "satzMissing")
 
+PRONOUNS = {"solche", "solcher", "solchen", "solches", "diejenigen", "derjenigen", "jene",
+            "jener", "diese", "dieser", "dieses", "derartige", "derartigen"}
 IMS = re.compile(r"(?:\b[Ii]m\s+Sinne(?:\s+der\s+Begriffsbestimmung)?|\bi\.\s?S\.)\s*"
                  r"(?:von|vom|des|der|d\.|v\.|nach|gemäß|in)?\s*$")
 CONTINUE = re.compile(r"^[\s\wÄÖÜäöüß.\-]{0,70}?(?:,|\bund|\boder|\bsowie|\bbzw\.)\s*"
@@ -155,7 +157,10 @@ def pass1(slug):
             cont = False
             if m:
                 ims_start = off - len(before[-60:]) + m.start()
-                term, _ = np_backward(text, ims_start)
+                term, tstart = np_backward(text, ims_start)
+                if term and term.lower() in PRONOUNS:
+                    # "Beschäftigte solche im Sinne von § 2": the term is the noun before
+                    term, _ = np_backward(text, tstart)
             elif prev is not None and CONTINUE.match(text[prev[0]:off]):
                 term, ims_start, cont = prev[1], prev[3], True
             else:
