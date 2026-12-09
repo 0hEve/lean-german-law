@@ -1,0 +1,605 @@
+#!/usr/bin/env python3
+"""Unit E: the enabling basis of every federal regulation.
+
+Art. 80 Abs. 1 Satz 3 GG: a Rechtsverordnung must state its legal
+basis. Its Eingangsformel does ("Auf Grund des § 15 Abs. 2 des Gesetzes
+über ... verordnet das Bundesministerium ..."). This tool reads every
+Eingangsformel and checks the cited enabling provisions against the
+current consolidated text (GII, model/).
+
+Input:  $DELAW_DATA/model/<slug>.json, model/index.json (tools/parse_gii.py)
+        $DELAW_DATA/refs/laws-names.json (unit C's law-name table)
+Output: results/enabling-citations.csv     every enabling citation, verdict
+        results/enabling-law-gone.csv      (a) the enabling law is gone
+        results/enabling-unit-gone.csv     (b) the § / Artikel is gone or repealed
+        results/enabling-path-gone.csv     (c) the Absatz / Nummer is gone or repealed
+        results/enabling-renumbered.csv    (d) gone at the cited number, a
+                                               provision with matching wording exists
+        results/enabling-former-version.csv (e) a dated former version is cited
+        results/enabling-satz.csv          the cited Satz is not counted (observation)
+        results/enabling-no-basis.csv      regulations whose text states no
+                                           enabling provision (class 2)
+        results/enabling-summary.json      generated counts
+        $DELAW_DATA/enabling/rows.jsonl    the rows for tools/generate_enabling_lean.py
+                                           and tools/enabling_powers.py
+
+Usage:  python3 -I tools/check_enabling.py
+
+Everything here is executable (heuristic). What the kernel proves is
+in Gen/Enabling (tools/generate_enabling_lean.py): for every regulation,
+the exact list of cited (law, designation, path) targets that are
+absent from or repealed in the cited law's designation table.
+
+Classes (one per enabling citation; a citation is a target: one law,
+one designation, one path):
+
+(a) lawGone: the cited law is not in the federal index.
+    repealedListed  the name is in unit C's list of repealed laws
+    earlierLaw      a law of that name is in the index, but the
+                    citation dates the cited law (Ausfertigung, or the
+                    Bekanntmachung of its text) before that law was made:
+                    the cited law was replaced by a new law of the same
+                    name (BBiG 1969 -> BBiG 2005)
+    notFound        the name matches no law in the index (repealed or
+                    renamed; see the precision sample)
+(b) unitGone: the law exists, the cited § / Artikel does not
+    (unitMissing) or is "(weggefallen)" (unitRepealed).
+(c) pathGone: the § exists, the cited Absatz / Nummer / Buchstabe does
+    not (pathMissing) or is "(weggefallen)" (pathRepealed).
+(d) renumbered: a (b) or (c) citation for which the law has, at another
+    number, a provision that grants a regulation power and whose wording
+    matches the regulation's title (executable heuristic, see
+    `renumber_candidate`).
+(e) formerVersion: the citation names a former text of the law ("in
+    der Fassung der Bekanntmachung vom 3. Oktober 1968" when the law
+    has been re-promulgated since): classified, not a fault; the
+    verdict against the current text is still recorded.
+A regulation usually stays valid when its basis later lapses (BVerfG,
+e.g. BVerfGE 9, 3; 78, 179): these are loose ends ("enabling basis no
+longer present at the cited place"), not claims of invalidity.
+"""
+import collections
+import csv
+import datetime
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import find_citations as fc  # noqa: E402
+import enabling_extract as ee  # noqa: E402
+import lawnames  # noqa: E402
+
+RESULTS = os.path.join(ROOT, "results")
+
+DATE_RX = ee.DATE_RX
+DATE_G = re.compile(r"(\d{1,2})\.\s*(?:(" + ee.MONTHS_RE + r")|(\d{1,2})\.)\s*(\d{4})")
+
+
+def iso(m):
+    d = int(m.group(1))
+    mo = fc.MONTH_NUM.get(m.group(2)) if m.group(2) else int(m.group(3))
+    try:
+        return datetime.date(int(m.group(4)), mo, d).isoformat()
+    except ValueError:
+        return None
+
+
+TAIL_STOP = re.compile(r",\s*(?:des|der|den|dem)\s|\s(?:und|sowie)\s+(?:des|der|den|dem|auf)\s|"
+                       r"in\s+Verbindung\s+mit|i\.\s?V\.\s?m\.|auf\s*Grund|aufgrund|verordne|"
+                       r";|\s[–-]\s")
+AUSF_RE = re.compile(r"^[\s,]*vom\s+(" + DATE_RX + ")")
+BEK_RE = re.compile(r"in\s+der\s+Fassung\s+(?:der\s+(?:Neu)?[Bb]ekanntmachung\s+)?vom\s+(" + DATE_RX + ")")
+FASS_ACT_RE = re.compile(r"in\s+der\s+Fassung\s+(?:des|der)\s+(?:(?:Artikels?|Art\.)\s+\S+\s+"
+                         r"(?:des|der)\s+)?(?:Gesetzes|Verordnung|[\wäöüß-]+gesetzes)\s+vom\s+("
+                         + DATE_RX + ")")
+JEWEILS_RE = re.compile(r"in\s+der\s+jeweils\s+geltenden\s+Fassung|in\s+der\s+jeweiligen\s+Fassung")
+
+
+def date_tail(text, pos):
+    """Dates after a law name: Ausfertigung ("vom 14. August 1969"), the
+    text promulgated ("in der Fassung der Bekanntmachung vom ..."), or a
+    version fixed by an amending act ("in der Fassung des Gesetzes vom
+    ...")."""
+    w = text[pos:pos + 260]
+    m = TAIL_STOP.search(w)
+    if m:
+        w = w[:m.start()]
+    out = {}
+    ma = AUSF_RE.match(w)
+    if ma:
+        out["ausf"] = iso(DATE_G.search(ma.group(1)))
+    mb = BEK_RE.search(w)
+    if mb:
+        out["bek"] = iso(DATE_G.search(mb.group(1)))
+    mf = FASS_ACT_RE.search(w)
+    if mf:
+        out["fassAct"] = iso(DATE_G.search(mf.group(1)))
+    if JEWEILS_RE.search(w):
+        out["jeweils"] = True
+    return out
+
+
+STOP_WORDS = set("""über und der die das des den dem für zur zum zu von vom mit bei
+im in an auf aus durch gegen ohne um nach sowie oder auch eine einer eines einem einen
+ein bundes verordnung verordnungen gesetz gesetzes gesetzen anderer anderen andere
+durchführung regelung regelungen bestimmungen vorschriften änderung erlass erlaß
+über deutschen deutsche bundesrepublik deutschland vom zweite erste dritte vierte
+fünfte sechste siebte achte neunte zehnte zweiten ersten dritten vierten
+fünften sechsten siebten achten""".split())
+
+
+def stems(text):
+    """Content-word stems (crude: folded, endings cut, 5+ letters)."""
+    out = set()
+    for w in re.findall(r"[A-Za-zÄÖÜäöüß]{5,}", text or ""):
+        w = lawnames.fold(w)
+        if w in STOP_WORDS:
+            continue
+        w = re.sub(r"(innen|ungen|ung|en|er|es|em|e|n|s)$", "", w)
+        if len(w) >= 5 and w not in STOP_WORDS:
+            out.add(w[:9])
+    return out
+
+
+POWER_RE = re.compile(r"durch\s+Rechtsverordnung|Rechtsverordnungen?\s+(?:zu\s+)?erlassen|"
+                      r"wird\s+ermächtigt|werden\s+ermächtigt|ist\s+ermächtigt|sind\s+ermächtigt|"
+                      r"Ermächtigung\s+zum\s+Erlass", re.I)
+
+
+def unit_text(u):
+    parts = [u.get("title") or ""]
+    for a in u["absaetze"]:
+        parts.append(a.get("fulltext") or a["text"])
+    return " ".join(parts)
+
+
+def abs_text(u, label):
+    for a in u["absaetze"]:
+        if a["label"] == label or label in (a.get("labels") or []):
+            return a.get("fulltext") or a["text"]
+    return ""
+
+
+class Renumber:
+    """(d) candidates: provisions of the cited law that grant a power to
+    issue regulations and whose wording matches the regulation's title.
+    Executable heuristic; its precision is measured by a sample."""
+
+    def __init__(self, structs):
+        self.structs = structs
+        self.cache = {}
+
+    def powers(self, slug):
+        if slug in self.cache:
+            return self.cache[slug]
+        law = self.structs.law(slug)
+        out = []
+        for u in law["units"]:
+            if u["type"] not in ("para", "art") or u["repealed"] or not u["label"]:
+                continue
+            if u["absaetze"] and any(a["label"] for a in u["absaetze"]):
+                for a in u["absaetze"]:
+                    t = a.get("fulltext") or a["text"]
+                    if a["label"] and POWER_RE.search(t):
+                        out.append((u, a["label"], stems(t + " " + (u.get("title") or ""))))
+            else:
+                t = unit_text(u)
+                if POWER_RE.search(t):
+                    out.append((u, "", stems(t)))
+        self.cache[slug] = out
+        return out
+
+    def candidate(self, slug, reg_title, cited_label, cited_path, cited_ok_units):
+        """Best (unit label, Absatz, score, matched stems) or None."""
+        ts = stems(reg_title)
+        if len(ts) < 2:
+            return None
+        best = []
+        for u, ab, st in self.powers(slug):
+            if u["label"] == cited_label and not cited_path:
+                continue
+            if u["label"] in cited_ok_units:
+                # the regulation also cites this § where it resolves: it is
+                # another part of the basis, not the moved one
+                continue
+            common = ts & st
+            score = len(common) / len(ts)
+            best.append((score, len(common), u["label"], ab, sorted(common)))
+        if not best:
+            return None
+        best.sort(key=lambda x: (-x[0], -x[1]))
+        top = best[0]
+        if top[0] < 0.5 or top[1] < 2:
+            return None
+        # unique: the runner-up (another §) must score clearly lower
+        rival = next((b for b in best[1:] if b[2] != top[2]), None)
+        if rival and rival[0] >= top[0] - 0.15:
+            return None
+        return {"label": top[2], "abs": top[3], "score": round(top[0], 2),
+                "stems": top[4]}
+
+
+# ---------------------------------------------------------------- regulations without a basis
+
+PRE_1949 = "1949-05-24"
+
+
+def origin_class(law):
+    """Pre-1949 Reichsrecht / DDR law carried over by the Einigungsvertrag."""
+    fs = law.get("fundstelle") or ""
+    fn = law.get("footnotes") or ""
+    date = law.get("date") or ""
+    if re.match(r"^\s*GBl\b", fs) or re.search(r"Deutschen\s+Demokratischen\s+Republik|"
+                                               r"ehem\.\s+DDR|\bDDR\b", fn[:600]):
+        return "ddr"
+    if (date and date < PRE_1949) or re.match(r"^\s*(RGBl|PrGS|Reichsgesetzbl|RMBl|"
+                                              r"Preußische|BayGVBl|GS\b)", fs):
+        return "pre1949"
+    return ""
+
+
+def no_basis_class(law, segs, text):
+    """Why a regulation's consolidated text states no enabling provision."""
+    fn = law.get("footnotes") or ""
+    m = ee.FN_MANTEL_RE.search(fn)
+    if not segs:
+        if m:
+            return "omnibusArticle", m.group(0)
+        if ee.FN_ERLASSEN_RE.search(fn):
+            return "editorialNote", ee.FN_ERLASSEN_RE.search(fn).group(0)[:200]
+        return "noEingangsformel", ""
+    if re.search(r"(?<![\wäöüß])(?:Gesetz(?:es)?|Verordnung|Anordnung|Erlass(?:es)?|"
+                 r"Vertrag(?:es)?)\b", text) and ee.AUFGRUND_RE.search(text):
+        return "lawWithoutProvision", ""
+    return "noCitation", ""
+
+
+# ---------------------------------------------------------------- main
+
+def resolve_by_date(text, pos, dates_by, laws_by_slug, structs):
+    """'des Gesetzes vom 22. Juni 1954 über den Beitritt ...': the law of
+    that date whose title shares words with the text. Returns slug or
+    None."""
+    w = text[pos:pos + 300]
+    m = DATE_G.search(w)
+    if not m:
+        return None
+    d = iso(m)
+    cands = dates_by.get(d, [])
+    if not cands:
+        return None
+    ws = stems(w)
+    scored = []
+    for s in cands:
+        t = laws_by_slug[s]["title"] or ""
+        k = len(ws & stems(t))
+        scored.append((k, s))
+    scored.sort(reverse=True)
+    if scored[0][0] >= 2 and (len(scored) == 1 or scored[1][0] < scored[0][0]):
+        return scored[0][1]
+    return None
+
+
+SCOPE_BEFORE = re.compile(r"(?:hinsichtlich|bezüglich|betreffend|soweit\s+es|für\s+(?:den|die))"
+                          r"\s+(?:des|der|den|die|dem)?\s*$")
+
+
+def main():
+    t0 = __import__("time").time()
+    d = fc.data_dir()
+    laws = json.load(open(os.path.join(d, "model", "index.json"), encoding="utf-8"))["laws"]
+    by_slug = {l["slug"]: l for l in laws}
+    dates = {l["slug"]: l.get("date") for l in laws}
+    dates_by = collections.defaultdict(list)
+    for l in laws:
+        dates_by[l.get("date")].append(l["slug"])
+    names = fc.NameTable(json.load(open(os.path.join(d, "refs", "laws-names.json"),
+                                        encoding="utf-8")))
+    structs = ee.LazyStructs(os.path.join(d, "model"), list(by_slug))
+    renum = Renumber(structs)
+
+    regs = []           # one record per regulation
+    rows = []           # one record per enabling citation (target)
+    stat = collections.Counter()
+    for l in laws:
+        slug = l["slug"]
+        law = structs.law(slug)
+        segs, src = ee.ef_segments(law)
+        isreg, why = ee.regulation_signal(law, segs)
+        stat["signal_" + why] += 1
+        if not isreg:
+            structs.laws.pop(slug, None)
+            continue
+        text = ee.ef_text(segs)
+        reg = {"slug": slug, "jurabk": law["jurabk"], "title": law["title"],
+               "date": law["date"], "fundstelle": law["fundstelle"], "signal": why,
+               "efSource": src, "origin": origin_class(law), "efText": text}
+        regs.append(reg)
+        if not segs:
+            continue
+        found, texts, _ = ee.find_rows(law, segs, names, structs, dates)
+        f = fc.Finder(names, dict(law, kind="verordnung", hasArt=False))
+        seen = set()
+        reg_rows = []
+        for r in found:
+            t = texts[r["_seg"]]
+            role = ee.role_of(t, r["offset"])
+            if SCOPE_BEFORE.search(t[max(0, r["offset"] - 30):r["offset"]]):
+                role = "scope"
+            if role not in ("basis", "ivm"):
+                stat["role_" + role] += 1
+                continue
+            if r["rangeInner"]:
+                stat["rangeInnerSkipped"] += 1
+                continue
+            tgt = dict(r["target"])
+            st = r["status"]
+            cls = r["outOfScopeClass"]
+            attr = r.get("attrRaw")
+            chain_end = r["offset"] + len(r["text"])
+            how = "explicit"
+            tslug = None
+            tail_pos = chain_end
+            gone = None
+            law_text = tgt.get("lawText")
+            if attr and attr.get("kind") == "law":
+                tslug = tgt["slug"] if tgt.get("slug") in structs else fc.pick_law(attr["slugs"], dates)[0]
+                if r.get("attrNotShared"):
+                    tslug = None
+            elif attr and attr.get("kind") == "oos" and attr.get("cls") == "repealedLaw":
+                gone = "repealedListed"
+            elif attr and attr.get("kind") == "internal":
+                tslug = slug
+                how = "internal"
+            elif attr and attr.get("kind") in ("unknownLaw",) or (
+                    attr and attr.get("kind") == "oos" and attr.get("cls") in ("datedAct", "generic")):
+                how = "explicitUnresolved"
+            elif attr and attr.get("kind") == "oos":
+                stat["oos_" + attr.get("cls", "")] += 1
+                continue
+            if tslug is None and gone is None:
+                # the law named after the chain (the Eingangsformel convention:
+                # "des § 4 Abs. 1 in Verbindung mit § 5 des Berufsbildungsgesetzes")
+                pos = chain_end
+                found_attr = None
+                stop = re.compile(r"auf\s*Grund|aufgrund|verordne|;")
+                ms = stop.search(t, pos)
+                limit = ms.start() if ms else len(t)
+                if how == "explicitUnresolved":
+                    limit = chain_end
+                for mm in fc.MENTION_RE.finditer(t, pos, limit):
+                    a, aend = f.read_attribution(t, mm.start())
+                    if a and a["kind"] in ("law", "unknownLaw") or (
+                            a and a["kind"] == "oos" and a.get("cls") in (
+                                "repealedLaw", "datedAct", "eu", "international", "landesrecht",
+                                "ddr")):
+                        found_attr = (a, aend, mm.start())
+                        break
+                if found_attr:
+                    a, aend, apos = found_attr
+                    law_text = a.get("text")
+                    tail_pos = aend
+                    if a["kind"] == "law":
+                        tslug = fc.pick_law(a["slugs"], dates)[0]
+                        how = "after"
+                    elif a.get("cls") == "repealedLaw":
+                        gone = "repealedListed"
+                        how = "after"
+                    elif a.get("cls") in ("eu", "international", "landesrecht", "ddr"):
+                        stat["oosAfter_" + a["cls"]] += 1
+                        continue
+                    else:
+                        how = "afterUnresolved"
+                        tslug = resolve_by_date(t, apos, dates_by, by_slug, structs)
+                        if tslug:
+                            how = "date"
+                else:
+                    if how == "explicitUnresolved":
+                        tslug = resolve_by_date(t, chain_end - len(law_text or ""), dates_by,
+                                                by_slug, structs) if law_text else None
+                        if tslug:
+                            how = "date"
+                    if tslug is None and how not in ("explicitUnresolved",):
+                        how = "noLaw"
+                        gone = "noLawNamed"
+            if tslug is None and gone is None:
+                gone = "notFound"
+            tail = date_tail(t, tail_pos)
+            row = {
+                "reg": slug, "regJurabk": law["jurabk"], "regDate": law["date"],
+                "regTitle": law["title"], "role": role, "how": how,
+                "chain": r["text"], "offset": r["offset"], "seg": r["_seg"],
+                "fieldPath": r["src"]["fieldPath"],
+                "lawText": law_text or "", "tslug": tslug or "",
+                "type": tgt.get("unitType") or "", "label": tgt.get("label") or "",
+                "path": tgt.get("path") or "", "satz": tgt.get("satz") or "",
+                "ausf": tail.get("ausf") or "", "bek": tail.get("bek") or "",
+                "fassAct": tail.get("fassAct") or "",
+                "ctx": t[max(0, r["offset"] - 60):chain_end + 120],
+            }
+            if gone:
+                row["cls"] = "a"
+                row["sub"] = gone
+            else:
+                # verdict against the current text (unit C's check_target)
+                stt = structs[tslug]
+                ex_src = r["src"]
+                status, ex = fc.check_target(stt, row["type"], row["label"], row["path"],
+                                             row["satz"] or None, ex_src, tslug == slug, False)
+                t2 = {"anlageCtx": None, "label": row["label"], "unitType": row["type"],
+                      "path": row["path"]}
+                fc.apply_ex(t2, {}, ex)
+                row["ctxKey"] = t2.get("anlageCtx") or ""
+                row["leanType"] = t2["unitType"]
+                row["leanLabel"] = re.sub(r"\s+", "", t2["label"] or "")
+                row["leanPath"] = t2["path"]
+                row["verdict"] = status
+                row["repealedLevel"] = ex.get("repealedLevel", "")
+                row["pathNote"] = ex.get("pathNote", "")
+                row["targetVia"] = ex.get("targetVia", "")
+                if row["type"] not in ("para", "art", "anlage", "anhang"):
+                    status = "notDesignation"
+                    row["verdict"] = status
+                law_date = dates.get(tslug) or ""
+                neuf = stt.get("neuf") or ""
+                ausf, bek, fact = row["ausf"], row["bek"], row["fassAct"]
+                version = "current"
+                if ausf and law_date and ausf < law_date:
+                    version = "earlierLaw"
+                elif bek and law_date and bek < law_date:
+                    version = "earlierLaw"
+                elif bek and neuf and bek < neuf:
+                    version = "formerVersion"
+                elif fact and neuf and fact < neuf:
+                    version = "formerVersion"
+                elif ausf and law_date and ausf > law_date and not bek:
+                    version = "dateMismatch"
+                row["version"] = version
+                row["lawDate"] = law_date
+                row["neuf"] = neuf
+                if version == "earlierLaw":
+                    row["cls"], row["sub"] = "a", "earlierLaw"
+                elif version == "formerVersion":
+                    row["cls"], row["sub"] = "e", status
+                elif status in ("unitMissing",):
+                    row["cls"], row["sub"] = "b", "unitMissing"
+                elif status == "repealedTarget" and row["repealedLevel"] != "path":
+                    row["cls"], row["sub"] = "b", "unitRepealed"
+                elif status == "repealedTarget":
+                    row["cls"], row["sub"] = "c", "pathRepealed"
+                elif status == "pathMissing":
+                    row["cls"], row["sub"] = "c", "pathMissing"
+                elif status == "satzMissing":
+                    row["cls"], row["sub"] = "satz", "satzMissing"
+                elif status == "resolved":
+                    row["cls"], row["sub"] = "ok", ""
+                else:
+                    row["cls"], row["sub"] = "unchecked", status
+            key = (row["tslug"] or row["lawText"], row.get("ctxKey", ""), row["type"],
+                   row["label"], row["path"], row["satz"])
+            if key in seen:
+                stat["duplicateTarget"] += 1
+                continue
+            seen.add(key)
+            reg_rows.append(row)
+        # (d): renumbering candidates for (b) and (c)
+        ok_units = collections.defaultdict(set)
+        for row in reg_rows:
+            if row["cls"] in ("ok", "satz"):
+                ok_units[row["tslug"]].add(row["label"])
+        for row in reg_rows:
+            if row["cls"] in ("b", "c") and row["type"] in ("para", "art"):
+                c = renum.candidate(row["tslug"], law["title"] + " " + (law.get("kurztitel") or ""),
+                                    row["label"], row["path"], ok_units[row["tslug"]])
+                if c:
+                    row["renumber"] = c
+                    row["clsBefore"] = row["cls"]
+                    row["cls"] = "d"
+        reg["citations"] = len(reg_rows)
+        reg["basisRows"] = sum(1 for x in reg_rows if x["role"] == "basis")
+        rows.extend(reg_rows)
+        if not reg_rows:
+            pass
+        # free memory of laws not needed as targets
+        if len(structs.laws) > 400:
+            keep = {x["tslug"] for x in rows[-200:]}
+            for s in list(structs.laws):
+                if s not in keep:
+                    structs.laws.pop(s, None)
+    write_results(regs, rows, stat, structs, by_slug, t0)
+
+
+# ---------------------------------------------------------------- output
+
+ROW_COLS = ["reg", "regJurabk", "regDate", "role", "how", "chain", "lawText", "tslug", "type",
+            "label", "path", "satz", "ausf", "bek", "fassAct", "lawDate", "neuf", "version",
+            "verdict", "repealedLevel", "pathNote", "targetVia", "cls", "sub", "renumber",
+            "ctx"]
+
+
+def fmt(v):
+    if isinstance(v, dict):
+        return "§ {label}{abs} (score {score}: {stems})".format(
+            label=v["label"], abs=(" Abs. " + v["abs"]) if v["abs"] else "", score=v["score"],
+            stems=" ".join(v["stems"]))
+    return v
+
+
+def write_csv(path, rows, cols):
+    with open(path, "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(cols)
+        for r in rows:
+            w.writerow([fmt(r.get(c, "")) for c in cols])
+
+
+def write_results(regs, rows, stat, structs, by_slug, t0):
+    os.makedirs(RESULTS, exist_ok=True)
+    d = fc.data_dir()
+    outd = os.path.join(d, "enabling")
+    os.makedirs(outd, exist_ok=True)
+    with open(os.path.join(outd, "rows.jsonl"), "w", encoding="utf-8") as fh:
+        for r in rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    with open(os.path.join(outd, "regs.jsonl"), "w", encoding="utf-8") as fh:
+        for r in regs:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    write_csv(os.path.join(RESULTS, "enabling-citations.csv"), rows, ROW_COLS)
+    files = {"a": "law-gone", "b": "unit-gone", "c": "path-gone", "d": "renumbered",
+             "e": "former-version", "satz": "satz"}
+    for c, name in files.items():
+        write_csv(os.path.join(RESULTS, f"enabling-{name}.csv"),
+                  [r for r in rows if r["cls"] == c], ROW_COLS)
+    # class 2: no stated provision
+    has_basis = collections.Counter(r["reg"] for r in rows)
+    nob = []
+    for g in regs:
+        if has_basis[g["slug"]]:
+            continue
+        law = structs.law(g["slug"])
+        segs, _ = ee.ef_segments(law)
+        why, note = no_basis_class(law, segs, g["efText"])
+        nob.append(dict(g, why=why, note=note, footnote=(law.get("footnotes") or "")[:300],
+                        efText=g["efText"][:400]))
+    write_csv(os.path.join(RESULTS, "enabling-no-basis.csv"), nob,
+              ["slug", "jurabk", "date", "fundstelle", "signal", "efSource", "origin", "why",
+               "note", "efText", "footnote", "title"])
+    cnt = collections.Counter((r["cls"], r["sub"]) for r in rows)
+    by_cls = collections.Counter(r["cls"] for r in rows)
+    summ = {
+        "generatedBy": "tools/check_enabling.py",
+        "note": "executable counts (heuristic); the kernel-proved lists are in Gen/Enabling, "
+                "see results/enabling-lean.json",
+        "laws": len(by_slug),
+        "regulations": len(regs),
+        "regulationsBySignal": dict(collections.Counter(g["signal"] for g in regs)),
+        "regulationsByEfSource": dict(collections.Counter(str(g["efSource"]) for g in regs)),
+        "regulationsWithCitations": len(has_basis),
+        "citations": len(rows),
+        "citationsByRole": dict(collections.Counter(r["role"] for r in rows)),
+        "citationsByClass": dict(sorted(by_cls.items())),
+        "citationsByClassSub": {f"{a}/{b}": n for (a, b), n in sorted(cnt.items())},
+        "citationsByClassRole": {f"{a}/{b}": n for (a, b), n in sorted(
+            collections.Counter((r["cls"], r["role"]) for r in rows).items())},
+        "regulationsByClass": {c: len({r["reg"] for r in rows if r["cls"] == c})
+                               for c in sorted(by_cls)},
+        "citationsByHow": dict(collections.Counter(r["how"] for r in rows)),
+        "citationsByVersion": dict(collections.Counter(r.get("version", "") for r in rows)),
+        "noBasis": dict(collections.Counter(x["why"] for x in nob)),
+        "noBasisByOrigin": {f"{x}/{y}": n for (x, y), n in sorted(collections.Counter(
+            (g["why"], g["origin"] or "federal") for g in nob).items())},
+        "stats": dict(sorted(stat.items())),
+        "seconds": round(__import__("time").time() - t0, 1),
+    }
+    with open(os.path.join(RESULTS, "enabling-summary.json"), "w", encoding="utf-8") as fh:
+        json.dump(summ, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
+    print(json.dumps(summ, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
