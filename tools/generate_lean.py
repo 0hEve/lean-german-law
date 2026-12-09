@@ -104,6 +104,10 @@ def unit_paths(u, stats=None):
                 continue
             p = (prefix + "/" if prefix else "") + f"{k}:{it['label']}"
             add(p)
+            for lab in it.get("labels") or []:
+                # "3. bis 6. (weggefallen)": Nummern 4, 5, 6 exist too
+                if lab != it["label"] and item_kind(lab) == k:
+                    add((prefix + "/" if prefix else "") + f"{k}:{lab}")
             if stats is not None:
                 stats[k] += 1
             walk(it.get("items", []), p)
@@ -112,6 +116,8 @@ def unit_paths(u, stats=None):
         lab = a.get("label", "")
         if lab:
             add(f"abs:{lab}")
+            for more in a.get("labels") or []:
+                add(f"abs:{more}")        # "(4) bis (6) (weggefallen)"
             if stats is not None:
                 stats["abs"] += 1
             walk(a.get("items", []), f"abs:{lab}")
@@ -130,6 +136,15 @@ def unit_keys(u):
     return [(ctx, u["type"], lab) for lab in (u.get("labels") or []) if lab]
 
 
+RANGE_LABEL = re.compile(r"^(\d+[a-z]{0,2})\s*(?:bis|-|–)\s*(\d+[a-z]{0,2})$")
+
+
+def label_order(lab):
+    """'368c' -> (368, 'c'); None for labels that are not '<n><letters>'."""
+    m = re.fullmatch(r"(\d+)([a-z]{0,2})", lab or "")
+    return (int(m.group(1)), m.group(2)) if m else None
+
+
 def sort_key(k):
     return (k[0], KINDS[k[1]], k[2])
 
@@ -142,6 +157,9 @@ class Table:
         self.jurabk = law.get("jurabk") or ""
         self.title = law.get("title") or ""
         ents = []
+        self.ranges = []      # repealed range units: (ctx, kind, lo, hi, enbez)
+        self.covered = 0
+        self.covered_keys = set()
         self.unit_info = {}   # unit id -> (ctx, kind, first label or None)
         self.key_units = defaultdict(list)   # key -> [(unit id, enbez)]
         for u in law["units"]:
@@ -156,7 +174,38 @@ class Table:
             for k in keys:
                 ents.append((k, bool(u.get("repealed")), paths))
                 self.key_units[k].append((u["id"], u.get("enbez", "")))
-        ents.sort(key=lambda e: sort_key(e[0]))
+            m = RANGE_LABEL.match(u.get("label") or "")
+            if m and u.get("repealed") and u["type"] in KINDS:
+                self.ranges.append(((u.get("anlageCtx") or ""), u["type"],
+                                    label_order(m.group(1)), label_order(m.group(2)),
+                                    u.get("enbez", "")))
+        # Designations printed only as headings (parse_gii "headings"):
+        # EGBGB Art 248 over its §§, "Art 2 bis 6" placeholders, Anlage I
+        # of the Einigungsvertrag. They exist; they never duplicate a unit.
+        have = {e[0] for e in ents}
+        for h in law.get("headings") or []:
+            if h["type"] not in KINDS:
+                continue
+            for lab in h.get("labels") or []:
+                k = (h.get("anlageCtx") or "", h["type"], lab)
+                if lab and k not in have:
+                    have.add(k)
+                    ents.append((k, bool(h.get("repealed")), []))
+                    self.key_units[k].append(("heading", h.get("partsPrintedAs")
+                                              or f"(heading) {lab}"))
+                    stats["headingEntries"] += 1
+        self._ents = ents
+        self.finalize()
+        stats["entries"] += len(ents)
+        stats["entriesRepealed"] += sum(1 for e in ents if e[1])
+        stats["paths"] += sum(len(e[2]) for e in ents)
+
+    def finalize(self):
+        ents = self._ents
+        # equal keys: the live unit first, so a reference to a designation
+        # printed twice (a repealed placeholder and a live unit, ZHG § 12)
+        # is checked against the live one; Lean only needs ascending keys
+        ents.sort(key=lambda e: (sort_key(e[0]), e[1]))
         self.entries = ents
         self.sort_keys = [sort_key(e[0]) for e in ents]
         self.pos = {}
@@ -178,9 +227,24 @@ class Table:
         if key in self.pos:
             return key
         return self.nospace.get(key, key)
-        stats["entries"] += len(ents)
-        stats["entriesRepealed"] += sum(1 for e in ents if e[1])
-        stats["paths"] += sum(len(e[2]) for e in ents)
+
+    def cover(self, key):
+        """A cited designation inside a repealed range whose inner labels
+        the model cannot list ("§§ 368 bis 376d (weggefallen)" covers
+        § 368c): add it as a repealed entry. Returns True if added."""
+        if key in self.pos or key in self.covered_keys:
+            return False
+        o = label_order(key[2])
+        if o is None:
+            return False
+        for ctx, kind, lo, hi, enbez in self.ranges:
+            if ctx == key[0] and kind == key[1] and lo and hi and lo <= o <= hi:
+                self._ents.append((key, True, []))
+                self.covered_keys.add(key)
+                self.key_units[key].append(("range", enbez))
+                self.covered += 1
+                return True
+        return False
 
     def duplicates(self):
         """Mirror of DeLaw.duplicates on a sorted table."""
@@ -361,6 +425,15 @@ def classify_ref(row, slug, tables, stats):
         # acts, ...) or the law name did not resolve: executable only
         stats[f"skip_{status}_{row.get('outOfScopeClass') or ''}".rstrip("_")] += 1
         return None
+    src0 = row.get("src") or {}
+    if src0.get("type") == "eingangsformel":
+        # the enabling clause states the legal basis as it stood when the
+        # regulation was made; unit E checks those separately
+        stats["skip_eingangsformel"] += 1
+        return None
+    if row.get("pinnedVersion") or row.get("citedDate") or row.get("srcRepealed"):
+        stats["skip_pinnedOrRepealedSource"] += 1
+        return None
     if row.get("rangeInner"):
         # "§§ 3 bis 9": the ends are cited, the inner targets are only
         # implied (and ranges often span repealed units); not checked
@@ -483,6 +556,21 @@ def main():
         stats["laws"] += 1
     print(f"tables: {len(tables)} laws, {stats['entries']} entries", file=sys.stderr)
     idents = make_idents(tables)
+
+    # ---- designations covered by repealed ranges (needs the refs)
+    cover_stats = Counter()
+    for slug in sorted(tables):
+        rows = load_refs(refs_dir, slug)
+        for row in rows or []:
+            c = classify_ref(row, slug, tables, cover_stats)
+            if c is not None:
+                tables[c[1]].cover(c[2])
+    for t in tables.values():
+        if t.covered:
+            t.finalize()
+            stats["entries"] += t.covered
+            stats["entriesCoveredByRange"] += t.covered
+            stats["entriesRepealed"] += t.covered
 
     # ---- references, verdicts (the one computation)
     per_law = {}      # slug -> {form: [(ref tuple...)]}

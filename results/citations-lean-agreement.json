@@ -1,109 +1,12 @@
 {
  "rows": {
-  "agree": 457561,
-  "skippedByLean": 229256,
-  "byDesign:headingOnly": 730,
-  "byDesign:pathRepealed": 470,
-  "byDesign:duplicateDesignation": 20
+  "agree": 449880,
+  "skippedByLean": 234807,
+  "byDesign:pathRepealed": 372,
+  "byDesign:headingOnly": 3,
+  "byDesign:duplicateDesignation": 4
  },
  "examples": {
-  "byDesign:headingOnly": [
-   {
-    "slug": "_blg_1",
-    "text": "Anlage I Kapitel IV",
-    "key": [
-     "",
-     "anlage",
-     "I"
-    ],
-    "path": "",
-    "target": {
-     "slug": "einigvtr",
-     "lawText": "EinigVtr",
-     "unitType": "anlage",
-     "label": "I",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "_blg_6",
-    "text": "Anlage I Kapitel XI",
-    "key": [
-     "",
-     "anlage",
-     "I"
-    ],
-    "path": "",
-    "target": {
-     "slug": "einigvtr",
-     "lawText": "Einigungsvertrages",
-     "unitType": "anlage",
-     "label": "I",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "aeausglv",
-    "text": "Anlage I Kapitel XI",
-    "key": [
-     "",
-     "anlage",
-     "I"
-    ],
-    "path": "",
-    "target": {
-     "slug": "einigvtr",
-     "lawText": "EinigVtr",
-     "unitType": "anlage",
-     "label": "I",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "agb_ddr",
-    "text": "Anlage II Kapitel III und Kapitel X",
-    "key": [
-     "",
-     "anlage",
-     "II"
-    ],
-    "path": "",
-    "target": {
-     "slug": "einigvtr",
-     "lawText": "EinigVtr",
-     "unitType": "anlage",
-     "label": "II",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "agb_ddr",
-    "text": "Anlage II Kapitel III und Kapitel X",
-    "key": [
-     "",
-     "anlage",
-     "II"
-    ],
-    "path": "",
-    "target": {
-     "slug": "einigvtr",
-     "lawText": "EinigVtr",
-     "unitType": "anlage",
-     "label": "II",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   }
-  ],
   "byDesign:pathRepealed": [
    {
     "slug": "aa_g",
@@ -183,21 +86,80 @@
    },
    {
     "slug": "akkstellegebv",
-    "text": "§ 22 Absatz 1 und 4 Satz 1 und § 23 Absatz 8 Satz 2 des Bundesgebührengesetzes",
+    "text": "§ 23 Absatz 2 bis 7 des Bundesgebührengesetzes",
     "key": [
      "",
      "para",
      "23"
     ],
-    "path": "abs:8",
+    "path": "abs:2",
     "target": {
      "slug": "bgebg",
      "lawText": "Bundesgebührengesetzes",
      "unitType": "para",
      "label": "23",
      "anlageCtx": "",
-     "path": "abs:8",
-     "satz": "2"
+     "path": "abs:2",
+     "satz": null
+    }
+   }
+  ],
+  "byDesign:headingOnly": [
+   {
+    "slug": "bes_v2bek_1993-06-02",
+    "text": "Anlage IV",
+    "key": [
+     "",
+     "anlage",
+     "IV"
+    ],
+    "path": "",
+    "target": {
+     "slug": "bes_v2bek_1993-06-02",
+     "lawText": null,
+     "unitType": "anlage",
+     "label": "IV",
+     "anlageCtx": "",
+     "path": "",
+     "satz": null
+    }
+   },
+   {
+    "slug": "bes_v2bek_1993-06-02",
+    "text": "Anlage IV",
+    "key": [
+     "",
+     "anlage",
+     "IV"
+    ],
+    "path": "",
+    "target": {
+     "slug": "bes_v2bek_1993-06-02",
+     "lawText": null,
+     "unitType": "anlage",
+     "label": "IV",
+     "anlageCtx": "",
+     "path": "",
+     "satz": null
+    }
+   },
+   {
+    "slug": "bes_v2bek_1993-06-02",
+    "text": "Anlage IV",
+    "key": [
+     "",
+     "anlage",
+     "IV"
+    ],
+    "path": "",
+    "target": {
+     "slug": "bes_v2bek_1993-06-02",
+     "lawText": null,
+     "unitType": "anlage",
+     "label": "IV",
+     "anlageCtx": "",
+     "path": "",
+     "satz": null
     }
    }
   ],
@@ -275,25 +237,6 @@
      "label": "66",
      "anlageCtx": "",
      "path": "abs:4",
-     "satz": null
-    }
-   },
-   {
-    "slug": "verkfing",
-    "text": "Absatzes 1",
-    "key": [
-     "",
-     "art",
-     "4"
-    ],
-    "path": "abs:1",
-    "target": {
-     "slug": "verkfing",
-     "lawText": null,
-     "unitType": "art",
-     "label": "4",
-     "anlageCtx": "",
-     "path": "abs:1",
      "satz": null
     }
    }

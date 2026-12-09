@@ -43,6 +43,12 @@ Unit:
   "footnotes": "plain text" | "",        <fussnoten> (editorial notes)
   "textFootnotes": "plain text" | ""     <Footnotes> inside <text>
 }
+The law also has "headings": designations printed only as headings
+(no own text): EGBGB "Art 248" over its §§, a placeholder "Art 2 bis 6"
+for spent amending articles, "Anlage I" of the Einigungsvertrag printed
+as chapter norms. Each: {"type", "label", "labels", "anlageCtx",
+"title", "repealed", "ctx"}. They are designations that exist; later
+layers key them like units (never as duplicates of a unit).
 The law also has "footnotes": the head norm's <fussnoten>
 ("(+++ Textnachweis ... +++)" notes on the whole law).
 A <norm> that is a heading (<gliederungseinheit>) is a unit as well when
@@ -66,6 +72,7 @@ Item: {"label": "1" | "a" | "aa", "labels": ["1"] | ["3","4","5","6"],
   removed; "fulltext" is everything, for citation search.
 """
 import json
+from collections import defaultdict
 import os
 import re
 import sys
@@ -145,6 +152,9 @@ def norm_label(s):
                r"(?=[0-9IVX])", r"\1", s)
     # "Anlage 3 (zu § 5)": the parenthesis names the referring provision
     s = re.sub(r"\s*\(zu\b[^)]*\)\s*$", "", s)
+    # "Anlage 6 zum Anhang": the Anlage's number is 6; its Anhang is a
+    # numbering context where numbers collide (see restart_contexts)
+    s = re.sub(r"\s+zu[mr]?\s+(?:Anhang|Anlage)\b.*$", "", s)
     return s.strip()
 
 
@@ -210,7 +220,8 @@ def expand_range(a, b):
             if not sa and sb:
                 return [str(na)] + [str(na) + chr(c) for c in range(ord("a"), ord(sb) + 1)]
             return None
-        if not 0 < nb - na <= 500:
+        # wide repealed ranges exist: RVO "§§ 537 bis 1160 (weggefallen)"
+        if not 0 < nb - na <= 5000:
             return None
         out = [a] + [str(k) for k in range(na + 1, nb + 1)]
         if sb:
@@ -410,6 +421,7 @@ def parse_file(path, slug, root=None):
     }
     law["kind"] = law_kind(law["title"], law["jurabk"])
     units = []
+    headings = []
     ctx = []  # list of (kennzahl, "bez title", bez)
     anlage = None
     for n in norms[1:]:
@@ -438,6 +450,21 @@ def parse_file(path, slug, root=None):
             # the article's text, "Art 229" + "§ 1" is a heading and the
             # first § under it in one norm. Such norms are units as well.
             if not enbez and not has_text:
+                if HEADING_DESIG.match(bez or "") and not repeat:
+                    # a designation printed only as a heading: EGBGB "Art 248"
+                    # over its §§, a textless placeholder "Art 2 bis 6" for
+                    # spent amending articles. It exists; it has no text.
+                    ht = unit_type(bez)
+                    if ht in ("para", "art", "anlage", "anhang"):
+                        outer = [c for c in ctx[:-1]]
+                        headings.append({
+                            "type": ht, "label": norm_label(bez),
+                            "labels": expand_labels(bez),
+                            "anlageCtx": anlage if ht != "anlage" and anlage != bez else None,
+                            "title": tit or None,
+                            "repealed": bool(tit and (WEGGEFALLEN.match(tit)
+                                                      or WEGGEFALLEN_TAIL.search(tit))),
+                            "ctx": [c[1] for c in outer], "doknr": n.get("doknr")})
                 continue
             if not enbez:
                 if HEADING_DESIG.match(bez or ""):
@@ -500,8 +527,66 @@ def parse_file(path, slug, root=None):
         art = u.pop("_art")
         if collide and art:
             u["anlageCtx"] = (u["anlageCtx"] + " > " if u["anlageCtx"] else "") + art
+    restart_contexts(units)
+    # Anlage I of the Einigungsvertrag is printed as chapter norms
+    # ("Anlage I Kap III C III"): the Anlage itself exists as a heading.
+    have = {(u["anlageCtx"], u["type"], lab) for u in units for lab in u["labels"]}
+    have |= {(h["anlageCtx"], h["type"], lab) for h in headings for lab in h["labels"]}
+    for u in units:
+        if u["type"] in ("anlage", "anhang"):
+            m = re.match(r"^(\S+)\s+(?:Kap|Kapitel|Teil|Abschnitt|Abschn)\b", u["label"] or "")
+            if m and (u["anlageCtx"], u["type"], m.group(1)) not in have:
+                have.add((u["anlageCtx"], u["type"], m.group(1)))
+                headings.append({"type": u["type"], "label": m.group(1),
+                                 "labels": [m.group(1)], "anlageCtx": u["anlageCtx"],
+                                 "title": None, "repealed": False, "ctx": u["ctx"],
+                                 "doknr": None, "partsPrintedAs": u["enbez"]})
     law["units"] = units
+    law["headings"] = headings
     return law
+
+
+def restart_contexts(units):
+    """Numbering that restarts inside a law gets a context, as "Art 229"
+    does for §§ under EGBGB Artikel: VerkFinG numbers its Artikel afresh
+    in each Abschnitt; LwAltschV has two Anhänge, each with its own
+    Anlagen 1 to 4.3. Applied only where designations collide, every
+    colliding unit sits in a different container, and at least two
+    containers start their own numbering at 1 (so a stray duplicate in
+    an otherwise continuous numbering is left alone)."""
+    def container_gl(u):
+        top = (u["ctx"] or [None])[0]
+        if not top:
+            return None
+        m = re.match(r"^(\S+\s+[\dIVXLC]+[a-z]?\.?)(?:\s|$)", top)
+        return m.group(1) if m else top
+    n_anhang = 0
+    cont_an = {}
+    cur = None
+    for u in units:
+        if u["type"] == "anhang":
+            n_anhang += 1
+            cur = "Anhang " + (u["label"] or f"#{n_anhang}")
+        elif u["type"] == "anlage":
+            cont_an[u["id"]] = cur
+    for kinds, cont in ((("para", "art"), container_gl),
+                        (("anlage",), lambda u: cont_an.get(u["id"]))):
+        groups = defaultdict(list)
+        for u in units:
+            if u["type"] in kinds:
+                for lab in u["labels"]:
+                    groups[(u["anlageCtx"], u["type"], lab)].append(u)
+        coll = [g for g in groups.values() if len(g) > 1]
+        if not coll:
+            continue
+        ok = all(len({cont(u) for u in g}) == len(g) and all(cont(u) for u in g) for g in coll)
+        starts = {cont(u) for g in groups.values() for u in g if "1" in u["labels"]}
+        if not ok or len(starts) < 2:
+            continue
+        for u in units:
+            c = cont(u)
+            if u["type"] in kinds and c:
+                u["anlageCtx"] = (u["anlageCtx"] + " > " if u["anlageCtx"] else "") + c
 
 
 def main():

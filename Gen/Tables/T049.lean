@@ -7,6 +7,690 @@ namespace DeLaw.Gen
 open DeLaw
 noncomputable section
 
+def l_tiefbaubausbv.p2 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:10" .leaf)) "abs:2/nr:11" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:12" .leaf) "abs:2/nr:13" (.node 0 .leaf "abs:2/nr:14" .leaf)) "abs:2/nr:15" (.node 1 (.node 0 .leaf "abs:2/nr:16" .leaf) "abs:2/nr:17" .leaf)))
+def l_tiefbaubausbv.p3 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" .leaf)) "abs:2/nr:8" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:9" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf)))
+def l_tiefbaubausbv.p1 : Tree String := .node 13 l_tiefbaubausbv.p2
+  "abs:2/nr:18"
+  l_tiefbaubausbv.p3
+def l_tiefbaubausbv.p6 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf) "abs:1/nr:2" .leaf)) "abs:1/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf) "abs:1/nr:3" .leaf) "abs:1/nr:3/bst:a" (.node 0 .leaf "abs:1/nr:3/bst:b" .leaf)))
+def l_tiefbaubausbv.p7 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4/bst:a" .leaf) "abs:1/nr:4/bst:b" .leaf) "abs:1/nr:5" (.node 1 (.node 0 .leaf "abs:1/nr:5/bst:a" .leaf) "abs:1/nr:5/bst:b" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:3" .leaf)))
+def l_tiefbaubausbv.p5 : Tree String := .node 10 l_tiefbaubausbv.p6
+  "abs:1/nr:4"
+  l_tiefbaubausbv.p7
+def l_tiefbaubausbv.p9 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" .leaf) "abs:5/nr:2" (.node 0 .leaf "abs:5/nr:3" .leaf)))
+def l_tiefbaubausbv.p10 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:6/nr:1" .leaf) "abs:6/nr:2" .leaf) "abs:6/nr:3" (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:7/nr:1" .leaf)) "abs:7/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:7/nr:3" .leaf) "abs:8" .leaf) "abs:8/nr:1" (.node 0 .leaf "abs:8/nr:2" .leaf)))
+def l_tiefbaubausbv.p8 : Tree String := .node 10 l_tiefbaubausbv.p9
+  "abs:6"
+  l_tiefbaubausbv.p10
+def l_tiefbaubausbv.p4 : Tree String := .node 21 l_tiefbaubausbv.p5
+  "abs:3/nr:1"
+  l_tiefbaubausbv.p8
+def l_tiefbaubausbv.p12 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:10" (.node 1 (.node 0 .leaf "abs:2/nr:11" .leaf) "abs:2/nr:12" .leaf)) "abs:2/nr:13" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:14" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))
+def l_tiefbaubausbv.p13 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:7" .leaf) "abs:2/nr:8" .leaf) "abs:2/nr:9" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf) "abs:3/nr:5" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))
+def l_tiefbaubausbv.p11 : Tree String := .node 12 l_tiefbaubausbv.p12
+  "abs:2/nr:6"
+  l_tiefbaubausbv.p13
+def l_tiefbaubausbv.p15 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:1/nr:6" .leaf))) "abs:1/nr:7" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:8" .leaf) "abs:1/nr:9" (.node 0 .leaf "abs:2" .leaf)) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)))
+def l_tiefbaubausbv.p16 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" .leaf)) "abs:5/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:5/nr:3" .leaf) "abs:5/nr:4" (.node 0 .leaf "abs:6" .leaf)) "abs:7" (.node 1 (.node 0 .leaf "abs:8" .leaf) "abs:9" .leaf)))
+def l_tiefbaubausbv.p14 : Tree String := .node 14 l_tiefbaubausbv.p15
+  "abs:3"
+  l_tiefbaubausbv.p16
+def l_tiefbaubausbv.p19 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:10" .leaf)) "abs:1/nr:11" (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" .leaf) "abs:1/nr:7" (.node 1 (.node 0 .leaf "abs:1/nr:8" .leaf) "abs:1/nr:9" .leaf)))
+def l_tiefbaubausbv.p20 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:1/bst:a" (.node 0 .leaf "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:1/bst:c" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:d" .leaf) "abs:2/nr:1/bst:e" .leaf)) "abs:2/nr:1/bst:f" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:g" .leaf) "abs:2/nr:1/bst:h" .leaf) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:2/bst:a" .leaf) "abs:2/nr:2/bst:b" .leaf)))
+def l_tiefbaubausbv.p18 : Tree String := .node 12 l_tiefbaubausbv.p19
+  "abs:2"
+  l_tiefbaubausbv.p20
+def l_tiefbaubausbv.p22 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2/bst:d" .leaf) "abs:2/nr:2/bst:e" (.node 0 .leaf "abs:2/nr:3" .leaf)) "abs:2/nr:3/bst:a" (.node 1 (.node 0 .leaf "abs:2/nr:3/bst:b" .leaf) "abs:2/nr:3/bst:c" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4/bst:a" .leaf) "abs:2/nr:4/bst:b" .leaf) "abs:2/nr:4/bst:c" (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:5/bst:a" .leaf)))
+def l_tiefbaubausbv.p23 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:5/bst:c" .leaf) "abs:2/nr:5/bst:d" (.node 0 .leaf "abs:2/nr:5/bst:e" .leaf)) "abs:2/nr:5/bst:f" (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:6/bst:a" .leaf)) "abs:2/nr:6/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:6/bst:c" .leaf) "abs:2/nr:6/bst:d" .leaf) "abs:2/nr:6/bst:e" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))
+def l_tiefbaubausbv.p21 : Tree String := .node 12 l_tiefbaubausbv.p22
+  "abs:2/nr:5/bst:b"
+  l_tiefbaubausbv.p23
+def l_tiefbaubausbv.p17 : Tree String := .node 25 l_tiefbaubausbv.p18
+  "abs:2/nr:2/bst:c"
+  l_tiefbaubausbv.p21
+def l_tiefbaubausbv.p26 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:5" .leaf) "abs:3/nr:6" (.node 0 .leaf "abs:3/nr:7" .leaf)))
+def l_tiefbaubausbv.p27 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:9" .leaf) "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 0 .leaf "abs:4/nr:1/bst:f" .leaf)))
+def l_tiefbaubausbv.p25 : Tree String := .node 10 l_tiefbaubausbv.p26
+  "abs:3/nr:8"
+  l_tiefbaubausbv.p27
+def l_tiefbaubausbv.p29 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:h" .leaf) "abs:4/nr:10" .leaf) "abs:4/nr:11" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:b" .leaf) "abs:4/nr:2/bst:c" .leaf) "abs:4/nr:2/bst:d" (.node 0 .leaf "abs:4/nr:2/bst:e" .leaf)))
+def l_tiefbaubausbv.p30 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:4/nr:5" .leaf) "abs:4/nr:6" (.node 0 .leaf "abs:4/nr:7" .leaf)) "abs:4/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:9" .leaf) "abs:5" .leaf) "abs:5/nr:1" (.node 0 .leaf "abs:5/nr:2" .leaf)))
+def l_tiefbaubausbv.p28 : Tree String := .node 9 l_tiefbaubausbv.p29
+  "abs:4/nr:3"
+  l_tiefbaubausbv.p30
+def l_tiefbaubausbv.p24 : Tree String := .node 20 l_tiefbaubausbv.p25
+  "abs:4/nr:1/bst:g"
+  l_tiefbaubausbv.p28
+def l_tiefbaubausbv.p33 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf) "abs:3/nr:5" (.node 0 .leaf "abs:3/nr:6" .leaf)))
+def l_tiefbaubausbv.p34 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:8" .leaf) "abs:3/nr:9" .leaf) "abs:4" (.node 0 .leaf "abs:4/nr:1" .leaf)) "abs:4/nr:1/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:b" .leaf) "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" (.node 0 .leaf "abs:4/nr:1/bst:e" .leaf)))
+def l_tiefbaubausbv.p32 : Tree String := .node 9 l_tiefbaubausbv.p33
+  "abs:3/nr:7"
+  l_tiefbaubausbv.p34
+def l_tiefbaubausbv.p36 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:g" .leaf) "abs:4/nr:1/bst:h" .leaf) "abs:4/nr:10" (.node 0 .leaf "abs:4/nr:11" .leaf)) "abs:4/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:a" .leaf) "abs:4/nr:2/bst:b" .leaf) "abs:4/nr:2/bst:c" (.node 0 .leaf "abs:4/nr:3" .leaf)))
+def l_tiefbaubausbv.p37 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:5" .leaf) "abs:4/nr:6" .leaf) "abs:4/nr:7" (.node 0 .leaf "abs:4/nr:8" .leaf)) "abs:4/nr:9" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" (.node 0 .leaf "abs:5/nr:2" .leaf)))
+def l_tiefbaubausbv.p35 : Tree String := .node 9 l_tiefbaubausbv.p36
+  "abs:4/nr:4"
+  l_tiefbaubausbv.p37
+def l_tiefbaubausbv.p31 : Tree String := .node 19 l_tiefbaubausbv.p32
+  "abs:4/nr:1/bst:f"
+  l_tiefbaubausbv.p35
+def l_tiefbaubausbv.p40 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:3/bst:a" .leaf) "abs:1/nr:3/bst:b" .leaf)) "abs:1/nr:3/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:3/bst:d" .leaf) "abs:1/nr:3/bst:e" .leaf) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:10" .leaf)))
+def l_tiefbaubausbv.p41 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:12" .leaf) "abs:2/nr:13" (.node 0 .leaf "abs:2/nr:14" .leaf)) "abs:2/nr:15" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" .leaf) "abs:2/nr:7" (.node 1 (.node 0 .leaf "abs:2/nr:8" .leaf) "abs:2/nr:9" .leaf)))
+def l_tiefbaubausbv.p39 : Tree String := .node 12 l_tiefbaubausbv.p40
+  "abs:2/nr:11"
+  l_tiefbaubausbv.p41
+def l_tiefbaubausbv.p43 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf)) "abs:3/nr:4" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" .leaf)) "abs:4/nr:1/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:b" .leaf) "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:2" (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:a" .leaf) "abs:4/nr:2/bst:b" .leaf)))
+def l_tiefbaubausbv.p44 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:3/bst:a" .leaf) "abs:4/nr:3/bst:b" .leaf) "abs:4/nr:4" (.node 1 (.node 0 .leaf "abs:4/nr:4/bst:a" .leaf) "abs:4/nr:4/bst:b" .leaf)) "abs:4/nr:4/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:5" .leaf) "abs:4/nr:5/bst:a" .leaf) "abs:4/nr:5/bst:b" (.node 1 (.node 0 .leaf "abs:4/nr:5/bst:c" .leaf) "abs:4/nr:5/bst:d" .leaf)))
+def l_tiefbaubausbv.p42 : Tree String := .node 12 l_tiefbaubausbv.p43
+  "abs:4/nr:3"
+  l_tiefbaubausbv.p44
+def l_tiefbaubausbv.p38 : Tree String := .node 25 l_tiefbaubausbv.p39
+  "abs:3"
+  l_tiefbaubausbv.p42
+def l_tiefbaubausbv.p46 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:10" .leaf)))
+def l_tiefbaubausbv.p47 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" .leaf)) "abs:2/nr:7" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:8" .leaf) "abs:2/nr:9" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))
+def l_tiefbaubausbv.p45 : Tree String := .node 10 l_tiefbaubausbv.p46
+  "abs:2/nr:11"
+  l_tiefbaubausbv.p47
+def l_tiefbaubausbv.p49 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:10" (.node 0 .leaf "abs:2/nr:11" .leaf))) "abs:2/nr:12" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:13" .leaf) "abs:2/nr:14" (.node 0 .leaf "abs:2/nr:15" .leaf)) "abs:2/nr:16" (.node 1 (.node 0 .leaf "abs:2/nr:17" .leaf) "abs:2/nr:18" .leaf)))
+def l_tiefbaubausbv.p50 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:20" (.node 0 .leaf "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" (.node 0 .leaf "abs:2/nr:7" .leaf))) "abs:2/nr:8" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:9" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf)))
+def l_tiefbaubausbv.p48 : Tree String := .node 14 l_tiefbaubausbv.p49
+  "abs:2/nr:19"
+  l_tiefbaubausbv.p50
+def l_tiefbaubausbv.p53 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf) "abs:3/nr:5" (.node 0 .leaf "abs:3/nr:6" .leaf)))
+def l_tiefbaubausbv.p54 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:8" .leaf) "abs:3/nr:9" .leaf) "abs:4" (.node 0 .leaf "abs:4/nr:1" .leaf)) "abs:4/nr:1/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:b" .leaf) "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" (.node 0 .leaf "abs:4/nr:1/bst:e" .leaf)))
+def l_tiefbaubausbv.p52 : Tree String := .node 9 l_tiefbaubausbv.p53
+  "abs:3/nr:7"
+  l_tiefbaubausbv.p54
+def l_tiefbaubausbv.p56 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:g" .leaf) "abs:4/nr:1/bst:h" .leaf) "abs:4/nr:10" (.node 0 .leaf "abs:4/nr:11" .leaf)) "abs:4/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:a" .leaf) "abs:4/nr:2/bst:b" .leaf) "abs:4/nr:2/bst:c" (.node 0 .leaf "abs:4/nr:3" .leaf)))
+def l_tiefbaubausbv.p57 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:5" .leaf) "abs:4/nr:6" .leaf) "abs:4/nr:7" (.node 0 .leaf "abs:4/nr:8" .leaf)) "abs:4/nr:9" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" (.node 0 .leaf "abs:5/nr:2" .leaf)))
+def l_tiefbaubausbv.p55 : Tree String := .node 9 l_tiefbaubausbv.p56
+  "abs:4/nr:4"
+  l_tiefbaubausbv.p57
+def l_tiefbaubausbv.p51 : Tree String := .node 19 l_tiefbaubausbv.p52
+  "abs:4/nr:1/bst:f"
+  l_tiefbaubausbv.p55
+def l_tiefbaubausbv.p59 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:10" .leaf)) "abs:2/nr:11" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:12" .leaf) "abs:2/nr:13" (.node 0 .leaf "abs:2/nr:14" .leaf)) "abs:2/nr:15" (.node 1 (.node 0 .leaf "abs:2/nr:16" .leaf) "abs:2/nr:17" .leaf)))
+def l_tiefbaubausbv.p60 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" .leaf)) "abs:2/nr:8" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:9" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf)))
+def l_tiefbaubausbv.p58 : Tree String := .node 13 l_tiefbaubausbv.p59
+  "abs:2/nr:18"
+  l_tiefbaubausbv.p60
+def l_tiefbaubausbv.p63 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:5" .leaf) "abs:3/nr:6" (.node 0 .leaf "abs:3/nr:7" .leaf)))
+def l_tiefbaubausbv.p64 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:9" .leaf) "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 0 .leaf "abs:4/nr:1/bst:f" .leaf)))
+def l_tiefbaubausbv.p62 : Tree String := .node 10 l_tiefbaubausbv.p63
+  "abs:3/nr:8"
+  l_tiefbaubausbv.p64
+def l_tiefbaubausbv.p66 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:h" .leaf) "abs:4/nr:10" .leaf) "abs:4/nr:11" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:2/bst:a" .leaf)) "abs:4/nr:2/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:c" .leaf) "abs:4/nr:2/bst:d" .leaf) "abs:4/nr:2/bst:e" (.node 0 .leaf "abs:4/nr:2/bst:f" .leaf)))
+def l_tiefbaubausbv.p67 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:4/nr:5" .leaf) "abs:4/nr:6" (.node 0 .leaf "abs:4/nr:7" .leaf)) "abs:4/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:9" .leaf) "abs:5" .leaf) "abs:5/nr:1" (.node 0 .leaf "abs:5/nr:2" .leaf)))
+def l_tiefbaubausbv.p65 : Tree String := .node 10 l_tiefbaubausbv.p66
+  "abs:4/nr:3"
+  l_tiefbaubausbv.p67
+def l_tiefbaubausbv.p61 : Tree String := .node 20 l_tiefbaubausbv.p62
+  "abs:4/nr:1/bst:g"
+  l_tiefbaubausbv.p65
+def l_tiefbaubausbv.p69 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" .leaf)))
+def l_tiefbaubausbv.p70 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:d" .leaf) "abs:2/nr:1/bst:e" .leaf) "abs:2/nr:1/bst:f" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:2/bst:a" .leaf)) "abs:2/nr:2/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2/bst:c" .leaf) "abs:2/nr:2/bst:d" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))
+def l_tiefbaubausbv.p68 : Tree String := .node 11 l_tiefbaubausbv.p69
+  "abs:2/nr:1/bst:c"
+  l_tiefbaubausbv.p70
+def l_tiefbaubausbv.p72 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 1 (.node 0 .leaf "abs:1/nr:11" .leaf) "abs:1/nr:12" .leaf)) "abs:1/nr:13" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:14" .leaf) "abs:1/nr:15" .leaf) "abs:1/nr:16" (.node 0 .leaf "abs:1/nr:17" .leaf)))
+def l_tiefbaubausbv.p73 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:3" .leaf) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" .leaf)) "abs:1/nr:7" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:8" .leaf) "abs:1/nr:9" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))
+def l_tiefbaubausbv.p71 : Tree String := .node 10 l_tiefbaubausbv.p72
+  "abs:1/nr:18"
+  l_tiefbaubausbv.p73
+def l_tiefbaubausbv.p75 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:10" .leaf)) "abs:2/nr:11" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:12" .leaf) "abs:2/nr:13" (.node 0 .leaf "abs:2/nr:14" .leaf)) "abs:2/nr:15" (.node 1 (.node 0 .leaf "abs:2/nr:16" .leaf) "abs:2/nr:17" .leaf)))
+def l_tiefbaubausbv.p76 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" .leaf)) "abs:2/nr:8" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:9" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf)))
+def l_tiefbaubausbv.p74 : Tree String := .node 13 l_tiefbaubausbv.p75
+  "abs:2/nr:18"
+  l_tiefbaubausbv.p76
+def l_tiefbaubausbv.p79 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:5" .leaf) "abs:3/nr:6" (.node 0 .leaf "abs:3/nr:7" .leaf)))
+def l_tiefbaubausbv.p80 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:9" .leaf) "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 0 .leaf "abs:4/nr:1/bst:f" .leaf)))
+def l_tiefbaubausbv.p78 : Tree String := .node 10 l_tiefbaubausbv.p79
+  "abs:3/nr:8"
+  l_tiefbaubausbv.p80
+def l_tiefbaubausbv.p82 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:h" .leaf) "abs:4/nr:10" .leaf) "abs:4/nr:11" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:2/bst:a" .leaf)) "abs:4/nr:2/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:c" .leaf) "abs:4/nr:2/bst:d" .leaf) "abs:4/nr:2/bst:e" (.node 0 .leaf "abs:4/nr:2/bst:f" .leaf)))
+def l_tiefbaubausbv.p83 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:4/nr:5" .leaf) "abs:4/nr:6" (.node 0 .leaf "abs:4/nr:7" .leaf)) "abs:4/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:9" .leaf) "abs:5" .leaf) "abs:5/nr:1" (.node 0 .leaf "abs:5/nr:2" .leaf)))
+def l_tiefbaubausbv.p81 : Tree String := .node 10 l_tiefbaubausbv.p82
+  "abs:4/nr:3"
+  l_tiefbaubausbv.p83
+def l_tiefbaubausbv.p77 : Tree String := .node 20 l_tiefbaubausbv.p78
+  "abs:4/nr:1/bst:g"
+  l_tiefbaubausbv.p81
+def l_tiefbaubausbv.p85 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:10" (.node 0 .leaf "abs:2/nr:11" .leaf))) "abs:2/nr:12" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:13" .leaf) "abs:2/nr:14" (.node 0 .leaf "abs:2/nr:15" .leaf)) "abs:2/nr:16" (.node 1 (.node 0 .leaf "abs:2/nr:17" .leaf) "abs:2/nr:18" (.node 0 .leaf "abs:2/nr:19" .leaf))))
+def l_tiefbaubausbv.p86 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:20" .leaf) "abs:2/nr:21" (.node 0 .leaf "abs:2/nr:22" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:2/nr:6" .leaf))) "abs:2/nr:7" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:8" .leaf) "abs:2/nr:9" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf))))
+def l_tiefbaubausbv.p84 : Tree String := .node 15 l_tiefbaubausbv.p85
+  "abs:2/nr:2"
+  l_tiefbaubausbv.p86
+def l_tiefbaubausbv.p88 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" .leaf) "abs:1/nr:7" (.node 0 .leaf "abs:2" .leaf)))
+def l_tiefbaubausbv.p89 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)) "abs:2/nr:6" (.node 1 (.node 0 .leaf "abs:2/nr:7" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))
+def l_tiefbaubausbv.p87 : Tree String := .node 9 l_tiefbaubausbv.p88
+  "abs:2/nr:1"
+  l_tiefbaubausbv.p89
+def l_tiefbaubausbv.p91 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 0 .leaf "abs:1/nr:11" .leaf)) "abs:1/nr:12" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:13" .leaf) "abs:1/nr:14" .leaf) "abs:1/nr:15" (.node 0 .leaf "abs:1/nr:2" .leaf)))
+def l_tiefbaubausbv.p92 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:1/nr:7" .leaf)) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:1/nr:9" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))
+def l_tiefbaubausbv.p90 : Tree String := .node 9 l_tiefbaubausbv.p91
+  "abs:1/nr:3"
+  l_tiefbaubausbv.p92
+def l_tiefbaubausbv.p94 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf)) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:10" .leaf) "abs:2/nr:11" (.node 0 .leaf "abs:2/nr:12" .leaf))) "abs:2/nr:13" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:14" .leaf) "abs:2/nr:15" (.node 0 .leaf "abs:2/nr:16" .leaf)) "abs:2/nr:17" (.node 1 (.node 0 .leaf "abs:2/nr:18" .leaf) "abs:2/nr:19" (.node 0 .leaf "abs:2/nr:2" .leaf))))
+def l_tiefbaubausbv.p95 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:21" .leaf) "abs:2/nr:22" (.node 0 .leaf "abs:2/nr:23" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:2/nr:6" .leaf))) "abs:2/nr:7" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:8" .leaf) "abs:2/nr:9" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf))))
+def l_tiefbaubausbv.p93 : Tree String := .node 16 l_tiefbaubausbv.p94
+  "abs:2/nr:20"
+  l_tiefbaubausbv.p95
+def l_tiefbaubausbv.p98 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:5" .leaf) "abs:3/nr:6" (.node 0 .leaf "abs:3/nr:7" .leaf)))
+def l_tiefbaubausbv.p99 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:9" .leaf) "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 0 .leaf "abs:4/nr:1/bst:f" .leaf)))
+def l_tiefbaubausbv.p97 : Tree String := .node 10 l_tiefbaubausbv.p98
+  "abs:3/nr:8"
+  l_tiefbaubausbv.p99
+def l_tiefbaubausbv.p101 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:h" .leaf) "abs:4/nr:10" .leaf) "abs:4/nr:11" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:b" .leaf) "abs:4/nr:2/bst:c" .leaf) "abs:4/nr:2/bst:d" (.node 0 .leaf "abs:4/nr:2/bst:e" .leaf)))
+def l_tiefbaubausbv.p102 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:4/nr:5" .leaf) "abs:4/nr:6" (.node 0 .leaf "abs:4/nr:7" .leaf)) "abs:4/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:9" .leaf) "abs:5" .leaf) "abs:5/nr:1" (.node 0 .leaf "abs:5/nr:2" .leaf)))
+def l_tiefbaubausbv.p100 : Tree String := .node 9 l_tiefbaubausbv.p101
+  "abs:4/nr:3"
+  l_tiefbaubausbv.p102
+def l_tiefbaubausbv.p96 : Tree String := .node 20 l_tiefbaubausbv.p97
+  "abs:4/nr:1/bst:g"
+  l_tiefbaubausbv.p100
+def l_tiefbaubausbv.p104 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf)))
+def l_tiefbaubausbv.p105 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:c" .leaf) "abs:2/nr:1/bst:d" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:2/bst:a" .leaf)) "abs:2/nr:2/bst:b" (.node 1 (.node 0 .leaf "abs:2/nr:2/bst:c" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))
+def l_tiefbaubausbv.p103 : Tree String := .node 8 l_tiefbaubausbv.p104
+  "abs:2/nr:1/bst:b"
+  l_tiefbaubausbv.p105
+def l_tiefbaubausbv.p107 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" (.node 0 .leaf "bst:h" .leaf))) "bst:i" (.node 3 (.node 1 (.node 0 .leaf "bst:j" .leaf) "bst:k" (.node 0 .leaf "bst:l" .leaf)) "bst:m" (.node 1 (.node 0 .leaf "bst:n" .leaf) "bst:o" (.node 0 .leaf "bst:p" .leaf))))
+def l_tiefbaubausbv.p108 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "bst:r" .leaf) "bst:s" (.node 0 .leaf "bst:t" .leaf)) "bst:u" (.node 1 (.node 0 .leaf "bst:v" .leaf) "bst:w" (.node 0 .leaf "bst:x" .leaf))) "bst:y" (.node 3 (.node 1 (.node 0 .leaf "bst:z" .leaf) "dbst:aa" (.node 0 .leaf "dbst:bb" .leaf)) "dbst:cc" (.node 1 (.node 0 .leaf "dbst:dd" .leaf) "dbst:ee" (.node 0 .leaf "dbst:ff" .leaf))))
+def l_tiefbaubausbv.p106 : Tree String := .node 16 l_tiefbaubausbv.p107
+  "bst:q"
+  l_tiefbaubausbv.p108
+def l_tiefbaubausbv.p110 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" (.node 0 .leaf "bst:h" .leaf))) "bst:i" (.node 3 (.node 1 (.node 0 .leaf "bst:j" .leaf) "bst:k" (.node 0 .leaf "bst:l" .leaf)) "bst:m" (.node 1 (.node 0 .leaf "bst:n" .leaf) "bst:o" (.node 0 .leaf "bst:p" .leaf))))
+def l_tiefbaubausbv.p111 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:r" .leaf) "bst:s" .leaf) "bst:t" (.node 0 .leaf "bst:u" .leaf)) "bst:v" (.node 1 (.node 0 .leaf "bst:w" .leaf) "bst:x" (.node 0 .leaf "bst:y" .leaf))) "bst:z" (.node 3 (.node 1 (.node 0 .leaf "dbst:aa" .leaf) "dbst:bb" (.node 0 .leaf "dbst:cc" .leaf)) "dbst:dd" (.node 1 (.node 0 .leaf "dbst:ee" .leaf) "dbst:ff" (.node 0 .leaf "dbst:gg" .leaf))))
+def l_tiefbaubausbv.p109 : Tree String := .node 16 l_tiefbaubausbv.p110
+  "bst:q"
+  l_tiefbaubausbv.p111
+def l_tiefbaubausbv.p113 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" (.node 0 .leaf "bst:h" .leaf))) "bst:i" (.node 3 (.node 1 (.node 0 .leaf "bst:j" .leaf) "bst:k" (.node 0 .leaf "bst:l" .leaf)) "bst:m" (.node 1 (.node 0 .leaf "bst:n" .leaf) "bst:o" (.node 0 .leaf "bst:p" .leaf))))
+def l_tiefbaubausbv.p114 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "bst:r" .leaf) "bst:s" (.node 0 .leaf "bst:t" .leaf)) "bst:u" (.node 1 (.node 0 .leaf "bst:v" .leaf) "bst:w" (.node 0 .leaf "bst:x" .leaf))) "bst:y" (.node 3 (.node 1 (.node 0 .leaf "bst:z" .leaf) "dbst:aa" (.node 0 .leaf "dbst:bb" .leaf)) "dbst:cc" (.node 1 (.node 0 .leaf "dbst:dd" .leaf) "dbst:ee" (.node 0 .leaf "dbst:ff" .leaf))))
+def l_tiefbaubausbv.p112 : Tree String := .node 16 l_tiefbaubausbv.p113
+  "bst:q"
+  l_tiefbaubausbv.p114
+def l_tiefbaubausbv.p117 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" (.node 0 .leaf "bst:h" .leaf)))
+def l_tiefbaubausbv.p118 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:j" .leaf) "bst:k" .leaf) "bst:l" (.node 0 .leaf "bst:m" .leaf)) "bst:n" (.node 1 (.node 0 .leaf "bst:o" .leaf) "bst:p" (.node 0 .leaf "bst:q" .leaf)))
+def l_tiefbaubausbv.p116 : Tree String := .node 8 l_tiefbaubausbv.p117
+  "bst:i"
+  l_tiefbaubausbv.p118
+def l_tiefbaubausbv.p120 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:s" .leaf) "bst:t" .leaf) "bst:u" (.node 0 .leaf "bst:v" .leaf)) "bst:w" (.node 1 (.node 0 .leaf "bst:x" .leaf) "bst:y" (.node 0 .leaf "bst:z" .leaf)))
+def l_tiefbaubausbv.p121 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "dbst:bb" .leaf) "dbst:cc" .leaf) "dbst:dd" (.node 0 .leaf "dbst:ee" .leaf)) "dbst:ff" (.node 1 (.node 0 .leaf "dbst:gg" .leaf) "dbst:hh" (.node 0 .leaf "dbst:ii" .leaf)))
+def l_tiefbaubausbv.p119 : Tree String := .node 8 l_tiefbaubausbv.p120
+  "dbst:aa"
+  l_tiefbaubausbv.p121
+def l_tiefbaubausbv.p115 : Tree String := .node 17 l_tiefbaubausbv.p116
+  "bst:r"
+  l_tiefbaubausbv.p119
+def l_tiefbaubausbv.p124 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 2 (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" .leaf) "bst:h" (.node 0 .leaf "bst:i" .leaf)))
+def l_tiefbaubausbv.p125 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:k" .leaf) "bst:l" .leaf) "bst:m" (.node 0 .leaf "bst:n" .leaf)) "bst:o" (.node 1 (.node 0 .leaf "bst:p" .leaf) "bst:q" (.node 0 .leaf "bst:r" .leaf)))
+def l_tiefbaubausbv.p123 : Tree String := .node 9 l_tiefbaubausbv.p124
+  "bst:j"
+  l_tiefbaubausbv.p125
+def l_tiefbaubausbv.p127 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:t" .leaf) "bst:u" .leaf) "bst:v" (.node 0 .leaf "bst:w" .leaf)) "bst:x" (.node 1 (.node 0 .leaf "bst:y" .leaf) "bst:z" (.node 0 .leaf "dbst:aa" .leaf)))
+def l_tiefbaubausbv.p128 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "dbst:cc" .leaf) "dbst:dd" .leaf) "dbst:ee" (.node 0 .leaf "dbst:ff" .leaf)) "dbst:gg" (.node 1 (.node 0 .leaf "dbst:hh" .leaf) "dbst:ii" (.node 0 .leaf "dbst:jj" .leaf)))
+def l_tiefbaubausbv.p126 : Tree String := .node 8 l_tiefbaubausbv.p127
+  "dbst:bb"
+  l_tiefbaubausbv.p128
+def l_tiefbaubausbv.p122 : Tree String := .node 18 l_tiefbaubausbv.p123
+  "bst:s"
+  l_tiefbaubausbv.p126
+def l_tiefbaubausbv.p130 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" (.node 0 .leaf "bst:h" .leaf))) "bst:i" (.node 3 (.node 1 (.node 0 .leaf "bst:j" .leaf) "bst:k" (.node 0 .leaf "bst:l" .leaf)) "bst:m" (.node 1 (.node 0 .leaf "bst:n" .leaf) "bst:o" (.node 0 .leaf "bst:p" .leaf))))
+def l_tiefbaubausbv.p131 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "bst:r" .leaf) "bst:s" (.node 0 .leaf "bst:t" .leaf)) "bst:u" (.node 1 (.node 0 .leaf "bst:v" .leaf) "bst:w" (.node 0 .leaf "bst:x" .leaf))) "bst:y" (.node 3 (.node 1 (.node 0 .leaf "bst:z" .leaf) "dbst:aa" (.node 0 .leaf "dbst:bb" .leaf)) "dbst:cc" (.node 1 (.node 0 .leaf "dbst:dd" .leaf) "dbst:ee" (.node 0 .leaf "dbst:ff" .leaf))))
+def l_tiefbaubausbv.p129 : Tree String := .node 16 l_tiefbaubausbv.p130
+  "bst:q"
+  l_tiefbaubausbv.p131
+def l_tiefbaubausbv.t135 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf)) "abs:3" (.node 3 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:5/nr:1" .leaf)) "abs:5/nr:2" (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:7" .leaf)))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, l_tiefbaubausbv.p1⟩ (.node 0 .leaf ⟨⟨"", .para, "100"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "101"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "102"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf))⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, l_tiefbaubausbv.p4⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, .leaf⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "15"⟩, false, l_tiefbaubausbv.p11⟩ .leaf)) ⟨⟨"", .para, "16"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "17"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "18"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ .leaf)))
+def l_tiefbaubausbv.t136 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" (.node 0 .leaf "abs:7" .leaf)))⟩ .leaf) ⟨⟨"", .para, "20"⟩, false, l_tiefbaubausbv.p17⟩ (.node 0 .leaf ⟨⟨"", .para, "21"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "22"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "23"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf)) "abs:2/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "24"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf)) ⟨⟨"", .para, "25"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "26"⟩, false, l_tiefbaubausbv.p24⟩ .leaf) ⟨⟨"", .para, "27"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "28"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ .leaf)) ⟨⟨"", .para, "29"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf)) "abs:2/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:2" .leaf))) "abs:3" (.node 3 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)) "abs:7" (.node 1 (.node 0 .leaf "abs:8" .leaf) "abs:9" .leaf)))⟩ .leaf) ⟨⟨"", .para, "30"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:6" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:7" .leaf) "abs:1/nr:8" .leaf) "abs:1/nr:9" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ .leaf)))
+def l_tiefbaubausbv.t134 : Tree Entry := .node 13 l_tiefbaubausbv.t135
+  ⟨⟨"", .para, "19"⟩, false, l_tiefbaubausbv.p14⟩
+  l_tiefbaubausbv.t136
+def l_tiefbaubausbv.t138 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "32"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "33"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "34"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "35"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "36"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "37"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf)) ⟨⟨"", .para, "38"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "39"⟩, false, l_tiefbaubausbv.p31⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, l_tiefbaubausbv.p38⟩ (.node 0 .leaf ⟨⟨"", .para, "40"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf)) ⟨⟨"", .para, "41"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "42"⟩, false, l_tiefbaubausbv.p45⟩ .leaf) ⟨⟨"", .para, "43"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ .leaf)))
+def l_tiefbaubausbv.t139 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "45"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "46"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "47"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "48"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "49"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, l_tiefbaubausbv.p48⟩ .leaf)) ⟨⟨"", .para, "50"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "51"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "52"⟩, false, l_tiefbaubausbv.p51⟩ .leaf) ⟨⟨"", .para, "53"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "54"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "55"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:6" (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ .leaf)))
+def l_tiefbaubausbv.t137 : Tree Entry := .node 13 l_tiefbaubausbv.t138
+  ⟨⟨"", .para, "44"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:10" .leaf)) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" (.node 0 .leaf "abs:1/nr:8" .leaf)) "abs:1/nr:9" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩
+  l_tiefbaubausbv.t139
+def l_tiefbaubausbv.t133 : Tree Entry := .node 27 l_tiefbaubausbv.t134
+  ⟨⟨"", .para, "31"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩
+  l_tiefbaubausbv.t137
+def l_tiefbaubausbv.t142 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "57"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:10" .leaf)) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" (.node 0 .leaf "abs:1/nr:8" .leaf)) "abs:1/nr:9" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "58"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "59"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "6"⟩, false, l_tiefbaubausbv.p58⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "60"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "61"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "62"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "63"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "64"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "65"⟩, false, l_tiefbaubausbv.p61⟩ .leaf)) ⟨⟨"", .para, "66"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "67"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "68"⟩, false, l_tiefbaubausbv.p68⟩ .leaf)))
+def l_tiefbaubausbv.t143 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, l_tiefbaubausbv.p74⟩ .leaf) ⟨⟨"", .para, "70"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "71"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "72"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "73"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "74"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "75"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "76"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "77"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "78"⟩, false, l_tiefbaubausbv.p77⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "79"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, l_tiefbaubausbv.p84⟩ .leaf)))
+def l_tiefbaubausbv.t141 : Tree Entry := .node 13 l_tiefbaubausbv.t142
+  ⟨⟨"", .para, "69"⟩, false, l_tiefbaubausbv.p71⟩
+  l_tiefbaubausbv.t143
+def l_tiefbaubausbv.t145 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "81"⟩, false, l_tiefbaubausbv.p87⟩ .leaf) ⟨⟨"", .para, "82"⟩, false, l_tiefbaubausbv.p90⟩ (.node 0 .leaf ⟨⟨"", .para, "83"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "84"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "85"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "86"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "87"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "88"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "89"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, l_tiefbaubausbv.p93⟩ .leaf)) ⟨⟨"", .para, "90"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "91"⟩, false, l_tiefbaubausbv.p96⟩ .leaf) ⟨⟨"", .para, "92"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf)))
+def l_tiefbaubausbv.t146 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "94"⟩, false, l_tiefbaubausbv.p103⟩ .leaf) ⟨⟨"", .para, "95"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "96"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "97"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "98"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "99"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf)) ⟨⟨"", .anlage, "1"⟩, false, l_tiefbaubausbv.p106⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, l_tiefbaubausbv.p109⟩ .leaf) ⟨⟨"", .anlage, "3"⟩, false, l_tiefbaubausbv.p112⟩ .leaf) ⟨⟨"", .anlage, "4"⟩, false, l_tiefbaubausbv.p115⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "5"⟩, false, l_tiefbaubausbv.p122⟩ .leaf) ⟨⟨"", .anlage, "6"⟩, false, l_tiefbaubausbv.p129⟩ .leaf)))
+def l_tiefbaubausbv.t144 : Tree Entry := .node 13 l_tiefbaubausbv.t145
+  ⟨⟨"", .para, "93"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩
+  l_tiefbaubausbv.t146
+def l_tiefbaubausbv.t140 : Tree Entry := .node 26 l_tiefbaubausbv.t141
+  ⟨⟨"", .para, "80"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩
+  l_tiefbaubausbv.t144
+def l_tiefbaubausbv.t132 : Tree Entry := .node 54 l_tiefbaubausbv.t133
+  ⟨⟨"", .para, "56"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩
+  l_tiefbaubausbv.t140
+def l_tiefbaubausbv : Law := ⟨"tiefbaubausbv", "TiefbauBAusbV", "Verordnung über die Berufsausbildung in Tiefbauberufen", l_tiefbaubausbv.t132⟩
+
+def l_tier_lm_v : Law := ⟨"tier-lm_v", "Tier-LMÜV", "Verordnung zur Regelung bestimmter Fragen der amtlichen Überwachung des Herstellens, Behandelns und Inverkehrbringens von Lebensmitteln tierischen Ursprungs ,", (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)) "abs:5" (.node 3 (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:6/nr:1" (.node 0 .leaf "abs:6/nr:2" .leaf)) "abs:7" (.node 1 (.node 0 .leaf "abs:8" .leaf) "abs:9" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "2"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2a"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:4/bst:a" .leaf)) "abs:1/nr:4/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4/bst:c" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))) ⟨⟨"", .para, "5"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf)) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" (.node 0 .leaf "abs:2/nr:2" .leaf)))⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "7a"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩ .leaf)) ⟨⟨"", .para, "7b"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "9"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .anlage, "1"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ .leaf))))⟩
+
+def l_tier_lmhv.p2 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:1/nr:7" .leaf)))
+def l_tier_lmhv.p3 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:9" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf) "abs:2/nr:6" (.node 0 .leaf "abs:2/nr:7" .leaf)))
+def l_tier_lmhv.p1 : Tree String := .node 9 l_tier_lmhv.p2
+  "abs:1/nr:8"
+  l_tier_lmhv.p3
+def l_tier_lmhv.p6 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:10" .leaf) "abs:2/nr:11" .leaf)) "abs:2/nr:11/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:11/bst:b" .leaf) "abs:2/nr:11/bst:c" .leaf) "abs:2/nr:11/bst:d" (.node 0 .leaf "abs:2/nr:11/bst:e" .leaf)))
+def l_tier_lmhv.p7 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:11/bst:g" .leaf) "abs:2/nr:11/bst:h" .leaf) "abs:2/nr:11/bst:i" (.node 1 (.node 0 .leaf "abs:2/nr:11/bst:j" .leaf) "abs:2/nr:11/bst:k" .leaf)) "abs:2/nr:11/bst:l" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:11/bst:m" .leaf) "abs:2/nr:11/bst:n" .leaf) "abs:2/nr:12" (.node 0 .leaf "abs:2/nr:13" .leaf)))
+def l_tier_lmhv.p5 : Tree String := .node 10 l_tier_lmhv.p6
+  "abs:2/nr:11/bst:f"
+  l_tier_lmhv.p7
+def l_tier_lmhv.p9 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:15" .leaf) "abs:2/nr:16" .leaf) "abs:2/nr:17" (.node 1 (.node 0 .leaf "abs:2/nr:18" .leaf) "abs:2/nr:19" .leaf)) "abs:2/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:20" .leaf) "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)))
+def l_tier_lmhv.p10 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:6/bst:a" .leaf) "abs:2/nr:6/bst:b" .leaf) "abs:2/nr:7" (.node 1 (.node 0 .leaf "abs:2/nr:8" .leaf) "abs:2/nr:9" .leaf)) "abs:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf)))
+def l_tier_lmhv.p8 : Tree String := .node 10 l_tier_lmhv.p9
+  "abs:2/nr:6"
+  l_tier_lmhv.p10
+def l_tier_lmhv.p4 : Tree String := .node 21 l_tier_lmhv.p5
+  "abs:2/nr:14"
+  l_tier_lmhv.p8
+def l_tier_lmhv.p12 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1.1" .leaf) "nr:1.2" (.node 1 (.node 0 .leaf "nr:1.3" .leaf) "nr:1.4" .leaf)) "nr:2" (.node 2 (.node 1 (.node 0 .leaf "nr:2.1" .leaf) "nr:2.2" .leaf) "nr:2.3" (.node 1 (.node 0 .leaf "nr:2.4" .leaf) "nr:2.5" .leaf)))
+def l_tier_lmhv.p13 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:3.1" .leaf) "nr:3.2" .leaf) "nr:3.3" (.node 1 (.node 0 .leaf "nr:3.4" .leaf) "nr:3.5" .leaf)) "nr:3.5.1" (.node 2 (.node 1 (.node 0 .leaf "nr:3.5.2" .leaf) "nr:3.5.3" .leaf) "nr:3.5.4" (.node 0 .leaf "nr:3.5.5" .leaf)))
+def l_tier_lmhv.p11 : Tree String := .node 11 l_tier_lmhv.p12
+  "nr:3"
+  l_tier_lmhv.p13
+def l_tier_lmhv.p15 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1.1" (.node 0 .leaf "nr:1.2" .leaf)) "nr:1.3" (.node 1 (.node 0 .leaf "nr:1.3.1" .leaf) "nr:1.3.10" .leaf)) "nr:1.3.11" (.node 3 (.node 1 (.node 0 .leaf "nr:1.3.12" .leaf) "nr:1.3.13" (.node 0 .leaf "nr:1.3.2" .leaf)) "nr:1.3.3" (.node 1 (.node 0 .leaf "nr:1.3.4" .leaf) "nr:1.3.5" .leaf)))
+def l_tier_lmhv.p16 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1.3.7" .leaf) "nr:1.3.8" (.node 0 .leaf "nr:1.3.9" .leaf)) "nr:1.4" (.node 1 (.node 0 .leaf "nr:2" .leaf) "nr:3" .leaf)) "nr:3.1" (.node 3 (.node 1 (.node 0 .leaf "nr:3.2" .leaf) "nr:4" (.node 0 .leaf "nr:4.1" .leaf)) "nr:4.2" (.node 1 (.node 0 .leaf "nr:4.3" .leaf) "nr:4.4" .leaf)))
+def l_tier_lmhv.p14 : Tree String := .node 13 l_tier_lmhv.p15
+  "nr:1.3.6"
+  l_tier_lmhv.p16
+def l_tier_lmhv.p19 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1.1" (.node 0 .leaf "nr:1.2" .leaf)) "nr:1.2.1" (.node 1 (.node 0 .leaf "nr:1.2.2" .leaf) "nr:1.3" .leaf)) "nr:1.4" (.node 3 (.node 1 (.node 0 .leaf "nr:2" .leaf) "nr:2.1" (.node 0 .leaf "nr:2.1.1" .leaf)) "nr:2.1.1.1" (.node 1 (.node 0 .leaf "nr:2.1.1.2" .leaf) "nr:2.1.1.3" .leaf)))
+def l_tier_lmhv.p20 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:2.1.3" .leaf) "nr:2.1.4" (.node 0 .leaf "nr:2.2" .leaf)) "nr:2.2.1" (.node 1 (.node 0 .leaf "nr:2.2.2" .leaf) "nr:2.2.2.1" .leaf)) "nr:2.2.2.2" (.node 2 (.node 1 (.node 0 .leaf "nr:2.2.2.3" .leaf) "nr:2.2.2.4" .leaf) "nr:2.2.2.5" (.node 1 (.node 0 .leaf "nr:2.2.2.6" .leaf) "nr:2.2.2.7" .leaf)))
+def l_tier_lmhv.p18 : Tree String := .node 13 l_tier_lmhv.p19
+  "nr:2.1.2"
+  l_tier_lmhv.p20
+def l_tier_lmhv.p22 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:2.2.4" .leaf) "nr:2.3" (.node 0 .leaf "nr:2.3.1" .leaf)) "nr:2.3.2" (.node 1 (.node 0 .leaf "nr:2.3.3" .leaf) "nr:2.3.4" .leaf)) "nr:2.3.5" (.node 2 (.node 1 (.node 0 .leaf "nr:2.3.6" .leaf) "nr:2.3.6.1" .leaf) "nr:2.3.6.2" (.node 1 (.node 0 .leaf "nr:2.4" .leaf) "nr:2.5" .leaf)))
+def l_tier_lmhv.p23 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:2.7" .leaf) "nr:3" (.node 0 .leaf "nr:3.1" .leaf)) "nr:3.1.1" (.node 1 (.node 0 .leaf "nr:3.1.2" .leaf) "nr:3.1.3" .leaf)) "nr:3.2" (.node 2 (.node 1 (.node 0 .leaf "nr:3.3" .leaf) "nr:3.3.1" .leaf) "nr:3.3.2" (.node 1 (.node 0 .leaf "nr:3.4" .leaf) "nr:4" .leaf)))
+def l_tier_lmhv.p21 : Tree String := .node 12 l_tier_lmhv.p22
+  "nr:2.6"
+  l_tier_lmhv.p23
+def l_tier_lmhv.p17 : Tree String := .node 26 l_tier_lmhv.p18
+  "nr:2.2.3"
+  l_tier_lmhv.p21
+def l_tier_lmhv.p25 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1.1" .leaf) "nr:1.1.1" (.node 1 (.node 0 .leaf "nr:1.1.2" .leaf) "nr:1.1.3" .leaf)) "nr:1.1.4" (.node 2 (.node 1 (.node 0 .leaf "nr:1.1.5" .leaf) "nr:1.1.6" .leaf) "nr:1.1.7" (.node 1 (.node 0 .leaf "nr:1.1.8" .leaf) "nr:1.10" .leaf)))
+def l_tier_lmhv.p26 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1.3" .leaf) "nr:1.4" .leaf) "nr:1.5" (.node 1 (.node 0 .leaf "nr:1.6" .leaf) "nr:1.7" .leaf)) "nr:1.8" (.node 2 (.node 1 (.node 0 .leaf "nr:1.9" .leaf) "nr:2" .leaf) "nr:2.1" (.node 1 (.node 0 .leaf "nr:2.2" .leaf) "nr:3" .leaf)))
+def l_tier_lmhv.p24 : Tree String := .node 11 l_tier_lmhv.p25
+  "nr:1.2"
+  l_tier_lmhv.p26
+def l_tier_lmhv.t29 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "11"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "13"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "13a"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 1 (.node 0 .leaf "nr:3/bst:a" .leaf) "nr:3/bst:b" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "14"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "15"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf))) "abs:3/nr:4/bst:a" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:4/bst:b" .leaf) "abs:3/nr:5" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "16"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "16a"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)) "abs:3" (.node 3 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:4/nr:5" .leaf)))⟩ .leaf)))
+def l_tier_lmhv.t30 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "19"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "19a"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:4/bst:a" .leaf) "nr:4/bst:b" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "20"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "20a"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:2/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "21"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)) "abs:3/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf) "abs:3/nr:4" (.node 0 .leaf "abs:4" .leaf)))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "22"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1a" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "23"⟩, false, l_tier_lmhv.p1⟩ .leaf) ⟨⟨"", .para, "24"⟩, false, l_tier_lmhv.p4⟩ (.node 0 .leaf ⟨⟨"", .para, "25"⟩, true, .leaf⟩ .leaf)))
+def l_tier_lmhv.t28 : Tree Entry := .node 11 l_tier_lmhv.t29
+  ⟨⟨"", .para, "18"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩
+  l_tier_lmhv.t30
+def l_tier_lmhv.t32 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2b"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "2c"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:1/bst:a" (.node 0 .leaf "abs:2/nr:1/bst:b" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf)) "abs:2/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ .leaf) ⟨⟨"", .para, "4a"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf)) ⟨⟨"", .para, "5"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" (.node 0 .leaf "nr:1/bst:b" .leaf)) "nr:2" (.node 1 (.node 0 .leaf "nr:3" .leaf) "nr:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩ .leaf)))
+def l_tier_lmhv.t33 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .anlage, "3"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" .leaf))⟩ .leaf) ⟨⟨"", .anlage, "4"⟩, false, l_tier_lmhv.p14⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "5"⟩, false, l_tier_lmhv.p17⟩ .leaf) ⟨⟨"", .anlage, "6"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1.1" .leaf) "nr:1.2" (.node 0 .leaf "nr:1.3" .leaf)) "nr:1.4" (.node 1 (.node 0 .leaf "nr:1.5" .leaf) "nr:1.6" (.node 0 .leaf "nr:10" .leaf))) "nr:2" (.node 3 (.node 1 (.node 0 .leaf "nr:3" .leaf) "nr:4" (.node 0 .leaf "nr:5" .leaf)) "nr:6" (.node 1 (.node 0 .leaf "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf))))⟩ .leaf)) ⟨⟨"", .anlage, "7"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1a" (.node 0 .leaf "nr:2" .leaf)) "nr:3" (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "8"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ .leaf) ⟨⟨"", .anlage, "8a"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "8b"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .anlage, "9"⟩, false, l_tier_lmhv.p24⟩ .leaf)))
+def l_tier_lmhv.t31 : Tree Entry := .node 10 l_tier_lmhv.t32
+  ⟨⟨"", .anlage, "1"⟩, false, l_tier_lmhv.p11⟩
+  l_tier_lmhv.t33
+def l_tier_lmhv.t27 : Tree Entry := .node 22 l_tier_lmhv.t28
+  ⟨⟨"", .para, "2a"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩
+  l_tier_lmhv.t31
+def l_tier_lmhv : Law := ⟨"tier-lmhv", "Tier-LMHV", "Verordnung über Anforderungen an die Hygiene beim Herstellen, Behandeln und Inverkehrbringen von bestimmten Lebensmitteln tierischen Ursprungs", l_tier_lmhv.t27⟩
+
+def l_tiergesbu_g.p2 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:14" .leaf)) "nr:15" (.node 2 (.node 1 (.node 0 .leaf "nr:16" .leaf) "nr:17" .leaf) "nr:18" (.node 1 (.node 0 .leaf "nr:19" .leaf) "nr:2" .leaf)))
+def l_tiergesbu_g.p3 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:21" .leaf) "nr:22" .leaf) "nr:23" (.node 1 (.node 0 .leaf "nr:24" .leaf) "nr:3" .leaf)) "nr:4" (.node 2 (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))
+def l_tiergesbu_g.p1 : Tree String := .node 12 l_tiergesbu_g.p2
+  "nr:20"
+  l_tiergesbu_g.p3
+def l_tiergesbu_g.p6 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:13/bst:a" (.node 0 .leaf "nr:13/bst:a/dbst:aa" .leaf))) "nr:13/bst:a/dbst:bb" (.node 3 (.node 1 (.node 0 .leaf "nr:13/bst:a/dbst:cc" .leaf) "nr:13/bst:b" (.node 0 .leaf "nr:13/bst:b/dbst:aa" .leaf)) "nr:13/bst:b/dbst:bb" (.node 1 (.node 0 .leaf "nr:13/bst:c" .leaf) "nr:13/bst:d" (.node 0 .leaf "nr:13/bst:d/dbst:aa" .leaf))))
+def l_tiergesbu_g.p7 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:14" .leaf) "nr:15" (.node 0 .leaf "nr:16" .leaf)) "nr:17" (.node 1 (.node 0 .leaf "nr:18" .leaf) "nr:19" (.node 0 .leaf "nr:2" .leaf))) "nr:20" (.node 3 (.node 1 (.node 0 .leaf "nr:21" .leaf) "nr:22" (.node 0 .leaf "nr:23" .leaf)) "nr:24" (.node 1 (.node 0 .leaf "nr:25" .leaf) "nr:26" .leaf)))
+def l_tiergesbu_g.p5 : Tree String := .node 15 l_tiergesbu_g.p6
+  "nr:13/bst:d/dbst:bb"
+  l_tiergesbu_g.p7
+def l_tiergesbu_g.p9 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:28" .leaf) "nr:29" (.node 0 .leaf "nr:3" .leaf)) "nr:30" (.node 1 (.node 0 .leaf "nr:31" .leaf) "nr:32" (.node 0 .leaf "nr:33" .leaf))) "nr:34" (.node 3 (.node 1 (.node 0 .leaf "nr:35" .leaf) "nr:36" (.node 0 .leaf "nr:4" .leaf)) "nr:4/bst:a" (.node 1 (.node 0 .leaf "nr:4/bst:b" .leaf) "nr:4/bst:c" (.node 0 .leaf "nr:4/bst:d" .leaf))))
+def l_tiergesbu_g.p10 : Tree String :=
+  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:5/bst:a" (.node 0 .leaf "nr:5/bst:b" .leaf)) "nr:6" (.node 1 (.node 0 .leaf "nr:6/bst:a" .leaf) "nr:6/bst:b" (.node 0 .leaf "nr:6/bst:c" .leaf))) "nr:6/bst:d" (.node 3 (.node 1 (.node 0 .leaf "nr:6/bst:e" .leaf) "nr:7" (.node 0 .leaf "nr:7/bst:a" .leaf)) "nr:7/bst:b" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))
+def l_tiergesbu_g.p8 : Tree String := .node 15 l_tiergesbu_g.p9
+  "nr:4/bst:e"
+  l_tiergesbu_g.p10
+def l_tiergesbu_g.p4 : Tree String := .node 30 l_tiergesbu_g.p5
+  "nr:27"
+  l_tiergesbu_g.p8
+def l_tiergesbu_g : Law := ⟨"tiergesbu_g", "TierGesBußG", "Gesetz zur Durchsetzung tiergesundheitsrechtlicher und bestimmter kontrollrechtlicher Vorschriften der Europäischen Union", (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, l_tiergesbu_g.p1⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" (.node 0 .leaf "nr:7" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:2" .leaf)))⟩ .leaf))) ⟨⟨"", .para, "3"⟩, false, l_tiergesbu_g.p4⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:4/bst:a" .leaf) "nr:4/bst:b" (.node 0 .leaf "nr:4/bst:c" .leaf))) "nr:4/bst:d" (.node 3 (.node 1 (.node 0 .leaf "nr:4/bst:e" .leaf) "nr:4/bst:f" (.node 0 .leaf "nr:4/bst:g" .leaf)) "nr:4/bst:h" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" (.node 0 .leaf "nr:7" .leaf))))⟩ (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf)) "nr:5" (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" (.node 0 .leaf "nr:8" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf)) "nr:5" (.node 2 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf)))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, .leaf⟩ .leaf)))⟩
+
+def l_tiergesg.p2 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)) "abs:2/nr:3/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:3/bst:b" .leaf) "abs:3" .leaf) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:2/bst:a" .leaf)))
+def l_tiergesg.p3 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" .leaf)) "abs:5" (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" .leaf) "abs:6" (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:8" .leaf)))
+def l_tiergesg.p1 : Tree String := .node 11 l_tiergesg.p2
+  "abs:3/nr:2/bst:b"
+  l_tiergesg.p3
+def l_tiergesg.p5 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)) "abs:6/nr:1" (.node 1 (.node 0 .leaf "abs:6/nr:1/bst:a" .leaf) "abs:6/nr:1/bst:b" .leaf)))
+def l_tiergesg.p6 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:6/nr:2/bst:a" .leaf) "abs:6/nr:2/bst:b" (.node 0 .leaf "abs:6/nr:2/bst:c" .leaf)) "abs:6/nr:2/bst:d" (.node 1 (.node 0 .leaf "abs:6/nr:2/bst:e" .leaf) "abs:6/nr:2/bst:f" .leaf)) "abs:6/nr:2/bst:g" (.node 3 (.node 1 (.node 0 .leaf "abs:6/nr:2/bst:h" .leaf) "abs:6/nr:2/bst:i" (.node 0 .leaf "abs:6/nr:3" .leaf)) "abs:6/nr:4" (.node 1 (.node 0 .leaf "abs:6/nr:5" .leaf) "abs:6/nr:6" .leaf)))
+def l_tiergesg.p4 : Tree String := .node 13 l_tiergesg.p5
+  "abs:6/nr:2"
+  l_tiergesg.p6
+def l_tiergesg.p8 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:1/bst:b/dbst:aa" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:b/dbst:bb" .leaf) "abs:1/nr:1/bst:b/dbst:cc" (.node 0 .leaf "abs:1/nr:1/bst:c" .leaf))) "abs:1/nr:1/bst:d" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:e" .leaf) "abs:1/nr:1/bst:f" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:3/bst:a" .leaf) "abs:1/nr:3/bst:b" (.node 0 .leaf "abs:1/nr:4" .leaf))))
+def l_tiergesg.p9 : Tree String :=
+  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4/bst:b" .leaf) "abs:1/nr:4/bst:c" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:1/nr:6" .leaf)) "abs:1/nr:6/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:6/bst:b" .leaf) "abs:1/nr:7" (.node 0 .leaf "abs:2" .leaf))) "abs:2/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" (.node 0 .leaf "abs:2/nr:1/bst:c" .leaf)) "abs:2/nr:1/bst:d" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:3" .leaf))))
+def l_tiergesg.p7 : Tree String := .node 16 l_tiergesg.p8
+  "abs:1/nr:4/bst:a"
+  l_tiergesg.p9
+def l_tiergesg.p11 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 2 (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf) "nr:7" (.node 0 .leaf "nr:8" .leaf)))
+def l_tiergesg.p12 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:8/bst:b" .leaf) "nr:8/bst:c" .leaf) "nr:8/bst:d" (.node 0 .leaf "nr:8/bst:e" .leaf)) "nr:8/bst:f" (.node 2 (.node 1 (.node 0 .leaf "nr:8/bst:g" .leaf) "nr:8/bst:h" .leaf) "nr:8/bst:i" (.node 0 .leaf "nr:9" .leaf)))
+def l_tiergesg.p10 : Tree String := .node 9 l_tiergesg.p11
+  "nr:8/bst:a"
+  l_tiergesg.p12
+def l_tiergesg.p14 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:a" .leaf) "abs:3/nr:2/bst:b" .leaf)))
+def l_tiergesg.p15 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf) "abs:5/nr:1" (.node 1 (.node 0 .leaf "abs:5/nr:1/bst:a" .leaf) "abs:5/nr:1/bst:b" .leaf)) "abs:5/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:6/nr:1" .leaf) "abs:6/nr:2" (.node 0 .leaf "abs:7" .leaf)))
+def l_tiergesg.p13 : Tree String := .node 11 l_tiergesg.p14
+  "abs:3/nr:3"
+  l_tiergesg.p15
+def l_tiergesg.p18 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:10" .leaf) "abs:11" (.node 0 .leaf "abs:12" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:1/bst:a" (.node 0 .leaf "abs:3/nr:1/bst:b" .leaf)))
+def l_tiergesg.p19 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:d" .leaf) "abs:3/nr:10" .leaf) "abs:3/nr:11" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:2/bst:a" (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf)))
+def l_tiergesg.p17 : Tree String := .node 9 l_tiergesg.p18
+  "abs:3/nr:1/bst:c"
+  l_tiergesg.p19
+def l_tiergesg.p21 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:6" .leaf) "abs:3/nr:6/bst:a" .leaf) "abs:3/nr:6/bst:b" (.node 0 .leaf "abs:3/nr:7" .leaf)) "abs:3/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:8/bst:a" .leaf) "abs:3/nr:8/bst:b" .leaf) "abs:3/nr:9" (.node 0 .leaf "abs:4" .leaf)))
+def l_tiergesg.p22 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" .leaf) "abs:6" (.node 0 .leaf "abs:7" .leaf)) "abs:7/nr:1" (.node 1 (.node 0 .leaf "abs:7/nr:2" .leaf) "abs:8" (.node 0 .leaf "abs:9" .leaf)))
+def l_tiergesg.p20 : Tree String := .node 9 l_tiergesg.p21
+  "abs:5"
+  l_tiergesg.p22
+def l_tiergesg.p16 : Tree String := .node 18 l_tiergesg.p17
+  "abs:3/nr:5"
+  l_tiergesg.p20
+def l_tiergesg.p24 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:5/bst:a" (.node 0 .leaf "abs:1/nr:5/bst:b" .leaf)))
+def l_tiergesg.p25 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:1/bst:a" .leaf)) "abs:2/nr:1/bst:b" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:c" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:3" .leaf)))
+def l_tiergesg.p23 : Tree String := .node 8 l_tiergesg.p24
+  "abs:1/nr:5/bst:c"
+  l_tiergesg.p25
+def l_tiergesg.p27 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:3" .leaf)) "abs:3/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" .leaf)))
+def l_tiergesg.p28 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:3" .leaf) "abs:6" .leaf) "abs:6/nr:1" (.node 1 (.node 0 .leaf "abs:6/nr:1/bst:a" .leaf) "abs:6/nr:1/bst:b" .leaf)) "abs:6/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:7/nr:1" .leaf) "abs:7/nr:2" (.node 1 (.node 0 .leaf "abs:8" .leaf) "abs:9" .leaf)))
+def l_tiergesg.p26 : Tree String := .node 12 l_tiergesg.p27
+  "abs:5/nr:2"
+  l_tiergesg.p28
+def l_tiergesg.p30 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4/bst:a" .leaf) "abs:2/nr:4/bst:b" .leaf) "abs:2/nr:4/bst:c" (.node 0 .leaf "abs:2/nr:4/bst:d" .leaf)))
+def l_tiergesg.p31 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" .leaf) "abs:2/nr:8" (.node 0 .leaf "abs:2/nr:8/bst:a" .leaf)) "abs:2/nr:8/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:8/bst:c" .leaf) "abs:2/nr:8/bst:d" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))
+def l_tiergesg.p29 : Tree String := .node 10 l_tiergesg.p30
+  "abs:2/nr:5"
+  l_tiergesg.p31
+def l_tiergesg.p33 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:10" .leaf) "abs:11" (.node 0 .leaf "abs:12" .leaf)) "abs:12/nr:1" (.node 1 (.node 0 .leaf "abs:12/nr:2" .leaf) "abs:13" (.node 0 .leaf "abs:13/nr:1" .leaf)))
+def l_tiergesg.p34 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)) "abs:6" (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:8" (.node 0 .leaf "abs:9" .leaf)))
+def l_tiergesg.p32 : Tree String := .node 8 l_tiergesg.p33
+  "abs:13/nr:2"
+  l_tiergesg.p34
+def l_tiergesg.p38 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 1 (.node 0 .leaf "abs:1/nr:10/bst:a" .leaf) "abs:1/nr:10/bst:b" .leaf)) "abs:1/nr:10/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:11" .leaf) "abs:1/nr:11/bst:a" .leaf) "abs:1/nr:11/bst:b" (.node 0 .leaf "abs:1/nr:11/bst:c" .leaf)))
+def l_tiergesg.p39 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:12" .leaf) "abs:1/nr:13" .leaf) "abs:1/nr:14" (.node 1 (.node 0 .leaf "abs:1/nr:15" .leaf) "abs:1/nr:16" .leaf)) "abs:1/nr:17" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:17/bst:a" .leaf) "abs:1/nr:17/bst:b" .leaf) "abs:1/nr:18" (.node 0 .leaf "abs:1/nr:18/bst:a" .leaf)))
+def l_tiergesg.p37 : Tree String := .node 10 l_tiergesg.p38
+  "abs:1/nr:11/bst:d"
+  l_tiergesg.p39
+def l_tiergesg.p41 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:18/bst:c" .leaf) "abs:1/nr:18a" .leaf) "abs:1/nr:19" (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:2/bst:a" .leaf)) "abs:1/nr:2/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:20" .leaf) "abs:1/nr:20/bst:a" .leaf) "abs:1/nr:20/bst:a/dbst:aa" (.node 0 .leaf "abs:1/nr:20/bst:a/dbst:bb" .leaf)))
+def l_tiergesg.p42 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:20/bst:a/dbst:dd" .leaf) "abs:1/nr:20/bst:b" .leaf) "abs:1/nr:21" (.node 0 .leaf "abs:1/nr:22" .leaf)) "abs:1/nr:23" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:24" .leaf) "abs:1/nr:25" .leaf) "abs:1/nr:26" (.node 0 .leaf "abs:1/nr:27" .leaf)))
+def l_tiergesg.p40 : Tree String := .node 10 l_tiergesg.p41
+  "abs:1/nr:20/bst:a/dbst:cc"
+  l_tiergesg.p42
+def l_tiergesg.p36 : Tree String := .node 21 l_tiergesg.p37
+  "abs:1/nr:18/bst:b"
+  l_tiergesg.p40
+def l_tiergesg.p45 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:28a" .leaf) "abs:1/nr:28b" .leaf) "abs:1/nr:28c" (.node 1 (.node 0 .leaf "abs:1/nr:29" .leaf) "abs:1/nr:3" .leaf)) "abs:1/nr:3/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:3/bst:b" .leaf) "abs:1/nr:3/bst:c" .leaf) "abs:1/nr:4" (.node 0 .leaf "abs:1/nr:5" .leaf)))
+def l_tiergesg.p46 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5/bst:b" .leaf) "abs:1/nr:5/bst:c" .leaf) "abs:1/nr:5/bst:d" (.node 1 (.node 0 .leaf "abs:1/nr:5/bst:e" .leaf) "abs:1/nr:6" .leaf)) "abs:1/nr:7" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:7/bst:a" .leaf) "abs:1/nr:7/bst:b" .leaf) "abs:1/nr:8" (.node 0 .leaf "abs:1/nr:8/bst:a" .leaf)))
+def l_tiergesg.p44 : Tree String := .node 10 l_tiergesg.p45
+  "abs:1/nr:5/bst:a"
+  l_tiergesg.p46
+def l_tiergesg.p48 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:8/bst:c" .leaf) "abs:1/nr:8a" .leaf) "abs:1/nr:8b" (.node 1 (.node 0 .leaf "abs:1/nr:8c" .leaf) "abs:1/nr:9" .leaf)) "abs:1/nr:9/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:9/bst:b" .leaf) "abs:1/nr:9/bst:c" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))
+def l_tiergesg.p49 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf) "abs:6/nr:1" (.node 0 .leaf "abs:6/nr:2" .leaf)) "abs:7" (.node 2 (.node 1 (.node 0 .leaf "abs:8" .leaf) "abs:8/nr:1" .leaf) "abs:8/nr:2" (.node 0 .leaf "abs:9" .leaf)))
+def l_tiergesg.p47 : Tree String := .node 10 l_tiergesg.p48
+  "abs:4"
+  l_tiergesg.p49
+def l_tiergesg.p43 : Tree String := .node 21 l_tiergesg.p44
+  "abs:1/nr:8/bst:b"
+  l_tiergesg.p47
+def l_tiergesg.p35 : Tree String := .node 42 l_tiergesg.p36
+  "abs:1/nr:28"
+  l_tiergesg.p43
+def l_tiergesg.t52 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, l_tiergesg.p1⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, l_tiergesg.p4⟩ .leaf) ⟨⟨"", .para, "13"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "14"⟩, false, l_tiergesg.p7⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "15"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf))⟩ .leaf) ⟨⟨"", .para, "16"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, l_tiergesg.p10⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "18"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:1/bst:a" .leaf)) "abs:1/nr:1/bst:b" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:c" .leaf) "abs:1/nr:1/bst:d" .leaf)) "abs:1/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "19"⟩, false, .leaf⟩ .leaf)))
+def l_tiergesg.t53 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "20"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "21"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "22"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "23"⟩, false, l_tiergesg.p13⟩ .leaf) ⟨⟨"", .para, "24"⟩, false, l_tiergesg.p16⟩ .leaf)) ⟨⟨"", .para, "25"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf) "abs:3/nr:5" (.node 0 .leaf "abs:3/nr:6" .leaf)))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "26"⟩, false, l_tiergesg.p23⟩ .leaf) ⟨⟨"", .para, "27"⟩, false, l_tiergesg.p26⟩ .leaf) ⟨⟨"", .para, "28"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "29"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf)))
+def l_tiergesg.t51 : Tree Entry := .node 11 l_tiergesg.t52
+  ⟨⟨"", .para, "2"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf)))⟩
+  l_tiergesg.t53
+def l_tiergesg.t55 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "30"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "31"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf)) "abs:2/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "32"⟩, false, l_tiergesg.p29⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "33"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "34"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "35"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf)) "abs:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3a" .leaf) "abs:3b" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "36"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "37"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" (.node 0 .leaf "nr:1/bst:b" .leaf)) "nr:10" (.node 1 (.node 0 .leaf "nr:11" .leaf) "nr:12" (.node 0 .leaf "nr:2" .leaf))) "nr:3" (.node 3 (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" (.node 0 .leaf "nr:6" .leaf)) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))⟩ .leaf) ⟨⟨"", .para, "38"⟩, false, l_tiergesg.p32⟩ (.node 0 .leaf ⟨⟨"", .para, "39"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)))⟩ .leaf)))
+def l_tiergesg.t56 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:2/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf) "abs:1/nr:2/bst:c" .leaf)) "abs:1/nr:2/bst:d" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:d/dbst:aa" .leaf) "abs:1/nr:2/bst:d/dbst:bb" (.node 0 .leaf "abs:1/nr:2/bst:d/dbst:cc" .leaf)) "abs:1/nr:2/bst:d/dbst:dd" (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:e" .leaf) "abs:2" .leaf)))⟩ .leaf) ⟨⟨"", .para, "40"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "41"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "42"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "43"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2a" .leaf)) "abs:2a/nr:1" (.node 1 (.node 0 .leaf "abs:2a/nr:2" .leaf) "abs:2a/nr:3" .leaf)) "abs:2a/nr:4" (.node 3 (.node 1 (.node 0 .leaf "abs:2a/nr:5" .leaf) "abs:2a/nr:6" (.node 0 .leaf "abs:2a/nr:7" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3a" .leaf) "abs:4" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, l_tiergesg.p35⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:2/bst:a" .leaf)) "abs:1/nr:2/bst:b" (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:c" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf))) "abs:2/nr:1/bst:a" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:b" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:3" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf))))⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ .leaf)))
+def l_tiergesg.t54 : Tree Entry := .node 10 l_tiergesg.t55
+  ⟨⟨"", .para, "39a"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩
+  l_tiergesg.t56
+def l_tiergesg.t50 : Tree Entry := .node 22 l_tiergesg.t51
+  ⟨⟨"", .para, "3"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf))⟩
+  l_tiergesg.t54
+def l_tiergesg : Law := ⟨"tiergesg", "TierGesG", "Gesetz zur Vorbeugung vor und Bekämpfung von Tierseuchen", l_tiergesg.t50⟩
+
+def l_tierhaltkennzg.p2 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)))
+def l_tierhaltkennzg.p3 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf)) "abs:4" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" .leaf) "abs:4/nr:3" (.node 0 .leaf "abs:4/nr:4" .leaf)))
+def l_tierhaltkennzg.p1 : Tree String := .node 10 l_tierhaltkennzg.p2
+  "abs:3"
+  l_tierhaltkennzg.p3
+def l_tierhaltkennzg.p5 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:1/bst:c" (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:2/bst:a" (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf)))
+def l_tierhaltkennzg.p6 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf)) "abs:3/nr:4" (.node 1 (.node 0 .leaf "abs:3/nr:4/bst:a" .leaf) "abs:3/nr:4/bst:b" (.node 0 .leaf "abs:4" .leaf)))
+def l_tierhaltkennzg.p4 : Tree String := .node 8 l_tierhaltkennzg.p5
+  "abs:2"
+  l_tierhaltkennzg.p6
+def l_tierhaltkennzg.p8 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf)))
+def l_tierhaltkennzg.p9 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4/bst:b" .leaf) "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)) "abs:6/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:6/nr:1/bst:a" .leaf) "abs:6/nr:1/bst:b" .leaf) "abs:6/nr:2" (.node 0 .leaf "abs:7" .leaf)))
+def l_tierhaltkennzg.p7 : Tree String := .node 9 l_tierhaltkennzg.p8
+  "abs:3/nr:4/bst:a"
+  l_tierhaltkennzg.p9
+def l_tierhaltkennzg.p11 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" (.node 0 .leaf "nr:1/bst:b" .leaf)) "nr:1/bst:b/dbst:aa" (.node 1 (.node 0 .leaf "nr:1/bst:b/dbst:bb" .leaf) "nr:1/bst:b/dbst:cc" .leaf)) "nr:1/bst:c" (.node 3 (.node 1 (.node 0 .leaf "nr:1/bst:d" .leaf) "nr:1/bst:e" (.node 0 .leaf "nr:1/bst:e/dbst:aa" .leaf)) "nr:1/bst:e/dbst:bb" (.node 1 (.node 0 .leaf "nr:1/bst:f" .leaf) "nr:1/bst:f/dbst:aa" .leaf)))
+def l_tierhaltkennzg.p12 : Tree String :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1/bst:f/dbst:cc" .leaf) "nr:1/bst:f/dbst:dd" (.node 0 .leaf "nr:1/bst:f/dbst:ee" .leaf)) "nr:1/bst:f/dbst:ff" (.node 1 (.node 0 .leaf "nr:1/bst:f/dbst:gg" .leaf) "nr:1/bst:f/dbst:hh" .leaf)) "nr:1/bst:f/dbst:ii" (.node 3 (.node 1 (.node 0 .leaf "nr:2" .leaf) "nr:2/bst:a" (.node 0 .leaf "nr:2/bst:b" .leaf)) "nr:2/bst:c" (.node 1 (.node 0 .leaf "nr:2/bst:d" .leaf) "nr:2/bst:e" .leaf)))
+def l_tierhaltkennzg.p10 : Tree String := .node 13 l_tierhaltkennzg.p11
+  "nr:1/bst:f/dbst:bb"
+  l_tierhaltkennzg.p12
+def l_tierhaltkennzg.p14 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:1/bst:c" .leaf)) "nr:1/bst:d" (.node 2 (.node 1 (.node 0 .leaf "nr:1/bst:e" .leaf) "nr:2" .leaf) "nr:2/bst:a" (.node 0 .leaf "nr:2/bst:b" .leaf)))
+def l_tierhaltkennzg.p15 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:b/nr:2" .leaf) "nr:2/bst:b/nr:3" .leaf) "nr:2/bst:b/nr:4" (.node 0 .leaf "nr:2/bst:b/nr:5" .leaf)) "nr:2/bst:c" (.node 1 (.node 0 .leaf "nr:2/bst:d" .leaf) "nr:2/bst:e" (.node 0 .leaf "nr:2/bst:f" .leaf)))
+def l_tierhaltkennzg.p13 : Tree String := .node 9 l_tierhaltkennzg.p14
+  "nr:2/bst:b/nr:1"
+  l_tierhaltkennzg.p15
+def l_tierhaltkennzg.t18 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:2/bst:a" .leaf)) "nr:2/bst:b" (.node 1 (.node 0 .leaf "nr:2/bst:c" .leaf) "nr:2/bst:d" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, l_tierhaltkennzg.p1⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:5/bst:a" .leaf) "abs:2/nr:5/bst:b" .leaf) "abs:2/nr:5/bst:c" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" .leaf) "abs:5/nr:3" (.node 0 .leaf "abs:5/nr:4" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "15"⟩, true, .leaf⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "18"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "19"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:5/bst:a" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:5/bst:b" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:2" .leaf)) "nr:3" (.node 3 (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" (.node 0 .leaf "nr:6" .leaf)) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))⟩ .leaf) ⟨⟨"", .para, "20"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf))⟩ .leaf)))
+def l_tierhaltkennzg.t19 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "22"⟩, false, l_tierhaltkennzg.p7⟩ .leaf) ⟨⟨"", .para, "23"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "24"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf))⟩ .leaf)) ⟨⟨"", .para, "25"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf))) "abs:2/nr:6" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:6/bst:a" .leaf) "abs:2/nr:6/bst:b" (.node 0 .leaf "abs:2/nr:6/bst:c" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "26"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "27"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "28"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "29"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:1/bst:a" .leaf)) "abs:3/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:c" .leaf) "abs:3/nr:2" .leaf) "abs:3/nr:2/bst:a" (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "30"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "31"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "32"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:5/bst:a" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:5/bst:b" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "33"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:b" .leaf) "abs:2/nr:2" .leaf))⟩ .leaf)))
+def l_tierhaltkennzg.t17 : Tree Entry := .node 13 l_tierhaltkennzg.t18
+  ⟨⟨"", .para, "21"⟩, false, l_tierhaltkennzg.p4⟩
+  l_tierhaltkennzg.t19
+def l_tierhaltkennzg.t21 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "35"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "36"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "37"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "38"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:10" .leaf)) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" (.node 0 .leaf "abs:1/nr:8" .leaf)) "abs:1/nr:9" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "39"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "40"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "41"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "42"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "43"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "5"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:4" .leaf)) "abs:4/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:5" .leaf) "abs:5/nr:1" (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:6" .leaf)))⟩ .leaf)))
+def l_tierhaltkennzg.t22 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .anlage, "1"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .anlage, "10"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .anlage, "11"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "3"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .anlage, "4"⟩, false, l_tierhaltkennzg.p10⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "5"⟩, false, l_tierhaltkennzg.p13⟩ .leaf) ⟨⟨"", .anlage, "6"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:2/bst:a" (.node 1 (.node 0 .leaf "nr:2/bst:b" .leaf) "nr:2/bst:b/nr:1" .leaf)) "nr:2/bst:b/nr:2" (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:b/nr:3" .leaf) "nr:2/bst:b/nr:4" .leaf) "nr:2/bst:b/nr:5" (.node 0 .leaf "nr:2/bst:c" .leaf)))⟩ .leaf) ⟨⟨"", .anlage, "7"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:2/bst:a" (.node 0 .leaf "nr:2/bst:b" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "8"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:2/bst:a" (.node 1 (.node 0 .leaf "nr:2/bst:b" .leaf) "nr:2/bst:b/nr:1" .leaf)) "nr:2/bst:b/nr:2" (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:b/nr:3" .leaf) "nr:2/bst:b/nr:4" .leaf) "nr:2/bst:b/nr:5" (.node 0 .leaf "nr:2/bst:c" .leaf)))⟩ .leaf) ⟨⟨"", .anlage, "9"⟩, false, .leaf⟩ .leaf)))
+def l_tierhaltkennzg.t20 : Tree Entry := .node 13 l_tierhaltkennzg.t21
+  ⟨⟨"", .para, "8"⟩, false, .leaf⟩
+  l_tierhaltkennzg.t22
+def l_tierhaltkennzg.t16 : Tree Entry := .node 27 l_tierhaltkennzg.t17
+  ⟨⟨"", .para, "34"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩
+  l_tierhaltkennzg.t20
+def l_tierhaltkennzg : Law := ⟨"tierhaltkennzg", "TierHaltKennzG", "Gesetz zur Kennzeichnung von Lebensmitteln mit der Haltungsform der Tiere, von denen die Lebensmittel gewonnen wurden", l_tierhaltkennzg.t16⟩
+
+def l_tierimpfstv_2006.p2 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))
+def l_tierimpfstv_2006.p3 : Tree String :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:2/bst:a" .leaf) "abs:4/nr:2/bst:b" (.node 0 .leaf "abs:5" .leaf)) "abs:5/nr:1" (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:6" (.node 0 .leaf "abs:7" .leaf)))
+def l_tierimpfstv_2006.p1 : Tree String := .node 8 l_tierimpfstv_2006.p2
+  "abs:4/nr:1"
+  l_tierimpfstv_2006.p3
+def l_tierimpfstv_2006.p5 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" .leaf) "nr:11" (.node 1 (.node 0 .leaf "nr:11/bst:a" .leaf) "nr:11/bst:b" .leaf)) "nr:11/bst:c" (.node 2 (.node 1 (.node 0 .leaf "nr:11/bst:d" .leaf) "nr:12" .leaf) "nr:13" (.node 0 .leaf "nr:14" .leaf)))
+def l_tierimpfstv_2006.p6 : Tree String :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:3" .leaf) "nr:4" .leaf) "nr:5" (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" .leaf)) "nr:8" (.node 2 (.node 1 (.node 0 .leaf "nr:9" .leaf) "nr:9/bst:a" .leaf) "nr:9/bst:b" (.node 0 .leaf "nr:9/bst:c" .leaf)))
+def l_tierimpfstv_2006.p4 : Tree String := .node 10 l_tierimpfstv_2006.p5
+  "nr:2"
+  l_tierimpfstv_2006.p6
+def l_tierimpfstv_2006.t9 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf)) "nr:5" (.node 2 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf)))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf))) "abs:2/nr:3" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:2/nr:6" .leaf)) "abs:2/nr:7" (.node 1 (.node 0 .leaf "abs:2/nr:8" .leaf) "abs:2/nr:9" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf)) ⟨⟨"", .para, "12"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "15"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "18"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "19"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "20"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" .leaf) "abs:5/nr:3" (.node 0 .leaf "abs:5/nr:4" .leaf)))⟩ .leaf)))
+def l_tierimpfstv_2006.t10 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "22"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "23"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf)) "abs:3" (.node 3 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "24"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "25"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "26"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "27"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:2/bst:a" .leaf)) "abs:2/nr:2/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2/bst:c" .leaf) "abs:2/nr:2/bst:d" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "28"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:3" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "29"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "29a"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:1/bst:a" .leaf)) "abs:1/nr:1/bst:b" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:c" .leaf) "abs:1/nr:1a" (.node 0 .leaf "abs:1/nr:2" .leaf))) "abs:1/nr:3" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:2" .leaf))))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "30"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "31"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:6" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 0 .leaf "abs:1/nr:9" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf)))⟩ .leaf)))
+def l_tierimpfstv_2006.t8 : Tree Entry := .node 13 l_tierimpfstv_2006.t9
+  ⟨⟨"", .para, "21"⟩, false, .leaf⟩
+  l_tierimpfstv_2006.t10
+def l_tierimpfstv_2006.t12 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "33"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "34"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "35"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 0 .leaf "abs:1/nr:11" .leaf)) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" (.node 0 .leaf "abs:1/nr:5" .leaf))) "abs:1/nr:6" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 0 .leaf "abs:1/nr:9" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf))))⟩ .leaf)) ⟨⟨"", .para, "36"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf)) "nr:5" (.node 2 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "37"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "38"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "39"⟩, true, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:6" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:7" .leaf) "abs:1/nr:8" .leaf) "abs:1/nr:9" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "40"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "41"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "42"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "43"⟩, true, .leaf⟩ .leaf)))
+def l_tierimpfstv_2006.t13 : Tree Entry :=
+  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "45"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "46"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "47"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf))) "abs:2/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)) "abs:2/nr:6" (.node 1 (.node 0 .leaf "abs:2/nr:7" .leaf) "abs:2/nr:8" (.node 0 .leaf "abs:2/nr:9" .leaf))))⟩ .leaf)) ⟨⟨"", .para, "48"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "49"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:2/bst:a" .leaf)) "abs:1/nr:2/bst:b" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "6"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, l_tierimpfstv_2006.p1⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "1"⟩, false, l_tierimpfstv_2006.p4⟩ .leaf) ⟨⟨"", .anlage, "2"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:14" (.node 0 .leaf "nr:2" .leaf))) "nr:3" (.node 3 (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" (.node 0 .leaf "nr:6" .leaf)) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))⟩ .leaf)))
+def l_tierimpfstv_2006.t11 : Tree Entry := .node 12 l_tierimpfstv_2006.t12
+  ⟨⟨"", .para, "44"⟩, true, .leaf⟩
+  l_tierimpfstv_2006.t13
+def l_tierimpfstv_2006.t7 : Tree Entry := .node 26 l_tierimpfstv_2006.t8
+  ⟨⟨"", .para, "32"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" (.node 0 .leaf "abs:4/nr:3" .leaf))) "abs:4/nr:4" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:5" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)) "abs:7" (.node 1 (.node 0 .leaf "abs:7/nr:1" .leaf) "abs:7/nr:2" .leaf)))⟩
+  l_tierimpfstv_2006.t11
+def l_tierimpfstv_2006 : Law := ⟨"tierimpfstv_2006", "TierImpfStV 2006", "Verordnung über In-vitro-Diagnostika nach dem Tiergesundheitsgesetz", l_tierimpfstv_2006.t7⟩
+
 def l_tiermedfangausbv.p3 : Tree String :=
   (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1.1" .leaf) "nr:1.2" (.node 1 (.node 0 .leaf "nr:1.3" .leaf) "nr:1.4" .leaf)) "nr:1.5" (.node 2 (.node 1 (.node 0 .leaf "nr:1.6" .leaf) "nr:10" .leaf) "nr:11" (.node 0 .leaf "nr:12" .leaf)))
 def l_tiermedfangausbv.p4 : Tree String :=
@@ -1452,519 +2136,6 @@ def l_tourkfmausbv.p11 : Tree String := .node 23 l_tourkfmausbv.p12
   "abs:3/nr:2.3"
   l_tourkfmausbv.p15
 def l_tourkfmausbv : Law := ⟨"tourkfmausbv", "TourKfmAusbV", "Verordnung über die Berufsausbildung zum Kaufmann für Tourismus und Freizeit/zur Kauffrau für Tourismus und Freizeit", (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, l_tourkfmausbv.p1⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "5"⟩, false, l_tourkfmausbv.p4⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "9"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "2"⟩, false, l_tourkfmausbv.p11⟩ .leaf)))⟩
-
-def l_tpdesign_tsysplausbv.p3 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:1/bst:a" (.node 0 .leaf "abs:3/nr:1/bst:b" .leaf)))
-def l_tpdesign_tsysplausbv.p4 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:d" .leaf) "abs:3/nr:1/bst:e" .leaf) "abs:3/nr:1/bst:f" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf) "abs:3/nr:3" .leaf) "abs:3/nr:3/bst:a" (.node 0 .leaf "abs:3/nr:3/bst:b" .leaf)))
-def l_tpdesign_tsysplausbv.p2 : Tree String := .node 9 l_tpdesign_tsysplausbv.p3
-  "abs:3/nr:1/bst:c"
-  l_tpdesign_tsysplausbv.p4
-def l_tpdesign_tsysplausbv.p6 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" (.node 0 .leaf "abs:4/nr:1/bst:b" .leaf)) "abs:4/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" .leaf) "abs:4/nr:1/bst:f" (.node 0 .leaf "abs:4/nr:1/bst:g" .leaf)))
-def l_tpdesign_tsysplausbv.p7 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:i" .leaf) "abs:4/nr:1/bst:j" .leaf) "abs:4/nr:1/bst:k" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" .leaf) "abs:5/nr:2" (.node 0 .leaf "abs:5/nr:3" .leaf)))
-def l_tpdesign_tsysplausbv.p5 : Tree String := .node 9 l_tpdesign_tsysplausbv.p6
-  "abs:4/nr:1/bst:h"
-  l_tpdesign_tsysplausbv.p7
-def l_tpdesign_tsysplausbv.p1 : Tree String := .node 19 l_tpdesign_tsysplausbv.p2
-  "abs:3/nr:4"
-  l_tpdesign_tsysplausbv.p5
-def l_tpdesign_tsysplausbv.p10 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:1/bst:a" (.node 0 .leaf "abs:3/nr:1/bst:b" .leaf)))
-def l_tpdesign_tsysplausbv.p11 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:d" .leaf) "abs:3/nr:1/bst:e" .leaf) "abs:3/nr:1/bst:f" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf) "abs:3/nr:2/bst:c" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:3/bst:a" .leaf)))
-def l_tpdesign_tsysplausbv.p9 : Tree String := .node 9 l_tpdesign_tsysplausbv.p10
-  "abs:3/nr:1/bst:c"
-  l_tpdesign_tsysplausbv.p11
-def l_tpdesign_tsysplausbv.p13 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:4/bst:a" .leaf) "abs:3/nr:4/bst:b" (.node 0 .leaf "abs:3/nr:5" .leaf)) "abs:4" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" .leaf) "abs:4/nr:1/bst:b" (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf)))
-def l_tpdesign_tsysplausbv.p14 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:e" .leaf) "abs:4/nr:1/bst:f" .leaf) "abs:4/nr:1/bst:g" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" .leaf) "abs:5/nr:2" (.node 0 .leaf "abs:5/nr:3" .leaf)))
-def l_tpdesign_tsysplausbv.p12 : Tree String := .node 9 l_tpdesign_tsysplausbv.p13
-  "abs:4/nr:1/bst:d"
-  l_tpdesign_tsysplausbv.p14
-def l_tpdesign_tsysplausbv.p8 : Tree String := .node 19 l_tpdesign_tsysplausbv.p9
-  "abs:3/nr:3/bst:b"
-  l_tpdesign_tsysplausbv.p12
-def l_tpdesign_tsysplausbv.p16 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:3" .leaf)) "abs:3/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:a" .leaf) "abs:3/nr:1/bst:b" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:2/bst:a" (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf) "abs:3/nr:3" .leaf)))
-def l_tpdesign_tsysplausbv.p17 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" .leaf)) "abs:4/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:3" .leaf) "abs:5" .leaf) "abs:5/nr:1" (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:5/nr:3" .leaf)))
-def l_tpdesign_tsysplausbv.p15 : Tree String := .node 13 l_tpdesign_tsysplausbv.p16
-  "abs:3/nr:4"
-  l_tpdesign_tsysplausbv.p17
-def l_tpdesign_tsysplausbv.p20 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:1/bst:a" .leaf)))
-def l_tpdesign_tsysplausbv.p21 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:c" .leaf) "abs:3/nr:1/bst:d" .leaf) "abs:3/nr:1/bst:e" (.node 0 .leaf "abs:3/nr:1/bst:f" .leaf)) "abs:3/nr:1/bst:g" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:2/bst:a" (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf)))
-def l_tpdesign_tsysplausbv.p19 : Tree String := .node 8 l_tpdesign_tsysplausbv.p20
-  "abs:3/nr:1/bst:b"
-  l_tpdesign_tsysplausbv.p21
-def l_tpdesign_tsysplausbv.p22 : Tree String :=
-  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:3/bst:a" .leaf) "abs:3/nr:3/bst:b" .leaf) "abs:3/nr:4" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf) "abs:4/nr:1/bst:b" (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf))) "abs:4/nr:1/bst:d" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:e" .leaf) "abs:4/nr:2" (.node 0 .leaf "abs:4/nr:3" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" (.node 0 .leaf "abs:5/nr:3" .leaf))))
-def l_tpdesign_tsysplausbv.p18 : Tree String := .node 17 l_tpdesign_tsysplausbv.p19
-  "abs:3/nr:3"
-  l_tpdesign_tsysplausbv.p22
-def l_tpdesign_tsysplausbv.p25 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:1/bst:a" (.node 0 .leaf "abs:3/nr:1/bst:b" .leaf)))
-def l_tpdesign_tsysplausbv.p26 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:d" .leaf) "abs:3/nr:1/bst:e" .leaf) "abs:3/nr:1/bst:f" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf) "abs:3/nr:3" .leaf) "abs:3/nr:3/bst:a" (.node 0 .leaf "abs:3/nr:3/bst:b" .leaf)))
-def l_tpdesign_tsysplausbv.p24 : Tree String := .node 9 l_tpdesign_tsysplausbv.p25
-  "abs:3/nr:1/bst:c"
-  l_tpdesign_tsysplausbv.p26
-def l_tpdesign_tsysplausbv.p28 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" (.node 0 .leaf "abs:4/nr:1/bst:b" .leaf)) "abs:4/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" .leaf) "abs:4/nr:1/bst:f" (.node 0 .leaf "abs:4/nr:1/bst:g" .leaf)))
-def l_tpdesign_tsysplausbv.p29 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:i" .leaf) "abs:4/nr:1/bst:j" .leaf) "abs:4/nr:2" (.node 0 .leaf "abs:4/nr:3" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" (.node 0 .leaf "abs:5/nr:3" .leaf)))
-def l_tpdesign_tsysplausbv.p27 : Tree String := .node 9 l_tpdesign_tsysplausbv.p28
-  "abs:4/nr:1/bst:h"
-  l_tpdesign_tsysplausbv.p29
-def l_tpdesign_tsysplausbv.p23 : Tree String := .node 19 l_tpdesign_tsysplausbv.p24
-  "abs:3/nr:4"
-  l_tpdesign_tsysplausbv.p27
-def l_tpdesign_tsysplausbv.t31 : Tree Entry :=
-  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, l_tpdesign_tsysplausbv.p1⟩ .leaf)) ⟨⟨"", .para, "13"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "14"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" .leaf) "abs:2/nr:7" (.node 0 .leaf "abs:2/nr:8" .leaf)))⟩ .leaf) ⟨⟨"", .para, "15"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf))) ⟨⟨"", .para, "17"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" (.node 0 .leaf "abs:4/nr:1/bst:e" .leaf)) "abs:4/nr:1/bst:f" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" .leaf)))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "18"⟩, false, l_tpdesign_tsysplausbv.p8⟩ .leaf) ⟨⟨"", .para, "19"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "20"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "21"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" (.node 0 .leaf "abs:4/nr:1/bst:b" .leaf))) "abs:4/nr:1/bst:c" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 0 .leaf "abs:4/nr:1/bst:f" .leaf)) "abs:4/nr:1/bst:g" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "22"⟩, false, l_tpdesign_tsysplausbv.p15⟩ (.node 0 .leaf ⟨⟨"", .para, "23"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf))))
-def l_tpdesign_tsysplausbv.t32 : Tree Entry :=
-  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "25"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" (.node 0 .leaf "abs:4/nr:1/bst:b" .leaf))) "abs:4/nr:1/bst:c" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 0 .leaf "abs:4/nr:1/bst:f" .leaf)) "abs:4/nr:1/bst:g" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "26"⟩, false, l_tpdesign_tsysplausbv.p18⟩ .leaf) ⟨⟨"", .para, "27"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "28"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "29"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:3/bst:a" .leaf)) "abs:1/nr:3/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:4/bst:a" .leaf) "abs:1/nr:4/bst:b" (.node 1 (.node 0 .leaf "abs:1/nr:4/bst:c" .leaf) "abs:2" .leaf)))⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:2/nr:2.1" .leaf) "abs:2/nr:2/nr:2.2" .leaf)) "abs:2/nr:2/nr:2.3" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)) "abs:2/nr:6" (.node 1 (.node 0 .leaf "abs:2/nr:7" .leaf) "abs:2/nr:8" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf))) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" .leaf) "abs:4/nr:1/bst:e" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, l_tpdesign_tsysplausbv.p23⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .anlage, "1"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" (.node 0 .leaf "bst:c" .leaf)) "bst:d" (.node 1 (.node 0 .leaf "bst:e" .leaf) "bst:f" (.node 0 .leaf "bst:g" .leaf))) "bst:h" (.node 3 (.node 1 (.node 0 .leaf "bst:i" .leaf) "bst:j" (.node 0 .leaf "bst:k" .leaf)) "bst:l" (.node 1 (.node 0 .leaf "bst:m" .leaf) "bst:n" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" (.node 0 .leaf "bst:c" .leaf)) "bst:d" (.node 1 (.node 0 .leaf "bst:e" .leaf) "bst:f" (.node 0 .leaf "bst:g" .leaf))) "bst:h" (.node 3 (.node 1 (.node 0 .leaf "bst:i" .leaf) "bst:j" (.node 0 .leaf "bst:k" .leaf)) "bst:l" (.node 1 (.node 0 .leaf "bst:m" .leaf) "bst:n" .leaf)))⟩ .leaf) ⟨⟨"", .anlage, "3"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 2 (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" .leaf) "bst:h" (.node 0 .leaf "bst:i" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .anlage, "4"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "bst:a" .leaf) "bst:b" .leaf) "bst:c" (.node 0 .leaf "bst:d" .leaf)) "bst:e" (.node 2 (.node 1 (.node 0 .leaf "bst:f" .leaf) "bst:g" .leaf) "bst:h" (.node 0 .leaf "bst:i" .leaf)))⟩ .leaf))))
-def l_tpdesign_tsysplausbv.t30 : Tree Entry := .node 16 l_tpdesign_tsysplausbv.t31
-  ⟨⟨"", .para, "24"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩
-  l_tpdesign_tsysplausbv.t32
-def l_tpdesign_tsysplausbv : Law := ⟨"tpdesign_tsysplausbv", "TPDesign/TSysPlAusbV", "Verordnung über die Berufsausbildung zum Technischen Produktdesigner und zur Technischen Produktdesignerin sowie zum Technischen Systemplaner und zur Technischen Systemplanerin", l_tpdesign_tsysplausbv.t30⟩
-
-def l_tpg.p2 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:10" .leaf) "abs:2/nr:11" .leaf)) "abs:2/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:2/nr:5/bst:a" .leaf)))
-def l_tpg.p3 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:5/bst:c" .leaf) "abs:2/nr:5/bst:d" .leaf) "abs:2/nr:5/bst:e" (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" .leaf)) "abs:2/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:9" .leaf) "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))
-def l_tpg.p1 : Tree String := .node 10 l_tpg.p2
-  "abs:2/nr:5/bst:b"
-  l_tpg.p3
-def l_tpg.p6 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1a" .leaf) "abs:1a/nr:1" (.node 0 .leaf "abs:1a/nr:2" .leaf)) "abs:1a/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:1a/nr:4" .leaf) "abs:1a/nr:5" .leaf) "abs:1a/nr:6" (.node 0 .leaf "abs:1a/nr:7" .leaf)))
-def l_tpg.p7 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1a/nr:9" .leaf) "abs:1b" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:4/bst:a" .leaf)))
-def l_tpg.p5 : Tree String := .node 9 l_tpg.p6
-  "abs:1a/nr:8"
-  l_tpg.p7
-def l_tpg.p9 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4/bst:c" .leaf) "abs:2/nr:4/bst:d" .leaf) "abs:2/nr:4/bst:e" (.node 0 .leaf "abs:2/nr:5" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4a" (.node 0 .leaf "abs:5" .leaf)))
-def l_tpg.p10 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:5/nr:3" .leaf) "abs:5/nr:4" (.node 0 .leaf "abs:5/nr:5" .leaf)) "abs:5/nr:6" (.node 1 (.node 0 .leaf "abs:5/nr:7" .leaf) "abs:5/nr:8" (.node 0 .leaf "abs:6" .leaf)))
-def l_tpg.p8 : Tree String := .node 8 l_tpg.p9
-  "abs:5/nr:1"
-  l_tpg.p10
-def l_tpg.p4 : Tree String := .node 18 l_tpg.p5
-  "abs:2/nr:4/bst:b"
-  l_tpg.p8
-def l_tpg.p12 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1a" (.node 0 .leaf "abs:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3a" .leaf) "abs:3a/nr:1" (.node 0 .leaf "abs:3a/nr:2" .leaf))) "abs:4" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1a" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 1 (.node 0 .leaf "abs:4/nr:3a" .leaf) "abs:4/nr:3b" (.node 0 .leaf "abs:4/nr:4" .leaf))))
-def l_tpg.p13 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:6" .leaf) "abs:4/nr:7" (.node 0 .leaf "abs:4/nr:8" .leaf)) "abs:4a" (.node 1 (.node 0 .leaf "abs:4a/nr:1" .leaf) "abs:4a/nr:10" (.node 0 .leaf "abs:4a/nr:2" .leaf))) "abs:4a/nr:3" (.node 3 (.node 1 (.node 0 .leaf "abs:4a/nr:4" .leaf) "abs:4a/nr:5" (.node 0 .leaf "abs:4a/nr:6" .leaf)) "abs:4a/nr:7" (.node 1 (.node 0 .leaf "abs:4a/nr:8" .leaf) "abs:4a/nr:9" (.node 0 .leaf "abs:5" .leaf))))
-def l_tpg.p11 : Tree String := .node 15 l_tpg.p12
-  "abs:4/nr:5"
-  l_tpg.p13
-def l_tpg.p15 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf)))
-def l_tpg.p16 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:a" .leaf) "abs:3/nr:2/bst:b" .leaf) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:5/nr:1" .leaf)) "abs:5/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:3" .leaf) "abs:6" .leaf) "abs:6/nr:1" (.node 1 (.node 0 .leaf "abs:6/nr:2" .leaf) "abs:7" .leaf)))
-def l_tpg.p14 : Tree String := .node 12 l_tpg.p15
-  "abs:3/nr:2"
-  l_tpg.p16
-def l_tpg.p18 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:10" .leaf)))
-def l_tpg.p19 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:3" .leaf) "abs:4/nr:4" .leaf) "abs:4/nr:5" (.node 1 (.node 0 .leaf "abs:4/nr:6" .leaf) "abs:4/nr:7" .leaf)) "abs:4/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:9" .leaf) "abs:5" .leaf) "abs:6" (.node 0 .leaf "abs:7" .leaf)))
-def l_tpg.p17 : Tree String := .node 10 l_tpg.p18
-  "abs:4/nr:2"
-  l_tpg.p19
-def l_tpg.p21 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:2a" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)))
-def l_tpg.p22 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" .leaf) "abs:2/nr:7" (.node 1 (.node 0 .leaf "abs:2/nr:8" .leaf) "abs:2/nr:9" .leaf)) "abs:3" (.node 2 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf) "abs:6" (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:8" .leaf)))
-def l_tpg.p20 : Tree String := .node 12 l_tpg.p21
-  "abs:2/nr:4a"
-  l_tpg.p22
-def l_tpg.p24 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1a" (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:3" .leaf)) "abs:1/nr:3a" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:4/bst:a" .leaf) "abs:1/nr:4/bst:b" (.node 0 .leaf "abs:1/nr:4/bst:c" .leaf)))
-def l_tpg.p25 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:4a/bst:a" .leaf) "abs:1/nr:4a/bst:b" .leaf) "abs:1/nr:4a/bst:c" (.node 1 (.node 0 .leaf "abs:1/nr:4a/bst:d" .leaf) "abs:1/nr:4a/bst:e" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5a" .leaf) "abs:1/nr:6" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))
-def l_tpg.p23 : Tree String := .node 10 l_tpg.p24
-  "abs:1/nr:4a"
-  l_tpg.p25
-def l_tpg.p27 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" .leaf) "nr:10/bst:a" (.node 1 (.node 0 .leaf "nr:10/bst:b" .leaf) "nr:11" .leaf)) "nr:12" (.node 2 (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:14" .leaf) "nr:15" (.node 1 (.node 0 .leaf "nr:2" .leaf) "nr:3" .leaf)))
-def l_tpg.p28 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:5/bst:a" .leaf) "nr:5/bst:b" (.node 1 (.node 0 .leaf "nr:5/bst:c" .leaf) "nr:5/bst:d" .leaf)) "nr:5/bst:e" (.node 2 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf)))
-def l_tpg.p26 : Tree String := .node 11 l_tpg.p27
-  "nr:4"
-  l_tpg.p28
-def l_tpg.p31 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:1/bst:a" (.node 0 .leaf "abs:3/nr:1/bst:b" .leaf)))
-def l_tpg.p32 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:2/bst:a" .leaf) "abs:3/nr:2/bst:b" (.node 0 .leaf "abs:3/nr:2/bst:c" .leaf)) "abs:3/nr:3" (.node 1 (.node 0 .leaf "abs:3/nr:3/bst:a" .leaf) "abs:3/nr:3/bst:b" (.node 0 .leaf "abs:3/nr:4" .leaf)))
-def l_tpg.p30 : Tree String := .node 8 l_tpg.p31
-  "abs:3/nr:1/bst:c"
-  l_tpg.p32
-def l_tpg.p34 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4/bst:b" .leaf) "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:5" (.node 0 .leaf "abs:5/nr:1" .leaf)))
-def l_tpg.p35 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:7" .leaf) "abs:7/nr:1" (.node 0 .leaf "abs:7/nr:2" .leaf)) "abs:7/nr:3" (.node 1 (.node 0 .leaf "abs:7/nr:4" .leaf) "abs:7/nr:4/bst:a" (.node 0 .leaf "abs:7/nr:4/bst:b" .leaf)))
-def l_tpg.p33 : Tree String := .node 8 l_tpg.p34
-  "abs:5/nr:2"
-  l_tpg.p35
-def l_tpg.p29 : Tree String := .node 17 l_tpg.p30
-  "abs:3/nr:4/bst:a"
-  l_tpg.p33
-def l_tpg.p37 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)))
-def l_tpg.p38 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf) "abs:2/nr:6" (.node 0 .leaf "abs:2/nr:7" .leaf)) "abs:2/nr:8" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf)))
-def l_tpg.p36 : Tree String := .node 9 l_tpg.p37
-  "abs:2/nr:3"
-  l_tpg.p38
-def l_tpg.p41 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:1/bst:b/dbst:aa" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:b/dbst:bb" .leaf) "abs:1/nr:1/bst:b/dbst:cc" (.node 0 .leaf "abs:1/nr:1/bst:c" .leaf)))
-def l_tpg.p42 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:3" .leaf) "abs:1a" (.node 0 .leaf "abs:1a/nr:1" .leaf)) "abs:1a/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:1a/nr:1/bst:a/dbst:aa" .leaf) "abs:1a/nr:1/bst:a/dbst:bb" (.node 0 .leaf "abs:1a/nr:1/bst:b" .leaf)))
-def l_tpg.p40 : Tree String := .node 8 l_tpg.p41
-  "abs:1/nr:1/bst:d"
-  l_tpg.p42
-def l_tpg.p44 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1a/nr:2/bst:a" .leaf) "abs:1a/nr:2/bst:b" .leaf) "abs:1b" (.node 0 .leaf "abs:2" .leaf)) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)))
-def l_tpg.p45 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" .leaf) "abs:2/nr:8" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:4" .leaf)))
-def l_tpg.p43 : Tree String := .node 8 l_tpg.p44
-  "abs:2/nr:5"
-  l_tpg.p45
-def l_tpg.p39 : Tree String := .node 17 l_tpg.p40
-  "abs:1a/nr:2"
-  l_tpg.p43
-def l_tpg.t48 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, l_tpg.p1⟩ (.node 0 .leaf ⟨⟨"", .para, "10a"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" (.node 0 .leaf "abs:4/nr:4" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "11"⟩, false, l_tpg.p4⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, l_tpg.p11⟩ .leaf) ⟨⟨"", .para, "12a"⟩, false, l_tpg.p14⟩ .leaf)) ⟨⟨"", .para, "13"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)) "abs:3a" (.node 2 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" .leaf) "abs:4/nr:2" (.node 0 .leaf "abs:4/nr:3" .leaf)))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13a"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "13b"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "13c"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "14"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2a" (.node 0 .leaf "abs:2a/nr:1" .leaf)) "abs:2a/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2a/nr:3" .leaf) "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "15"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "15a"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" (.node 0 .leaf "nr:7" .leaf)))⟩ .leaf)))
-def l_tpg.t49 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "15c"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)))⟩ .leaf) ⟨⟨"", .para, "15d"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:6" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:7" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "15e"⟩, false, l_tpg.p20⟩ .leaf)) ⟨⟨"", .para, "15f"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:2a" .leaf) "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" .leaf) "abs:1/nr:7" (.node 0 .leaf "abs:2" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "15g"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "15h"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf)) ⟨⟨"", .para, "15i"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, l_tpg.p23⟩ .leaf) ⟨⟨"", .para, "16a"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "16b"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩ .leaf)) ⟨⟨"", .para, "17"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "18"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "19"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2a" .leaf)) "abs:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ .leaf)))
-def l_tpg.t47 : Tree Entry := .node 13 l_tpg.t48
-  ⟨⟨"", .para, "15b"⟩, false, l_tpg.p17⟩
-  l_tpg.t49
-def l_tpg.t51 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1a" .leaf) "abs:1a/nr:1" (.node 0 .leaf "abs:1a/nr:2" .leaf))) "abs:1a/nr:3" (.node 3 (.node 1 (.node 0 .leaf "abs:1a/nr:4" .leaf) "abs:1b" (.node 0 .leaf "abs:1c" .leaf)) "abs:1d" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2a" (.node 0 .leaf "abs:3" .leaf))))⟩ .leaf) ⟨⟨"", .para, "20"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:10" .leaf)) "abs:1/nr:11" (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:3" (.node 0 .leaf "abs:1/nr:3a" .leaf))) "abs:1/nr:4" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:1/nr:7" .leaf)) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:1/nr:9" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))))⟩ (.node 0 .leaf ⟨⟨"", .para, "21"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "22"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "23"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "24"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "25"⟩, false, .leaf⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "26"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2a"⟩, false, l_tpg.p29⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4a"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)))
-def l_tpg.t52 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, l_tpg.p36⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, l_tpg.p39⟩ (.node 0 .leaf ⟨⟨"", .para, "8a"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf)) ⟨⟨"", .para, "8b"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8c"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "8d"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf) "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "8e"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8f"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "8g"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "9a"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "9b"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf))) "abs:2/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)) "abs:2/nr:6" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "9c"⟩, true, .leaf⟩ .leaf)))
-def l_tpg.t50 : Tree Entry := .node 13 l_tpg.t51
-  ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩
-  l_tpg.t52
-def l_tpg.t46 : Tree Entry := .node 27 l_tpg.t47
-  ⟨⟨"", .para, "1a"⟩, false, l_tpg.p26⟩
-  l_tpg.t50
-def l_tpg : Law := ⟨"tpg", "TPG", "Gesetz über die Spende, Entnahme und Übertragung von Organen und Geweben", l_tpg.t46⟩
-
-def l_tpg_gewv.p2 : Tree String :=
-  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:1/bst:b/dbst:aa" .leaf)) "nr:1/bst:b/dbst:bb" (.node 1 (.node 0 .leaf "nr:1/bst:b/dbst:cc" .leaf) "nr:1/bst:b/dbst:dd" (.node 0 .leaf "nr:1/bst:b/dbst:ee" .leaf))) "nr:1/bst:c" (.node 3 (.node 1 (.node 0 .leaf "nr:1/bst:d" .leaf) "nr:2" (.node 0 .leaf "nr:2/bst:a" .leaf)) "nr:2/bst:b" (.node 1 (.node 0 .leaf "nr:2/bst:c" .leaf) "nr:2/bst:d" (.node 0 .leaf "nr:2/bst:d/dbst:aa" .leaf))))
-def l_tpg_gewv.p3 : Tree String :=
-  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:d/dbst:cc" .leaf) "nr:2/bst:e" .leaf) "nr:2/bst:f" (.node 0 .leaf "nr:2/bst:g" .leaf)) "nr:2/bst:h" (.node 1 (.node 0 .leaf "nr:2/bst:h/dbst:aa" .leaf) "nr:2/bst:h/dbst:bb" (.node 0 .leaf "nr:2/bst:i" .leaf))) "nr:2/bst:j" (.node 3 (.node 1 (.node 0 .leaf "nr:2/bst:k" .leaf) "nr:2/bst:l" (.node 0 .leaf "nr:2/bst:m" .leaf)) "nr:2/bst:n" (.node 1 (.node 0 .leaf "nr:2/bst:n/dbst:aa" .leaf) "nr:2/bst:n/dbst:bb" (.node 0 .leaf "nr:2/bst:n/dbst:cc" .leaf))))
-def l_tpg_gewv.p1 : Tree String := .node 16 l_tpg_gewv.p2
-  "nr:2/bst:d/dbst:bb"
-  l_tpg_gewv.p3
-def l_tpg_gewv.p5 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 1 (.node 0 .leaf "nr:1/bst:c" .leaf) "nr:1/bst:d" .leaf)) "nr:1/bst:e" (.node 2 (.node 1 (.node 0 .leaf "nr:1/bst:f" .leaf) "nr:2" .leaf) "nr:2/bst:a" (.node 0 .leaf "nr:2/bst:b" .leaf)))
-def l_tpg_gewv.p6 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:c/dbst:aa" .leaf) "nr:2/bst:c/dbst:bb" .leaf) "nr:2/bst:d" (.node 1 (.node 0 .leaf "nr:2/bst:e" .leaf) "nr:2/bst:e/dbst:aa" .leaf)) "nr:2/bst:e/dbst:bb" (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:e/dbst:cc" .leaf) "nr:2/bst:f" .leaf) "nr:2/bst:g" (.node 0 .leaf "nr:2/bst:h" .leaf)))
-def l_tpg_gewv.p4 : Tree String := .node 10 l_tpg_gewv.p5
-  "nr:2/bst:c"
-  l_tpg_gewv.p6
-def l_tpg_gewv : Law := ⟨"tpg-gewv", "TPG-GewV", "Verordnung über die Anforderungen an Qualität und Sicherheit der Entnahme von Geweben und deren Übertragung nach dem Transplantationsgesetz", (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:1/nr:6" .leaf))) "abs:1/nr:7" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:8" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf))))⟩ (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf))) ⟨⟨"", .para, "7"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .anlage, "1"⟩, false, l_tpg_gewv.p1⟩ .leaf)) ⟨⟨"", .anlage, "2"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:1/bst:b/dbst:aa" .leaf)) "nr:1/bst:b/dbst:bb" (.node 1 (.node 0 .leaf "nr:1/bst:b/dbst:cc" .leaf) "nr:1/bst:c" (.node 0 .leaf "nr:1/bst:d" .leaf))) "nr:2" (.node 3 (.node 1 (.node 0 .leaf "nr:2/bst:a" .leaf) "nr:2/bst:b" (.node 0 .leaf "nr:2/bst:b/dbst:aa" .leaf)) "nr:2/bst:b/dbst:bb" (.node 1 (.node 0 .leaf "nr:2/bst:b/dbst:cc" .leaf) "nr:2/bst:b/dbst:cc/dbst:aa" (.node 0 .leaf "nr:2/bst:b/dbst:cc/dbst:bb" .leaf))))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "3"⟩, false, l_tpg_gewv.p4⟩ .leaf) ⟨⟨"", .anlage, "4"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" (.node 0 .leaf "nr:1/bst:b" .leaf)) "nr:1/bst:c" (.node 1 (.node 0 .leaf "nr:1/bst:d" .leaf) "nr:1/bst:e" (.node 0 .leaf "nr:2" .leaf))) "nr:2/bst:a" (.node 3 (.node 1 (.node 0 .leaf "nr:2/bst:b" .leaf) "nr:2/bst:c" (.node 0 .leaf "nr:3" .leaf)) "nr:3/bst:a" (.node 1 (.node 0 .leaf "nr:3/bst:b" .leaf) "nr:3/bst:c" .leaf)))⟩ .leaf)))⟩
-
-def l_tpg_organv.t2 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:1/nr:6" .leaf))) "abs:2" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" (.node 0 .leaf "abs:2/nr:7" .leaf))))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "13"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "14"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "15"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "16"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:12a" .leaf) "nr:13" (.node 0 .leaf "nr:14" .leaf))) "nr:2" (.node 3 (.node 1 (.node 0 .leaf "nr:3" .leaf) "nr:4" (.node 0 .leaf "nr:5" .leaf)) "nr:6" (.node 1 (.node 0 .leaf "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf))))⟩ .leaf)))
-def l_tpg_organv.t3 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf))⟩ .leaf)) ⟨⟨"", .para, "8"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .anlage, "1"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:2" .leaf)) "nr:3" (.node 3 (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" (.node 0 .leaf "nr:6" .leaf)) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" .leaf) "nr:2" (.node 1 (.node 0 .leaf "nr:3" .leaf) "nr:4" .leaf)) "nr:5" (.node 2 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf)))⟩ .leaf)))
-def l_tpg_organv.t1 : Tree Entry := .node 9 l_tpg_organv.t2
-  ⟨⟨"", .para, "3"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" (.node 0 .leaf "nr:7" .leaf)))⟩
-  l_tpg_organv.t3
-def l_tpg_organv : Law := ⟨"tpg-organv", "TPG-OrganV", "Verordnung über die Anforderungen an die Organ- und Spendercharakterisierung und an den Transport von Organen sowie über die Anforderungen an die Meldung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen", l_tpg_organv.t1⟩
-
-def l_trainerv : Law := ⟨"trainerv", "TrainerV", "Verordnung über die Ausbildungsförderung für den Besuch der Trainerakademie Köln", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_transparenzg : Law := ⟨"transparenzg", "TransparenzG", "Gesetz zur Transparenz über die Kosten der Stilllegung und des Rückbaus der Kernkraftwerke sowie der Verpackung radioaktiver Abfälle", (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "5"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, .leaf⟩ .leaf)))⟩
-
-def l_transprldv.t2 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "15"⟩, true, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "18"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "19"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf)))
-def l_transprldv.t3 : Tree Entry :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "21"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "22"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "23"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "24"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:4" .leaf))⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, .leaf⟩ .leaf)))
-def l_transprldv.t1 : Tree Entry := .node 12 l_transprldv.t2
-  ⟨⟨"", .para, "20"⟩, true, .leaf⟩
-  l_transprldv.t3
-def l_transprldv : Law := ⟨"transprldv", "TranspRLDV", "Verordnung zur Umsetzung der Richtlinie 2007/14/EG der Kommission vom 8. März 2007 mit Durchführungsbestimmungen zu bestimmten Vorschriften der Richtlinie 2004/109/EG zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel an einem geregelten Markt zugelassen sind", l_transprldv.t1⟩
-
-def l_transprlg : Law := ⟨"transprlg", "TranspRLG", "Gesetz zur Umsetzung der Richtlinie 2000/52/EG der Kommission vom 26. Juli 2000 zur Änderung der Richtlinie 80/723/EWG über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen", (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:2/bst:a" (.node 0 .leaf "nr:2/bst:b" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, .leaf⟩ .leaf)))⟩
-
-def l_trd_v : Law := ⟨"trd_v", "TrDüV", "Verordnung zur Datenübermittlung durch Mitteilungsverpflichtete und durch den Betreiber des Unternehmensregisters an das Transparenzregister", (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:5" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, .leaf⟩ .leaf)))⟩
-
-def l_trdgv_2020.p2 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:1/bst:a" .leaf)) "abs:1/nr:1/bst:b" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:c" .leaf) "abs:1/nr:1/bst:d" .leaf)) "abs:1/nr:1/bst:e" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:f" .leaf) "abs:1/nr:1/bst:g" .leaf) "abs:1/nr:1/bst:h" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:i" .leaf) "abs:1/nr:2" .leaf)))
-def l_trdgv_2020.p3 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:1/bst:a" .leaf) "abs:2/nr:1/bst:b" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:c" .leaf) "abs:2/nr:1/bst:d" .leaf)) "abs:2/nr:1/bst:e" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:f" .leaf) "abs:2/nr:1/bst:g" .leaf) "abs:2/nr:1/bst:h" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:i" .leaf) "abs:2/nr:2" .leaf)))
-def l_trdgv_2020.p1 : Tree String := .node 12 l_trdgv_2020.p2
-  "abs:2"
-  l_trdgv_2020.p3
-def l_trdgv_2020 : Law := ⟨"trdgv_2020", "TrDGV 2020", "Truppendienstgerichte-Verordnung", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, l_trdgv_2020.p1⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:1/bst:c" .leaf)) "nr:2" (.node 1 (.node 0 .leaf "nr:2/bst:a" .leaf) "nr:2/bst:b" (.node 0 .leaf "nr:2/bst:c" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treinv_2023 : Law := ⟨"treinv_2023", "TrEinV 2023", "Transparenzregistereinsichtnahmeverordnung", (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf) "abs:4/nr:1/bst:b" (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf))) "abs:4/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:2/bst:a" .leaf) "abs:4/nr:2/bst:b" (.node 0 .leaf "abs:4/nr:2/bst:c" .leaf)) "abs:4/nr:2/bst:d" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" (.node 0 .leaf "abs:7" .leaf))))⟩ .leaf))) ⟨⟨"", .para, "3"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:a/dbst:aa" .leaf) "abs:2/nr:1/bst:a/dbst:bb" (.node 0 .leaf "abs:2/nr:1/bst:b" .leaf))) "abs:2/nr:1/bst:c" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:2/bst:a" (.node 0 .leaf "abs:2/nr:2/bst:b" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "7"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf))⟩ .leaf)))⟩
-
-def l_treuhabschlg : Law := ⟨"treuhabschlg", "TreuhAbschlG", "Gesetz zur abschließenden Erfüllung der verbliebenen Aufgaben der Treuhandanstalt", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "3"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "4"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .art, "5"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhg.t2 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "15"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "18"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "19"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:7" (.node 0 .leaf "abs:8" .leaf)))⟩ .leaf) ⟨⟨"", .para, "20"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)))
-def l_treuhg.t3 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "22"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "23"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "23a"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "23c"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "24"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "2a"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "6"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "7"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf)))
-def l_treuhg.t1 : Tree Entry := .node 13 l_treuhg.t2
-  ⟨⟨"", .para, "21"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩
-  l_treuhg.t3
-def l_treuhg : Law := ⟨"treuhg", "TreuhG", "Gesetz zur Privatisierung und Reorganisation des volkseigenen Vermögens", l_treuhg.t1⟩
-
-def l_treuhgdv_1 : Law := ⟨"treuhgdv_1", "TreuhGDV 1", "Erste Durchführungsverordnung zum Treuhandgesetz", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhgdv_2 : Law := ⟨"treuhgdv_2", "TreuhGDV 2", "Zweite Durchführungsverordnung zum Treuhandgesetz", (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhgdv_3 : Law := ⟨"treuhgdv_3", "TreuhGDV 3", "Dritte Durchführungsverordnung zum Treuhandgesetz", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhgdv_4 : Law := ⟨"treuhgdv_4", "TreuhGDV 4", "Vierte Durchführungsverordnung zum Treuhandgesetz", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhgdv_5 : Law := ⟨"treuhgdv_5", "TreuhGDV 5", "Fünfte Durchführungsverordnung zum Treuhandgesetz", (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:2" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhl_v : Law := ⟨"treuhl_v", "TreuhLÜV", "Verordnung zur Übertragung von liegenschaftsbezogenen Aufgaben und Liegenschaftsgesellschaften der Treuhandanstalt", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "2"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhumbenv : Law := ⟨"treuhumbenv", "TreuhUmbenV", "Verordnung über die Umbenennung und die Anpassung von Zuständigkeiten der Treuhandanstalt", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_treuhunt_v : Law := ⟨"treuhunt_v", "TreuhUntÜV", "Verordnung zur Übertragung von unternehmensbezogenen Aufgaben und Unternehmensbeteiligungen der Treuhandanstalt", (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .anlage, "1"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "4"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .anlage, "5"⟩, false, .leaf⟩ .leaf)))⟩
-
-def l_treuhunt_v_2 : Law := ⟨"treuhunt_v_2", "TreuhUntÜV 2", "Zweite Verordnung zur Übertragung von unternehmensbezogenen Aufgaben nach dem Treuhandgesetz und von Unternehmensbeteiligungen der Bundesanstalt für vereinigungsbedingte Sonderaufgaben", (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_trgebv_2020 : Law := ⟨"trgebv_2020", "TrGebV 2020", "Besondere Gebührenverordnung des Bundesministeriums der Finanzen zum Transparenzregister", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf))⟩
-
-def l_trinkwegv.t2 : Tree Entry :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "13"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "14"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "15"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)) "abs:3" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf)))⟩ .leaf) ⟨⟨"", .para, "16"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf)) "abs:3/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)))⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "18"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "19"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf)))
-def l_trinkwegv.t3 : Tree Entry :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "20"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "21"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "6"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 3 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)) "abs:6" (.node 1 (.node 0 .leaf "abs:6/nr:1" .leaf) "abs:6/nr:2" .leaf)))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:2/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf) "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:3/nr:3" .leaf))) "abs:3/nr:4" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:5" .leaf) "abs:3/nr:6" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:2/bst:a" (.node 0 .leaf "abs:4/nr:2/bst:b" .leaf))))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf)) "abs:2/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:4" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "2"⟩, false, .leaf⟩ .leaf)))
-def l_trinkwegv.t1 : Tree Entry := .node 11 l_trinkwegv.t2
-  ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩
-  l_trinkwegv.t3
-def l_trinkwegv : Law := ⟨"trinkwegv", "TrinkwEGV", "Verordnung über Einzugsgebiete von Entnahmestellen für die Trinkwassergewinnung", l_trinkwegv.t1⟩
-
-def l_trinkwv_2023.p2 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)))
-def l_trinkwv_2023.p3 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:5" (.node 0 .leaf "abs:4" .leaf)))
-def l_trinkwv_2023.p1 : Tree String := .node 9 l_trinkwv_2023.p2
-  "abs:2/nr:3"
-  l_trinkwv_2023.p3
-def l_trinkwv_2023.p6 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:a/dbst:aa" (.node 0 .leaf "nr:1/bst:a/dbst:bb" .leaf)) "nr:1/bst:a/dbst:cc" (.node 1 (.node 0 .leaf "nr:1/bst:a/dbst:dd" .leaf) "nr:1/bst:a/dbst:ee" (.node 0 .leaf "nr:1/bst:a/dbst:ff" .leaf)))
-def l_trinkwv_2023.p7 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:10" .leaf) "nr:10/bst:a" .leaf) "nr:10/bst:b" (.node 0 .leaf "nr:2" .leaf)) "nr:2/bst:a" (.node 1 (.node 0 .leaf "nr:2/bst:b" .leaf) "nr:2/bst:c" (.node 0 .leaf "nr:2/bst:d" .leaf)))
-def l_trinkwv_2023.p5 : Tree String := .node 8 l_trinkwv_2023.p6
-  "nr:1/bst:b"
-  l_trinkwv_2023.p7
-def l_trinkwv_2023.p8 : Tree String :=
-  (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:f" .leaf) "nr:2/bst:f/dbst:aa" .leaf) "nr:2/bst:f/dbst:bb" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:4/bst:a" .leaf) "nr:4/bst:b" (.node 0 .leaf "nr:5" .leaf))) "nr:5/bst:a" (.node 3 (.node 1 (.node 0 .leaf "nr:5/bst:b" .leaf) "nr:6" (.node 0 .leaf "nr:6/bst:a" .leaf)) "nr:6/bst:b" (.node 1 (.node 0 .leaf "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf))))
-def l_trinkwv_2023.p4 : Tree String := .node 17 l_trinkwv_2023.p5
-  "nr:2/bst:e"
-  l_trinkwv_2023.p8
-def l_trinkwv_2023.p10 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:b" .leaf) "abs:2/nr:1/bst:c" (.node 0 .leaf "abs:2/nr:1/bst:d" .leaf))) "abs:2/nr:1/bst:e" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:1/bst:f" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:2/bst:a" .leaf)) "abs:2/nr:2/bst:b" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)))
-def l_trinkwv_2023.p11 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" .leaf)) "abs:4/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:3" .leaf) "abs:4/nr:4" (.node 0 .leaf "abs:5" .leaf)) "abs:6" (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:8" .leaf)))
-def l_trinkwv_2023.p9 : Tree String := .node 14 l_trinkwv_2023.p10
-  "abs:2/nr:5"
-  l_trinkwv_2023.p11
-def l_trinkwv_2023.p13 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf) "abs:1/nr:2" .leaf)) "abs:1/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf) "abs:1/nr:3" .leaf) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" .leaf)))
-def l_trinkwv_2023.p14 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:2/nr:3/bst:a" (.node 1 (.node 0 .leaf "abs:2/nr:3/bst:b" .leaf) "abs:2/nr:3/bst:c" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)))
-def l_trinkwv_2023.p12 : Tree String := .node 11 l_trinkwv_2023.p13
-  "abs:2/nr:1"
-  l_trinkwv_2023.p14
-def l_trinkwv_2023.p16 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 1 (.node 0 .leaf "abs:1/nr:11" .leaf) "abs:1/nr:12" .leaf)) "abs:1/nr:13" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:14" .leaf) "abs:1/nr:15" .leaf) "abs:1/nr:16" (.node 1 (.node 0 .leaf "abs:1/nr:17" .leaf) "abs:1/nr:18" .leaf)))
-def l_trinkwv_2023.p17 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:20" .leaf) "abs:1/nr:21" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:1/nr:8" (.node 1 (.node 0 .leaf "abs:1/nr:9" .leaf) "abs:2" .leaf)))
-def l_trinkwv_2023.p15 : Tree String := .node 11 l_trinkwv_2023.p16
-  "abs:1/nr:19"
-  l_trinkwv_2023.p17
-def l_trinkwv_2023.p19 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:2/nr:7" .leaf) "abs:2/nr:8" (.node 1 (.node 0 .leaf "abs:2/nr:8/bst:a" .leaf) "abs:2/nr:8/bst:b" .leaf)))
-def l_trinkwv_2023.p20 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:3/bst:a" .leaf)) "abs:3/nr:3/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:3/nr:5" .leaf) "abs:3/nr:6" (.node 1 (.node 0 .leaf "abs:3/nr:7" .leaf) "abs:4" .leaf)))
-def l_trinkwv_2023.p18 : Tree String := .node 12 l_trinkwv_2023.p19
-  "abs:2/nr:9"
-  l_trinkwv_2023.p20
-def l_trinkwv_2023.p22 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:6" (.node 3 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)))
-def l_trinkwv_2023.p23 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf) "abs:3/nr:2/bst:c" (.node 0 .leaf "abs:3/nr:2/bst:d" .leaf)) "abs:3/nr:2/bst:e" (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:f" .leaf) "abs:3/nr:2/bst:g" .leaf)) "abs:3/nr:2/bst:h" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:i" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)) "abs:5/nr:1" (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:6" .leaf)))
-def l_trinkwv_2023.p21 : Tree String := .node 13 l_trinkwv_2023.p22
-  "abs:3/nr:2/bst:a"
-  l_trinkwv_2023.p23
-def l_trinkwv_2023.p25 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf)) "abs:2/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf)))
-def l_trinkwv_2023.p26 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" .leaf) "abs:4/nr:2" (.node 1 (.node 0 .leaf "abs:4/nr:3" .leaf) "abs:5" .leaf)) "abs:5/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:5/nr:3" .leaf) "abs:6" (.node 0 .leaf "abs:7" .leaf)))
-def l_trinkwv_2023.p24 : Tree String := .node 11 l_trinkwv_2023.p25
-  "abs:3/nr:2"
-  l_trinkwv_2023.p26
-def l_trinkwv_2023.p28 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)))
-def l_trinkwv_2023.p29 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf) "abs:6/nr:1" (.node 1 (.node 0 .leaf "abs:6/nr:1/bst:a" .leaf) "abs:6/nr:1/bst:b" .leaf)) "abs:6/nr:1/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:6/nr:2" .leaf) "abs:6/nr:2/bst:a" .leaf) "abs:6/nr:2/bst:b" (.node 1 (.node 0 .leaf "abs:6/nr:2/bst:c" .leaf) "abs:7" .leaf)))
-def l_trinkwv_2023.p27 : Tree String := .node 11 l_trinkwv_2023.p28
-  "abs:4"
-  l_trinkwv_2023.p29
-def l_trinkwv_2023.p31 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:1/nr:7" .leaf)))
-def l_trinkwv_2023.p32 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:7/bst:b" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))
-def l_trinkwv_2023.p30 : Tree String := .node 8 l_trinkwv_2023.p31
-  "abs:1/nr:7/bst:a"
-  l_trinkwv_2023.p32
-def l_trinkwv_2023.p34 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:2/nr:6" .leaf)))
-def l_trinkwv_2023.p35 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:2" .leaf)) "abs:4/nr:3" (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:4/nr:5" (.node 0 .leaf "abs:5" .leaf)))
-def l_trinkwv_2023.p33 : Tree String := .node 8 l_trinkwv_2023.p34
-  "abs:2/nr:7"
-  l_trinkwv_2023.p35
-def l_trinkwv_2023.p37 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)))
-def l_trinkwv_2023.p38 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:3/bst:a" .leaf)) "abs:3/nr:3/bst:b" (.node 1 (.node 0 .leaf "abs:3/nr:4" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))
-def l_trinkwv_2023.p36 : Tree String := .node 8 l_trinkwv_2023.p37
-  "abs:3"
-  l_trinkwv_2023.p38
-def l_trinkwv_2023.p40 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf)) "nr:4/bst:a" (.node 1 (.node 0 .leaf "nr:4/bst:b" .leaf) "nr:5" (.node 0 .leaf "nr:5/bst:a" .leaf)))
-def l_trinkwv_2023.p41 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:6/bst:a" .leaf) "nr:6/bst:a/dbst:aa" (.node 0 .leaf "nr:6/bst:a/dbst:bb" .leaf)) "nr:6/bst:a/dbst:cc" (.node 1 (.node 0 .leaf "nr:6/bst:a/dbst:dd" .leaf) "nr:6/bst:a/dbst:ee" (.node 0 .leaf "nr:6/bst:b" .leaf)))
-def l_trinkwv_2023.p39 : Tree String := .node 8 l_trinkwv_2023.p40
-  "nr:5/bst:b"
-  l_trinkwv_2023.p41
-def l_trinkwv_2023.p43 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:1/nr:5/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5/bst:b" .leaf) "abs:1/nr:5/bst:c" .leaf) "abs:1/nr:5/bst:d" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf)))
-def l_trinkwv_2023.p44 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" (.node 0 .leaf "abs:4/nr:3" .leaf)) "abs:4/nr:4" (.node 1 (.node 0 .leaf "abs:4/nr:5" .leaf) "abs:4/nr:6" .leaf)) "abs:4/nr:7" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:7/bst:a" .leaf) "abs:4/nr:7/bst:b" .leaf) "abs:4/nr:7/bst:c" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf)))
-def l_trinkwv_2023.p42 : Tree String := .node 12 l_trinkwv_2023.p43
-  "abs:4"
-  l_trinkwv_2023.p44
-def l_trinkwv_2023.p47 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 0 .leaf "abs:1/nr:11" .leaf)) "abs:1/nr:12" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:13" .leaf) "abs:1/nr:14" .leaf) "abs:1/nr:15" (.node 0 .leaf "abs:1/nr:16" .leaf)))
-def l_trinkwv_2023.p48 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:18" .leaf) "abs:1/nr:19" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:20" .leaf)) "abs:1/nr:21" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:22" .leaf) "abs:1/nr:23" .leaf) "abs:1/nr:24" (.node 0 .leaf "abs:1/nr:25" .leaf)))
-def l_trinkwv_2023.p46 : Tree String := .node 9 l_trinkwv_2023.p47
-  "abs:1/nr:17"
-  l_trinkwv_2023.p48
-def l_trinkwv_2023.p50 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:27" .leaf) "abs:1/nr:28" .leaf) "abs:1/nr:29" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:30" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:31" .leaf) "abs:1/nr:32" .leaf) "abs:1/nr:33" (.node 0 .leaf "abs:1/nr:34" .leaf)))
-def l_trinkwv_2023.p51 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:36" .leaf) "abs:1/nr:37" .leaf) "abs:1/nr:4" (.node 0 .leaf "abs:1/nr:5" .leaf)) "abs:1/nr:6" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:7" .leaf) "abs:1/nr:8" .leaf) "abs:1/nr:9" (.node 0 .leaf "abs:2" .leaf)))
-def l_trinkwv_2023.p49 : Tree String := .node 9 l_trinkwv_2023.p50
-  "abs:1/nr:35"
-  l_trinkwv_2023.p51
-def l_trinkwv_2023.p45 : Tree String := .node 19 l_trinkwv_2023.p46
-  "abs:1/nr:26"
-  l_trinkwv_2023.p49
-def l_trinkwv_2023.t55 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, l_trinkwv_2023.p1⟩ (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "13"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf)) "abs:4" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" .leaf) "abs:4/nr:3" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf)))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "14"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "15"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:1/bst:a" .leaf) "abs:3/nr:1/bst:b" (.node 0 .leaf "abs:3/nr:1/bst:c" .leaf))) "abs:3/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)) "abs:6" (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:8" .leaf)))⟩ .leaf) ⟨⟨"", .para, "16"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "17"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)) "abs:5/nr:1" (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:6" .leaf)))⟩ .leaf)))
-def l_trinkwv_2023.t56 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "19"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" (.node 0 .leaf "abs:7" .leaf)))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, l_trinkwv_2023.p4⟩ .leaf) ⟨⟨"", .para, "20"⟩, false, l_trinkwv_2023.p9⟩ (.node 0 .leaf ⟨⟨"", .para, "21"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" (.node 0 .leaf "abs:6" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "22"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "23"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ .leaf) ⟨⟨"", .para, "24"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "25"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "26"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf)))
-def l_trinkwv_2023.t54 : Tree Entry := .node 9 l_trinkwv_2023.t55
-  ⟨⟨"", .para, "18"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:3/bst:a" (.node 1 (.node 0 .leaf "nr:3/bst:b" .leaf) "nr:3/bst:c" .leaf)) "nr:3/bst:d" (.node 3 (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:4/bst:a" (.node 0 .leaf "nr:4/bst:b" .leaf)) "nr:4/bst:c" (.node 1 (.node 0 .leaf "nr:4/bst:d" .leaf) "nr:4/bst:e" .leaf)))⟩
-  l_trinkwv_2023.t56
-def l_trinkwv_2023.t58 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "28"⟩, false, l_trinkwv_2023.p12⟩ .leaf) ⟨⟨"", .para, "29"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, l_trinkwv_2023.p15⟩ (.node 0 .leaf ⟨⟨"", .para, "30"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf)) "abs:2/nr:3" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:3/bst:a" .leaf) "abs:2/nr:3/bst:b" .leaf) "abs:2/nr:3/bst:c" (.node 1 (.node 0 .leaf "abs:2/nr:4" .leaf) "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "31"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf))) "abs:2/nr:2" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2/bst:a" .leaf) "abs:2/nr:2/bst:b" (.node 0 .leaf "abs:2/nr:3" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:4" .leaf))))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "32"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:7" (.node 0 .leaf "abs:8" .leaf)))⟩ .leaf) ⟨⟨"", .para, "33"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ .leaf) ⟨⟨"", .para, "34"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf)) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "35"⟩, false, l_trinkwv_2023.p18⟩ .leaf)))
-def l_trinkwv_2023.t59 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "37"⟩, false, l_trinkwv_2023.p21⟩ .leaf) ⟨⟨"", .para, "38"⟩, false, l_trinkwv_2023.p24⟩ .leaf) ⟨⟨"", .para, "39"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" (.node 0 .leaf "abs:4/nr:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "40"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "41"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf))⟩ .leaf) ⟨⟨"", .para, "42"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:2/bst:a" .leaf)) "abs:2/nr:2/bst:b" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "43"⟩, false, l_trinkwv_2023.p27⟩ (.node 0 .leaf ⟨⟨"", .para, "44"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)))
-def l_trinkwv_2023.t57 : Tree Entry := .node 9 l_trinkwv_2023.t58
-  ⟨⟨"", .para, "36"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf))⟩
-  l_trinkwv_2023.t59
-def l_trinkwv_2023.t53 : Tree Entry := .node 19 l_trinkwv_2023.t54
-  ⟨⟨"", .para, "27"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩
-  l_trinkwv_2023.t57
-def l_trinkwv_2023.t62 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "46"⟩, false, l_trinkwv_2023.p30⟩ .leaf) ⟨⟨"", .para, "47"⟩, false, (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:10" (.node 0 .leaf "abs:1/nr:11" .leaf)) "abs:1/nr:12" (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:3" (.node 0 .leaf "abs:1/nr:4" .leaf))) "abs:1/nr:5" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" (.node 0 .leaf "abs:1/nr:8" .leaf)) "abs:1/nr:9" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf))))⟩ .leaf) ⟨⟨"", .para, "48"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf)) "abs:2/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "49"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf)) "abs:2/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "50"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "51"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:2" .leaf)) "abs:2/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "52"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "53"⟩, false, l_trinkwv_2023.p33⟩ .leaf)))
-def l_trinkwv_2023.t63 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "55"⟩, false, l_trinkwv_2023.p36⟩ .leaf) ⟨⟨"", .para, "56"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:3" .leaf))) "abs:3/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:3/bst:a" .leaf)) "abs:3/nr:3/bst:b" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:4/nr:1" (.node 0 .leaf "abs:4/nr:2" .leaf))))⟩ .leaf) ⟨⟨"", .para, "57"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "58"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf)) "abs:2/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "59"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "60"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "61"⟩, false, l_trinkwv_2023.p39⟩ (.node 0 .leaf ⟨⟨"", .para, "62"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ .leaf)))
-def l_trinkwv_2023.t61 : Tree Entry := .node 9 l_trinkwv_2023.t62
-  ⟨⟨"", .para, "54"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" .leaf) "abs:2/nr:5" (.node 1 (.node 0 .leaf "abs:2/nr:6" .leaf) "abs:3" .leaf)))⟩
-  l_trinkwv_2023.t63
-def l_trinkwv_2023.t65 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "64"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "65"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "66"⟩, false, l_trinkwv_2023.p42⟩ (.node 0 .leaf ⟨⟨"", .para, "67"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "68"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "69"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:2/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf) "abs:1/nr:3" (.node 0 .leaf "abs:1/nr:4" .leaf))) "abs:1/nr:4/bst:a" (.node 3 (.node 1 (.node 0 .leaf "abs:1/nr:4/bst:b" .leaf) "abs:1/nr:4/bst:c" (.node 0 .leaf "abs:1/nr:5" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "70"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "71"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)))
-def l_trinkwv_2023.t66 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" (.node 0 .leaf "abs:3/nr:5" .leaf)))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "1"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .anlage, "3"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "5"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .anlage, "6"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .anlage, "7"⟩, false, .leaf⟩ .leaf)))
-def l_trinkwv_2023.t64 : Tree Entry := .node 9 l_trinkwv_2023.t65
-  ⟨⟨"", .para, "72"⟩, false, l_trinkwv_2023.p45⟩
-  l_trinkwv_2023.t66
-def l_trinkwv_2023.t60 : Tree Entry := .node 19 l_trinkwv_2023.t61
-  ⟨⟨"", .para, "63"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 2 (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" .leaf) "abs:3/nr:2" (.node 0 .leaf "abs:4" .leaf)))⟩
-  l_trinkwv_2023.t64
-def l_trinkwv_2023.t52 : Tree Entry := .node 39 l_trinkwv_2023.t53
-  ⟨⟨"", .para, "45"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf)) "abs:4" (.node 2 (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" .leaf) "abs:4/nr:3" (.node 1 (.node 0 .leaf "abs:4/nr:4" .leaf) "abs:4/nr:5" .leaf)))⟩
-  l_trinkwv_2023.t60
-def l_trinkwv_2023 : Law := ⟨"trinkwv_2023", "TrinkwV 2023", "Verordnung über die Qualität von Wasser für den menschlichen Gebrauch", l_trinkwv_2023.t52⟩
-
-def l_trverjg : Law := ⟨"trverjg", "TrVerjG", "Gesetz zur Regelung der Verjährung von Ansprüchen wegen unberechtigter oder rechtswidriger Erlangung von Gegenwerten aus Transferrubelgeschäften", .leaf⟩
-
-def l_trzollg.p2 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:14" (.node 0 .leaf "nr:15" .leaf))) "nr:16" (.node 3 (.node 1 (.node 0 .leaf "nr:17" .leaf) "nr:18" (.node 0 .leaf "nr:19" .leaf)) "nr:2" (.node 1 (.node 0 .leaf "nr:20" .leaf) "nr:21" .leaf)))
-def l_trzollg.p3 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:23" .leaf) "nr:24" (.node 0 .leaf "nr:25" .leaf)) "nr:26" (.node 1 (.node 0 .leaf "nr:3" .leaf) "nr:4" .leaf)) "nr:5" (.node 3 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" (.node 0 .leaf "nr:8" .leaf)) "nr:9" (.node 1 (.node 0 .leaf "nr:9a" .leaf) "nr:9b" .leaf)))
-def l_trzollg.p1 : Tree String := .node 14 l_trzollg.p2
-  "nr:22"
-  l_trzollg.p3
-def l_trzollg.p5 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:1/nr:7" .leaf)))
-def l_trzollg.p6 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)) "abs:3/nr:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" (.node 0 .leaf "abs:6" .leaf)))
-def l_trzollg.p4 : Tree String := .node 8 l_trzollg.p5
-  "abs:1/nr:8"
-  l_trzollg.p6
-def l_trzollg.t8 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, l_trzollg.p1⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" (.node 0 .leaf "abs:5/nr:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "15"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "17"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:2/nr:3" .leaf))) "abs:2/nr:4" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "18"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "19"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:a" .leaf) "abs:4/nr:1/bst:b" (.node 0 .leaf "abs:4/nr:2" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "20"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)))
-def l_trzollg.t9 : Tree Entry :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "22"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "23"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "24"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "25"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:2" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "26"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:2" .leaf))) "abs:2/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:7" .leaf)))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, l_trzollg.p4⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:2/nr:1" .leaf) "abs:2/nr:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf)))
-def l_trzollg.t7 : Tree Entry := .node 13 l_trzollg.t8
-  ⟨⟨"", .para, "21"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩
-  l_trzollg.t9
-def l_trzollg : Law := ⟨"trzollg", "TrZollG", "Gesetz zur Ausführung der zoll- und steuerrechtlichen Bestimmungen des NATO-Truppenstatuts, des Zusatzabkommens zum NATO-Truppenstatut hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Streitkräfte und des Protokolls und der Abkommen betreffend die in der Bundesrepublik Deutschland errichteten internationalen militärischen Hauptquartiere", l_trzollg.t7⟩
-
-def l_trzollv.p2 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:10" (.node 0 .leaf "abs:11" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf))) "abs:3/nr:2/bst:a" (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:2/bst:b" .leaf) "abs:3/nr:2/bst:c" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" (.node 0 .leaf "abs:4/nr:4" .leaf))))
-def l_trzollv.p3 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:6" .leaf) "abs:5" (.node 0 .leaf "abs:5/nr:1" .leaf)) "abs:5/nr:2" (.node 1 (.node 0 .leaf "abs:5/nr:3" .leaf) "abs:5/nr:4" (.node 0 .leaf "abs:5/nr:5" .leaf))) "abs:5/nr:6" (.node 3 (.node 1 (.node 0 .leaf "abs:5/nr:7" .leaf) "abs:5/nr:8" (.node 0 .leaf "abs:5/nr:9" .leaf)) "abs:6" (.node 1 (.node 0 .leaf "abs:7" .leaf) "abs:8" (.node 0 .leaf "abs:9" .leaf))))
-def l_trzollv.p1 : Tree String := .node 15 l_trzollv.p2
-  "abs:4/nr:5"
-  l_trzollv.p3
-def l_trzollv.t5 : Tree Entry :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, l_trzollv.p1⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "11"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 0 .leaf "abs:2/nr:2" .leaf)) "abs:3" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "12"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:5" .leaf) "abs:6" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "13"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "14"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "15"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf)) "abs:1/nr:2" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:a" .leaf) "abs:1/nr:2/bst:b" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf))) ⟨⟨"", .para, "16"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "17"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "18"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "19"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf)) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "20"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "21"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)))
-def l_trzollv.t6 : Tree Entry :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "23"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "24"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "25"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:1/bst:a" (.node 1 (.node 0 .leaf "abs:1/nr:1/bst:b" .leaf) "abs:1/nr:2" .leaf)) "abs:1/nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:b" .leaf) "abs:1/nr:2/bst:c" .leaf) "abs:1/nr:2/bst:d" (.node 0 .leaf "abs:2" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "26"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "27"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)) "abs:5" (.node 2 (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:7" .leaf) "abs:8" (.node 0 .leaf "abs:9" .leaf)))⟩ .leaf) ⟨⟨"", .para, "28"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "29"⟩, false, .leaf⟩ .leaf))) ⟨⟨"", .para, "3"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:3/nr:1" (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf)))⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "7"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf)))
-def l_trzollv.t4 : Tree Entry := .node 14 l_trzollv.t5
-  ⟨⟨"", .para, "22"⟩, false, .leaf⟩
-  l_trzollv.t6
-def l_trzollv : Law := ⟨"trzollv", "TrZollV", "Verordnung zur Durchführung des Truppenzollgesetzes", l_trzollv.t4⟩
-
-def l_tse_berwv_2001 : Law := ⟨"tse_berwv_2001", "TSEÜberwV 2001", "Verordnung zur Überwachung transmissibler spongiformer Enzephalopathien und zur Durchführung bestimmter Vorschriften der Verordnung (EG) Nr. 999/2001", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1a" .leaf) "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "1a"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_tseamv : Law := ⟨"tseamv", "TSEAMV", "Verordnung zum Verbot der Verwendung bestimmter Stoffe zur Vermeidung des Risikos der Übertragung transmissibler spongiformer Enzephalopathien durch Arzneimittel", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf)) "abs:5/bst:c" (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:1" .leaf) "abs:5/nr:2" .leaf) "abs:5/nr:2/bst:a" (.node 0 .leaf "abs:5/nr:2/bst:b" .leaf)))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf))⟩
-
-def l_tsereszv.p2 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:14" (.node 0 .leaf "nr:15" .leaf))) "nr:16" (.node 3 (.node 1 (.node 0 .leaf "nr:17" .leaf) "nr:18" (.node 0 .leaf "nr:19" .leaf)) "nr:2" (.node 1 (.node 0 .leaf "nr:20" .leaf) "nr:21" .leaf)))
-def l_tsereszv.p3 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:23" .leaf) "nr:24" (.node 0 .leaf "nr:25" .leaf)) "nr:26" (.node 1 (.node 0 .leaf "nr:27" .leaf) "nr:28" (.node 0 .leaf "nr:29" .leaf))) "nr:3" (.node 3 (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" (.node 0 .leaf "nr:6" .leaf)) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))
-def l_tsereszv.p1 : Tree String := .node 14 l_tsereszv.p2
-  "nr:22"
-  l_tsereszv.p3
-def l_tsereszv : Law := ⟨"tsereszv", "TSEResZV", "Verordnung zur Festlegung der Mindestanforderungen an die Züchtung auf Resistenz gegen transmissible spongiforme Enzephalopathien bei Schafen", (.node 6 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "3"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:1/bst:a" .leaf)) "abs:1/nr:1/bst:b" (.node 1 (.node 0 .leaf "abs:1/nr:2" .leaf) "abs:1/nr:3" (.node 0 .leaf "abs:2" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "6"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "9"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "1"⟩, false, l_tsereszv.p1⟩ .leaf) ⟨⟨"", .anlage, "2"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" .leaf) "nr:11" (.node 1 (.node 0 .leaf "nr:2" .leaf) "nr:3" .leaf)) "nr:4" (.node 2 (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:6" .leaf) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))⟩ .leaf)))⟩
-
-def l_tsevorsorgv : Law := ⟨"tsevorsorgv", "TSEVorsorgV", "Verordnung über die Tötung von Rindern, Schafen und Ziegen zur Vorsorge für die menschliche und tierische Gesundheit im Hinblick auf Transmissible Spongiforme Enzephalopathien", (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/bst:a" .leaf) "abs:1/bst:b" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, .leaf⟩ .leaf))⟩
 
 end
 end DeLaw.Gen

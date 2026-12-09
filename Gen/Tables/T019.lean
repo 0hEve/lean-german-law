@@ -158,13 +158,23 @@ def l_filmdigitv : Law := ⟨"filmdigitv", "FilmDigitV", "Verordnung über die F
 
 def l_filmf_frav : Law := ⟨"filmf_frav", "FilmFöFRAV", "Verordnung zur verstärkten Förderung deutsch-französischer Filmvorhaben", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))⟩
 
-def l_fin_ndg_1967.t2 : Tree Entry :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "12"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .art, "15"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "19"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:1/bst:c" .leaf)) "nr:1/bst:d" (.node 1 (.node 0 .leaf "nr:1/bst:e" .leaf) "nr:1/bst:f" (.node 0 .leaf "nr:2" .leaf)))⟩ .leaf)) ⟨⟨"", .art, "20"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "21"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "22"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"Art 11", .para, "1"⟩, true, .leaf⟩ .leaf))) ⟨⟨"Art 11", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"Art 11", .para, "3"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 11", .para, "4"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"Art 11", .para, "5"⟩, true, .leaf⟩ .leaf)) ⟨⟨"Art 11", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "10"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"Art 3", .para, "11"⟩, true, .leaf⟩ .leaf))))
 def l_fin_ndg_1967.t3 : Tree Entry :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "13"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "14"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"Art 3", .para, "15"⟩, true, .leaf⟩ .leaf)) ⟨⟨"Art 3", .para, "2"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "4"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"Art 3", .para, "5"⟩, true, .leaf⟩ .leaf))) ⟨⟨"Art 3", .para, "6"⟩, true, .leaf⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "7"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "8"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"Art 3", .para, "9"⟩, true, .leaf⟩ .leaf)) ⟨⟨"Art 9", .para, "1"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"Art 9", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"Art 9", .para, "3"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"Art 9", .para, "4"⟩, false, .leaf⟩ .leaf))))
-def l_fin_ndg_1967.t1 : Tree Entry := .node 15 l_fin_ndg_1967.t2
-  ⟨⟨"Art 3", .para, "12"⟩, true, .leaf⟩
-  l_fin_ndg_1967.t3
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "10"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "11"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "12"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .art, "13"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .art, "14"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "15"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .art, "16"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "17"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "18"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "19"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 0 .leaf "nr:1/bst:c" .leaf)) "nr:1/bst:d" (.node 1 (.node 0 .leaf "nr:1/bst:e" .leaf) "nr:1/bst:f" (.node 0 .leaf "nr:2" .leaf)))⟩ .leaf)))
+def l_fin_ndg_1967.t4 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "20"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "21"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "22"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "4"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .art, "5"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "6"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "7"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "8"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "9"⟩, false, .leaf⟩ .leaf) ⟨⟨"Art 11", .para, "1"⟩, true, .leaf⟩ .leaf)))
+def l_fin_ndg_1967.t2 : Tree Entry := .node 11 l_fin_ndg_1967.t3
+  ⟨⟨"", .art, "2"⟩, false, .leaf⟩
+  l_fin_ndg_1967.t4
+def l_fin_ndg_1967.t6 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"Art 11", .para, "3"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 11", .para, "4"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 11", .para, "5"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"Art 11", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"Art 3", .para, "1"⟩, false, .leaf⟩ .leaf)) ⟨⟨"Art 3", .para, "10"⟩, true, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "11"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "12"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "13"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "14"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "15"⟩, true, .leaf⟩ .leaf)))
+def l_fin_ndg_1967.t7 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "4"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"Art 3", .para, "5"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "6"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 3", .para, "7"⟩, true, .leaf⟩ .leaf)) ⟨⟨"Art 3", .para, "8"⟩, true, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"Art 3", .para, "9"⟩, true, .leaf⟩ .leaf) ⟨⟨"Art 9", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"Art 9", .para, "2"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"Art 9", .para, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"Art 9", .para, "4"⟩, false, .leaf⟩ .leaf)))
+def l_fin_ndg_1967.t5 : Tree Entry := .node 11 l_fin_ndg_1967.t6
+  ⟨⟨"Art 3", .para, "2"⟩, false, .leaf⟩
+  l_fin_ndg_1967.t7
+def l_fin_ndg_1967.t1 : Tree Entry := .node 23 l_fin_ndg_1967.t2
+  ⟨⟨"Art 11", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩
+  l_fin_ndg_1967.t5
 def l_fin_ndg_1967 : Law := ⟨"fin_ndg_1967", "FinÄndG 1967", "Gesetz zur Verwirklichung der mehrjährigen Finanzplanung des Bundes, II. Teil", l_fin_ndg_1967.t1⟩
 
 def l_finausglg1970dv_1 : Law := ⟨"finausglg1970dv_1", "FinAusglG1970DV 1", "Erste Verordnung zur Durchführung des Gesetzes über den Finanzausgleich zwischen Bund und Ländern", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))⟩
@@ -373,7 +383,14 @@ def l_findfachbfprv : Law := ⟨"findfachbfprv", "FinDFachbFPrV", "Verordnung ü
 
 def l_findiszerstv : Law := ⟨"findiszerstv", "FinDiszErstV", "Verordnung zur Durchführung der Erstattung von Mitteln aus der Finanzdisziplin des Europäischen Garantiefonds für die Landwirtschaft an die Empfänger von Direktzahlungen", (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)))⟩
 
-def l_finplg : Law := ⟨"finplg", "FinPlG", "Erstes Gesetz zur Überleitung der Haushaltswirtschaft des Bundes in eine mehrjährige Finanzplanung", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 1 (.node 0 .leaf "nr:1/bst:c" .leaf) "nr:2" .leaf)) "nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:b" .leaf) "nr:2/bst:c" .leaf) "nr:3" (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" .leaf)))⟩ .leaf) ⟨⟨"", .art, "17"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "18"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "5"⟩, true, .leaf⟩ .leaf))⟩
+def l_finplg.t2 : Tree Entry :=
+  (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 1 (.node 0 .leaf "nr:1/bst:c" .leaf) "nr:2" .leaf)) "nr:2/bst:a" (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:b" .leaf) "nr:2/bst:c" .leaf) "nr:3" (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" .leaf)))⟩ .leaf) ⟨⟨"", .art, "1"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "10"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "11"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .art, "12"⟩, false, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "13"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "14"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "15"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "16"⟩, false, .leaf⟩ .leaf)))
+def l_finplg.t3 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "18"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "3"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "4"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .art, "5"⟩, true, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "6"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "7"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "8"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "9"⟩, false, .leaf⟩ .leaf)))
+def l_finplg.t1 : Tree Entry := .node 10 l_finplg.t2
+  ⟨⟨"", .art, "17"⟩, true, .leaf⟩
+  l_finplg.t3
+def l_finplg : Law := ⟨"finplg", "FinPlG", "Erstes Gesetz zur Überleitung der Haushaltswirtschaft des Bundes in eine mehrjährige Finanzplanung", l_finplg.t1⟩
 
 def l_finrvv_2016 : Law := ⟨"finrvv_2016", "FinRVV 2016", "Verordnung über Finanzrückversicherungsverträge und Verträge ohne hinreichenden Risikotransfer", (.node 5 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" (.node 0 .leaf "abs:2" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:3" .leaf)) "abs:3/nr:1" (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:2" .leaf) "abs:3/nr:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ .leaf)) ⟨⟨"", .para, "5"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:4" (.node 0 .leaf "abs:5" .leaf)))⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, .leaf⟩ .leaf)))⟩
 
@@ -1830,32 +1847,6 @@ def l_fovg.t7 : Tree Entry := .node 12 l_fovg.t8
   ⟨⟨"", .para, "20"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩
   l_fovg.t9
 def l_fovg : Law := ⟨"fovg", "FoVG", "Forstvermehrungsgutgesetz", l_fovg.t7⟩
-
-def l_fovzv.p3 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" .leaf) "nr:1/bst:b" (.node 1 (.node 0 .leaf "nr:1/bst:c" .leaf) "nr:1/bst:c/dbst:aa" .leaf)) "nr:1/bst:c/dbst:bb" (.node 2 (.node 1 (.node 0 .leaf "nr:1/bst:c/dbst:cc" .leaf) "nr:1/bst:c/dbst:dd" .leaf) "nr:1/bst:d" (.node 1 (.node 0 .leaf "nr:1/bst:d/dbst:aa" .leaf) "nr:1/bst:d/dbst:bb" .leaf)))
-def l_fovzv.p4 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:1/bst:d/dbst:dd" .leaf) "nr:1/bst:e" .leaf) "nr:1/bst:e/dbst:aa" (.node 1 (.node 0 .leaf "nr:1/bst:e/dbst:bb" .leaf) "nr:1/bst:e/dbst:cc" .leaf)) "nr:1/bst:f" (.node 2 (.node 1 (.node 0 .leaf "nr:1/bst:g" .leaf) "nr:1/bst:h" .leaf) "nr:1/bst:j" (.node 0 .leaf "nr:1/bst:j/dbst:aa" .leaf)))
-def l_fovzv.p2 : Tree String := .node 11 l_fovzv.p3
-  "nr:1/bst:d/dbst:cc"
-  l_fovzv.p4
-def l_fovzv.p6 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:10" .leaf) "nr:11" .leaf) "nr:2" (.node 1 (.node 0 .leaf "nr:2/bst:a" .leaf) "nr:2/bst:a/dbst:aa" .leaf)) "nr:2/bst:a/dbst:bb" (.node 2 (.node 1 (.node 0 .leaf "nr:2/bst:b" .leaf) "nr:2/bst:b/dbst:aa" .leaf) "nr:2/bst:b/dbst:bb" (.node 1 (.node 0 .leaf "nr:2/bst:c" .leaf) "nr:3" .leaf)))
-def l_fovzv.p7 : Tree String :=
-  (.node 5 (.node 2 (.node 1 (.node 0 .leaf "nr:3/bst:a/dbst:aa" .leaf) "nr:3/bst:a/dbst:bb" .leaf) "nr:3/bst:b" (.node 1 (.node 0 .leaf "nr:3/bst:c" .leaf) "nr:4" .leaf)) "nr:5" (.node 2 (.node 1 (.node 0 .leaf "nr:6" .leaf) "nr:7" .leaf) "nr:8" (.node 0 .leaf "nr:9" .leaf)))
-def l_fovzv.p5 : Tree String := .node 11 l_fovzv.p6
-  "nr:3/bst:a"
-  l_fovzv.p7
-def l_fovzv.p1 : Tree String := .node 22 l_fovzv.p2
-  "nr:1/bst:j/dbst:bb"
-  l_fovzv.p5
-def l_fovzv.p9 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf)) "nr:12" (.node 1 (.node 0 .leaf "nr:13" .leaf) "nr:14" .leaf)) "nr:15" (.node 3 (.node 1 (.node 0 .leaf "nr:16" .leaf) "nr:17" (.node 0 .leaf "nr:18" .leaf)) "nr:19" (.node 1 (.node 0 .leaf "nr:2" .leaf) "nr:20" .leaf)))
-def l_fovzv.p10 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "nr:22" .leaf) "nr:23" (.node 0 .leaf "nr:24" .leaf)) "nr:3" (.node 1 (.node 0 .leaf "nr:4" .leaf) "nr:5" .leaf)) "nr:6" (.node 2 (.node 1 (.node 0 .leaf "nr:6/bst:a" .leaf) "nr:6/bst:b" .leaf) "nr:7" (.node 1 (.node 0 .leaf "nr:8" .leaf) "nr:9" .leaf)))
-def l_fovzv.p8 : Tree String := .node 13 l_fovzv.p9
-  "nr:21"
-  l_fovzv.p10
-def l_fovzv : Law := ⟨"fovzv", "FoVZV", "Forstvermehrungsgut-Zulassungsverordnung", (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .anlage, "1"⟩, false, l_fovzv.p1⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .anlage, "2"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ .leaf) ⟨⟨"", .anlage, "3"⟩, false, l_fovzv.p8⟩ .leaf))⟩
 
 end
 end DeLaw.Gen

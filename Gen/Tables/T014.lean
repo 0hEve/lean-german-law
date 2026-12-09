@@ -376,9 +376,9 @@ def l_di_teng.t1 : Tree Entry := .node 15 l_di_teng.t2
   l_di_teng.t3
 def l_di_teng : Law := ⟨"di_teng", "DiätenG", "Gesetz über die Entschädigung der Mitglieder des Bundestages", l_di_teng.t1⟩
 
-def l_di_teng_ndg : Law := ⟨"di_teng_ndg", "DiätenGÄndG", "Gesetz zur Änderung des Gesetzes über die Entschädigung der Mitglieder des Bundestages", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "II"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "III"⟩, false, .leaf⟩ .leaf))⟩
+def l_di_teng_ndg : Law := ⟨"di_teng_ndg", "DiätenGÄndG", "Gesetz zur Änderung des Gesetzes über die Entschädigung der Mitglieder des Bundestages", (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .art, "I"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "II"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "III"⟩, false, .leaf⟩ .leaf))⟩
 
-def l_di_teng_ndg_2 : Law := ⟨"di_teng_ndg_2", "DiätenGÄndG 2", "Zweites Gesetz zur Änderung des Diätengesetzes 1968", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "II"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "III"⟩, false, .leaf⟩ .leaf))⟩
+def l_di_teng_ndg_2 : Law := ⟨"di_teng_ndg_2", "DiätenGÄndG 2", "Zweites Gesetz zur Änderung des Diätengesetzes 1968", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "I"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "II"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "III"⟩, false, .leaf⟩ .leaf))⟩
 
 def l_dialogmkfausbv.p2 : Tree String :=
   (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1.1" (.node 0 .leaf "nr:1.2" .leaf)) "nr:1.3" (.node 1 (.node 0 .leaf "nr:1.4" .leaf) "nr:10" (.node 0 .leaf "nr:11" .leaf))) "nr:11.1" (.node 3 (.node 1 (.node 0 .leaf "nr:11.2" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf)) "nr:4" (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:5.1" .leaf)))

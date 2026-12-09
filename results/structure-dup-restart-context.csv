@@ -1,13 +1,1 @@
 slug,jurabk,designation,detail
-lwaltschv,LwAltschV,Anlage 1,label 1 2 times: Anlage 1 []; Anlage 1 []
-lwaltschv,LwAltschV,Anlage 2,label 2 2 times: Anlage 2 []; Anlage 2 []
-lwaltschv,LwAltschV,Anlage 3,label 3 2 times: Anlage 3 []; Anlage 3 []
-lwaltschv,LwAltschV,Anlage 4.1,label 4.1 2 times: Anlage 4.1 []; Anlage 4.1 []
-lwaltschv,LwAltschV,Anlage 4.2,label 4.2 2 times: Anlage 4.2 []; Anlage 4.2 []
-lwaltschv,LwAltschV,Anlage 4.3,label 4.3 2 times: Anlage 4.3 []; Anlage 4.3 []
-verkfing,VerkFinG,(XXXX) Art 1 bis 3,label 1 7 times: (XXXX) Art 1 bis 3 [(weggefallen)] (repealed); Art 1 [] (repealed); (XXXX) Art 1 bis 3 [(weggefallen)] (repealed); Art 1 [Gesellschaft für Autobahnfinanzierung]; Art 1 [Gesellschaft für Bundesbahnfinanzierungen]; Art 1 [] (repealed); Art 1 []
-verkfing,VerkFinG,(XXXX) Art 1 bis 3,label 2 7 times: (XXXX) Art 1 bis 3 [(weggefallen)] (repealed); Art 2 [] (repealed); (XXXX) Art 1 bis 3 [(weggefallen)] (repealed); Art 2 [] (repealed); Art 2 [] (repealed); Art 2 [] (repealed); Art 2 [] (repealed)
-verkfing,VerkFinG,(XXXX) Art 1 bis 3,label 3 7 times: (XXXX) Art 1 bis 3 [(weggefallen)] (repealed); Art 3 []; (XXXX) Art 1 bis 3 [(weggefallen)] (repealed); Art 3 [Bürgschaftsermächtigung]; Art 3 [Bürgschaftsermächtigung]; Art 3 [] (repealed); Art 3 []
-verkfing,VerkFinG,Art 4,label 4 5 times: Art 4 [] (repealed); Art 4 []; Art 4 [Mittelverwendung und Kostenerstattung]; Art 4 [Mittelverwendung und Kostenerstattung]; Art 4 []
-verkfing,VerkFinG,Art 5,label 5 2 times: Art 5 [Rechnungslegung]; Art 5 [Rechnungslegung]
-verkfing,VerkFinG,Art 6,label 6 2 times: Art 6 [Steuerliche Behandlung]; Art 6 [Übergang von Ansprüchen auf den Bund]
