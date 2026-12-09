@@ -1,0 +1,174 @@
+{
+ "generatedBy": "tools/check_definitions.py (executable; the Lean lookup is tools/generate_definitions_lean.py)",
+ "laws": 6153,
+ "definitions": {
+  "total": 20640,
+  "enteredAtProvisionsStatedFor": 1148,
+  "laws": 2614,
+  "byKind": {
+   "abbrev": 299,
+   "begriff": 22,
+   "bracket": 6519,
+   "determiner": 892,
+   "fiction": 2264,
+   "fictionNeg": 257,
+   "folgend": 24,
+   "gehoeren": 672,
+   "listItem": 5093,
+   "scopeFirst": 37,
+   "scoped": 2522,
+   "titled": 2039
+  },
+  "byScope": {
+   "implicit": 12902,
+   "law": 5395,
+   "other": 467,
+   "provisions": 1569,
+   "section": 156,
+   "unit": 151
+  }
+ },
+ "definitionReferences": {
+  "total": 20973,
+  "continued": 85,
+  "byClass": {
+   "absent": 1007,
+   "absentDefTarget": 291,
+   "chainCycle": 13,
+   "chainDeadEnd": 298,
+   "chainDefined": 53,
+   "defined": 4569,
+   "mentioned": 9259,
+   "nonNoun": 609,
+   "notChecked": 3537,
+   "selfTarget": 1057,
+   "targetMissing": 246,
+   "wrongPath": 34
+  },
+  "targetRows": {
+   "defined": 5516,
+   "missing": 374,
+   "noTerm": 182,
+   "notChecked": 4214,
+   "undefined": 16272
+  },
+  "chainLengths": {
+   "2": 346,
+   "3": 18
+  }
+ },
+ "instrumentScopeUsages": {
+  "total": 1950,
+  "byClass": {
+   "definedFamily": 21,
+   "definedLocal": 1537,
+   "noTerm": 5,
+   "undefinedElsewhere": 186,
+   "undefinedNonNoun": 75,
+   "undefinedNowhere": 126
+  },
+  "undefinedLocal": 408,
+  "undefinedFamily": 387
+ },
+ "familyMap": {
+  "instruments": 6153,
+  "withEnablingLaw": 2208,
+  "byKindWithEnablingLaw": {
+   "verordnung": 2062,
+   "gesetz": 121,
+   "bekanntmachung": 8,
+   "sonstige": 17
+  },
+  "lawsWithRegulations": 536
+ },
+ "seconds": 3.6,
+ "precision": {
+  "extraction": {
+   "read": 40,
+   "claim": "correct",
+   "supporting": 34,
+   "precision": 0.85,
+   "verdicts": {
+    "correct": 34,
+    "wrong": 6
+   },
+   "meetsFaultBar": false
+  },
+  "wrongPath": {
+   "read": 34,
+   "claim": "staleReference",
+   "supporting": 24,
+   "precision": 0.706,
+   "verdicts": {
+    "descriptive": 4,
+    "staleReference": 24,
+    "termError": 2,
+    "termVariant": 4
+   },
+   "meetsFaultBar": false
+  },
+  "absentDefTarget": {
+   "read": 20,
+   "claim": "staleReference",
+   "supporting": 3,
+   "precision": 0.15,
+   "verdicts": {
+    "definitionMissed": 1,
+    "descriptive": 12,
+    "staleReference": 3,
+    "termError": 2,
+    "termVariant": 2
+   },
+   "meetsFaultBar": false
+  },
+  "absent": {
+   "read": 20,
+   "claim": "staleReference",
+   "supporting": 0,
+   "precision": 0.0,
+   "verdicts": {
+    "citationError": 2,
+    "descriptive": 17,
+    "termVariant": 1
+   },
+   "meetsFaultBar": false
+  },
+  "chainCycle": {
+   "read": 13,
+   "claim": "genuineCycle",
+   "supporting": 0,
+   "precision": 0.0,
+   "verdicts": {
+    "notACycle": 13
+   },
+   "meetsFaultBar": false
+  },
+  "usageElsewhere": {
+   "read": 20,
+   "claim": "undefined",
+   "supporting": 2,
+   "precision": 0.1,
+   "verdicts": {
+    "definitionMissed": 15,
+    "delegated": 2,
+    "scopeError": 1,
+    "undefined": 2
+   },
+   "meetsFaultBar": false
+  },
+  "usageNowhere": {
+   "read": 20,
+   "claim": "undefined",
+   "supporting": 2,
+   "precision": 0.1,
+   "verdicts": {
+    "definitionMissed": 11,
+    "scopeError": 4,
+    "termError": 2,
+    "termVariant": 1,
+    "undefined": 2
+   },
+   "meetsFaultBar": false
+  }
+ }
+}

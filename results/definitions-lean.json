@@ -1,0 +1,23 @@
+{
+ "generatedBy": "tools/generate_definitions_lean.py",
+ "tables": 2726,
+ "tableEntries": 27549,
+ "citingLaws": 2221,
+ "refsChecked": 21788,
+ "refsDefined": 5516,
+ "refsUndefined": 16272,
+ "undefinedByClass": {
+  "absent": 1221,
+  "absentDefTarget": 453,
+  "chainCycle": 20,
+  "chainDeadEnd": 394,
+  "chainDefined": 55,
+  "defined": 494,
+  "mentioned": 11625,
+  "nonNoun": 751,
+  "selfTarget": 1223,
+  "wrongPath": 36
+ },
+ "theorems": 4782,
+ "shards": 11
+}

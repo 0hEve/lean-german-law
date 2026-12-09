@@ -51,6 +51,27 @@ lake, then runs `lake env lean` on every check shard `Gen/Checks/*.lean`
 in parallel and prints `PASS|FAIL shard seconds peakRSS` per shard. It
 exits 0 only if every shard passed.
 
+## 2b. Definitions (unit D)
+
+```sh
+python3 -I tools/find_definitions.py        # $DELAW_DATA/defs/<slug>.jsonl (about 10 s)
+python3 -I tools/check_definitions.py       # defs/defrefs.jsonl, defs/usages.jsonl,
+                                            # defs/derived.jsonl, results/definitions-*
+python3 tools/generate_definitions_lean.py  # Gen/Definitions/D*.lean,
+                                            # results/definitions-lean*.{csv,json}
+python3 -I tools/def_lean_check.py          # theorem lists == definitions-lean-undefined.csv
+sh tools/build-definitions.sh 11 > results/definitions-build-log.txt 2>&1
+python3 -I tools/def_sample.py 20261209     # precision samples (results/definitions-sample-*)
+python3 -I tools/def_verdicts.py            # merge hand-read verdicts, count precision
+python3 -I tools/check_definitions.py       # again, to copy the precision into the summary
+```
+
+`check_definitions.py` needs refs/ (unit C). `def_sample.py` rewrites
+the sample files without verdict columns; `def_verdicts.py` puts them
+back and fails if a sample row has no verdict. The shards import only
+`DeLaw.Definitions` (built by `lake build DeLaw`), each shard carries
+the definition tables it needs.
+
 ## 3. Test on the hand-made fixture
 
 ```sh
