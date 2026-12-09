@@ -313,10 +313,12 @@ def withoutStatutoryReservation (rs : List Rule) (ids : List String) : List Stri
   ids.filter (fun t => (statutoryLimitsOf rs t).isEmpty)
 
 /-- Rights (from `ids`) limited by the constitution itself only: some
-    limiting edge, none statutory. -/
+    limiting or derogating edge (`abweichend`: Art. 10 Abs. 2 S. 2
+    displaces Art. 19 Abs. 4 S. 1), none statutory. -/
 def constitutionallyLimitedOnly (rs : List Rule) (ids : List String) : List String :=
   ids.filter (fun t => (statutoryLimitsOf rs t).isEmpty &&
-    rs.any (fun r => r.edges.any (fun e => e.rel.limits && e.target == .rule t)))
+    rs.any (fun r => r.edges.any (fun e =>
+      (e.rel.limits || e.rel == .abweichend) && e.target == .rule t)))
 
 /-- The goods a rule lists. -/
 def goodsOf (rs : List Rule) (id : String) : List Gut :=

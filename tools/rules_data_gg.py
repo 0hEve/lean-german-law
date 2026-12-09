@@ -74,8 +74,10 @@ RULES = [
       ["the holder violates the rights of others, or", "offends against the constitutional order, or", "offends against the moral law"],
       "Conduct that violates the rights of others, the constitutional order or the moral law is not protected by Art. 2 Abs. 1; under the Federal Constitutional Court's reading, 'verfassungsmäßige Ordnung' covers every formally and materially constitutional statute.",
       "soweit er nicht die Rechte anderer verletzt und nicht gegen die verfassungsmäßige Ordnung oder das Sittengesetz verstößt",
-      [E("verfassungsschranke", "GG-2-1", "soweit er nicht die Rechte anderer verletzt",
-         note="Carried as a limit stated by the constitution. In practice the 'verfassungsmäßige Ordnung' limb works like a general statutory reservation; the words do not say 'durch Gesetz', so it is not counted as one.")]),
+      [E("gesetzesvorbehalt", "GG-2-1", "gegen die verfassungsmäßige Ordnung",
+         note="Position (fix cycle 3): the prevailing reading since BVerfGE 6, 32 (Elfes) takes 'verfassungsmäßige Ordnung' to mean every formally and materially constitutional statute, so this limb works as a general statutory reservation. The words do not say 'durch Gesetz'; the text-literal reading would make Art. 2 Abs. 1 vorbehaltlos."),
+       E("verfassungsschranke", "GG-2-1", "soweit er nicht die Rechte anderer verletzt",
+         note="The rights of others and the moral law are limits stated by the constitution itself.")]),
     R("GG-2-2-1", A("2", "abs:2", "1"), "right", STATE,
       "Everyone has the right to life and to physical integrity.",
       ["holder: everyone"],
@@ -207,7 +209,8 @@ RULES = [
       "Separation is lawful only under these conditions.",
       "Gegen den Willen der Erziehungsberechtigten dürfen Kinder nur auf Grund eines Gesetzes von der Familie getrennt werden, wenn die Erziehungsberechtigten versagen oder wenn die Kinder aus anderen Gründen zu verwahrlosen drohen.",
       [E("qualifiziert", "GG-6-2-1", "nur auf Grund eines Gesetzes", explicit=False),
-       E("qualifiziert", "GG-6-1", "nur auf Grund eines Gesetzes", explicit=False)]),
+       E("verweis", "GG-6-1", "von der Familie getrennt", explicit=False,
+         note="Position (fix cycle 3): Abs. 3 is the qualified reservation of the parental right (Abs. 2). Art. 6 Abs. 1 is classed as vorbehaltlos, as usual; the words 'von der Familie getrennt' would also support an edge to Abs. 1, so the relation is recorded as a plain reference.")]),
     R("GG-6-4", A("6", "abs:4"), "right", "the community (the state)",
       "Every mother is entitled to the protection and care of the community.",
       ["holder: every mother"],
@@ -392,11 +395,17 @@ RULES = [
       "außer im Rahmen einer herkömmlichen allgemeinen, für alle gleichen öffentlichen Dienstleistungspflicht",
       [E("verfassungsschranke", "GG-12-2", "außer im Rahmen einer herkömmlichen allgemeinen, für alle gleichen öffentlichen Dienstleistungspflicht")]),
     R("GG-12-3", A("12", "abs:3"), "right", STATE,
-      "Forced labour is permissible only in connection with a court-ordered deprivation of liberty; otherwise it is prohibited.",
-      ["exception: a court-ordered deprivation of liberty"],
+      "Forced labour is prohibited, except as stated in the same sentence (GG-12-3-X).",
+      [],
       "Forced labour outside a court-ordered deprivation of liberty is prohibited.",
       "Zwangsarbeit ist nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig.",
-      note="The exception is part of the sentence's structure ('nur ... zulässig') and is carried as a condition, not split."),
+      note="Fix cycle 3: the limit is split into GG-12-3-X (as at Art. 12 Abs. 2), so the classification theorems see it."),
+    R("GG-12-3-X", A("12", "abs:3"), "limitation", "the state (courts ordering deprivation of liberty)",
+      "Forced labour is permissible in connection with a court-ordered deprivation of liberty.",
+      ["a deprivation of liberty ordered by a court"],
+      "Forced labour is permitted in that case.",
+      "nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig",
+      [E("verfassungsschranke", "GG-12-3", "nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig")]),
 
     # ---------------------------------------------------------------- Art 12a
     R("GG-12a-1", A("12a", "abs:1"), "power", LEG,
@@ -417,13 +426,16 @@ RULES = [
       [],
       "A statute providing a longer alternative service is unconstitutional.",
       "Die Dauer des Ersatzdienstes darf die Dauer des Wehrdienstes nicht übersteigen.",
-      [E("beschraenkt", "GG-12a-2-1", "Die Dauer des Ersatzdienstes", explicit=True)]),
+      [E("schrankenSchranke", "GG-12a-2-1", "Die Dauer des Ersatzdienstes darf die Dauer des Wehrdienstes nicht übersteigen",
+         note="Fix cycle 3: a limit on the power to impose alternative service, commonly read as a Schranken-Schranke (first pass: beschraenkt).")]),
     R("GG-12a-2-3", A("12a", "abs:2", "3"), "duty", LEG,
       "Details are regulated by a statute, which may not impair freedom of conscience and must also provide for alternative service unconnected with the armed forces and the Federal Border Police.",
       [],
       "The legislature must regulate alternative service within these limits.",
       "Das Nähere regelt ein Gesetz, das die Freiheit der Gewissensentscheidung nicht beeinträchtigen darf und auch eine Möglichkeit des Ersatzdienstes vorsehen muß, die in keinem Zusammenhang mit den Verbänden der Streitkräfte und des Bundesgrenzschutzes steht.",
-      [E("ausgestaltung", "GG-12a-2-1", "Das Nähere regelt ein Gesetz")]),
+      [E("ausgestaltung", "GG-12a-2-1", "Das Nähere regelt ein Gesetz"),
+       E("schrankenSchranke", "GG-12a-2-1", "das die Freiheit der Gewissensentscheidung nicht beeinträchtigen darf",
+         note="Fix cycle 3: the statute may not impair freedom of conscience.")]),
     R("GG-12a-5-1", A("12a", "abs:5", "1"), "limitation", LEG,
       "Before a state of defence, obligations under Abs. 3 may be imposed only in accordance with Art. 80a Abs. 1.",
       ["the time is before a state of defence", "the obligation is one under Abs. 3"],
@@ -474,7 +486,8 @@ RULES = [
       ["the purpose is to avert acute dangers to public safety (in particular a common danger or a danger to life)", "a judicial order"],
       "Preventive surveillance of homes is permitted only on judicial order.",
       "Zur Abwehr dringender Gefahren für die öffentliche Sicherheit, insbesondere einer gemeinen Gefahr oder einer Lebensgefahr, dürfen technische Mittel zur Überwachung von Wohnungen nur auf Grund richterlicher Anordnung eingesetzt werden.",
-      [E("qualifiziert", "GG-13-1", "nur auf Grund richterlicher Anordnung", explicit=False)]),
+      [E("qualifiziert", "GG-13-1", "Zur Abwehr dringender Gefahren für die öffentliche Sicherheit", explicit=False,
+         note="Position (fix cycle 3): Abs. 4 is counted among the qualified limits of Art. 13; the qualifying words are the purpose clause (first pass quoted the judicial-order safeguard). Abs. 4 names no statute: the statutory basis rests on the general Vorbehalt des Gesetzes (Abs. 4 S. 2 speaks of a 'gesetzlich bestimmte Stelle').")]),
     R("GG-13-4-2", A("13", "abs:4", "2"), "procedural", "the state (other bodies designated by statute; courts)",
       "When delay would entail danger, the measure may also be ordered by another body designated by statute; a judicial decision must be obtained without delay.",
       ["delay would entail danger", "the body is designated by statute"],
@@ -531,18 +544,22 @@ RULES = [
       "The legislature defines the content and limits of property and inheritance.",
       "Inhalt und Schranken werden durch die Gesetze bestimmt.",
       [E("gesetzesvorbehalt", "GG-14-1-1", "Inhalt und Schranken werden durch die Gesetze bestimmt")]),
-    R("GG-14-2", A("14", "abs:2", "1-2"), "duty", "property owners",
+    R("GG-14-2", A("14", "abs:2", "1-2"), "principle", "the legislature defining content and limits of property (Abs. 1 S. 2), and courts interpreting statutes",
       "Property entails obligations. Its use shall also serve the public good.",
       [],
-      "Social obligation of property; it shapes the limits the legislature may set.",
+      "A directive for the legislature's definition of the content and limits of property under Abs. 1 S. 2; on the prevailing reading it does not limit property without a statute.",
       "Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen.",
-      [E("verfassungsschranke", "GG-14-1-1", "Eigentum verpflichtet", explicit=False)]),
+      [E("verweis", "GG-14-1-2", "Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen", explicit=False,
+         note="Fix cycle 3: directs the Inhalts- und Schrankenbestimmung of Abs. 1 S. 2 (BVerfGE 37, 132; 52, 1). First pass carried it as a constitutional limit on Abs. 1 S. 1, which the independent reader judged wrong.")],
+      note="Kind and addressee (fix cycle 3): literally a duty of the owner; the encoding follows the prevailing reading, a principle directing the legislature."),
     R("GG-14-3-1", A("14", "abs:3", "1-2"), "limitation", LEGX,
       "Expropriation is permissible only for the public good. It may be effected only by or pursuant to a statute that determines the nature and extent of compensation.",
       ["for the public good", "by or pursuant to a statute", "the statute regulates the nature and extent of compensation"],
       "Expropriation without these conditions is unconstitutional.",
       "Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig. Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt.",
-      [E("qualifiziert", "GG-14-1-1", "Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt", explicit=False)]),
+      [E("qualifiziert", "GG-14-1-1", "Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt", explicit=False),
+       E("schrankenSchranke", O("the expropriating statute"), "das Art und Ausmaß der Entschädigung regelt",
+         note="Fix cycle 3: the Junktimklausel binds the statute that limits property.")]),
     R("GG-14-3-3", A("14", "abs:3", "3"), "duty", COMP,
       "Compensation is determined by an equitable balance between the public interest and the interests of those affected.",
       [],
@@ -583,7 +600,8 @@ RULES = [
       ["pursuant to a statute", "if against the will of the person: the person does not become stateless"],
       "Loss of citizenship is lawful only under these conditions.",
       "Der Verlust der Staatsangehörigkeit darf nur auf Grund eines Gesetzes und gegen den Willen des Betroffenen nur dann eintreten, wenn der Betroffene dadurch nicht staatenlos wird.",
-      [E("qualifiziert", "GG-16-1-1", "nur auf Grund eines Gesetzes", explicit=False)]),
+      [E("qualifiziert", O("protection of German citizenship against loss (Verlust), Art. 16 Abs. 1"), "nur auf Grund eines Gesetzes", explicit=False,
+         note="Position (fix cycle 3): the ban on deprivation (Entziehung) in Satz 1 is absolute (BVerfGE 116, 24); Satz 2 reserves only loss (Verlust). The edge therefore does not point at GG-16-1-1, which the classification theorems treat as vorbehaltlos.")]),
     R("GG-16-2-1", A("16", "abs:2", "1"), "right", STATE,
       "No German may be extradited to a foreign country. (Worded as a prohibition; carried as a right.)",
       ["holder: Germans"],
@@ -595,7 +613,9 @@ RULES = [
       "Extradition is possible under such a statute.",
       "Durch Gesetz kann eine abweichende Regelung für Auslieferungen an einen Mitgliedstaat der Europäischen Union oder an einen internationalen Gerichtshof getroffen werden, soweit rechtsstaatliche Grundsätze gewahrt sind.",
       [E("abweichend", "GG-16-2-1", "eine abweichende Regelung", explicit=False),
-       E("qualifiziert", "GG-16-2-1", "Durch Gesetz kann eine abweichende Regelung", explicit=False)]),
+       E("qualifiziert", "GG-16-2-1", "Durch Gesetz kann eine abweichende Regelung", explicit=False),
+       E("schrankenSchranke", O("the extradition statute under Satz 2"), "soweit rechtsstaatliche Grundsätze gewahrt sind",
+         note="Fix cycle 3: binds the statute that limits the right.")]),
 
     # ---------------------------------------------------------------- Art 16a
     R("GG-16a-1", A("16a", "abs:1"), "right", STATE,
@@ -641,6 +661,8 @@ RULES = [
       "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen von Mitgliedstaaten der Europäischen Gemeinschaften untereinander und mit dritten Staaten nicht entgegen, die unter Beachtung der Verpflichtungen aus dem Abkommen über die Rechtsstellung der Flüchtlinge und der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, deren Anwendung in den Vertragsstaaten sichergestellt sein muß, Zuständigkeitsregelungen für die Prüfung von Asylbegehren einschließlich der gegenseitigen Anerkennung von Asylentscheidungen treffen.",
       [E("ausnahme", "GG-16a-1", "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen"),
        E("ausnahme", "GG-16a-2-1", "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen"),
+       E("ausnahme", "GG-16a-2-2", "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen"),
+       E("ausnahme", "GG-16a-2-3", "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen"),
        E("ausnahme", "GG-16a-3", "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen"),
        E("ausnahme", "GG-16a-4", "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen")]),
 
@@ -716,7 +738,9 @@ RULES = [
       "The basic rights also apply to domestic legal persons to the extent that the nature of such rights permits.",
       ["the legal person is domestic", "the right is by its nature applicable to it"],
       "Such legal persons are holders of the basic right.",
-      "Die Grundrechte gelten auch für inländische juristische Personen, soweit sie ihrem Wesen nach auf diese anwendbar sind."),
+      "Die Grundrechte gelten auch für inländische juristische Personen, soweit sie ihrem Wesen nach auf diese anwendbar sind.",
+      [E("entsprechend", O("the basic rights (Art. 1 to 19 GG)"), "Die Grundrechte gelten auch für inländische juristische Personen",
+         note="Fix cycle 3: extends the basic rights to domestic legal persons (missing in the first pass).")]),
     R("GG-19-4-1", A("19", "abs:4", "1"), "right", "the state (courts)",
       "Anyone whose rights are violated by public authority has recourse to the courts.",
       ["a right of the person is violated", "by public authority"],
@@ -831,7 +855,13 @@ Facts about the encoded rules and their edges, proved by evaluation.
 They hold of the encoding; whether the encoding is faithful is what the
 second reading (results/rules-second-reading.json) measures. -/
 
-/-- The rights encoded from the Grundrechte section (Art. 1 to 19). -/
+/-- The rights encoded from the Grundrechte section (Art. 1 to 19).
+    The count depends on the granularity of the rules and on choices
+    stated in the rule notes: Art. 1 Abs. 1 counted as a Grundrecht
+    (BVerfG; part of the literature disagrees); Art. 6 Abs. 5 encoded as
+    a duty of the legislature, although the BVerfG also reads it as a
+    special equality right (BVerfGE 25, 167); Art. 7 Abs. 3 S. 3 and
+    Art. 12 Abs. 3 counted as rights of their own. -/
 def grundrechte : List String := rightsUnder facts rules "I. Die Grundrechte"
 
 theorem grundrechte_eq : grundrechte =
@@ -844,28 +874,51 @@ theorem grundrechte_eq : grundrechte =
 
 /-- Rights with a statutory reservation (simple or qualified) somewhere
     in the encoding, including reservations in other Articles (Art. 12a,
-    15, 17a). -/
+    15, 17a). Positions taken (fix cycle 3, after the independent reader):
+    - Art. 2 Abs. 1 is listed, following the prevailing reading of
+      "verfassungsmäßige Ordnung" as every constitutional statute
+      (BVerfGE 6, 32, Elfes); on the text-literal reading it would be
+      vorbehaltlos.
+    - Art. 6 Abs. 1 is not listed (usual classification: vorbehaltlos;
+      Art. 6 Abs. 3 is the reservation of the parental right).
+    - Art. 16 Abs. 1 S. 1 is not listed: the ban on deprivation is
+      absolute; Satz 2 reserves only loss (BVerfGE 116, 24).
+    - Art. 16a Abs. 1 is listed because Abs. 3 calls for a statute; most
+      authors read Abs. 2 to 5 as constitutional limits of a right
+      without reservation.
+    - Art. 7 Abs. 4 S. 1 is listed (approval requirement and "unterstehen
+      den Landesgesetzen"); defensible, not settled.
+    - Art. 12 Abs. 1 follows the BVerfG's single-right reading. -/
 theorem with_statutory_reservation :
     withStatutoryReservation rules grundrechte =
-    ["GG-2-2-1", "GG-2-2-2", "GG-5-1-1", "GG-5-1-2", "GG-6-1", "GG-6-2-1", "GG-7-4-1",
-     "GG-8-1", "GG-10-1", "GG-11-1", "GG-12-1-1", "GG-13-1", "GG-14-1-1", "GG-16-1-1",
+    ["GG-2-1", "GG-2-2-1", "GG-2-2-2", "GG-5-1-1", "GG-5-1-2", "GG-6-2-1", "GG-7-4-1",
+     "GG-8-1", "GG-10-1", "GG-11-1", "GG-12-1-1", "GG-13-1", "GG-14-1-1",
      "GG-16-2-1", "GG-16a-1", "GG-17"] := by decide +kernel
 
 /-- "Vorbehaltlos" rights: no statutory reservation anywhere in the
-    encoding. -/
+    encoding. Positions: Art. 4 Abs. 1 and 2 follow the BVerfG (Art. 136
+    Abs. 1 WRV is not read as a reservation; disputed by part of the
+    literature and the BVerwG); Art. 5 Abs. 3 is settled (Mephisto);
+    Art. 6 Abs. 1 and Art. 16 Abs. 1 S. 1 as stated above. The equality
+    rights of Art. 3 fit neither class well and appear here only because
+    no statute may limit them. -/
 theorem without_statutory_reservation :
     withoutStatutoryReservation rules grundrechte =
-    ["GG-1-1-1", "GG-2-1", "GG-3-1", "GG-3-2-1", "GG-3-3-1", "GG-3-3-2", "GG-4-1",
-     "GG-4-2", "GG-4-3-1", "GG-5-3-1", "GG-6-4", "GG-7-2", "GG-7-3-3", "GG-9-1",
-     "GG-9-3-1", "GG-12-2", "GG-12-3", "GG-19-4-1"] := by decide +kernel
+    ["GG-1-1-1", "GG-3-1", "GG-3-2-1", "GG-3-3-1", "GG-3-3-2", "GG-4-1",
+     "GG-4-2", "GG-4-3-1", "GG-5-3-1", "GG-6-1", "GG-6-4", "GG-7-2", "GG-7-3-3", "GG-9-1",
+     "GG-9-3-1", "GG-12-2", "GG-12-3", "GG-16-1-1", "GG-19-4-1"] := by decide +kernel
 
-/-- Of the vorbehaltlos rights, those that the constitution limits
-    directly (Schrankentrias of Art. 2 Abs. 1, Treueklausel of Art. 5
-    Abs. 3, ban of Art. 9 Abs. 2, the exception in Art. 12 Abs. 2, and
-    forfeiture under Art. 18). -/
+/-- Of the vorbehaltlos rights, those that the constitution limits or
+    derogates from directly: Art. 5 Abs. 3 (Treueklausel, forfeiture),
+    Art. 9 Abs. 1 (ban of Art. 9 Abs. 2, forfeiture), Art. 12 Abs. 2 (its
+    own exception, and Art. 12a Abs. 1), Art. 12 Abs. 3 (its own
+    exception, split out in fix cycle 3), Art. 19 Abs. 4 S. 1 (displaced
+    by Art. 10 Abs. 2 S. 2, counted since fix cycle 3). Art. 2 Abs. 1 left
+    this list when its "verfassungsmäßige Ordnung" limb was classed as a
+    statutory reservation. -/
 theorem constitutionally_limited_only :
     constitutionallyLimitedOnly rules grundrechte =
-    ["GG-2-1", "GG-5-3-1", "GG-9-1", "GG-12-2"] := by decide +kernel
+    ["GG-5-3-1", "GG-9-1", "GG-12-2", "GG-12-3", "GG-19-4-1"] := by decide +kernel
 
 /-- The petition right (Art. 17) has no reservation in its own Article;
     its only statutory limit is Art. 17a Abs. 1. -/
@@ -888,6 +941,10 @@ theorem eternity_covers_art1 :
     (rules.filter (fun r => r.src.label == "1")).all
       (fun r => edgeExists rules "GG-79-3" r.id .ewigkeit) = true := by decide +kernel
 
+/-- Direct textual targets only. In law Art. 79 Abs. 3 also protects the
+    human-dignity core of the other Grundrechte through Art. 1 Abs. 1 and
+    3 (BVerfGE 109, 279 tested Art. 13 Abs. 3 against it); the claim is
+    not that no other Grundrecht is entrenched. -/
 theorem eternity_not_on_other_grundrechte :
     (grundrechte.filter (fun t => edgeExists rules "GG-79-3" t .ewigkeit)) = ["GG-1-1-1"] := by
   decide +kernel
@@ -899,8 +956,11 @@ theorem rechtsweg_loop :
     edgeExists rules "GG-19-4-3" "GG-10-2-2" .unbeschadet = true ∧
     edgeExists rules "GG-10-2-2" "GG-19-4-1" .abweichend = true := by decide +kernel
 
-/-- Art. 18: the rights that can be forfeited, all encoded rights of
-    section I. -/
+/-- Art. 18: the rules carrying the forfeitable rights, all encoded
+    rights of section I. The targets are coarser than the rights: GG-5-3-1
+    also covers art, science and research (only Lehrfreiheit is listed),
+    GG-14-1-1 also the right of inheritance, GG-5-1-1 also the freedom of
+    information; whether Art. 9 Abs. 3 is included is open. -/
 theorem forfeitable :
     targetsOf rules "GG-18-1" .verwirkung =
     ["GG-5-1-1", "GG-5-1-2", "GG-5-3-1", "GG-8-1", "GG-9-1", "GG-10-1", "GG-14-1-1",
@@ -923,10 +983,14 @@ theorem complaint_in_art94_not_93 :
     provExists facts "gg" .art "94" "abs:1/nr:4a" = true ∧
     provExists facts "gg" .art "93" "abs:1/nr:4a" = false := by decide +kernel
 
-/-- Art. 19 Abs. 1 and 2 are limits on limitations, aimed at all
-    reservations, not at one provision; no encoded right is their
-    direct target. -/
+/-- The rules that carry a limit on limitations: the Zensurverbot (on
+    Art. 5 Abs. 2), Art. 12a Abs. 2 S. 2 and 3 (on the alternative-service
+    power), the Junktimklausel of Art. 14 Abs. 3 S. 2, the rule-of-law
+    clause of Art. 16 Abs. 2 S. 2 (the last three added in fix cycle 3),
+    and Art. 19 Abs. 1 and 2, which are aimed at all reservations, not at
+    one provision. -/
 theorem schranken_schranken_general :
     (rules.filter (fun r => r.edges.any (fun e => e.rel == .schrankenSchranke))).map (·.id) =
-    ["GG-5-1-3", "GG-19-1-1", "GG-19-1-2", "GG-19-2"] := by decide +kernel
+    ["GG-5-1-3", "GG-12a-2-2", "GG-12a-2-3", "GG-14-3-1", "GG-16-2-2", "GG-19-1-1",
+     "GG-19-1-2", "GG-19-2"] := by decide +kernel
 '''

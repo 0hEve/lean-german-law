@@ -53,13 +53,14 @@ RULES = [
       culpa="vorsatz"),
 
     # ---------------------------------------------------------------- § 16
-    R("StGB-16-1-1", PA("16", "abs:1", "1"), "exception", "courts",
+    R("StGB-16-1-1", PA("16", "abs:1", "1"), "definition", "courts",
       "A person who, when committing the act, is unaware of a circumstance that belongs to the statutory definition of the offence does not act intentionally (mistake of fact).",
       ["at the time of the act", "unaware of a circumstance belonging to the statutory definition"],
       "No intent; liability for the intentional offence is excluded.",
       "Wer bei Begehung der Tat einen Umstand nicht kennt, der zum gesetzlichen Tatbestand gehört, handelt nicht vorsätzlich.",
       [E("verweis", "StGB-15", "handelt nicht vorsätzlich", explicit=False,
-         note="Negates the intent that § 15 requires; not an exception to § 15.")]),
+         note="Negates the intent that § 15 requires; not an exception to § 15.")],
+      note="Kind (fix cycle 3): negative delimitation of intent, the counterpart to the unwritten definition of Vorsatz; carried as `definition` (first pass: exception)."),
     R("StGB-16-1-2", PA("16", "abs:1", "2"), "saving", "courts",
       "Liability for negligent commission remains unaffected.",
       [],

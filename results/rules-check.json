@@ -1,48 +1,48 @@
 {
  "per_law": {
   "gg": {
-   "rules": 117,
+   "rules": 118,
    "units_covered": 26,
    "units_in_law": 202,
    "by_kind": {
     "definition": 1,
-    "duty": 18,
+    "duty": 17,
     "exception": 1,
-    "limitation": 30,
+    "limitation": 31,
     "permission": 1,
     "power": 11,
-    "principle": 3,
+    "principle": 4,
     "procedural": 7,
     "prohibition": 6,
     "right": 36,
     "sanction": 2,
     "saving": 1
    },
-   "edges": 123,
-   "edges_internal": 104,
+   "edges": 131,
+   "edges_internal": 108,
    "edges_out_of_slice_provision": 13,
-   "edges_other_target": 6,
-   "edges_explicit": 87,
+   "edges_other_target": 10,
+   "edges_explicit": 95,
    "edges_by_rel": {
     "abweichend": 3,
     "ausgestaltung": 2,
-    "ausnahme": 10,
-    "beschraenkt": 4,
-    "entsprechend": 3,
+    "ausnahme": 12,
+    "beschraenkt": 3,
+    "entsprechend": 4,
     "ewigkeit": 8,
-    "gesetzesvorbehalt": 7,
+    "gesetzesvorbehalt": 8,
     "nachMassgabe": 1,
-    "qualifiziert": 22,
-    "schrankenSchranke": 4,
+    "qualifiziert": 21,
+    "schrankenSchranke": 8,
     "unbeschadet": 2,
     "verfassungsschranke": 10,
-    "verweis": 35,
+    "verweis": 37,
     "verwirkung": 8,
     "vorbehaltlich": 4
    },
-   "quotes_verified": 117,
-   "edge_words_verified": 123,
-   "satz_verified": 117,
+   "quotes_verified": 118,
+   "edge_words_verified": 131,
+   "satz_verified": 118,
    "fact_units": 36
   },
   "bgb": {
@@ -55,9 +55,9 @@
     "limitation": 3,
     "right": 2
    },
-   "edges": 39,
-   "edges_internal": 38,
-   "edges_out_of_slice_provision": 0,
+   "edges": 47,
+   "edges_internal": 45,
+   "edges_out_of_slice_provision": 1,
    "edges_other_target": 1,
    "edges_explicit": 13,
    "edges_by_rel": {
@@ -65,14 +65,14 @@
     "ausnahme": 5,
     "beschraenkt": 3,
     "entsprechend": 2,
-    "fiktion": 2,
-    "haftungsausschluss": 12,
+    "fiktion": 4,
+    "haftungsausschluss": 18,
     "rechtsfolge": 11,
     "verweis": 1,
     "vorbehaltlich": 2
    },
    "quotes_verified": 19,
-   "edge_words_verified": 39,
+   "edge_words_verified": 47,
    "satz_verified": 19,
    "fact_units": 8
   },
@@ -81,8 +81,8 @@
    "units_covered": 8,
    "units_in_law": 562,
    "by_kind": {
-    "definition": 3,
-    "exception": 2,
+    "definition": 4,
+    "exception": 1,
     "excuse": 4,
     "justification": 2,
     "limitation": 2,
@@ -112,7 +112,7 @@
  "problems": [],
  "kernel": {
   "GG": {
-   "seconds": 13.0,
+   "seconds": 9.2,
    "ok": true
   },
   "BGB": {
@@ -120,7 +120,7 @@
    "ok": true
   },
   "StGB": {
-   "seconds": 0.6,
+   "seconds": 0.5,
    "ok": true
   }
  }
