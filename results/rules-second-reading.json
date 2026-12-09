@@ -1,0 +1,6729 @@
+{
+ "method": "Second reading of the rules pilot: verdicts, written by hand, and the\ncounts computed from them.\n\n    python3 tools/rules_second_reading.py   # writes results/rules-second-reading.json\n\nMethod. After the first-pass encoding was committed (commit\ncb07431; the encoding at that commit is the one judged),\nevery rule was re-read in a separate pass against the full text of its\nunit, printed straight from the official XML (tools/rules_text.py), field\nby field: kind, addressee, statement, conditions, consequence, edges.\nA field is `defect` if it misstates, adds to, or omits something the text\nsays, or if an edge carries the wrong relation, misses a target the\nencoding itself implies, or quotes the wrong trigger words. Doctrinal\nglosses that the text does not state but that are uncontroversial (for\nexample \"the attacker must tolerate it\" for § 32 StGB) are not counted as\ndefects; they are noted. The defects were fixed, every fixed rule was\nre-read against the text, and one fix that was only partly right went\nthrough a second cycle.\n\nLimit, stated plainly: the second reader is the same agent that encoded\nthe rules, in a separate pass. That is not an independent reading. The\nreference project's independent second reader found defects in 8 of 20\nfirst-pass rules; this pass found defects in 23 of 153 (9 of 153 in the\nbrief's five fields). The gap is more likely reader bias than better\nencoding, and the figures should be read as a lower bound on the error\nrate.\n\nThe brief names five fields (kind, statement, conditions, consequence,\nedges). Addressee is reported as a sixth field and counted separately.",
+ "rules_read": 153,
+ "fields": [
+  "kind",
+  "addressee",
+  "statement",
+  "conditions",
+  "consequence",
+  "edges"
+ ],
+ "brief_fields": [
+  "kind",
+  "statement",
+  "conditions",
+  "consequence",
+  "edges"
+ ],
+ "first_reading": {
+  "brief_fields": {
+   "rules_all_fields_ok": 144,
+   "per_field_ok": {
+    "kind": 153,
+    "statement": 151,
+    "conditions": 153,
+    "consequence": 152,
+    "edges": 147
+   }
+  },
+  "with_addressee": {
+   "rules_all_fields_ok": 130,
+   "per_field_ok": {
+    "kind": 153,
+    "addressee": 139,
+    "statement": 151,
+    "conditions": 153,
+    "consequence": 152,
+    "edges": 147
+   }
+  }
+ },
+ "after_fix_cycle_1": {
+  "brief_fields": {
+   "rules_all_fields_ok": 153,
+   "per_field_ok": {
+    "kind": 153,
+    "statement": 153,
+    "conditions": 153,
+    "consequence": 153,
+    "edges": 153
+   }
+  },
+  "with_addressee": {
+   "rules_all_fields_ok": 151,
+   "per_field_ok": {
+    "kind": 153,
+    "addressee": 151,
+    "statement": 153,
+    "conditions": 153,
+    "consequence": 153,
+    "edges": 153
+   }
+  }
+ },
+ "after_fix_cycle_2": {
+  "brief_fields": {
+   "rules_all_fields_ok": 153,
+   "per_field_ok": {
+    "kind": 153,
+    "statement": 153,
+    "conditions": 153,
+    "consequence": 153,
+    "edges": 153
+   }
+  },
+  "with_addressee": {
+   "rules_all_fields_ok": 153,
+   "per_field_ok": {
+    "kind": 153,
+    "addressee": 153,
+    "statement": 153,
+    "conditions": 153,
+    "consequence": 153,
+    "edges": 153
+   }
+  }
+ },
+ "rules_fixed": [
+  "BGB-253-2",
+  "BGB-827-2-1",
+  "GG-10-2-1",
+  "GG-10-2-2",
+  "GG-12-1-2",
+  "GG-14-1-2",
+  "GG-14-3-1",
+  "GG-14-3-3",
+  "GG-15-1",
+  "GG-15-2",
+  "GG-16a-3",
+  "GG-19-1-1",
+  "GG-19-1-2",
+  "GG-2-1-S",
+  "GG-2-2-3",
+  "GG-5-2",
+  "GG-6-3",
+  "GG-6-5",
+  "GG-7-4-4",
+  "GG-7-5",
+  "GG-8-2",
+  "StGB-16-1-1",
+  "StGB-17-2"
+ ],
+ "rules_re_read_after_fix": [
+  "BGB-253-2",
+  "BGB-827-2-1",
+  "GG-10-2-1",
+  "GG-10-2-2",
+  "GG-12-1-2",
+  "GG-14-1-2",
+  "GG-14-3-1",
+  "GG-14-3-3",
+  "GG-15-1",
+  "GG-15-2",
+  "GG-16a-3",
+  "GG-19-1-1",
+  "GG-19-1-2",
+  "GG-2-1-S",
+  "GG-2-2-3",
+  "GG-5-2",
+  "GG-6-3",
+  "GG-6-5",
+  "GG-7-4-4",
+  "GG-7-5",
+  "GG-8-2",
+  "StGB-16-1-1",
+  "StGB-17-2"
+ ],
+ "defect_classes": {
+  "systematic addressee error": "14 GG rules used one constant ('the federal legislature') for reservations that Land legislatures also use. One encoding shortcut produced 14 defects.",
+  "wrong edge relation": "3 edges used `ausnahme` where the provision narrows or complements its target (GG-7-4-4, StGB-16-1-1, StGB-17-2).",
+  "incomplete edge set": "2 rules missed a target that the rest of the encoding implies (BGB-253-2, BGB-827-2-1); one combination theorem now ties the deeming edges to the computed set.",
+  "wrong trigger words": "1 edge quoted the wrong part of its Absatz (GG-16a-3).",
+  "statement drift": "2 statements added or mistranslated a word (GG-6-3 'serious', GG-7-5 'non-denominational').",
+  "inverted consequence": "1 consequence said the opposite of the text through loose wording (GG-2-1-S)."
+ },
+ "rules": [
+  {
+   "id": "GG-1-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "'No justification is available' is the settled reading of 'unantastbar', not words of the text.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-1-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-1-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-2-1-S",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "defect",
+     "note": "First pass said 'conduct within these limits is not protected', which inverts the meaning: it is conduct that violates the rights of others, the constitutional order or the moral law that is not protected.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "Carried as a constitutional limit; the 'verfassungsmäßige Ordnung' limb works like a general statutory reservation in practice. Classification choice, recorded in the edge note.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-2-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-2-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-2-2-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-3-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-3-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-3-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-3-3-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-4-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-4-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-4-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-4-3-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-5-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-5-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-5-1-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "Schranken-Schranke edge to Abs. 2 is doctrinal (marked explicit = false).",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-5-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-5-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-5-3-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-6-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-6-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-6-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-6-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "defect",
+     "note": "First pass said 'in danger of serious neglect'; the text says only 'zu verwahrlosen drohen' ('serious' added).",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-6-4",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-6-5",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The text says 'durch die Gesetzgebung', every legislature.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-7-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-3-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-3-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-4-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-4-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-4-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-7-4-4",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "defect",
+     "note": "Relation `ausnahme` to Satz 3 is wrong: Satz 4 adds a further mandatory ground for refusal that narrows the claim of Satz 3; `beschraenkt`.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-7-5",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "defect",
+     "note": "First pass rendered 'Gemeinschaftsschule' as 'non-denominational'; it is an interdenominational (community) school. The conditions field had it right.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-7-6",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-8-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-8-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-9-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-9-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-9-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-9-3-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-9-3-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-10-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-10-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-10-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-11-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-11-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "Federal legislature is right here: Freizügigkeit is exclusive federal competence (Art. 73 Abs. 1 Nr. 3).",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "Edge to Satz 1 follows the Federal Constitutional Court's single-right reading; the words cover practice only. Noted on the edge.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-12-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12-2-X",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "Carried as a right with the exception as a condition; the sentence cannot be split.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12a-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12a-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12a-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12a-2-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12a-5-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12a-6-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-12a-6-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-3-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-4-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-4-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-5-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-5-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-6-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-6-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-13-7",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-14-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-14-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-14-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-14-3-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-14-3-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. Compensation is fixed by the legislature and, in the individual case, by authorities and courts.",
+     "after_cycle1": "defect",
+     "after_cycle2": "ok",
+     "cycle1_note": "Fix 1 set 'the legislature (federal or Land)'; still incomplete, authorities and courts also fix compensation. Fixed in cycle 2."
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-14-3-4",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-15-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-15-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "A reference rule ('gilt entsprechend'); carried with the kind of the imported content. Strain on the typology.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. Compensation is fixed by the legislature and, in the individual case, by authorities and courts.",
+     "after_cycle1": "defect",
+     "after_cycle2": "ok",
+     "cycle1_note": "Same as GG-14-3-3. Fixed in cycle 2."
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-16-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16a-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16a-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16a-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16a-2-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16a-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "defect",
+     "note": "The statutory-reservation edge quoted the presumption of Satz 2 as its trigger words; the statutory trigger is 'Durch Gesetz, das der Zustimmung des Bundesrates bedarf, können Staaten bestimmt werden'.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-16a-4",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-16a-5",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-17",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "'Including a right to receive a decision' is the settled reading, not words of the text.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-17a-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-17a-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-18-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "Art. 9 is cited whole; edge to Abs. 1 only. Noted on the edge.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-18-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-19-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-19-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "defect",
+     "note": "First pass: 'the federal legislature'. The reservation is not confined to federal law; Land legislatures limit this right within their competence.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "GG-19-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-19-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-19-4-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-19-4-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-19-4-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-20-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-20-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-20-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-20-4",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-79-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "No edge to Art. 20 Abs. 4 (encoding choice, recorded in the rule note); the words alone are ambiguous.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-80-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-80-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-80-1-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-80-1-4",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "GG-94-1-4a",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "Encoded from Art. 94: the brief's Art. 93 Abs. 1 Nr. 4a no longer exists in the consolidated text.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-249-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-249-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-249-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-253-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-253-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "defect",
+     "note": "rechtsfolge edges cover § 823, § 826 and § 831 Abs. 1 but omit § 831 Abs. 2, which § 249 Abs. 1 (correctly) covers; inconsistent coverage.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "BGB-823-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "Causation between conduct and injury is implicit in 'verletzt'; not listed separately. Judged acceptable.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-823-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-823-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-826",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-827-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-827-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "defect",
+     "note": "The deeming edge pointed at § 823 Abs. 1 only; the deemed negligence also supplies fault for § 823 Abs. 2 (the rule the culpa computation says is restored).",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "BGB-827-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-828-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-828-2-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-828-2-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-828-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-831-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-831-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "BGB-831-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-13-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "Carried as `definition` (of liability by omission). It extends and limits liability at once; strain on the typology.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-13-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-15",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-16-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "defect",
+     "note": "Relation `ausnahme` to § 15 is wrong: § 16 Abs. 1 S. 1 negates the intent § 15 requires, it is not an exception to § 15; `verweis`.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "StGB-16-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-16-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-17-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-17-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "defect",
+     "note": "Relation `ausnahme` to § 17 S. 1 is wrong: S. 2 is the avoidable-mistake counterpart, not an exception; `verweis`.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": true,
+   "re_read_after_fix": true
+  },
+  {
+   "id": "StGB-32-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "'The attacker must tolerate it' is the settled consequence of justification, not words of § 32.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-32-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-33",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "Text says 'wird nicht bestraft'; `excuse` follows the prevailing reading (noted on the edge). Whether extensive excess is covered is not settled by the text.",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-34-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-34-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-35-1-1",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-35-1-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-35-1-3",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  },
+  {
+   "id": "StGB-35-2",
+   "fields": {
+    "kind": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "addressee": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "statement": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "conditions": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "consequence": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    },
+    "edges": {
+     "first": "ok",
+     "note": "",
+     "after_cycle1": "ok",
+     "after_cycle2": "ok"
+    }
+   },
+   "fixed": false,
+   "re_read_after_fix": false
+  }
+ ]
+}

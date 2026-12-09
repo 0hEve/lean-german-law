@@ -1,0 +1,339 @@
+id,kind,slug,unit,path,satz,text,verified,satz_verified
+GG-1-1-1,quote,gg,Art 1,abs:1,1,Die Würde des Menschen ist unantastbar.,True,True
+GG-1-1-2,quote,gg,Art 1,abs:1,2,Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.,True,True
+GG-1-1-2,edge1:verweis,gg,Art 1,abs:1,2,Sie zu achten und zu schützen,True,True
+GG-1-2,quote,gg,Art 1,abs:2,,"Das Deutsche Volk bekennt sich darum zu unverletzlichen und unveräußerlichen Menschenrechten als Grundlage jeder menschlichen Gemeinschaft, des Friedens und der Gerechtigkeit in der Welt.",True,True
+GG-1-2,edge1:verweis,gg,Art 1,abs:2,,bekennt sich darum,True,True
+GG-1-3,quote,gg,Art 1,abs:3,,"Die nachfolgenden Grundrechte binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht.",True,True
+GG-1-3,edge1:verweis,gg,Art 1,abs:3,,Die nachfolgenden Grundrechte,True,True
+GG-2-1,quote,gg,Art 2,abs:1,,Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit,True,True
+GG-2-1-S,quote,gg,Art 2,abs:1,,soweit er nicht die Rechte anderer verletzt und nicht gegen die verfassungsmäßige Ordnung oder das Sittengesetz verstößt,True,True
+GG-2-1-S,edge1:verfassungsschranke,gg,Art 2,abs:1,,soweit er nicht die Rechte anderer verletzt,True,True
+GG-2-2-1,quote,gg,Art 2,abs:2,1,Jeder hat das Recht auf Leben und körperliche Unversehrtheit.,True,True
+GG-2-2-2,quote,gg,Art 2,abs:2,2,Die Freiheit der Person ist unverletzlich.,True,True
+GG-2-2-3,quote,gg,Art 2,abs:2,3,In diese Rechte darf nur auf Grund eines Gesetzes eingegriffen werden.,True,True
+GG-2-2-3,edge1:gesetzesvorbehalt,gg,Art 2,abs:2,3,In diese Rechte darf nur auf Grund eines Gesetzes eingegriffen werden,True,True
+GG-2-2-3,edge2:gesetzesvorbehalt,gg,Art 2,abs:2,3,In diese Rechte darf nur auf Grund eines Gesetzes eingegriffen werden,True,True
+GG-3-1,quote,gg,Art 3,abs:1,,Alle Menschen sind vor dem Gesetz gleich.,True,True
+GG-3-2-1,quote,gg,Art 3,abs:2,1,Männer und Frauen sind gleichberechtigt.,True,True
+GG-3-2-2,quote,gg,Art 3,abs:2,2,Der Staat fördert die tatsächliche Durchsetzung der Gleichberechtigung von Frauen und Männern und wirkt auf die Beseitigung bestehender Nachteile hin.,True,True
+GG-3-2-2,edge1:verweis,gg,Art 3,abs:2,2,Durchsetzung der Gleichberechtigung,True,True
+GG-3-3-1,quote,gg,Art 3,abs:3,1,"Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Rasse, seiner Sprache, seiner Heimat und Herkunft, seines Glaubens, seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt werden.",True,True
+GG-3-3-2,quote,gg,Art 3,abs:3,2,Niemand darf wegen seiner Behinderung benachteiligt werden.,True,True
+GG-4-1,quote,gg,Art 4,abs:1,,"Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich.",True,True
+GG-4-2,quote,gg,Art 4,abs:2,,Die ungestörte Religionsausübung wird gewährleistet.,True,True
+GG-4-3-1,quote,gg,Art 4,abs:3,1,Niemand darf gegen sein Gewissen zum Kriegsdienst mit der Waffe gezwungen werden.,True,True
+GG-4-3-2,quote,gg,Art 4,abs:3,2,Das Nähere regelt ein Bundesgesetz.,True,True
+GG-4-3-2,edge1:ausgestaltung,gg,Art 4,abs:3,2,Das Nähere regelt ein Bundesgesetz,True,True
+GG-5-1-1,quote,gg,Art 5,abs:1,1,"Jeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern und zu verbreiten und sich aus allgemein zugänglichen Quellen ungehindert zu unterrichten.",True,True
+GG-5-1-2,quote,gg,Art 5,abs:1,2,Die Pressefreiheit und die Freiheit der Berichterstattung durch Rundfunk und Film werden gewährleistet.,True,True
+GG-5-1-3,quote,gg,Art 5,abs:1,3,Eine Zensur findet nicht statt.,True,True
+GG-5-1-3,edge1:schrankenSchranke,gg,Art 5,abs:1,3,Eine Zensur findet nicht statt,True,True
+GG-5-2,quote,gg,Art 5,abs:2,,"Diese Rechte finden ihre Schranken in den Vorschriften der allgemeinen Gesetze, den gesetzlichen Bestimmungen zum Schutze der Jugend und in dem Recht der persönlichen Ehre.",True,True
+GG-5-2,edge1:qualifiziert,gg,Art 5,abs:2,,Diese Rechte finden ihre Schranken,True,True
+GG-5-2,edge2:qualifiziert,gg,Art 5,abs:2,,Diese Rechte finden ihre Schranken,True,True
+GG-5-3-1,quote,gg,Art 5,abs:3,1,"Kunst und Wissenschaft, Forschung und Lehre sind frei.",True,True
+GG-5-3-2,quote,gg,Art 5,abs:3,2,Die Freiheit der Lehre entbindet nicht von der Treue zur Verfassung.,True,True
+GG-5-3-2,edge1:verfassungsschranke,gg,Art 5,abs:3,2,entbindet nicht von der Treue zur Verfassung,True,True
+GG-6-1,quote,gg,Art 6,abs:1,,Ehe und Familie stehen unter dem besonderen Schutze der staatlichen Ordnung.,True,True
+GG-6-2-1,quote,gg,Art 6,abs:2,1,Pflege und Erziehung der Kinder sind das natürliche Recht der Eltern und die zuvörderst ihnen obliegende Pflicht.,True,True
+GG-6-2-2,quote,gg,Art 6,abs:2,2,Über ihre Betätigung wacht die staatliche Gemeinschaft.,True,True
+GG-6-2-2,edge1:verfassungsschranke,gg,Art 6,abs:2,2,Über ihre Betätigung wacht die staatliche Gemeinschaft,True,True
+GG-6-3,quote,gg,Art 6,abs:3,,"Gegen den Willen der Erziehungsberechtigten dürfen Kinder nur auf Grund eines Gesetzes von der Familie getrennt werden, wenn die Erziehungsberechtigten versagen oder wenn die Kinder aus anderen Gründen zu verwahrlosen drohen.",True,True
+GG-6-3,edge1:qualifiziert,gg,Art 6,abs:3,,nur auf Grund eines Gesetzes,True,True
+GG-6-3,edge2:qualifiziert,gg,Art 6,abs:3,,nur auf Grund eines Gesetzes,True,True
+GG-6-4,quote,gg,Art 6,abs:4,,Jede Mutter hat Anspruch auf den Schutz und die Fürsorge der Gemeinschaft.,True,True
+GG-6-5,quote,gg,Art 6,abs:5,,Den unehelichen Kindern sind durch die Gesetzgebung die gleichen Bedingungen für ihre leibliche und seelische Entwicklung und ihre Stellung in der Gesellschaft zu schaffen wie den ehelichen Kindern.,True,True
+GG-7-1,quote,gg,Art 7,abs:1,,Das gesamte Schulwesen steht unter der Aufsicht des Staates.,True,True
+GG-7-2,quote,gg,Art 7,abs:2,,"Die Erziehungsberechtigten haben das Recht, über die Teilnahme des Kindes am Religionsunterricht zu bestimmen.",True,True
+GG-7-3-1,quote,gg,Art 7,abs:3,1,Der Religionsunterricht ist in den öffentlichen Schulen mit Ausnahme der bekenntnisfreien Schulen ordentliches Lehrfach.,True,True
+GG-7-3-2,quote,gg,Art 7,abs:3,2,Unbeschadet des staatlichen Aufsichtsrechtes wird der Religionsunterricht in Übereinstimmung mit den Grundsätzen der Religionsgemeinschaften erteilt.,True,True
+GG-7-3-2,edge1:unbeschadet,gg,Art 7,abs:3,2,Unbeschadet des staatlichen Aufsichtsrechtes,True,True
+GG-7-3-3,quote,gg,Art 7,abs:3,3,"Kein Lehrer darf gegen seinen Willen verpflichtet werden, Religionsunterricht zu erteilen.",True,True
+GG-7-4-1,quote,gg,Art 7,abs:4,1,Das Recht zur Errichtung von privaten Schulen wird gewährleistet.,True,True
+GG-7-4-2,quote,gg,Art 7,abs:4,2,Private Schulen als Ersatz für öffentliche Schulen bedürfen der Genehmigung des Staates und unterstehen den Landesgesetzen.,True,True
+GG-7-4-2,edge1:verfassungsschranke,gg,Art 7,abs:4,2,bedürfen der Genehmigung des Staates,True,True
+GG-7-4-2,edge2:gesetzesvorbehalt,gg,Art 7,abs:4,2,unterstehen den Landesgesetzen,True,True
+GG-7-4-3,quote,gg,Art 7,abs:4,3,"Die Genehmigung ist zu erteilen, wenn die privaten Schulen in ihren Lehrzielen und Einrichtungen sowie in der wissenschaftlichen Ausbildung ihrer Lehrkräfte nicht hinter den öffentlichen Schulen zurückstehen und eine Sonderung der Schüler nach den Besitzverhältnissen der Eltern nicht gefördert wird.",True,True
+GG-7-4-3,edge1:verweis,gg,Art 7,abs:4,3,Die Genehmigung ist zu erteilen,True,True
+GG-7-4-4,quote,gg,Art 7,abs:4,4,"Die Genehmigung ist zu versagen, wenn die wirtschaftliche und rechtliche Stellung der Lehrkräfte nicht genügend gesichert ist.",True,True
+GG-7-4-4,edge1:beschraenkt,gg,Art 7,abs:4,4,Die Genehmigung ist zu versagen,True,True
+GG-7-5,quote,gg,Art 7,abs:5,,"Eine private Volksschule ist nur zuzulassen, wenn die Unterrichtsverwaltung ein besonderes pädagogisches Interesse anerkennt oder, auf Antrag von Erziehungsberechtigten, wenn sie als Gemeinschaftsschule, als Bekenntnis- oder Weltanschauungsschule errichtet werden soll und eine öffentliche Volksschule dieser Art in der Gemeinde nicht besteht.",True,True
+GG-7-5,edge1:verfassungsschranke,gg,Art 7,abs:5,,"ist nur zuzulassen, wenn",True,True
+GG-7-6,quote,gg,Art 7,abs:6,,Vorschulen bleiben aufgehoben.,True,True
+GG-8-1,quote,gg,Art 8,abs:1,,"Alle Deutschen haben das Recht, sich ohne Anmeldung oder Erlaubnis friedlich und ohne Waffen zu versammeln.",True,True
+GG-8-2,quote,gg,Art 8,abs:2,,Für Versammlungen unter freiem Himmel kann dieses Recht durch Gesetz oder auf Grund eines Gesetzes beschränkt werden.,True,True
+GG-8-2,edge1:gesetzesvorbehalt,gg,Art 8,abs:2,,kann dieses Recht durch Gesetz oder auf Grund eines Gesetzes beschränkt werden,True,True
+GG-9-1,quote,gg,Art 9,abs:1,,"Alle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden.",True,True
+GG-9-2,quote,gg,Art 9,abs:2,,"Vereinigungen, deren Zwecke oder deren Tätigkeit den Strafgesetzen zuwiderlaufen oder die sich gegen die verfassungsmäßige Ordnung oder gegen den Gedanken der Völkerverständigung richten, sind verboten.",True,True
+GG-9-2,edge1:verfassungsschranke,gg,Art 9,abs:2,,sind verboten,True,True
+GG-9-3-1,quote,gg,Art 9,abs:3,1,"Das Recht, zur Wahrung und Förderung der Arbeits- und Wirtschaftsbedingungen Vereinigungen zu bilden, ist für jedermann und für alle Berufe gewährleistet.",True,True
+GG-9-3-2,quote,gg,Art 9,abs:3,2,"Abreden, die dieses Recht einschränken oder zu behindern suchen, sind nichtig, hierauf gerichtete Maßnahmen sind rechtswidrig.",True,True
+GG-9-3-2,edge1:verweis,gg,Art 9,abs:3,2,dieses Recht,True,True
+GG-9-3-3,quote,gg,Art 9,abs:3,3,"Maßnahmen nach den Artikeln 12a, 35 Abs. 2 und 3, Artikel 87a Abs. 4 und Artikel 91 dürfen sich nicht gegen Arbeitskämpfe richten, die zur Wahrung und Förderung der Arbeits- und Wirtschaftsbedingungen von Vereinigungen im Sinne des Satzes 1 geführt werden.",True,True
+GG-9-3-3,edge1:ausnahme,gg,Art 9,abs:3,3,Maßnahmen nach den Artikeln 12a,True,True
+GG-9-3-3,edge2:ausnahme,gg,Art 9,abs:3,3,35 Abs. 2 und 3,True,True
+GG-9-3-3,edge3:ausnahme,gg,Art 9,abs:3,3,35 Abs. 2 und 3,True,True
+GG-9-3-3,edge4:ausnahme,gg,Art 9,abs:3,3,Artikel 87a Abs. 4,True,True
+GG-9-3-3,edge5:ausnahme,gg,Art 9,abs:3,3,Artikel 91,True,True
+GG-9-3-3,edge6:verweis,gg,Art 9,abs:3,3,von Vereinigungen im Sinne des Satzes 1,True,True
+GG-10-1,quote,gg,Art 10,abs:1,,Das Briefgeheimnis sowie das Post- und Fernmeldegeheimnis sind unverletzlich.,True,True
+GG-10-2-1,quote,gg,Art 10,abs:2,1,Beschränkungen dürfen nur auf Grund eines Gesetzes angeordnet werden.,True,True
+GG-10-2-1,edge1:gesetzesvorbehalt,gg,Art 10,abs:2,1,nur auf Grund eines Gesetzes,True,True
+GG-10-2-2,quote,gg,Art 10,abs:2,2,"Dient die Beschränkung dem Schutze der freiheitlichen demokratischen Grundordnung oder des Bestandes oder der Sicherung des Bundes oder eines Landes, so kann das Gesetz bestimmen, daß sie dem Betroffenen nicht mitgeteilt wird und daß an die Stelle des Rechtsweges die Nachprüfung durch von der Volksvertretung bestellte Organe und Hilfsorgane tritt.",True,True
+GG-10-2-2,edge1:qualifiziert,gg,Art 10,abs:2,2,so kann das Gesetz bestimmen,True,True
+GG-10-2-2,edge2:abweichend,gg,Art 10,abs:2,2,an die Stelle des Rechtsweges,True,True
+GG-11-1,quote,gg,Art 11,abs:1,,Alle Deutschen genießen Freizügigkeit im ganzen Bundesgebiet.,True,True
+GG-11-2,quote,gg,Art 11,abs:2,,"Dieses Recht darf nur durch Gesetz oder auf Grund eines Gesetzes und nur für die Fälle eingeschränkt werden, in denen eine ausreichende Lebensgrundlage nicht vorhanden ist und der Allgemeinheit daraus besondere Lasten entstehen würden oder in denen es zur Abwehr einer drohenden Gefahr für den Bestand oder die freiheitliche demokratische Grundordnung des Bundes oder eines Landes, zur Bekämpfung von Seuchengefahr, Naturkatastrophen oder besonders schweren Unglücksfällen, zum Schutze der Jugend vor Verwahrlosung oder um strafbaren Handlungen vorzubeugen, erforderlich ist.",True,True
+GG-11-2,edge1:qualifiziert,gg,Art 11,abs:2,,Dieses Recht darf nur durch Gesetz oder auf Grund eines Gesetzes und nur für die Fälle eingeschränkt werden,True,True
+GG-12-1-1,quote,gg,Art 12,abs:1,1,"Alle Deutschen haben das Recht, Beruf, Arbeitsplatz und Ausbildungsstätte frei zu wählen.",True,True
+GG-12-1-2,quote,gg,Art 12,abs:1,2,Die Berufsausübung kann durch Gesetz oder auf Grund eines Gesetzes geregelt werden.,True,True
+GG-12-1-2,edge1:gesetzesvorbehalt,gg,Art 12,abs:1,2,Die Berufsausübung kann durch Gesetz oder auf Grund eines Gesetzes geregelt werden,True,True
+GG-12-2,quote,gg,Art 12,abs:2,,Niemand darf zu einer bestimmten Arbeit gezwungen werden,True,True
+GG-12-2-X,quote,gg,Art 12,abs:2,,"außer im Rahmen einer herkömmlichen allgemeinen, für alle gleichen öffentlichen Dienstleistungspflicht",True,True
+GG-12-2-X,edge1:verfassungsschranke,gg,Art 12,abs:2,,"außer im Rahmen einer herkömmlichen allgemeinen, für alle gleichen öffentlichen Dienstleistungspflicht",True,True
+GG-12-3,quote,gg,Art 12,abs:3,,Zwangsarbeit ist nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig.,True,True
+GG-12a-1,quote,gg,Art 12a,abs:1,,"Männer können vom vollendeten achtzehnten Lebensjahr an zum Dienst in den Streitkräften, im Bundesgrenzschutz oder in einem Zivilschutzverband verpflichtet werden.",True,True
+GG-12a-1,edge1:abweichend,gg,Art 12a,abs:1,,verpflichtet werden,True,True
+GG-12a-2-1,quote,gg,Art 12a,abs:2,1,"Wer aus Gewissensgründen den Kriegsdienst mit der Waffe verweigert, kann zu einem Ersatzdienst verpflichtet werden.",True,True
+GG-12a-2-1,edge1:verweis,gg,Art 12a,abs:2,1,Wer aus Gewissensgründen den Kriegsdienst mit der Waffe verweigert,True,True
+GG-12a-2-2,quote,gg,Art 12a,abs:2,2,Die Dauer des Ersatzdienstes darf die Dauer des Wehrdienstes nicht übersteigen.,True,True
+GG-12a-2-2,edge1:beschraenkt,gg,Art 12a,abs:2,2,Die Dauer des Ersatzdienstes,True,True
+GG-12a-2-3,quote,gg,Art 12a,abs:2,3,"Das Nähere regelt ein Gesetz, das die Freiheit der Gewissensentscheidung nicht beeinträchtigen darf und auch eine Möglichkeit des Ersatzdienstes vorsehen muß, die in keinem Zusammenhang mit den Verbänden der Streitkräfte und des Bundesgrenzschutzes steht.",True,True
+GG-12a-2-3,edge1:ausgestaltung,gg,Art 12a,abs:2,3,Das Nähere regelt ein Gesetz,True,True
+GG-12a-5-1,quote,gg,Art 12a,abs:5,1,Für die Zeit vor dem Verteidigungsfalle können Verpflichtungen nach Absatz 3 nur nach Maßgabe des Artikels 80a Abs. 1 begründet werden.,True,True
+GG-12a-5-1,edge1:nachMassgabe,gg,Art 12a,abs:5,1,nur nach Maßgabe des Artikels 80a Abs. 1,True,True
+GG-12a-5-1,edge2:beschraenkt,gg,Art 12a,abs:5,1,Verpflichtungen nach Absatz 3,True,True
+GG-12a-6-1,quote,gg,Art 12a,abs:6,1,"Kann im Verteidigungsfalle der Bedarf an Arbeitskräften für die in Absatz 3 Satz 2 genannten Bereiche auf freiwilliger Grundlage nicht gedeckt werden, so kann zur Sicherung dieses Bedarfs die Freiheit der Deutschen, die Ausübung eines Berufs oder den Arbeitsplatz aufzugeben, durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden.",True,True
+GG-12a-6-1,edge1:qualifiziert,gg,Art 12a,abs:6,1,durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden,True,True
+GG-12a-6-1,edge2:verweis,gg,Art 12a,abs:6,1,die in Absatz 3 Satz 2 genannten Bereiche,True,True
+GG-12a-6-2,quote,gg,Art 12a,abs:6,2,Vor Eintritt des Verteidigungsfalles gilt Absatz 5 Satz 1 entsprechend.,True,True
+GG-12a-6-2,edge1:entsprechend,gg,Art 12a,abs:6,2,gilt Absatz 5 Satz 1 entsprechend,True,True
+GG-13-1,quote,gg,Art 13,abs:1,,Die Wohnung ist unverletzlich.,True,True
+GG-13-2,quote,gg,Art 13,abs:2,,"Durchsuchungen dürfen nur durch den Richter, bei Gefahr im Verzuge auch durch die in den Gesetzen vorgesehenen anderen Organe angeordnet und nur in der dort vorgeschriebenen Form durchgeführt werden.",True,True
+GG-13-2,edge1:qualifiziert,gg,Art 13,abs:2,,"nur durch den Richter, bei Gefahr im Verzuge auch durch die in den Gesetzen vorgesehenen anderen Organe angeordnet",True,True
+GG-13-3-1,quote,gg,Art 13,abs:3,1,"Begründen bestimmte Tatsachen den Verdacht, daß jemand eine durch Gesetz einzeln bestimmte besonders schwere Straftat begangen hat, so dürfen zur Verfolgung der Tat auf Grund richterlicher Anordnung technische Mittel zur akustischen Überwachung von Wohnungen, in denen der Beschuldigte sich vermutlich aufhält, eingesetzt werden, wenn die Erforschung des Sachverhalts auf andere Weise unverhältnismäßig erschwert oder aussichtslos wäre.",True,True
+GG-13-3-1,edge1:qualifiziert,gg,Art 13,abs:3,1,eine durch Gesetz einzeln bestimmte besonders schwere Straftat,True,True
+GG-13-3-2,quote,gg,Art 13,abs:3,2-4,Die Maßnahme ist zu befristen. Die Anordnung erfolgt durch einen mit drei Richtern besetzten Spruchkörper. Bei Gefahr im Verzuge kann sie auch durch einen einzelnen Richter getroffen werden.,True,True
+GG-13-3-2,edge1:verweis,gg,Art 13,abs:3,2-4,Die Maßnahme ist zu befristen,True,True
+GG-13-4-1,quote,gg,Art 13,abs:4,1,"Zur Abwehr dringender Gefahren für die öffentliche Sicherheit, insbesondere einer gemeinen Gefahr oder einer Lebensgefahr, dürfen technische Mittel zur Überwachung von Wohnungen nur auf Grund richterlicher Anordnung eingesetzt werden.",True,True
+GG-13-4-1,edge1:qualifiziert,gg,Art 13,abs:4,1,nur auf Grund richterlicher Anordnung,True,True
+GG-13-4-2,quote,gg,Art 13,abs:4,2,Bei Gefahr im Verzuge kann die Maßnahme auch durch eine andere gesetzlich bestimmte Stelle angeordnet werden; eine richterliche Entscheidung ist unverzüglich nachzuholen.,True,True
+GG-13-4-2,edge1:ausnahme,gg,Art 13,abs:4,2,Bei Gefahr im Verzuge kann die Maßnahme auch durch eine andere gesetzlich bestimmte Stelle angeordnet werden,True,True
+GG-13-5-1,quote,gg,Art 13,abs:5,1,"Sind technische Mittel ausschließlich zum Schutze der bei einem Einsatz in Wohnungen tätigen Personen vorgesehen, kann die Maßnahme durch eine gesetzlich bestimmte Stelle angeordnet werden.",True,True
+GG-13-5-1,edge1:qualifiziert,gg,Art 13,abs:5,1,durch eine gesetzlich bestimmte Stelle angeordnet werden,True,True
+GG-13-5-2,quote,gg,Art 13,abs:5,2,"Eine anderweitige Verwertung der hierbei erlangten Erkenntnisse ist nur zum Zwecke der Strafverfolgung oder der Gefahrenabwehr und nur zulässig, wenn zuvor die Rechtmäßigkeit der Maßnahme richterlich festgestellt ist; bei Gefahr im Verzuge ist die richterliche Entscheidung unverzüglich nachzuholen.",True,True
+GG-13-5-2,edge1:verweis,gg,Art 13,abs:5,2,der hierbei erlangten Erkenntnisse,True,True
+GG-13-6-1,quote,gg,Art 13,abs:6,1,"Die Bundesregierung unterrichtet den Bundestag jährlich über den nach Absatz 3 sowie über den im Zuständigkeitsbereich des Bundes nach Absatz 4 und, soweit richterlich überprüfungsbedürftig, nach Absatz 5 erfolgten Einsatz technischer Mittel.",True,True
+GG-13-6-1,edge1:verweis,gg,Art 13,abs:6,1,nach Absatz 3,True,True
+GG-13-6-1,edge2:verweis,gg,Art 13,abs:6,1,nach Absatz 4,True,True
+GG-13-6-1,edge3:verweis,gg,Art 13,abs:6,1,nach Absatz 5,True,True
+GG-13-6-2,quote,gg,Art 13,abs:6,2-3,Ein vom Bundestag gewähltes Gremium übt auf der Grundlage dieses Berichts die parlamentarische Kontrolle aus. Die Länder gewährleisten eine gleichwertige parlamentarische Kontrolle.,True,True
+GG-13-6-2,edge1:verweis,gg,Art 13,abs:6,2-3,auf der Grundlage dieses Berichts,True,True
+GG-13-7,quote,gg,Art 13,abs:7,,"Eingriffe und Beschränkungen dürfen im übrigen nur zur Abwehr einer gemeinen Gefahr oder einer Lebensgefahr für einzelne Personen, auf Grund eines Gesetzes auch zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung, insbesondere zur Behebung der Raumnot, zur Bekämpfung von Seuchengefahr oder zum Schutze gefährdeter Jugendlicher vorgenommen werden.",True,True
+GG-13-7,edge1:verfassungsschranke,gg,Art 13,abs:7,,nur zur Abwehr einer gemeinen Gefahr oder einer Lebensgefahr für einzelne Personen,True,True
+GG-13-7,edge2:qualifiziert,gg,Art 13,abs:7,,auf Grund eines Gesetzes auch zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung,True,True
+GG-13-7,edge3:vorbehaltlich,gg,Art 13,abs:7,,im übrigen,True,True
+GG-13-7,edge4:vorbehaltlich,gg,Art 13,abs:7,,im übrigen,True,True
+GG-13-7,edge5:vorbehaltlich,gg,Art 13,abs:7,,im übrigen,True,True
+GG-13-7,edge6:vorbehaltlich,gg,Art 13,abs:7,,im übrigen,True,True
+GG-14-1-1,quote,gg,Art 14,abs:1,1,Das Eigentum und das Erbrecht werden gewährleistet.,True,True
+GG-14-1-2,quote,gg,Art 14,abs:1,2,Inhalt und Schranken werden durch die Gesetze bestimmt.,True,True
+GG-14-1-2,edge1:gesetzesvorbehalt,gg,Art 14,abs:1,2,Inhalt und Schranken werden durch die Gesetze bestimmt,True,True
+GG-14-2,quote,gg,Art 14,abs:2,1-2,Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen.,True,True
+GG-14-2,edge1:verfassungsschranke,gg,Art 14,abs:2,1-2,Eigentum verpflichtet,True,True
+GG-14-3-1,quote,gg,Art 14,abs:3,1-2,"Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig. Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt.",True,True
+GG-14-3-1,edge1:qualifiziert,gg,Art 14,abs:3,1-2,"Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt",True,True
+GG-14-3-3,quote,gg,Art 14,abs:3,3,Die Entschädigung ist unter gerechter Abwägung der Interessen der Allgemeinheit und der Beteiligten zu bestimmen.,True,True
+GG-14-3-3,edge1:verweis,gg,Art 14,abs:3,3,Die Entschädigung,True,True
+GG-14-3-4,quote,gg,Art 14,abs:3,4,Wegen der Höhe der Entschädigung steht im Streitfalle der Rechtsweg vor den ordentlichen Gerichten offen.,True,True
+GG-14-3-4,edge1:verweis,gg,Art 14,abs:3,4,Wegen der Höhe der Entschädigung,True,True
+GG-15-1,quote,gg,Art 15,,1,"Grund und Boden, Naturschätze und Produktionsmittel können zum Zwecke der Vergesellschaftung durch ein Gesetz, das Art und Ausmaß der Entschädigung regelt, in Gemeineigentum oder in andere Formen der Gemeinwirtschaft überführt werden.",True,True
+GG-15-1,edge1:qualifiziert,gg,Art 15,,1,"durch ein Gesetz, das Art und Ausmaß der Entschädigung regelt",True,True
+GG-15-2,quote,gg,Art 15,,2,Für die Entschädigung gilt Artikel 14 Abs. 3 Satz 3 und 4 entsprechend.,True,True
+GG-15-2,edge1:entsprechend,gg,Art 15,,2,gilt Artikel 14 Abs. 3 Satz 3 und 4 entsprechend,True,True
+GG-15-2,edge2:entsprechend,gg,Art 15,,2,gilt Artikel 14 Abs. 3 Satz 3 und 4 entsprechend,True,True
+GG-16-1-1,quote,gg,Art 16,abs:1,1,Die deutsche Staatsangehörigkeit darf nicht entzogen werden.,True,True
+GG-16-1-2,quote,gg,Art 16,abs:1,2,"Der Verlust der Staatsangehörigkeit darf nur auf Grund eines Gesetzes und gegen den Willen des Betroffenen nur dann eintreten, wenn der Betroffene dadurch nicht staatenlos wird.",True,True
+GG-16-1-2,edge1:qualifiziert,gg,Art 16,abs:1,2,nur auf Grund eines Gesetzes,True,True
+GG-16-2-1,quote,gg,Art 16,abs:2,1,Kein Deutscher darf an das Ausland ausgeliefert werden.,True,True
+GG-16-2-2,quote,gg,Art 16,abs:2,2,"Durch Gesetz kann eine abweichende Regelung für Auslieferungen an einen Mitgliedstaat der Europäischen Union oder an einen internationalen Gerichtshof getroffen werden, soweit rechtsstaatliche Grundsätze gewahrt sind.",True,True
+GG-16-2-2,edge1:abweichend,gg,Art 16,abs:2,2,eine abweichende Regelung,True,True
+GG-16-2-2,edge2:qualifiziert,gg,Art 16,abs:2,2,Durch Gesetz kann eine abweichende Regelung,True,True
+GG-16a-1,quote,gg,Art 16a,abs:1,,Politisch Verfolgte genießen Asylrecht.,True,True
+GG-16a-2-1,quote,gg,Art 16a,abs:2,1,"Auf Absatz 1 kann sich nicht berufen, wer aus einem Mitgliedstaat der Europäischen Gemeinschaften oder aus einem anderen Drittstaat einreist, in dem die Anwendung des Abkommens über die Rechtsstellung der Flüchtlinge und der Konvention zum Schutze der Menschenrechte und Grundfreiheiten sichergestellt ist.",True,True
+GG-16a-2-1,edge1:verfassungsschranke,gg,Art 16a,abs:2,1,Auf Absatz 1 kann sich nicht berufen,True,True
+GG-16a-2-2,quote,gg,Art 16a,abs:2,2,"Die Staaten außerhalb der Europäischen Gemeinschaften, auf die die Voraussetzungen des Satzes 1 zutreffen, werden durch Gesetz, das der Zustimmung des Bundesrates bedarf, bestimmt.",True,True
+GG-16a-2-2,edge1:verweis,gg,Art 16a,abs:2,2,die Voraussetzungen des Satzes 1,True,True
+GG-16a-2-3,quote,gg,Art 16a,abs:2,3,In den Fällen des Satzes 1 können aufenthaltsbeendende Maßnahmen unabhängig von einem hiergegen eingelegten Rechtsbehelf vollzogen werden.,True,True
+GG-16a-2-3,edge1:verweis,gg,Art 16a,abs:2,3,In den Fällen des Satzes 1,True,True
+GG-16a-3,quote,gg,Art 16a,abs:3,1-2,"Durch Gesetz, das der Zustimmung des Bundesrates bedarf, können Staaten bestimmt werden, bei denen auf Grund der Rechtslage, der Rechtsanwendung und der allgemeinen politischen Verhältnisse gewährleistet erscheint, daß dort weder politische Verfolgung noch unmenschliche oder erniedrigende Bestrafung oder Behandlung stattfindet. Es wird vermutet, daß ein Ausländer aus einem solchen Staat nicht verfolgt wird, solange er nicht Tatsachen vorträgt, die die Annahme begründen, daß er entgegen dieser Vermutung politisch verfolgt wird.",True,True
+GG-16a-3,edge1:qualifiziert,gg,Art 16a,abs:3,1-2,"Durch Gesetz, das der Zustimmung des Bundesrates bedarf, können Staaten bestimmt werden",True,True
+GG-16a-4,quote,gg,Art 16a,abs:4,1-2,"Die Vollziehung aufenthaltsbeendender Maßnahmen wird in den Fällen des Absatzes 3 und in anderen Fällen, die offensichtlich unbegründet sind oder als offensichtlich unbegründet gelten, durch das Gericht nur ausgesetzt, wenn ernstliche Zweifel an der Rechtmäßigkeit der Maßnahme bestehen; der Prüfungsumfang kann eingeschränkt werden und verspätetes Vorbringen unberücksichtigt bleiben. Das Nähere ist durch Gesetz zu bestimmen.",True,True
+GG-16a-4,edge1:verweis,gg,Art 16a,abs:4,1-2,in den Fällen des Absatzes 3,True,True
+GG-16a-5,quote,gg,Art 16a,abs:5,,"Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen von Mitgliedstaaten der Europäischen Gemeinschaften untereinander und mit dritten Staaten nicht entgegen, die unter Beachtung der Verpflichtungen aus dem Abkommen über die Rechtsstellung der Flüchtlinge und der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, deren Anwendung in den Vertragsstaaten sichergestellt sein muß, Zuständigkeitsregelungen für die Prüfung von Asylbegehren einschließlich der gegenseitigen Anerkennung von Asylentscheidungen treffen.",True,True
+GG-16a-5,edge1:ausnahme,gg,Art 16a,abs:5,,Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen,True,True
+GG-16a-5,edge2:ausnahme,gg,Art 16a,abs:5,,Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen,True,True
+GG-16a-5,edge3:ausnahme,gg,Art 16a,abs:5,,Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen,True,True
+GG-16a-5,edge4:ausnahme,gg,Art 16a,abs:5,,Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen,True,True
+GG-17,quote,gg,Art 17,,,"Jedermann hat das Recht, sich einzeln oder in Gemeinschaft mit anderen schriftlich mit Bitten oder Beschwerden an die zuständigen Stellen und an die Volksvertretung zu wenden.",True,True
+GG-17a-1,quote,gg,Art 17a,abs:1,,"Gesetze über Wehrdienst und Ersatzdienst können bestimmen, daß für die Angehörigen der Streitkräfte und des Ersatzdienstes während der Zeit des Wehr- oder Ersatzdienstes das Grundrecht, seine Meinung in Wort, Schrift und Bild frei zu äußern und zu verbreiten (Artikel 5 Abs. 1 Satz 1 erster Halbsatz), das Grundrecht der Versammlungsfreiheit (Artikel 8) und das Petitionsrecht (Artikel 17), soweit es das Recht gewährt, Bitten oder Beschwerden in Gemeinschaft mit anderen vorzubringen, eingeschränkt werden.",True,True
+GG-17a-1,edge1:qualifiziert,gg,Art 17a,abs:1,,(Artikel 5 Abs. 1 Satz 1 erster Halbsatz),True,True
+GG-17a-1,edge2:qualifiziert,gg,Art 17a,abs:1,,das Grundrecht der Versammlungsfreiheit (Artikel 8),True,True
+GG-17a-1,edge3:qualifiziert,gg,Art 17a,abs:1,,"das Petitionsrecht (Artikel 17), soweit es das Recht gewährt, Bitten oder Beschwerden in Gemeinschaft mit anderen vorzubringen, eingeschränkt werden",True,True
+GG-17a-2,quote,gg,Art 17a,abs:2,,"Gesetze, die der Verteidigung einschließlich des Schutzes der Zivilbevölkerung dienen, können bestimmen, daß die Grundrechte der Freizügigkeit (Artikel 11) und der Unverletzlichkeit der Wohnung (Artikel 13) eingeschränkt werden.",True,True
+GG-17a-2,edge1:qualifiziert,gg,Art 17a,abs:2,,die Grundrechte der Freizügigkeit (Artikel 11),True,True
+GG-17a-2,edge2:qualifiziert,gg,Art 17a,abs:2,,der Unverletzlichkeit der Wohnung (Artikel 13),True,True
+GG-18-1,quote,gg,Art 18,,1,"Wer die Freiheit der Meinungsäußerung, insbesondere die Pressefreiheit (Artikel 5 Abs. 1), die Lehrfreiheit (Artikel 5 Abs. 3), die Versammlungsfreiheit (Artikel 8), die Vereinigungsfreiheit (Artikel 9), das Brief-, Post- und Fernmeldegeheimnis (Artikel 10), das Eigentum (Artikel 14) oder das Asylrecht (Artikel 16a) zum Kampfe gegen die freiheitliche demokratische Grundordnung mißbraucht, verwirkt diese Grundrechte.",True,True
+GG-18-1,edge1:verwirkung,gg,Art 18,,1,Wer die Freiheit der Meinungsäußerung,True,True
+GG-18-1,edge2:verwirkung,gg,Art 18,,1,die Pressefreiheit (Artikel 5 Abs. 1),True,True
+GG-18-1,edge3:verwirkung,gg,Art 18,,1,die Lehrfreiheit (Artikel 5 Abs. 3),True,True
+GG-18-1,edge4:verwirkung,gg,Art 18,,1,die Versammlungsfreiheit (Artikel 8),True,True
+GG-18-1,edge5:verwirkung,gg,Art 18,,1,die Vereinigungsfreiheit (Artikel 9),True,True
+GG-18-1,edge6:verwirkung,gg,Art 18,,1,"das Brief-, Post- und Fernmeldegeheimnis (Artikel 10)",True,True
+GG-18-1,edge7:verwirkung,gg,Art 18,,1,das Eigentum (Artikel 14),True,True
+GG-18-1,edge8:verwirkung,gg,Art 18,,1,das Asylrecht (Artikel 16a),True,True
+GG-18-2,quote,gg,Art 18,,2,Die Verwirkung und ihr Ausmaß werden durch das Bundesverfassungsgericht ausgesprochen.,True,True
+GG-18-2,edge1:verweis,gg,Art 18,,2,Die Verwirkung,True,True
+GG-19-1-1,quote,gg,Art 19,abs:1,1,"Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten.",True,True
+GG-19-1-1,edge1:schrankenSchranke,gg,Art 19,abs:1,1,Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann,True,True
+GG-19-1-2,quote,gg,Art 19,abs:1,2,Außerdem muß das Gesetz das Grundrecht unter Angabe des Artikels nennen.,True,True
+GG-19-1-2,edge1:schrankenSchranke,gg,Art 19,abs:1,2,Außerdem muß das Gesetz das Grundrecht unter Angabe des Artikels nennen,True,True
+GG-19-1-2,edge2:verweis,gg,Art 19,abs:1,2,Außerdem muß das Gesetz,True,True
+GG-19-2,quote,gg,Art 19,abs:2,,In keinem Falle darf ein Grundrecht in seinem Wesensgehalt angetastet werden.,True,True
+GG-19-2,edge1:schrankenSchranke,gg,Art 19,abs:2,,In keinem Falle,True,True
+GG-19-3,quote,gg,Art 19,abs:3,,"Die Grundrechte gelten auch für inländische juristische Personen, soweit sie ihrem Wesen nach auf diese anwendbar sind.",True,True
+GG-19-4-1,quote,gg,Art 19,abs:4,1,"Wird jemand durch die öffentliche Gewalt in seinen Rechten verletzt, so steht ihm der Rechtsweg offen.",True,True
+GG-19-4-2,quote,gg,Art 19,abs:4,2,"Soweit eine andere Zuständigkeit nicht begründet ist, ist der ordentliche Rechtsweg gegeben.",True,True
+GG-19-4-2,edge1:verweis,gg,Art 19,abs:4,2,der ordentliche Rechtsweg,True,True
+GG-19-4-3,quote,gg,Art 19,abs:4,3,Artikel 10 Abs. 2 Satz 2 bleibt unberührt.,True,True
+GG-19-4-3,edge1:unbeschadet,gg,Art 19,abs:4,3,Artikel 10 Abs. 2 Satz 2 bleibt unberührt,True,True
+GG-20-1,quote,gg,Art 20,abs:1,,Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.,True,True
+GG-20-2,quote,gg,Art 20,abs:2,1-2,"Alle Staatsgewalt geht vom Volke aus. Sie wird vom Volke in Wahlen und Abstimmungen und durch besondere Organe der Gesetzgebung, der vollziehenden Gewalt und der Rechtsprechung ausgeübt.",True,True
+GG-20-3,quote,gg,Art 20,abs:3,,"Die Gesetzgebung ist an die verfassungsmäßige Ordnung, die vollziehende Gewalt und die Rechtsprechung sind an Gesetz und Recht gebunden.",True,True
+GG-20-4,quote,gg,Art 20,abs:4,,"Gegen jeden, der es unternimmt, diese Ordnung zu beseitigen, haben alle Deutschen das Recht zum Widerstand, wenn andere Abhilfe nicht möglich ist.",True,True
+GG-20-4,edge1:verweis,gg,Art 20,abs:4,,diese Ordnung,True,True
+GG-20-4,edge2:verweis,gg,Art 20,abs:4,,diese Ordnung,True,True
+GG-20-4,edge3:verweis,gg,Art 20,abs:4,,diese Ordnung,True,True
+GG-79-3,quote,gg,Art 79,abs:3,,"Eine Änderung dieses Grundgesetzes, durch welche die Gliederung des Bundes in Länder, die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung oder die in den Artikeln 1 und 20 niedergelegten Grundsätze berührt werden, ist unzulässig.",True,True
+GG-79-3,edge1:ewigkeit,gg,Art 79,abs:3,,die in den Artikeln 1 und 20 niedergelegten Grundsätze,True,True
+GG-79-3,edge2:ewigkeit,gg,Art 79,abs:3,,die in den Artikeln 1 und 20 niedergelegten Grundsätze,True,True
+GG-79-3,edge3:ewigkeit,gg,Art 79,abs:3,,die in den Artikeln 1 und 20 niedergelegten Grundsätze,True,True
+GG-79-3,edge4:ewigkeit,gg,Art 79,abs:3,,die in den Artikeln 1 und 20 niedergelegten Grundsätze,True,True
+GG-79-3,edge5:ewigkeit,gg,Art 79,abs:3,,die in den Artikeln 1 und 20 niedergelegten Grundsätze,True,True
+GG-79-3,edge6:ewigkeit,gg,Art 79,abs:3,,die in den Artikeln 1 und 20 niedergelegten Grundsätze,True,True
+GG-79-3,edge7:ewigkeit,gg,Art 79,abs:3,,die in den Artikeln 1 und 20 niedergelegten Grundsätze,True,True
+GG-79-3,edge8:ewigkeit,gg,Art 79,abs:3,,"die Gliederung des Bundes in Länder, die grundsätzliche Mitwirkung der Länder bei der Gesetzgebung",True,True
+GG-80-1-1,quote,gg,Art 80,abs:1,1,"Durch Gesetz können die Bundesregierung, ein Bundesminister oder die Landesregierungen ermächtigt werden, Rechtsverordnungen zu erlassen.",True,True
+GG-80-1-2,quote,gg,Art 80,abs:1,2,"Dabei müssen Inhalt, Zweck und Ausmaß der erteilten Ermächtigung im Gesetze bestimmt werden.",True,True
+GG-80-1-2,edge1:beschraenkt,gg,Art 80,abs:1,2,der erteilten Ermächtigung,True,True
+GG-80-1-3,quote,gg,Art 80,abs:1,3,Die Rechtsgrundlage ist in der Verordnung anzugeben.,True,True
+GG-80-1-3,edge1:verweis,gg,Art 80,abs:1,3,in der Verordnung,True,True
+GG-80-1-4,quote,gg,Art 80,abs:1,4,"Ist durch Gesetz vorgesehen, daß eine Ermächtigung weiter übertragen werden kann, so bedarf es zur Übertragung der Ermächtigung einer Rechtsverordnung.",True,True
+GG-80-1-4,edge1:verweis,gg,Art 80,abs:1,4,eine Ermächtigung,True,True
+GG-94-1-4a,quote,gg,Art 94,abs:1/nr:4a,,"über Verfassungsbeschwerden, die von jedermann mit der Behauptung erhoben werden können, durch die öffentliche Gewalt in einem seiner Grundrechte oder in einem seiner in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte verletzt zu sein",True,True
+GG-94-1-4a,edge1:verweis,gg,Art 94,abs:1/nr:4a,,in einem seiner Grundrechte,True,True
+GG-94-1-4a,edge2:verweis,gg,Art 94,abs:1/nr:4a,,Artikel 20 Absatz 4,True,True
+GG-94-1-4a,edge3:verweis,gg,Art 94,abs:1/nr:4a,,"in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte",True,True
+GG-94-1-4a,edge4:verweis,gg,Art 94,abs:1/nr:4a,,"in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte",True,True
+GG-94-1-4a,edge5:verweis,gg,Art 94,abs:1/nr:4a,,"in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte",True,True
+GG-94-1-4a,edge6:verweis,gg,Art 94,abs:1/nr:4a,,"in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte",True,True
+GG-94-1-4a,edge7:verweis,gg,Art 94,abs:1/nr:4a,,"in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte",True,True
+BGB-249-1,quote,bgb,§ 249,abs:1,,"Wer zum Schadensersatz verpflichtet ist, hat den Zustand herzustellen, der bestehen würde, wenn der zum Ersatz verpflichtende Umstand nicht eingetreten wäre.",True,True
+BGB-249-1,edge1:rechtsfolge,bgb,§ 249,abs:1,,Wer zum Schadensersatz verpflichtet ist,True,True
+BGB-249-1,edge2:rechtsfolge,bgb,§ 249,abs:1,,Wer zum Schadensersatz verpflichtet ist,True,True
+BGB-249-1,edge3:rechtsfolge,bgb,§ 249,abs:1,,Wer zum Schadensersatz verpflichtet ist,True,True
+BGB-249-1,edge4:rechtsfolge,bgb,§ 249,abs:1,,Wer zum Schadensersatz verpflichtet ist,True,True
+BGB-249-1,edge5:rechtsfolge,bgb,§ 249,abs:1,,Wer zum Schadensersatz verpflichtet ist,True,True
+BGB-249-1,edge6:rechtsfolge,bgb,§ 249,abs:1,,Wer zum Schadensersatz verpflichtet ist,True,True
+BGB-249-2-1,quote,bgb,§ 249,abs:2,1,"Ist wegen Verletzung einer Person oder wegen Beschädigung einer Sache Schadensersatz zu leisten, so kann der Gläubiger statt der Herstellung den dazu erforderlichen Geldbetrag verlangen.",True,True
+BGB-249-2-1,edge1:abweichend,bgb,§ 249,abs:2,1,statt der Herstellung,True,True
+BGB-249-2-2,quote,bgb,§ 249,abs:2,2,"Bei der Beschädigung einer Sache schließt der nach Satz 1 erforderliche Geldbetrag die Umsatzsteuer nur mit ein, wenn und soweit sie tatsächlich angefallen ist.",True,True
+BGB-249-2-2,edge1:beschraenkt,bgb,§ 249,abs:2,2,der nach Satz 1 erforderliche Geldbetrag,True,True
+BGB-253-1,quote,bgb,§ 253,abs:1,,"Wegen eines Schadens, der nicht Vermögensschaden ist, kann Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen gefordert werden.",True,True
+BGB-253-1,edge1:beschraenkt,bgb,§ 253,abs:1,,Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen,True,True
+BGB-253-2,quote,bgb,§ 253,abs:2,,"Ist wegen einer Verletzung des Körpers, der Gesundheit, der Freiheit oder der sexuellen Selbstbestimmung Schadensersatz zu leisten, kann auch wegen des Schadens, der nicht Vermögensschaden ist, eine billige Entschädigung in Geld gefordert werden.",True,True
+BGB-253-2,edge1:ausnahme,bgb,§ 253,abs:2,,"kann auch wegen des Schadens, der nicht Vermögensschaden ist",True,True
+BGB-253-2,edge2:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
+BGB-253-2,edge3:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
+BGB-253-2,edge4:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
+BGB-253-2,edge5:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
+BGB-253-2,edge6:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
+BGB-823-1,quote,bgb,§ 823,abs:1,,"Wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt, ist dem anderen zum Ersatz des daraus entstehenden Schadens verpflichtet.",True,True
+BGB-823-2-1,quote,bgb,§ 823,abs:2,1,"Die gleiche Verpflichtung trifft denjenigen, welcher gegen ein den Schutz eines anderen bezweckendes Gesetz verstößt.",True,True
+BGB-823-2-1,edge1:entsprechend,bgb,§ 823,abs:2,1,Die gleiche Verpflichtung,True,True
+BGB-823-2-2,quote,bgb,§ 823,abs:2,2,"Ist nach dem Inhalt des Gesetzes ein Verstoß gegen dieses auch ohne Verschulden möglich, so tritt die Ersatzpflicht nur im Falle des Verschuldens ein.",True,True
+BGB-823-2-2,edge1:beschraenkt,bgb,§ 823,abs:2,2,so tritt die Ersatzpflicht nur im Falle des Verschuldens ein,True,True
+BGB-826,quote,bgb,§ 826,,,"Wer in einer gegen die guten Sitten verstoßenden Weise einem anderen vorsätzlich Schaden zufügt, ist dem anderen zum Ersatz des Schadens verpflichtet.",True,True
+BGB-827-1,quote,bgb,§ 827,,1,"Wer im Zustand der Bewusstlosigkeit oder in einem die freie Willensbestimmung ausschließenden Zustand krankhafter Störung der Geistestätigkeit einem anderen Schaden zufügt, ist für den Schaden nicht verantwortlich.",True,True
+BGB-827-1,edge1:haftungsausschluss,bgb,§ 827,,1,ist für den Schaden nicht verantwortlich,True,True
+BGB-827-1,edge2:haftungsausschluss,bgb,§ 827,,1,ist für den Schaden nicht verantwortlich,True,True
+BGB-827-1,edge3:haftungsausschluss,bgb,§ 827,,1,ist für den Schaden nicht verantwortlich,True,True
+BGB-827-2-1,quote,bgb,§ 827,,2,"Hat er sich durch geistige Getränke oder ähnliche Mittel in einen vorübergehenden Zustand dieser Art versetzt, so ist er für einen Schaden, den er in diesem Zustand widerrechtlich verursacht, in gleicher Weise verantwortlich, wie wenn ihm Fahrlässigkeit zur Last fiele",True,True
+BGB-827-2-1,edge1:ausnahme,bgb,§ 827,,2,in einen vorübergehenden Zustand dieser Art versetzt,True,True
+BGB-827-2-1,edge2:fiktion,bgb,§ 827,,2,wie wenn ihm Fahrlässigkeit zur Last fiele,True,True
+BGB-827-2-1,edge3:fiktion,bgb,§ 827,,2,wie wenn ihm Fahrlässigkeit zur Last fiele,True,True
+BGB-827-2-2,quote,bgb,§ 827,,2,"die Verantwortlichkeit tritt nicht ein, wenn er ohne Verschulden in den Zustand geraten ist",True,True
+BGB-827-2-2,edge1:ausnahme,bgb,§ 827,,2,die Verantwortlichkeit tritt nicht ein,True,True
+BGB-828-1,quote,bgb,§ 828,abs:1,,"Wer nicht das siebente Lebensjahr vollendet hat, ist für einen Schaden, den er einem anderen zufügt, nicht verantwortlich.",True,True
+BGB-828-1,edge1:haftungsausschluss,bgb,§ 828,abs:1,,nicht verantwortlich,True,True
+BGB-828-1,edge2:haftungsausschluss,bgb,§ 828,abs:1,,nicht verantwortlich,True,True
+BGB-828-1,edge3:haftungsausschluss,bgb,§ 828,abs:1,,nicht verantwortlich,True,True
+BGB-828-2-1,quote,bgb,§ 828,abs:2,1,"Wer das siebente, aber nicht das zehnte Lebensjahr vollendet hat, ist für den Schaden, den er bei einem Unfall mit einem Kraftfahrzeug, einer Schienenbahn oder einer Schwebebahn einem anderen zufügt, nicht verantwortlich.",True,True
+BGB-828-2-1,edge1:haftungsausschluss,bgb,§ 828,abs:2,1,nicht verantwortlich,True,True
+BGB-828-2-1,edge2:haftungsausschluss,bgb,§ 828,abs:2,1,nicht verantwortlich,True,True
+BGB-828-2-1,edge3:haftungsausschluss,bgb,§ 828,abs:2,1,nicht verantwortlich,True,True
+BGB-828-2-2,quote,bgb,§ 828,abs:2,2,"Dies gilt nicht, wenn er die Verletzung vorsätzlich herbeigeführt hat.",True,True
+BGB-828-2-2,edge1:ausnahme,bgb,§ 828,abs:2,2,Dies gilt nicht,True,True
+BGB-828-3,quote,bgb,§ 828,abs:3,,"Wer das 18. Lebensjahr noch nicht vollendet hat, ist, sofern seine Verantwortlichkeit nicht nach Absatz 1 oder 2 ausgeschlossen ist, für den Schaden, den er einem anderen zufügt, nicht verantwortlich, wenn er bei der Begehung der schädigenden Handlung nicht die zur Erkenntnis der Verantwortlichkeit erforderliche Einsicht hat.",True,True
+BGB-828-3,edge1:haftungsausschluss,bgb,§ 828,abs:3,,nicht verantwortlich,True,True
+BGB-828-3,edge2:haftungsausschluss,bgb,§ 828,abs:3,,nicht verantwortlich,True,True
+BGB-828-3,edge3:haftungsausschluss,bgb,§ 828,abs:3,,nicht verantwortlich,True,True
+BGB-828-3,edge4:vorbehaltlich,bgb,§ 828,abs:3,,sofern seine Verantwortlichkeit nicht nach Absatz 1 oder 2 ausgeschlossen ist,True,True
+BGB-828-3,edge5:vorbehaltlich,bgb,§ 828,abs:3,,sofern seine Verantwortlichkeit nicht nach Absatz 1 oder 2 ausgeschlossen ist,True,True
+BGB-831-1-1,quote,bgb,§ 831,abs:1,1,"Wer einen anderen zu einer Verrichtung bestellt, ist zum Ersatz des Schadens verpflichtet, den der andere in Ausführung der Verrichtung einem Dritten widerrechtlich zufügt.",True,True
+BGB-831-1-2,quote,bgb,§ 831,abs:1,2,"Die Ersatzpflicht tritt nicht ein, wenn der Geschäftsherr bei der Auswahl der bestellten Person und, sofern er Vorrichtungen oder Gerätschaften zu beschaffen oder die Ausführung der Verrichtung zu leiten hat, bei der Beschaffung oder der Leitung die im Verkehr erforderliche Sorgfalt beobachtet oder wenn der Schaden auch bei Anwendung dieser Sorgfalt entstanden sein würde.",True,True
+BGB-831-1-2,edge1:ausnahme,bgb,§ 831,abs:1,2,Die Ersatzpflicht tritt nicht ein,True,True
+BGB-831-2,quote,bgb,§ 831,abs:2,,"Die gleiche Verantwortlichkeit trifft denjenigen, welcher für den Geschäftsherrn die Besorgung eines der im Absatz 1 Satz 2 bezeichneten Geschäfte durch Vertrag übernimmt.",True,True
+BGB-831-2,edge1:entsprechend,bgb,§ 831,abs:2,,Die gleiche Verantwortlichkeit,True,True
+BGB-831-2,edge2:verweis,bgb,§ 831,abs:2,,im Absatz 1 Satz 2 bezeichneten Geschäfte,True,True
+StGB-13-1,quote,stgb,§ 13,abs:1,,"Wer es unterläßt, einen Erfolg abzuwenden, der zum Tatbestand eines Strafgesetzes gehört, ist nach diesem Gesetz nur dann strafbar, wenn er rechtlich dafür einzustehen hat, daß der Erfolg nicht eintritt, und wenn das Unterlassen der Verwirklichung des gesetzlichen Tatbestandes durch ein Tun entspricht.",True,True
+StGB-13-1,edge1:beschraenkt,stgb,§ 13,abs:1,,nur dann strafbar,True,True
+StGB-13-2,quote,stgb,§ 13,abs:2,,Die Strafe kann nach § 49 Abs. 1 gemildert werden.,True,True
+StGB-13-2,edge1:strafmilderung,stgb,§ 13,abs:2,,nach § 49 Abs. 1 gemildert,True,True
+StGB-13-2,edge2:verweis,stgb,§ 13,abs:2,,Die Strafe,True,True
+StGB-15,quote,stgb,§ 15,,,"Strafbar ist nur vorsätzliches Handeln, wenn nicht das Gesetz fahrlässiges Handeln ausdrücklich mit Strafe bedroht.",True,True
+StGB-15,edge1:ausnahme,stgb,§ 15,,,wenn nicht das Gesetz fahrlässiges Handeln ausdrücklich mit Strafe bedroht,True,True
+StGB-16-1-1,quote,stgb,§ 16,abs:1,1,"Wer bei Begehung der Tat einen Umstand nicht kennt, der zum gesetzlichen Tatbestand gehört, handelt nicht vorsätzlich.",True,True
+StGB-16-1-1,edge1:verweis,stgb,§ 16,abs:1,1,handelt nicht vorsätzlich,True,True
+StGB-16-1-2,quote,stgb,§ 16,abs:1,2,Die Strafbarkeit wegen fahrlässiger Begehung bleibt unberührt.,True,True
+StGB-16-1-2,edge1:unbeschadet,stgb,§ 16,abs:1,2,bleibt unberührt,True,True
+StGB-16-2,quote,stgb,§ 16,abs:2,,"Wer bei Begehung der Tat irrig Umstände annimmt, welche den Tatbestand eines milderen Gesetzes verwirklichen würden, kann wegen vorsätzlicher Begehung nur nach dem milderen Gesetz bestraft werden.",True,True
+StGB-16-2,edge1:beschraenkt,stgb,§ 16,abs:2,,nur nach dem milderen Gesetz bestraft werden,True,True
+StGB-17-1,quote,stgb,§ 17,,1,"Fehlt dem Täter bei Begehung der Tat die Einsicht, Unrecht zu tun, so handelt er ohne Schuld, wenn er diesen Irrtum nicht vermeiden konnte.",True,True
+StGB-17-1,edge1:entschuldigt,stgb,§ 17,,1,so handelt er ohne Schuld,True,True
+StGB-17-2,quote,stgb,§ 17,,2,"Konnte der Täter den Irrtum vermeiden, so kann die Strafe nach § 49 Abs. 1 gemildert werden.",True,True
+StGB-17-2,edge1:strafmilderung,stgb,§ 17,,2,nach § 49 Abs. 1 gemildert,True,True
+StGB-17-2,edge2:verweis,stgb,§ 17,,2,Konnte der Täter den Irrtum vermeiden,True,True
+StGB-32-1,quote,stgb,§ 32,abs:1,,"Wer eine Tat begeht, die durch Notwehr geboten ist, handelt nicht rechtswidrig.",True,True
+StGB-32-1,edge1:rechtfertigt,stgb,§ 32,abs:1,,handelt nicht rechtswidrig,True,True
+StGB-32-1,edge2:verweis,stgb,§ 32,abs:1,,durch Notwehr geboten,True,True
+StGB-32-2,quote,stgb,§ 32,abs:2,,"Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden.",True,True
+StGB-33,quote,stgb,§ 33,,,"Überschreitet der Täter die Grenzen der Notwehr aus Verwirrung, Furcht oder Schrecken, so wird er nicht bestraft.",True,True
+StGB-33,edge1:entschuldigt,stgb,§ 33,,,so wird er nicht bestraft,True,True
+StGB-33,edge2:verweis,stgb,§ 33,,,die Grenzen der Notwehr,True,True
+StGB-34-1,quote,stgb,§ 34,,1,"Wer in einer gegenwärtigen, nicht anders abwendbaren Gefahr für Leben, Leib, Freiheit, Ehre, Eigentum oder ein anderes Rechtsgut eine Tat begeht, um die Gefahr von sich oder einem anderen abzuwenden, handelt nicht rechtswidrig, wenn bei Abwägung der widerstreitenden Interessen, namentlich der betroffenen Rechtsgüter und des Grades der ihnen drohenden Gefahren, das geschützte Interesse das beeinträchtigte wesentlich überwiegt.",True,True
+StGB-34-1,edge1:rechtfertigt,stgb,§ 34,,1,handelt nicht rechtswidrig,True,True
+StGB-34-2,quote,stgb,§ 34,,2,"Dies gilt jedoch nur, soweit die Tat ein angemessenes Mittel ist, die Gefahr abzuwenden.",True,True
+StGB-34-2,edge1:beschraenkt,stgb,§ 34,,2,Dies gilt jedoch nur,True,True
+StGB-35-1-1,quote,stgb,§ 35,abs:1,1,"Wer in einer gegenwärtigen, nicht anders abwendbaren Gefahr für Leben, Leib oder Freiheit eine rechtswidrige Tat begeht, um die Gefahr von sich, einem Angehörigen oder einer anderen ihm nahestehenden Person abzuwenden, handelt ohne Schuld.",True,True
+StGB-35-1-1,edge1:entschuldigt,stgb,§ 35,abs:1,1,handelt ohne Schuld,True,True
+StGB-35-1-2,quote,stgb,§ 35,abs:1,2,"Dies gilt nicht, soweit dem Täter nach den Umständen, namentlich weil er die Gefahr selbst verursacht hat oder weil er in einem besonderen Rechtsverhältnis stand, zugemutet werden konnte, die Gefahr hinzunehmen",True,True
+StGB-35-1-2,edge1:ausnahme,stgb,§ 35,abs:1,2,Dies gilt nicht,True,True
+StGB-35-1-3,quote,stgb,§ 35,abs:1,2,"jedoch kann die Strafe nach § 49 Abs. 1 gemildert werden, wenn der Täter nicht mit Rücksicht auf ein besonderes Rechtsverhältnis die Gefahr hinzunehmen hatte",True,True
+StGB-35-1-3,edge1:strafmilderung,stgb,§ 35,abs:1,2,nach § 49 Abs. 1 gemildert,True,True
+StGB-35-1-3,edge2:verweis,stgb,§ 35,abs:1,2,jedoch kann die Strafe,True,True
+StGB-35-2,quote,stgb,§ 35,abs:2,1-2,"Nimmt der Täter bei Begehung der Tat irrig Umstände an, welche ihn nach Absatz 1 entschuldigen würden, so wird er nur dann bestraft, wenn er den Irrtum vermeiden konnte. Die Strafe ist nach § 49 Abs. 1 zu mildern.",True,True
+StGB-35-2,edge1:entschuldigt,stgb,§ 35,abs:2,1-2,"so wird er nur dann bestraft, wenn er den Irrtum vermeiden konnte",True,True
+StGB-35-2,edge2:verweis,stgb,§ 35,abs:2,1-2,nach Absatz 1 entschuldigen,True,True
+StGB-35-2,edge3:strafmilderung,stgb,§ 35,abs:2,1-2,Die Strafe ist nach § 49 Abs. 1 zu mildern,True,True
