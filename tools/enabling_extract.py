@@ -130,7 +130,8 @@ AMEND_BY = re.compile(
     r"[A-ZÄÖÜ][\wäöüß-]*(?:gesetz|verordnung)\b))")
 AMEND_END = re.compile(r"vom\s+" + DATE_RX + r"|v\.\s*\d{1,2}\.\s*\d{1,2}\.\s*\d{2,4}")
 # relative clause: ", der zuletzt durch ... geändert worden ist"
-REL_START = re.compile(r"(?:,|^)\s*(?:der|die|das|dessen|deren|von\s+denen|welche[rs]?)\s+")
+REL_START = re.compile(r"(?:,|^)\s*(?:(?:der|die|das|welche[rs]?)\s+(?=[a-zäöüß])|"
+                       r"(?:dessen|deren|von\s+denen)\s+)")
 HIST_END = re.compile(r"\b(?:worden|wurde|wurden)(?:\s+(?:ist|sind))?(?![\wäöüß])")
 HIST_VERB = re.compile(
     r"(?<![\wäöüß])(?:geändert|eingefügt|angefügt|neu\s+gefasst|neugefasst|neugefaßt|"
@@ -191,6 +192,23 @@ def history_spans(text):
         if end is not None:
             spans.append((m.start(), end))
     spans.sort()
+    spans = _merge(spans)
+    # "§ 44 Abs. 6 eingefügt ▒ und § 95 Abs. 1 zuletzt geändert ▒": the
+    # subject of an amendment note whose "durch ..." part is masked
+    masked = mask(text, spans)
+    for m in SUBJ_HIST.finditer(masked):
+        spans.append((m.start(1), m.end()))
+    spans.sort()
+    return _merge(spans)
+
+
+SUBJ_HIST = re.compile(r"(?:^|[,;]|\bund|\bsowie)\s+((?:die\s+)?(?:§§?|Absatz|Absätze|Abs\.|Satz|Nummer|Nr\.|"
+                       r"Artikel|Art\.)\s[^,;:]{0,80}?)\s+(?:zuletzt\s+|jeweils\s+)?"
+                       r"(?:geändert|eingefügt|angefügt|neu\s+gefasst|neugefasst|neugefaßt|"
+                       r"aufgehoben|ersetzt)(?=\s{3,}|\s*$)")
+
+
+def _merge(spans):
     merged = []
     for a, b in spans:
         if merged and a <= merged[-1][1]:
@@ -220,9 +238,24 @@ VERORDNET_ONLY = re.compile(r"(?<![\wäöüß])(verordnet|verordnen|verordne|ord
                             r"angeordnet|beschlossen|bestimmt)(?![\wäöüß])")
 
 
-def role_of(text, offset):
+GENITIVE_BEFORE = re.compile(r"(?:^|[,;:–-]|\bund|\bsowie|\bferner)\s*(?:des|der)\s+$")
+
+
+def role_of(text, offset, bounds=()):
     """Role of a citation at `offset` of a masked Eingangsformel: the
-    last marker before it decides."""
+    last marker before it decides. `bounds`: start offsets of the list
+    items the text was joined from; inside an item, only the item's own
+    markers count, and an item without one continues the head
+    ("Auf Grund …" followed by "- des § 22 Nr. 3 des FlRG verordnet ...")."""
+    start = max([b for b in bounds if b <= offset], default=0)
+    if start:
+        own = role_of(text[start:], offset - start)
+        if own == "procedure" and GENITIVE_BEFORE.search(text[max(start, offset - 12):offset]):
+            return "basis"
+        if any(rx.search(text[start:offset]) for rx in (BASIS_RE, IVM_RE, PROC_RE, VERORDNET_ONLY)):
+            return own
+        return "basis" if AUFGRUND_RE.search(text[:start]) or IVM_RE.search(text[:start]) \
+            else own
     before = text[:offset]
     marks = []
     for rx, role in ((BASIS_RE, "basis"), (IVM_RE, "ivm"), (PROC_RE, "procedure"),
@@ -232,7 +265,17 @@ def role_of(text, offset):
     if not marks:
         return "basis"     # "§ 5 des X-Gesetzes verordnet ..." (rare): the basis
     marks.sort()
-    role = marks[-1][1]
+    pos, role = marks[-1]
+    if role in ("after", "procedure") and ":" in text[pos:offset]:
+        # "Auf Grund … verordnet die Bundesregierung: - des § 69 Abs. 1
+        # ...": the list after the colon continues the "Auf Grund"
+        prev = [m for m in marks if m[1] in ("basis", "ivm") and m[0] < pos]
+        if prev and not re.search(r"(?<![\wäöüß])(nach\s+Anhörung|im\s+Benehmen|im\s+Einvernehmen)",
+                                  text[pos:offset]):
+            return "basis"
+    if role in ("after", "procedure") and GENITIVE_BEFORE.search(text[max(0, offset - 12):offset]):
+        # ", des § 7 Absatz 1 ...": a genitive after a comma continues "auf Grund"
+        return "basis"
     if role == "after":
         return "procedure"
     return role
@@ -269,12 +312,28 @@ class LazyStructs(dict):
 def find_rows(law, segs, names, structs, dates, masked=True):
     """Citation rows of the Eingangsformel segments (history masked when
     `masked`), resolved as unit C resolves them. Each row carries
-    "_seg" (index of its segment); returns (rows, texts, spans)."""
+    "_seg" (index of its segment); returns (rows, texts, spans, bounds):
+    several segments (list items) are joined into one text, `bounds`
+    holds the offsets where items start."""
     law = dict(law)
     law["hasArt"] = any(u["type"] == "art" for u in law["units"])
     law["kind"] = "verordnung"
     f = fc.Finder(names, law)
     rows, texts, spans_all = [], [], []
+    bounds = []
+    if len(segs) > 1:
+        # one text: the law name often stands in another list item than
+        # the § it belongs to ("Auf Grund folgender Bestimmungen des
+        # Wertpapierhandelsgesetzes: - § 9 Abs. 4, - ...")
+        parts, pos = [], 0
+        for sg in segs:
+            if not sg["text"]:
+                continue
+            if parts:
+                bounds.append(pos)
+            parts.append(sg["text"])
+            pos += len(sg["text"]) + 1
+        segs = [dict(segs[0], path=[], fieldPath="eingangsformel", text=" ".join(parts))]
     for i, seg in enumerate(segs):
         seg = dict(seg)
         spans = history_spans(seg["text"] or "")
@@ -291,4 +350,4 @@ def find_rows(law, segs, names, structs, dates, masked=True):
             r = fc.ordered(r)
             r["_seg"] = i
             rows.append(r)
-    return rows, texts, spans_all
+    return rows, texts, spans_all, bounds

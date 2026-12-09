@@ -284,6 +284,150 @@ def resolve_by_date(text, pos, dates_by, laws_by_slug, structs):
     return None
 
 
+class TitleIndex:
+    """Folded titles and short titles of every law in the index, for
+    names that unit C's table does not have: a law renamed by extending
+    its title ("Gesetz zur Durchführung der Gemeinsamen
+    Marktorganisationen" -> "... und der Direktzahlungen"), a short title
+    with a year ("Zuteilungsgesetz 2007")."""
+
+    def __init__(self, laws):
+        self.items = []
+        for l in laws:
+            for t in (l.get("title"), l.get("kurztitel")):
+                if t:
+                    self.items.append((lawnames.fold(t), l["slug"]))
+
+    @staticmethod
+    def nominative(name):
+        n = lawnames.fold(name)
+        n = re.sub(r"^(des|der|dem|den)\s+", "", n)
+        n = re.sub(r"\s+vom\s+\d.*$", "", n)
+        words = n.split(" ")
+        if not words or not words[0]:
+            return ""
+        w = words[0]
+        # genitive of the head noun: gesetzes -> gesetz, gesetzbuchs -> gesetzbuch
+        for a, b in (("gesetzes", "gesetz"), ("gesetzbuches", "gesetzbuch"),
+                     ("gesetzbuchs", "gesetzbuch"), ("abkommens", "abkommen"),
+                     ("übereinkommens", "übereinkommen"), ("vertrages", "vertrag")):
+            if w.endswith(a):
+                w = w[:-len(a)] + b
+                break
+        words[0] = w
+        # adjectives: "des Zweiten ..." -> "zweite"? keep as is (rare)
+        return " ".join(words)
+
+    def prefix(self, name):
+        n = self.nominative(name)
+        if not n or (n.count(" ") < 2 and n in lawnames.GENERIC_HEADS):
+            return None
+        if n.count(" ") < 3 and not re.search(r"\w{6,}(gesetz|ordnung|verordnung)\b", n):
+            return None
+        hits = {s for t, s in self.items if t == n or t.startswith(n + " ")}
+        if len(hits) == 1:
+            return hits.pop()
+        return None
+
+
+class Ctx:
+    def __init__(self, structs, dates, dates_by, by_slug, titles):
+        self.structs, self.dates, self.dates_by = structs, dates, dates_by
+        self.by_slug, self.titles = by_slug, titles
+
+
+LIST_HEAD = re.compile(r"(?:folgender|der\s+folgenden|nachstehender|nachfolgender)\s+"
+                       r"(?:Bestimmungen|Vorschriften|Ermächtigungen|Paragraphen)\s+(?=des|der)")
+ATTR_STOP = re.compile(r"verordne|;|(?:folgender|der\s+folgenden|nachstehender)\s+"
+                       r"(?:Bestimmungen|Vorschriften|Ermächtigungen)")
+YEAR_AFTER = re.compile(r"^\s+(\d{4})(?![\d.])")
+
+
+def resolve_name(text, pos, law_text, c):
+    """A law name unit C's table does not resolve: by Ausfertigung date
+    plus title words, or as the prefix of exactly one title in the
+    index. Returns (slug, how) or (None, None)."""
+    s = resolve_by_date(text, pos, c.dates_by, c.by_slug, c.structs)
+    if s:
+        return s, "date"
+    name = law_text or ""
+    m = YEAR_AFTER.match(text[pos + len(name):pos + len(name) + 8]) if name else None
+    if m:
+        s = c.titles.prefix(name + " " + m.group(1))
+        if s:
+            return s, "titleYear"
+    s = c.titles.prefix(name)
+    if s:
+        return s, "titlePrefix"
+    return None, None
+
+
+def attribute(r, t, f, own_slug, c):
+    """The law a basis citation belongs to. Returns (slug, gone, how,
+    lawText, tailPos) or None when the citation is not federal law (EU,
+    treaty, Landesrecht).
+
+    Order: the name right after the chain (unit C's attribution); else
+    the head of a list ("auf Grund folgender Bestimmungen des X: - § 9
+    ..."); else the first law named after the chain (the Eingangsformel
+    convention: "des § 4 Abs. 1 in Verbindung mit § 5 des
+    Berufsbildungsgesetzes"); else unit C's context attribution."""
+    tgt = r["target"]
+    attr = r.get("attrRaw")
+    chain_end = r["offset"] + len(r["text"])
+    law_text = tgt.get("lawText")
+    if attr and attr.get("kind") == "law":
+        # in an Eingangsformel the name after "§ 1 Abs. 1 und des § 2 des X"
+        # belongs to every § before it (unit C's attrNotShared does not apply)
+        slug = tgt["slug"] if tgt.get("slug") in c.structs else fc.pick_law(attr["slugs"], c.dates)[0]
+        return slug, None, "explicit", law_text, chain_end
+    if attr and attr.get("kind") == "oos" and attr.get("cls") == "repealedLaw":
+        return None, "repealedListed", "explicit", law_text, chain_end
+    if attr and attr.get("kind") == "internal":
+        return own_slug, None, "internal", law_text, chain_end
+    if attr and (attr.get("kind") == "unknownLaw" or (
+            attr.get("kind") == "oos" and attr.get("cls") in ("datedAct", "generic"))):
+        pos = chain_end - len(attr.get("text") or "")
+        lt = attr.get("text") or law_text
+        s, how = resolve_name(t, max(0, t.rfind(lt, 0, chain_end + 1)) if lt else pos, lt, c)
+        if s:
+            return s, None, how, lt, chain_end
+        return None, "notFound", "explicitUnresolved", lt, chain_end
+    if attr and attr.get("kind") == "oos":
+        return None
+    # list head before the chain
+    heads = list(LIST_HEAD.finditer(t, 0, r["offset"]))
+    if heads:
+        h = heads[-1]
+        between = t[h.end():r["offset"]]
+        if ":" in between and not ee.AUFGRUND_RE.search(between.split(":", 1)[1]):
+            a, aend = f.read_attribution(t, h.end())
+            if a and a["kind"] == "law":
+                return fc.pick_law(a["slugs"], c.dates)[0], None, "listHead", a["text"], aend
+            if a and a.get("cls") == "repealedLaw":
+                return None, "repealedListed", "listHead", a["text"], aend
+    ms = ATTR_STOP.search(t, chain_end)
+    limit = ms.start() if ms else len(t)
+    for mm in fc.MENTION_RE.finditer(t, chain_end, limit):
+        a, aend = f.read_attribution(t, mm.start())
+        if not a:
+            continue
+        if a["kind"] == "law":
+            return fc.pick_law(a["slugs"], c.dates)[0], None, "after", a["text"], aend
+        if a["kind"] == "oos" and a.get("cls") == "repealedLaw":
+            return None, "repealedListed", "after", a["text"], aend
+        if a["kind"] == "oos" and a.get("cls") in ("eu", "international", "landesrecht", "ddr"):
+            return None
+        if a["kind"] == "unknownLaw" or (a["kind"] == "oos" and a.get("cls") == "datedAct"):
+            s, how = resolve_name(t, mm.start(), a["text"], c)
+            if s:
+                return s, None, "after:" + how, a["text"], aend
+            return None, "notFound", "afterUnresolved", a["text"], aend
+    if tgt.get("slug") and tgt["slug"] != own_slug and str(r.get("attrBy", "")).startswith("context"):
+        return tgt["slug"], None, "cContext", law_text, chain_end
+    return None, "noLawNamed", "noLaw", law_text, chain_end
+
+
 SCOPE_BEFORE = re.compile(r"(?:hinsichtlich|bezüglich|betreffend|soweit\s+es|für\s+(?:den|die))"
                           r"\s+(?:des|der|den|die|dem)?\s*$")
 
@@ -301,6 +445,7 @@ def main():
                                         encoding="utf-8")))
     structs = ee.LazyStructs(os.path.join(d, "model"), list(by_slug))
     renum = Renumber(structs)
+    titles = TitleIndex(laws)
 
     regs = []           # one record per regulation
     rows = []           # one record per enabling citation (target)
@@ -321,13 +466,14 @@ def main():
         regs.append(reg)
         if not segs:
             continue
-        found, texts, _ = ee.find_rows(law, segs, names, structs, dates)
+        found, texts, _, bounds = ee.find_rows(law, segs, names, structs, dates)
         f = fc.Finder(names, dict(law, kind="verordnung", hasArt=False))
+        ctxs = Ctx(structs, dates, dates_by, by_slug, titles)
         seen = set()
         reg_rows = []
         for r in found:
             t = texts[r["_seg"]]
-            role = ee.role_of(t, r["offset"])
+            role = ee.role_of(t, r["offset"], bounds)
             if SCOPE_BEFORE.search(t[max(0, r["offset"] - 30):r["offset"]]):
                 role = "scope"
             if role not in ("basis", "ivm"):
@@ -341,73 +487,11 @@ def main():
             cls = r["outOfScopeClass"]
             attr = r.get("attrRaw")
             chain_end = r["offset"] + len(r["text"])
-            how = "explicit"
-            tslug = None
-            tail_pos = chain_end
-            gone = None
-            law_text = tgt.get("lawText")
-            if attr and attr.get("kind") == "law":
-                tslug = tgt["slug"] if tgt.get("slug") in structs else fc.pick_law(attr["slugs"], dates)[0]
-                if r.get("attrNotShared"):
-                    tslug = None
-            elif attr and attr.get("kind") == "oos" and attr.get("cls") == "repealedLaw":
-                gone = "repealedListed"
-            elif attr and attr.get("kind") == "internal":
-                tslug = slug
-                how = "internal"
-            elif attr and attr.get("kind") in ("unknownLaw",) or (
-                    attr and attr.get("kind") == "oos" and attr.get("cls") in ("datedAct", "generic")):
-                how = "explicitUnresolved"
-            elif attr and attr.get("kind") == "oos":
-                stat["oos_" + attr.get("cls", "")] += 1
+            res = attribute(r, t, f, slug, ctxs)
+            if res is None:
+                stat["oos_" + (attr or {}).get("cls", "")] += 1
                 continue
-            if tslug is None and gone is None:
-                # the law named after the chain (the Eingangsformel convention:
-                # "des § 4 Abs. 1 in Verbindung mit § 5 des Berufsbildungsgesetzes")
-                pos = chain_end
-                found_attr = None
-                stop = re.compile(r"auf\s*Grund|aufgrund|verordne|;")
-                ms = stop.search(t, pos)
-                limit = ms.start() if ms else len(t)
-                if how == "explicitUnresolved":
-                    limit = chain_end
-                for mm in fc.MENTION_RE.finditer(t, pos, limit):
-                    a, aend = f.read_attribution(t, mm.start())
-                    if a and a["kind"] in ("law", "unknownLaw") or (
-                            a and a["kind"] == "oos" and a.get("cls") in (
-                                "repealedLaw", "datedAct", "eu", "international", "landesrecht",
-                                "ddr")):
-                        found_attr = (a, aend, mm.start())
-                        break
-                if found_attr:
-                    a, aend, apos = found_attr
-                    law_text = a.get("text")
-                    tail_pos = aend
-                    if a["kind"] == "law":
-                        tslug = fc.pick_law(a["slugs"], dates)[0]
-                        how = "after"
-                    elif a.get("cls") == "repealedLaw":
-                        gone = "repealedListed"
-                        how = "after"
-                    elif a.get("cls") in ("eu", "international", "landesrecht", "ddr"):
-                        stat["oosAfter_" + a["cls"]] += 1
-                        continue
-                    else:
-                        how = "afterUnresolved"
-                        tslug = resolve_by_date(t, apos, dates_by, by_slug, structs)
-                        if tslug:
-                            how = "date"
-                else:
-                    if how == "explicitUnresolved":
-                        tslug = resolve_by_date(t, chain_end - len(law_text or ""), dates_by,
-                                                by_slug, structs) if law_text else None
-                        if tslug:
-                            how = "date"
-                    if tslug is None and how not in ("explicitUnresolved",):
-                        how = "noLaw"
-                        gone = "noLawNamed"
-            if tslug is None and gone is None:
-                gone = "notFound"
+            tslug, gone, how, law_text, tail_pos = res
             tail = date_tail(t, tail_pos)
             row = {
                 "reg": slug, "regJurabk": law["jurabk"], "regDate": law["date"],
