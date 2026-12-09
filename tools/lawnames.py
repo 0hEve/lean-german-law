@@ -66,7 +66,7 @@ def fold(s):
     s = s.replace("„", '"').replace("“", '"').replace("”", '"')
     s = re.sub(r"(?<=\w)-(?=\w)", "", s)          # Erneuerbare-Energien-Gesetz
     s = re.sub(r"([fmnlt])\1\1", r"\1\1", s)       # Schifffahrt = Schiffahrt
-    s = s.replace("gesetzesbuch", "gesetzbuch")     # "Gesetzesbuchs" (SprAuG § 28)
+    s = re.sub(r"(?i)gesetzesbuch", "gesetzbuch", s)  # "Gesetzesbuchs" (SprAuG § 28)
     s = re.sub(r"\s+", " ", s).strip().lower()
     return s
 

@@ -258,12 +258,12 @@ FASSUNG_VOM_RE = re.compile(r"^[\s,]*(?:vom\s+\d{1,2}\.\s*\S+\s+\d{4}\s*)?"
                             r"in\s+der\s+Fassung\s+vom\s+\d{1,2}\.\s*\S+\s+\d{4}")
 BEK_AFTER_RE = re.compile(r"\s*,?\s*in\s+der\s+Fassung\s+der\s+Bekanntmachung\s+vom\s+"
                           r"(\d{1,2})\.\s*(?:(" + "|".join(MONTHS) + r")|(\d{1,2})\.)\s*(\d{4})")
-FORMER_BEFORE = re.compile(r"(?:in\s+der|die|der)\s+(?:am|bis\s+zum|bis|vor\s+dem)\s[^;]{0,60}?"
+FORMER_BEFORE = re.compile(r"(?:in\s+der|[Dd]ie|[Dd]er)\s+(?:am|bis\s+zum|bis|vor\s+dem)\s[^;]{0,60}?"
                            r"(?:geltenden|gültigen)\s+Fassung(?:en)?\s+(?:des|der|von)\s*$")
 TREATY_LAW_RE = re.compile(r"^(?:Gesetz|Verordnung)\s+zu\s+(?:dem|den|der)\s")
 SENT_FORMER_RE = re.compile(
     r"in\s+der\s+(?:jeweils\s+)?(?:bis\s+(?:zum|einschließlich)|bis|am|vor\s+dem|ab\s+dem)\s"
-    r"[^;]{0,140}?(?:geltenden|gültigen|anwendbaren|anzuwendenden)\s+Fassung"
+    r"[^;]{0,280}?(?:geltenden|gültigen|anwendbaren|anzuwendenden)\s+Fassung"
     r"|\ba\.\s?F\.|in\s+der\s+(?:vorgenannten|bisherigen|früheren)\s+Fassung")
 FORMER_NEEDS_DATE = re.compile(r"vorgenannten|Fassung\s+(?:des|der|dieses|dieser)\s+(?:Artikel|Nummer|Gesetzes|"
                                r"Verordnung|[A-ZÄÖÜ])|Datum|\d{4}|Inkrafttreten|Verkündung|Tag|bisherigen|früheren|"
@@ -291,7 +291,8 @@ CONTAINER_AFTER = re.compile(r"(?<![\wäöüß])(?:der|des|zur|zum|in|im|aus)\s+
                              r"(?:liste|verzeichnis|verzeichnisses|katalog|katalogs|attest|attests|"
                              r"urkunde|zeugnis|zeugnisses|formular|formulars|vordruck|vordrucks|"
                              r"muster|musters|tabelle|nomenklatur|plan|plans|erklärung)(?![\wäöüß])")
-SENT_END_RE = re.compile(r"[.;](?=\s+[A-ZÄÖÜ§„(]|\s*$)")
+SENT_END_RE = re.compile(r"(?<!\d)(?<!Abs)(?<!Nr)(?<!Art)(?<!bzw)(?<!vgl)(?<!\bS)(?<!Buchst)"
+                         r"[.;](?=\s+[A-ZÄÖÜ§„(]|\s*$)")
 LFD_ANY = re.compile(r"laufende[nr]?\s+Nummer|lfd\.\s?Nr\.")
 ABSCHNITT_BEFORE = re.compile(r"(?<![\wäöüß])(?:Abschnitt|Abschnitts|Teil|Teils|Kapitel|Kapitels|"
                               r"Unterabschnitt|Spalte|Tabelle|Position)\s+[\w.]{1,8}\s*(?:unter\s+|in\s+)?$"
@@ -1620,7 +1621,7 @@ class Finder:
 
     @staticmethod
     def former_version(text, end):
-        m = FORMER_RE.match(text[end:end + 160])
+        m = FORMER_RE.match(text[end:end + 320])
         if not m:
             mf = FASSUNG_VOM_RE.match(text[end:end + 200])
             if mf and not re.search(r"zuletzt|geändert|jeweils", text[end + mf.end():end + 260]):
