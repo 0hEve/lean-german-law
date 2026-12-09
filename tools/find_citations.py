@@ -2267,6 +2267,11 @@ def main(argv):
         "byOutOfScopeClass": dict(sorted(by_class.items())),
         "notesByKindAndVerdict": {f"{k}/{s}": n for (k, s), n in sorted(by_note.items())},
         "faultRows": len(fault_rows),
+        "faultsBySourceType": dict(sorted(collections.Counter(
+            f"{r['status']}/{r['src']['type']}" for r in fault_rows).items())),
+        "faultsPathRepealed": sum(1 for r in fault_rows if r.get("repealedLevel") == "path"),
+        "rowsWithTargetVia": dict(collections.Counter(
+            r["targetVia"] for rs in [fault_rows] for r in rs if r.get("targetVia"))),
         "rangeInnerGapsDropped": inner_gaps,
         "nameTableCoverage": table["coverage"],
     }
