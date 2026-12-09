@@ -83,8 +83,8 @@
   "dup-restart-context": {
    "group": "duplicates",
    "kind": "observation",
-   "rows": 12,
-   "laws": 2,
+   "rows": 0,
+   "laws": 0,
    "sample": {
     "size": 12,
     "judged": 12,
@@ -378,8 +378,8 @@
   "unit-restart": {
    "group": "numbering",
    "kind": "observation",
-   "rows": 6,
-   "laws": 1
+   "rows": 0,
+   "laws": 0
   },
   "unit-gap": {
    "group": "numbering",

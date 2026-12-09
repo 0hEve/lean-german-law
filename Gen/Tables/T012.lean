@@ -165,7 +165,7 @@ def l_bpr_skldgbgsauslano : Law := ⟨"bpr_skldgbgsauslano", "BPräsKldgBGSAuslA
 
 def l_bpr_skldgbrdschano : Law := ⟨"bpr_skldgbrdschano", "BPräsKldgBrdSchAnO", "Anordnung des Bundespräsidenten über den Erlaß von Bestimmungen für die Dienstkleidung der Beamten des Brandschutzdienstes der Bundeswehr", .leaf⟩
 
-def l_bpr_skldgbvgano : Law := ⟨"bpr_skldgbvgano", "BPräsKldgBVGAnO", "Anordnung des Bundespräsidenten über die Amtstracht bei dem Bundesverwaltungsgericht", (.node 1 (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "3"⟩, false, .leaf⟩ .leaf)⟩
+def l_bpr_skldgbvgano : Law := ⟨"bpr_skldgbvgano", "BPräsKldgBVGAnO", "Anordnung des Bundespräsidenten über die Amtstracht bei dem Bundesverwaltungsgericht", (.node 1 (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "2"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "3"⟩, false, .leaf⟩ .leaf))⟩
 
 def l_bpr_skldgbwschano : Law := ⟨"bpr_skldgbwschano", "BPräsKldgBWSchAnO", "Anordnung des Bundespräsidenten über den Erlaß von Bestimmungen für die Dienstkleidung der beamteten Besatzungsangehörigen auf Hilfsschiffen der Bundeswehr", .leaf⟩
 
@@ -185,7 +185,7 @@ def l_bpr_skldgthwano : Law := ⟨"bpr_skldgthwano", "BPräsKldgTHWAnO", "Anordn
 
 def l_bpr_skldgverkvwano : Law := ⟨"bpr_skldgverkvwano", "BPräsKldgVerkVwAnO", "Anordnung des Bundespräsidenten über den Erlaß von Bestimmungen für die Dienstkleidung von Beamten der Bundesverkehrsverwaltung", .leaf⟩
 
-def l_bpr_spatgerkldgano : Law := ⟨"bpr_spatgerkldgano", "BPräsPatGerKldgAnO", "Anordnung des Bundespräsidenten über die Amtstracht bei dem Bundespatentgericht", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .art, "3"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "5"⟩, false, .leaf⟩ .leaf))⟩
+def l_bpr_spatgerkldgano : Law := ⟨"bpr_spatgerkldgano", "BPräsPatGerKldgAnO", "Anordnung des Bundespräsidenten über die Amtstracht bei dem Bundespatentgericht", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .art, "3"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "5"⟩, false, .leaf⟩ .leaf))⟩
 
 def l_bpr_sruhebezg : Law := ⟨"bpr_sruhebezg", "BPräsRuhebezG", "Gesetz über die Ruhebezüge des Bundespräsidenten", (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf)) ⟨⟨"", .para, "4"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "6"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, .leaf⟩ .leaf)))⟩
 

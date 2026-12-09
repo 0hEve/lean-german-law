@@ -7,6 +7,48 @@ namespace DeLaw.Gen
 open DeLaw
 noncomputable section
 
+def l_m_nz2eurobek_2025_04_22 : Law := ⟨"m_nz2eurobek_2025-04-22", "Münz2EuroBek 2025-04-22", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „Saarland“)", .leaf⟩
+
+def l_m_nz2eurobek_2025_11_06 : Law := ⟨"m_nz2eurobek_2025-11-06", "Münz2EuroBek 2025-11-06", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „35 Jahre Deutsche Einheit“)", .leaf⟩
+
+def l_m_nz2eurobek_2026_11_12_1 : Law := ⟨"m_nz2eurobek_2026-11-12_1", "Münz2EuroBek 2026-11-12/1", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „Bremen“)", .leaf⟩
+
+def l_m_nz2eurobek_2026_11_12_2 : Law := ⟨"m_nz2eurobek_2026-11-12_2", "Münz2EuroBek 2026-11-12/2", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 2 Euro (Gedenkmünze „Konrad Adenauer“)", .leaf⟩
+
+def l_m_nz2pfbek_1950 : Law := ⟨"m_nz2pfbek_1950", "Münz2PfBek 1950", "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig", .leaf⟩
+
+def l_m_nz2pfbek_1968 : Law := ⟨"m_nz2pfbek_1968", "Münz2PfBek 1968", "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Pfennig", .leaf⟩
+
+def l_m_nz35eurobek_2026_11_26 : Law := ⟨"m_nz35eurobek_2026-11-26", "Münz35EuroBek 2026-11-26", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 35 Euro (Gedenkmünze „150 Jahre Richard-Wagner-Festspiele Bayreuth“)", .leaf⟩
+
+def l_m_nz50eurobek_2017_05_15 : Law := ⟨"m_nz50eurobek_2017-05-15", "Münz50EuroBek 2017-05-15", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Lutherrose“)", .leaf⟩
+
+def l_m_nz50eurobek_2018_08_02 : Law := ⟨"m_nz50eurobek_2018-08-02", "Münz50EuroBek 2018-08-02", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Kontrabass“)", .leaf⟩
+
+def l_m_nz50eurobek_2019_08_28 : Law := ⟨"m_nz50eurobek_2019-08-28", "Münz50EuroBek 2019-08-28", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Hammerflügel“)", .leaf⟩
+
+def l_m_nz50eurobek_2020_08_20 : Law := ⟨"m_nz50eurobek_2020-08-20", "Münz50EuroBek 2020-08-20", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Orchesterhorn“)", .leaf⟩
+
+def l_m_nz50eurobek_2021_06_21 : Law := ⟨"m_nz50eurobek_2021-06-21", "Münz50EuroBek 2021-06-21", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Pauke“)", .leaf⟩
+
+def l_m_nz50eurobek_2022_09_12 : Law := ⟨"m_nz50eurobek_2022-09-12", "Münz50EuroBek 2022-09-12", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Konzertgitarre“)", .leaf⟩
+
+def l_m_nz50eurobek_2023_10_06 : Law := ⟨"m_nz50eurobek_2023-10-06", "Münz50EuroBek 2023-10-06", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Ernährung“)", .leaf⟩
+
+def l_m_nz50eurobek_2024_02_20 : Law := ⟨"m_nz50eurobek_2024-02-20", "Münz50EuroBek 2024-02-20", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Mobilität“)", .leaf⟩
+
+def l_m_nz50eurobek_2025_11_06 : Law := ⟨"m_nz50eurobek_2025-11-06", "Münz50EuroBek 2025-11-06", "Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Gesundheit“)", .leaf⟩
+
+def l_m_nz50pfbek_1949 : Law := ⟨"m_nz50pfbek_1949", "Münz50PfBek 1949", "Bekanntmachung über die Ausgabe von Münzen im Nennwert von 50 Pfennig", .leaf⟩
+
+def l_m_nz50pfbek_1950 : Law := ⟨"m_nz50pfbek_1950", "Münz50PfBek 1950", "Bekanntmachung über die Ausgabe von Bundesmünzen im Nennwert von 50 Deutschen Pfennig", .leaf⟩
+
+def l_m_nz50pfbek_1972 : Law := ⟨"m_nz50pfbek_1972", "Münz50PfBek 1972", "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 50 Deutschen Pfennig", .leaf⟩
+
+def l_m_nz5_10pfbek : Law := ⟨"m_nz5_10pfbek", "Münz5/10PfBek", "Bekanntmachung über die Ausgabe von Münzen im Nennwert von 5 und 10 Pfennig", .leaf⟩
+
+def l_m_nz5dmbek_1953 : Law := ⟨"m_nz5dmbek_1953", "Münz5DMBek 1953", "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark", .leaf⟩
+
 def l_m_nz5dmbek_1955_04 : Law := ⟨"m_nz5dmbek_1955-04", "Münz5DMBek 1955-04", "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark", .leaf⟩
 
 def l_m_nz5dmbek_1955_08 : Law := ⟨"m_nz5dmbek_1955-08", "Münz5DMBek 1955-08", "Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Markgraf Ludwig Wilhelm von Baden)", .leaf⟩
@@ -1953,39 +1995,6 @@ def l_metallbausbv_2008.p18 : Tree String := .node 20 l_metallbausbv_2008.p19
   "abs:4/nr:1/bst:c"
   l_metallbausbv_2008.p22
 def l_metallbausbv_2008 : Law := ⟨"metallbausbv_2008", "MetallbAusbV 2008", "Verordnung über die Berufsausbildung zum Metallbauer und zur Metallbauerin", (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, l_metallbausbv_2008.p1⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, l_metallbausbv_2008.p8⟩ .leaf)) ⟨⟨"", .para, "13"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "14"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "15"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, .leaf⟩ .leaf))) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" (.node 0 .leaf "nr:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, l_metallbausbv_2008.p15⟩ (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf)) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:1/bst:a" .leaf)) "abs:4/nr:1/bst:b" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:1/bst:c" .leaf) "abs:4/nr:1/bst:d" (.node 0 .leaf "abs:4/nr:1/bst:e" .leaf)) "abs:4/nr:2" (.node 1 (.node 0 .leaf "abs:4/nr:3" .leaf) "abs:4/nr:4" .leaf)))⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, l_metallbausbv_2008.p18⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)))⟩ .leaf))))⟩
-
-def l_metallbausbvo.p2 : Tree String :=
-  (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf))) "abs:2/nr:6" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:7" .leaf) "abs:3" (.node 0 .leaf "abs:3/nr:1" .leaf)) "abs:3/nr:2" (.node 1 (.node 0 .leaf "abs:3/nr:3" .leaf) "abs:3/nr:4" .leaf)))
-def l_metallbausbvo.p3 : Tree String :=
-  (.node 6 (.node 3 (.node 1 (.node 0 .leaf "abs:3/nr:6" .leaf) "abs:3/nr:7" (.node 0 .leaf "abs:4" .leaf)) "abs:4/nr:1" (.node 1 (.node 0 .leaf "abs:4/nr:2" .leaf) "abs:4/nr:3" .leaf)) "abs:4/nr:4" (.node 3 (.node 1 (.node 0 .leaf "abs:4/nr:5" .leaf) "abs:4/nr:6" (.node 0 .leaf "abs:4/nr:7" .leaf)) "abs:5" (.node 1 (.node 0 .leaf "abs:6" .leaf) "abs:7" .leaf)))
-def l_metallbausbvo.p1 : Tree String := .node 14 l_metallbausbvo.p2
-  "abs:3/nr:5"
-  l_metallbausbvo.p3
-def l_metallbausbvo.p6 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:2/bst:a" .leaf)) "abs:1/nr:2/bst:b" (.node 1 (.node 0 .leaf "abs:1/nr:2/bst:c" .leaf) "abs:1/nr:3" (.node 0 .leaf "abs:2" .leaf)))
-def l_metallbausbvo.p7 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf) "abs:2/nr:4" (.node 0 .leaf "abs:2/nr:5" .leaf)) "abs:2/nr:6" (.node 1 (.node 0 .leaf "abs:2/nr:7" .leaf) "abs:2/nr:8" (.node 0 .leaf "abs:2/nr:9" .leaf)))
-def l_metallbausbvo.p5 : Tree String := .node 8 l_metallbausbvo.p6
-  "abs:2/nr:1"
-  l_metallbausbvo.p7
-def l_metallbausbvo.p9 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:3/nr:1" .leaf) "abs:3/nr:2" .leaf) "abs:3/nr:3" (.node 0 .leaf "abs:3/nr:4" .leaf)) "abs:4" (.node 1 (.node 0 .leaf "abs:4/nr:1" .leaf) "abs:4/nr:2" (.node 0 .leaf "abs:5" .leaf)))
-def l_metallbausbvo.p10 : Tree String :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:5/nr:2" .leaf) "abs:5/nr:3" .leaf) "abs:5/nr:4" (.node 0 .leaf "abs:6" .leaf)) "abs:6/nr:1" (.node 1 (.node 0 .leaf "abs:6/nr:2" .leaf) "abs:6/nr:3" (.node 0 .leaf "abs:6/nr:4" .leaf)))
-def l_metallbausbvo.p8 : Tree String := .node 8 l_metallbausbvo.p9
-  "abs:5/nr:1"
-  l_metallbausbvo.p10
-def l_metallbausbvo.p4 : Tree String := .node 17 l_metallbausbvo.p5
-  "abs:3"
-  l_metallbausbvo.p8
-def l_metallbausbvo.t12 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:2" .leaf))⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, l_metallbausbvo.p1⟩ .leaf)) ⟨⟨"", .para, "13"⟩, false, (.node 4 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 0 .leaf "abs:1/nr:3" .leaf)) "abs:1/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:5" .leaf) "abs:1/nr:6" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "14"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:1/nr:4" .leaf)) "abs:1/nr:5" (.node 2 (.node 1 (.node 0 .leaf "abs:1/nr:6" .leaf) "abs:1/nr:7" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf)))⟩ .leaf) ⟨⟨"", .para, "15"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "16"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:1/nr:4" .leaf) "abs:1/nr:5" (.node 0 .leaf "abs:2" .leaf))) "abs:2/nr:1" (.node 3 (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" (.node 0 .leaf "abs:2/nr:4" .leaf)) "abs:2/nr:5" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf))))⟩ .leaf)))
-def l_metallbausbvo.t13 : Tree Entry :=
-  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "4"⟩, false, l_metallbausbvo.p4⟩ (.node 0 .leaf ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "6"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "8"⟩, false, (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf)⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, false, (.node 5 (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:2/nr:1" (.node 1 (.node 0 .leaf "abs:2/nr:2" .leaf) "abs:2/nr:3" .leaf)) "abs:2/nr:4" (.node 2 (.node 1 (.node 0 .leaf "abs:2/nr:5" .leaf) "abs:2/nr:6" .leaf) "abs:2/nr:7" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:4" .leaf)))⟩ .leaf)))
-def l_metallbausbvo.t11 : Tree Entry := .node 8 l_metallbausbvo.t12
-  ⟨⟨"", .para, "17"⟩, false, .leaf⟩
-  l_metallbausbvo.t13
-def l_metallbausbvo : Law := ⟨"metallbausbvo", "MetallbAusbVO", "Verordnung über die Berufsausbildung zum Metallbildner und zur Metallbildnerin", l_metallbausbvo.t11⟩
 
 end
 end DeLaw.Gen

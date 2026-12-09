@@ -7,7 +7,50 @@ namespace DeLaw.Gen
 open DeLaw
 noncomputable section
 
-def l_bgspersg : Law := ⟨"bgspersg", "BGSPersG", "Gesetz über die Personalstruktur des Bundesgrenzschutzes", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .art, "5"⟩, false, .leaf⟩ .leaf))⟩
+def l_bgsg.t4 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "11"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "12"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "13"⟩, true, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "14"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "15"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "16"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "17"⟩, true, .leaf⟩ .leaf)))
+def l_bgsg.t5 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "19"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "20"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "21"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "22"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "23"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "24"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "25"⟩, true, .leaf⟩ .leaf)))
+def l_bgsg.t3 : Tree Entry := .node 9 l_bgsg.t4
+  ⟨⟨"", .para, "18"⟩, true, .leaf⟩
+  l_bgsg.t5
+def l_bgsg.t7 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "27"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "28"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "29"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "3"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "30"⟩, true, .leaf⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "31"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "32"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "33"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "34"⟩, true, .leaf⟩ .leaf)))
+def l_bgsg.t8 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "36"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "37"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "38"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "39"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "4"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "40"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "41"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "42"⟩, true, .leaf⟩ .leaf)))
+def l_bgsg.t6 : Tree Entry := .node 9 l_bgsg.t7
+  ⟨⟨"", .para, "35"⟩, true, .leaf⟩
+  l_bgsg.t8
+def l_bgsg.t2 : Tree Entry := .node 18 l_bgsg.t3
+  ⟨⟨"", .para, "26"⟩, true, .leaf⟩
+  l_bgsg.t6
+def l_bgsg.t11 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "44"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "45"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "46"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "47"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "48"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "49"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ .leaf) ⟨⟨"", .para, "5"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "50"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:2/nr:1" .leaf)) "abs:2/nr:2" (.node 1 (.node 0 .leaf "abs:3" .leaf) "abs:3/nr:1" (.node 0 .leaf "abs:3/nr:2" .leaf)))⟩ (.node 0 .leaf ⟨⟨"", .para, "51"⟩, false, .leaf⟩ .leaf)))
+def l_bgsg.t12 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "53"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "54"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf) ⟨⟨"", .para, "55"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "56"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 1 (.node 0 .leaf "abs:4" .leaf) "abs:5" .leaf))⟩ .leaf)) ⟨⟨"", .para, "57"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "58"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:2" .leaf) "nr:3" (.node 0 .leaf "nr:4" .leaf))⟩ .leaf) ⟨⟨"", .para, "59"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .para, "6"⟩, true, .leaf⟩ .leaf)))
+def l_bgsg.t10 : Tree Entry := .node 9 l_bgsg.t11
+  ⟨⟨"", .para, "52"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" .leaf) "abs:1/nr:2" (.node 1 (.node 0 .leaf "abs:1/nr:3" .leaf) "abs:2" .leaf))⟩
+  l_bgsg.t12
+def l_bgsg.t14 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "61"⟩, false, (.node 3 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:1/nr:1" (.node 0 .leaf "abs:1/nr:2" .leaf)) "abs:1/nr:3" (.node 1 (.node 0 .leaf "abs:2" .leaf) "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "62"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "63"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "64"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "65"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "66"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "67"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "68"⟩, true, .leaf⟩ .leaf)))
+def l_bgsg.t15 : Tree Entry :=
+  (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "7"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "70"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "71"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "72"⟩, true, .leaf⟩ .leaf)) ⟨⟨"", .para, "73"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "74"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "8"⟩, true, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "9"⟩, true, .leaf⟩ .leaf)))
+def l_bgsg.t13 : Tree Entry := .node 8 l_bgsg.t14
+  ⟨⟨"", .para, "69"⟩, true, .leaf⟩
+  l_bgsg.t15
+def l_bgsg.t9 : Tree Entry := .node 18 l_bgsg.t10
+  ⟨⟨"", .para, "60"⟩, false, .leaf⟩
+  l_bgsg.t13
+def l_bgsg.t1 : Tree Entry := .node 37 l_bgsg.t2
+  ⟨⟨"", .para, "43"⟩, true, .leaf⟩
+  l_bgsg.t9
+def l_bgsg : Law := ⟨"bgsg", "BGSG", "Gesetz über den Bundesgrenzschutz", l_bgsg.t1⟩
+
+def l_bgsjarbschv : Law := ⟨"bgsjarbschv", "BGSJArbSchV", "Verordnung über Ausnahmen von Vorschriften des Jugendarbeitsschutzgesetzes für jugendliche Polizeivollzugsbeamte in der Bundespolizei", (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, (.node 7 (.node 3 (.node 1 (.node 0 .leaf "nr:1" .leaf) "nr:1/bst:a" (.node 0 .leaf "nr:1/bst:b" .leaf)) "nr:2" (.node 1 (.node 0 .leaf "nr:3" .leaf) "nr:3/bst:a" (.node 0 .leaf "nr:3/bst:b" .leaf))) "nr:4" (.node 3 (.node 1 (.node 0 .leaf "nr:5" .leaf) "nr:5/bst:a" (.node 0 .leaf "nr:5/bst:b" .leaf)) "nr:6" (.node 1 (.node 0 .leaf "nr:7" .leaf) "nr:8" .leaf)))⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "5"⟩, false, .leaf⟩ .leaf))⟩
+
+def l_bgsneuregg : Law := ⟨"bgsneuregg", "BGSNeuRegG", "Gesetz zur Neuregelung der Vorschriften über den Bundesgrenzschutz", (.node 8 (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "10"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "11"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "12"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "13"⟩, true, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .para, "2"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "4"⟩, false, .leaf⟩ .leaf))) ⟨⟨"", .para, "5"⟩, false, .leaf⟩ (.node 3 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "6"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .para, "7"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .para, "8"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .para, "9"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "2"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "3"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf)⟩ .leaf))))⟩
+
+def l_bgspersg : Law := ⟨"bgspersg", "BGSPersG", "Gesetz über die Personalstruktur des Bundesgrenzschutzes", (.node 4 (.node 2 (.node 1 (.node 0 .leaf ⟨⟨"", .para, "1"⟩, true, .leaf⟩ .leaf) ⟨⟨"", .para, "2"⟩, false, (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" (.node 0 .leaf "abs:3" .leaf))⟩ .leaf) ⟨⟨"", .para, "3"⟩, false, (.node 2 (.node 1 (.node 0 .leaf "abs:1" .leaf) "abs:2" .leaf) "abs:3" (.node 0 .leaf "abs:4" .leaf))⟩ (.node 0 .leaf ⟨⟨"", .art, "1"⟩, false, .leaf⟩ .leaf)) ⟨⟨"", .art, "2"⟩, false, .leaf⟩ (.node 1 (.node 0 .leaf ⟨⟨"", .art, "3"⟩, false, .leaf⟩ .leaf) ⟨⟨"", .art, "4"⟩, false, .leaf⟩ (.node 0 .leaf ⟨⟨"", .art, "5"⟩, false, .leaf⟩ .leaf)))⟩
 
 def l_bgsresernano : Law := ⟨"bgsresernano", "BGSResErnAnO", "Anordnung über die Ernennung und Entlassung der Angehörigen der Grenzschutzreserve", .leaf⟩
 
