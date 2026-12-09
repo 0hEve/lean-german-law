@@ -1,123 +1,124 @@
 {
   "laws": 6153,
-  "units": 107431,
+  "units": 109342,
   "unitsByType": {
-    "anlage": 4509,
-    "art": 3196,
-    "eingangsformel": 2858,
-    "inhalt": 891,
-    "other": 3146,
-    "para": 91664,
+    "anhang": 410,
+    "anlage": 4543,
+    "art": 3713,
+    "eingangsformel": 2907,
+    "inhalt": 911,
+    "other": 2812,
+    "para": 92878,
     "praeambel": 16,
-    "schlussformel": 1151
+    "schlussformel": 1152
   },
-  "repealedUnits": 3842,
-  "designations": 103830,
-  "designationsRepealed": 8409,
-  "absaetze": 216518,
-  "nummern": 237277,
-  "buchstaben": 77830,
-  "doppelbuchstaben": 6338,
-  "dreifachbuchstaben": 530,
-  "paths": 492673,
+  "repealedUnits": 4113,
+  "designations": 0,
+  "designationsRepealed": 0,
+  "absaetze": 218974,
+  "nummern": 238628,
+  "buchstaben": 78403,
+  "doppelbuchstaben": 6366,
+  "dreifachbuchstaben": 535,
+  "paths": 0,
   "lawsWithRefs": 6153,
-  "refRows": 686759,
+  "refRows": 688037,
   "refsChecked": {
-    "relative": 128951,
-    "internal": 218391,
-    "external": 117295
+    "relative": 128838,
+    "internal": 212407,
+    "external": 117536
   },
   "refsSkipped": {
-    "form_unknown": 4040,
-    "lawUnresolved": 4309,
-    "outOfScope_ambiguousContext": 9484,
-    "outOfScope_amendment": 1901,
-    "outOfScope_anaphoric": 407,
-    "outOfScope_anlageText": 711,
-    "outOfScope_datedAct": 6512,
-    "outOfScope_ddr": 68,
-    "outOfScope_eu": 37905,
+    "form_unknown": 4501,
+    "lawUnresolved": 4059,
+    "outOfScope_ambiguousContext": 6972,
+    "outOfScope_amendingArticle": 1063,
+    "outOfScope_amendment": 2143,
+    "outOfScope_anaphoric": 381,
+    "outOfScope_anlageText": 4426,
+    "outOfScope_datedAct": 6882,
+    "outOfScope_ddr": 109,
+    "outOfScope_eu": 38004,
     "outOfScope_generic": 7,
-    "outOfScope_international": 6714,
-    "outOfScope_landesrecht": 139,
-    "outOfScope_note": 50648,
-    "outOfScope_otherInstrument": 1194,
-    "outOfScope_pinnedVersion": 5718,
-    "outOfScope_repealedLaw": 2375,
-    "outOfScope_unanchored": 2833,
-    "outOfScope_unitTypeAbsent": 960,
-    "rangeInner": 78384,
-    "relativeFromUndesignated": 7135,
-    "targetNotDesignation": 678
+    "outOfScope_international": 5992,
+    "outOfScope_landesrecht": 173,
+    "outOfScope_note": 50562,
+    "outOfScope_otherInstrument": 1745,
+    "outOfScope_pinnedVersion": 7720,
+    "outOfScope_repealedLaw": 2529,
+    "outOfScope_unanchored": 5579,
+    "outOfScope_unitTypeAbsent": 1055,
+    "rangeInner": 77221,
+    "relativeFromUndesignated": 6304,
+    "targetNotDesignation": 1829
   },
   "verdicts": {
     "relative": {
-      "ok": 123486,
+      "ok": 128315,
       "unitMissing": 0,
-      "pathMissing": 5464,
-      "repealedTarget": 1
+      "pathMissing": 520,
+      "repealedTarget": 3
     },
     "internal": {
-      "ok": 213356,
-      "unitMissing": 2607,
-      "pathMissing": 1801,
-      "repealedTarget": 627
+      "ok": 210708,
+      "unitMissing": 710,
+      "pathMissing": 360,
+      "repealedTarget": 629
     },
     "external": {
-      "ok": 112056,
-      "unitMissing": 1377,
-      "pathMissing": 1984,
-      "repealedTarget": 1878
+      "ok": 112793,
+      "unitMissing": 1201,
+      "pathMissing": 1444,
+      "repealedTarget": 2098
     }
   },
   "faults": {
-    "unitMissing": 3984,
-    "pathMissing": 9249,
-    "repealedTarget": 2506,
-    "duplicateDesignation": 14
+    "unitMissing": 1911,
+    "pathMissing": 2324,
+    "repealedTarget": 2730,
+    "duplicateDesignation": 38
   },
   "leanVsExecutable": {
-    "pathMissing_vs_pathMissing": 2795,
-    "pathMissing_vs_resolved": 6454,
-    "repealedTarget_vs_repealedTarget": 2504,
-    "repealedTarget_vs_resolved": 2,
-    "resolved_vs_repealedTarget": 367,
-    "resolved_vs_resolved": 448140,
-    "resolved_vs_satzMissing": 387,
-    "resolved_vs_unitMissing": 4,
-    "unitMissing_vs_repealedTarget": 112,
-    "unitMissing_vs_resolved": 1753,
-    "unitMissing_vs_unitMissing": 2119
+    "pathMissing_vs_pathMissing": 2304,
+    "pathMissing_vs_repealedTarget": 16,
+    "pathMissing_vs_resolved": 4,
+    "repealedTarget_vs_repealedTarget": 2714,
+    "repealedTarget_vs_resolved": 16,
+    "resolved_vs_repealedTarget": 454,
+    "resolved_vs_resolved": 450837,
+    "resolved_vs_satzMissing": 525,
+    "unitMissing_vs_resolved": 730,
+    "unitMissing_vs_unitMissing": 1181
   },
   "faultsByClass": {
     "unitMissing": {
-      "internal": 2607,
-      "external": 1377
+      "external": 1201,
+      "internal": 710
     },
     "pathMissing": {
-      "external": 1984,
-      "relative": 5464,
-      "internal": 1801
+      "external": 1444,
+      "relative": 520,
+      "internal": 360
     },
     "repealedTarget": {
-      "external": 1878,
-      "internal": 627,
-      "relative": 1
+      "external": 2098,
+      "internal": 629,
+      "relative": 3
     }
   },
-  "lawsWithDuplicates": 9,
-  "theorems": 24293,
+  "lawsWithDuplicates": 10,
+  "theorems": 24379,
   "tableModules": 57,
-  "checkShards": 97,
-  "refsDir": "$DELAW_DATA/refs",
+  "checkShards": 96,
+  "refsDir": "../lean-german-law-data/refs",
   "refsSnapshot": {
     "files": 6153,
-    "bytes": 447103547,
-    "newest": "2026-12-09T14:50:58Z"
+    "bytes": 460407492,
+    "newest": "2026-12-09T17:55:10Z"
   },
   "modelSnapshot": {
     "files": 6154,
-    "bytes": 390044838,
-    "newest": "2026-12-09T14:20:57Z"
+    "bytes": 415914762,
+    "newest": "2026-12-09T16:24:32Z"
   }
 }

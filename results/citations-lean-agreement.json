@@ -1,10 +1,9 @@
 {
  "rows": {
-  "agree": 457556,
+  "agree": 457561,
   "skippedByLean": 229256,
   "byDesign:headingOnly": 730,
   "byDesign:pathRepealed": 470,
-  "differ:resolved->unitMissing": 5,
   "byDesign:duplicateDesignation": 20
  },
  "examples": {
@@ -199,103 +198,6 @@
      "anlageCtx": "",
      "path": "abs:8",
      "satz": "2"
-    }
-   }
-  ],
-  "differ:resolved->unitMissing": [
-   {
-    "slug": "bes_v2bek_1994-01-14",
-    "text": "Anlagen IA bis ID sowie IIA bis IID",
-    "key": [
-     "",
-     "anlage",
-     "IA"
-    ],
-    "path": "",
-    "target": {
-     "slug": "bes_v2bek_1994-01-14",
-     "lawText": null,
-     "unitType": "anlage",
-     "label": "IA",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "bes_v2bek_1994-01-14",
-    "text": "Anlagen IA bis ID sowie IIA bis IID",
-    "key": [
-     "",
-     "anlage",
-     "ID"
-    ],
-    "path": "",
-    "target": {
-     "slug": "bes_v2bek_1994-01-14",
-     "lawText": null,
-     "unitType": "anlage",
-     "label": "ID",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "bes_v2bek_1994-01-14",
-    "text": "Anlagen IA bis ID sowie IIA bis IID",
-    "key": [
-     "",
-     "anlage",
-     "IIA"
-    ],
-    "path": "",
-    "target": {
-     "slug": "bes_v2bek_1994-01-14",
-     "lawText": null,
-     "unitType": "anlage",
-     "label": "IIA",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "bes_v2bek_1994-01-14",
-    "text": "Anlagen IA bis ID sowie IIA bis IID",
-    "key": [
-     "",
-     "anlage",
-     "IID"
-    ],
-    "path": "",
-    "target": {
-     "slug": "bes_v2bek_1994-01-14",
-     "lawText": null,
-     "unitType": "anlage",
-     "label": "IID",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
-    }
-   },
-   {
-    "slug": "bes_v2bek_1994-01-14",
-    "text": "Anlage IB",
-    "key": [
-     "",
-     "anlage",
-     "IB"
-    ],
-    "path": "",
-    "target": {
-     "slug": "bes_v2bek_1994-01-14",
-     "lawText": null,
-     "unitType": "anlage",
-     "label": "IB",
-     "anlageCtx": "",
-     "path": "",
-     "satz": null
     }
    }
   ],
