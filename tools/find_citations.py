@@ -63,7 +63,7 @@ UNIT_TYPE = {"§§": "para", "§": "para", "Art.": "art", "Artikeln": "art",
 LEVEL_DEFS = [
     ("dbst", r"Doppelbuchstaben|Doppelbuchstabe|Doppelbuchst\."),
     ("tbst", r"Dreifachbuchstaben|Dreifachbuchstabe|Dreifachbuchst\."),
-    ("bst", r"Buchstaben|Buchstabe|Buchst\.|lit\."),
+    ("bst", r"Buchstabens|Buchstaben|Buchstabe|Buchst\.|lit\."),
     ("uabs", r"Unterabsätzen|Unterabsätze|Unterabsatzes|Unterabsatz|Unterabs\."),
     ("abs", r"Absätzen|Absätze|Absatzes|Absatz|Abs\."),
     ("hs", r"Halbsatzes|Halbsätze|Halbsatz|Halbs\.|Hs\."),
@@ -130,7 +130,7 @@ MEASURE_RE = re.compile(
     r"Tonnen|Meter|Zentimeter|Millimeter|Kilometer|Liter|Hektar|Mal|Uhr|"
     r"Personen|Mitglieder|Stimmen|Punkte|Punkten|Grad|kg|g|m|cm|mm|km|t|l|ha|"
     r"Stück|Seiten|Exemplare|Prozentpunkte|DM|Mark)(?![\wäöüß])"
-    r"|\s+vom\s+\d{1,2}\.\s*(?:\d{1,2}\.|[A-ZÄ])"
+    r"|\s+vom\s+\d{1,2}\.\s*(?:\d{1,2}\.|[A-ZÄ])|\s+v\.\s*\d{1,2}\.\s*\d"
     r"|\.\s*(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|"
     r"November|Dezember)\b|\.\d{1,2}\.\d{2,4}")
 
@@ -286,11 +286,15 @@ IVM_BEFORE = re.compile(r"(?:in\s+Verbindung\s+mit|i\.\s?V\.\s?m\.)\s*(?:den|dem
 CONTAINER_WORD = re.compile(r"(?<![\wäöüß])(?:Anlage|Anhang|Anhangs|Gebührenverzeichnis|"
                             r"Kostenverzeichnis|Verzeichnis)(?![\wäöüß])")
 CONTAINER_AFTER = re.compile(r"(?<![\wäöüß])(?:der|des|zur|zum|in|im|aus)\s+(?:Anlage|Anhangs?|"
-                             r"Anhängen|Anlagen)(?![\wäöüß])|Gedankenstrich\s+(?:des|der)\s")
+                             r"Anhängen|Anlagen)(?![\wäöüß])|Gedankenstrich\s+(?:des|der)\s"
+                             r"|(?<![\wäöüß])(?:der|des|dem|im|in)\s+(?:\w+\s+){0,2}[A-ZÄÖÜ][\wäöüß-]*"
+                             r"(?:liste|verzeichnis|verzeichnisses|katalog|katalogs|attest|attests|"
+                             r"urkunde|zeugnis|zeugnisses|formular|formulars|vordruck|vordrucks|"
+                             r"muster|musters|tabelle|nomenklatur|plan|plans|erklärung)(?![\wäöüß])")
 SENT_END_RE = re.compile(r"[.;](?=\s+[A-ZÄÖÜ§„(]|\s*$)")
 LFD_ANY = re.compile(r"laufende[nr]?\s+Nummer|lfd\.\s?Nr\.")
 ABSCHNITT_BEFORE = re.compile(r"(?<![\wäöüß])(?:Abschnitt|Abschnitts|Teil|Teils|Kapitel|Kapitels|"
-                              r"Unterabschnitt|Spalte|Tabelle|Position)\s+[\w.]{1,8}\s*$"
+                              r"Unterabschnitt|Spalte|Tabelle|Position)\s+[\w.]{1,8}\s*(?:unter\s+|in\s+)?$"
                               r"|(?<![\wäöüß])(?:Unterposten|Posten|Aktivposten|Passivposten)\s+$")
 LFD_BEFORE = re.compile(r"(?:laufende[nr]?|lfd\.)\s+$")
 DOC_IMMEDIATE = re.compile(r"(?<![\wäöüß])(?:Gesetz|Gesetzes|Anordnung|Regelung|Richtlinie|"
@@ -301,7 +305,21 @@ DOC_IMMEDIATE = re.compile(r"(?<![\wäöüß])(?:Gesetz|Gesetzes|Anordnung|Regel
                            r"Flurstück|Flurstücke|Flur|Parzelle|Gemarkung|Haus)\s+$")
 REL_CONTAINER_AFTER = re.compile(
     r"\s+(?:des|der)\s+(?!Anlage|Anhang|Absatz|Absatzes|Satz|Satzes|Nummer|Buchstabe|"
-    r"Gesetzes\b|Verordnung\b|Vorschrift\b|Bestimmung\b)[A-ZÄÖÜ][\wäöüß-]+")
+    r"Gesetzes\b|Verordnung\b|Vorschrift\b|Bestimmung\b)[A-ZÄÖÜ][\wäöüß-]+"
+    r"|\s+(?:des|der)\s+(?:von|vom|im|in|zu|zur|zum|unter|nach)\s")
+NOUN_BEFORE_NR = re.compile(r"(?<![\wäöüß])([A-ZÄÖÜ][\wäöüß-]*[\wäöüß]|[A-ZÄÖÜ]|[IVX]+\.?)\s+$")
+NR_PREV_OK = {"Absatz", "Absatzes", "Abs.", "Satz", "Satzes", "Sätze", "Anlage", "Anlagen",
+              "Anhang", "Anhangs", "Artikel", "Artikels", "Art.", "Teil", "Abschnitt",
+              "Abschnitts", "Kapitel", "Buchstabe", "Halbsatz", "Spalte", "Zeile", "Tabelle",
+              "Ziffer", "Gliederungsziffer", "Unterabschnitt", "Unterabsatz", "Absätze",
+              "Absätzen", "Satzes", "Sätzen", "Fällen", "Falle", "Fall", "Maßgabe",
+              # sentence-initial function words
+              "In", "Im", "Nach", "Für", "Bei", "Unter", "Gemäß", "Abweichend",
+              "Entsprechend", "Neben", "Aus", "Mit", "Von", "Vom", "Zu", "Zur", "Zum",
+              "Die", "Der", "Das", "Den", "Dem", "Des", "Ab", "Bis", "Soweit", "Sofern",
+              "Wird", "Ist", "Auf", "Über", "Vor", "Während", "Außer", "Statt", "Anstelle",
+              "Hinsichtlich", "Ausgenommen", "Einschließlich", "Wie", "Als", "Sowie",
+              "Und", "Oder", "Auch", "Nur", "Diese", "Dieser", "Dieses", "Eine", "Ein"}
 STARTER_QUICK = re.compile(r"§|Art\.|Artikel|Anlage|Anl\.|Anhang|Absatz|Abs\.|"
                            r"Satz|Sätze|Nr\.|Nummer|Ziffer|Buchst|Halbs")
 IVM_GAP = re.compile(r"\s*,?\s*(?:auch\s+|jeweils\s+|jeweils\s+auch\s+|und\s+)?"
@@ -1373,6 +1391,12 @@ class Finder:
                 if DOCID_BEFORE.search(before) or EU_NUM_BEFORE.search(before):
                     pos = m.end()
                     continue
+                mn = NOUN_BEFORE_NR.search(before) if kw in ("Nr.", "Nummer", "Nrn.") else None
+                if mn and mn.group(1) not in NR_PREV_OK:
+                    # "Landstraße I. Ordnung Nr. 71", "Totalreservat Nr. 7a",
+                    # "Kontrollratsgesetzes Nr. 5": the number of that thing
+                    pos = m.end()
+                    continue
             elif kw in ("Anhang", "Anlage", "Art.", "Artikel") and NORM_BEFORE.search(before):
                 pos = m.end()
                 continue
@@ -1451,6 +1475,10 @@ class Finder:
                     if fr["unit"] is None:
                         fr["unanchored"] = True
             if rel and (LFD_BEFORE.search(text[max(0, s - 12):s])
+                        or re.search(r"(?<![\wäöüß])dort\s+(?:in|unter|nach)?\s*$",
+                                     text[max(0, s - 16):s])
+                        or (chain_decimal(frames) and seg["utype"] in ("para", "art")
+                            and not seg.get("unitHasDecimal"))
                         or REL_CONTAINER_AFTER.match(text, end)
                         or (ukey in self.unit_lfd and frames[0]["levels"]
                             and frames[0]["levels"][0][0] in ("nr", "bst"))):
@@ -1617,6 +1645,13 @@ class Finder:
                                  r"(?:wird|werden)\s+aufgehoben", s)):
                 spans.append((sm.start(), sm.end()))
         return spans
+
+
+def chain_decimal(frames):
+    """A chain with a decimal Nummer ("Nummern 8.1, 8.2, 15, 19"): table
+    numbering of an Anlage, not the list of a §."""
+    return any(k in ("nr", "abs") and re.match(r"\d+\.\d", v)
+               for fr in frames for k, v in fr["levels"])
 
 
 def big_jump(kind, prev, new):
