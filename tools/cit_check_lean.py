@@ -30,6 +30,18 @@ def main():
     for law in idx["laws"]:
         with open(os.path.join(model, law["slug"] + ".json"), encoding="utf-8") as fh:
             tables[law["slug"]] = GL.Table(json.load(fh), collections.Counter())
+    # designations covered by repealed ranges, as generate_lean.main adds them
+    for slug in sorted(tables):
+        p = os.path.join(refs, slug + ".jsonl")
+        if not os.path.exists(p):
+            continue
+        for line in open(p, encoding="utf-8"):
+            c = GL.classify_ref(json.loads(line), slug, tables, collections.Counter())
+            if c is not None:
+                tables[c[1]].cover(c[2])
+    for t in tables.values():
+        if t.covered:
+            t.finalize()
     agree = collections.Counter()
     examples = collections.defaultdict(list)
     for slug in sorted(tables):
