@@ -24,8 +24,8 @@ Model of one law (JSON):
 Unit:
 {
   "id": 17,                      index in units
-  "type": "para" | "art" | "anlage" | "praeambel" | "eingangsformel"
-          | "schlussformel" | "inhalt" | "other",
+  "type": "para" | "art" | "anlage" | "anhang" | "praeambel"
+          | "eingangsformel" | "schlussformel" | "inhalt" | "other",
   "label": "823",                normalised designation ("" if none)
   "labels": ["3","4","5","6"],   every designation this unit covers
                                  (ranges "§§ 3 bis 6" expanded when
@@ -40,15 +40,25 @@ Unit:
                                  restart per Artikel (EGBGB Art 229 § 6);
                                  both: "Anlage 1 > Art 2"
   "absaetze": [ Abs, ... ],
-  "footnotes": "plain text" | ""
+  "footnotes": "plain text" | "",        <fussnoten> (editorial notes)
+  "textFootnotes": "plain text" | ""     <Footnotes> inside <text>
 }
+The law also has "footnotes": the head norm's <fussnoten>
+("(+++ Textnachweis ... +++)" notes on the whole law).
 A <norm> that is a heading (<gliederungseinheit>) is a unit as well when
 it carries text or an <enbez>: "Art 3" of the EGBGB is printed as a
 heading with the article's text (unit "Art 3", title from the heading),
 "Art 229" + "§ 1" is a heading and the first § under it in one norm
 (unit "§ 1", the heading in its ctx).
 Abs: {"label": "1" | "", "labels": ["1"] | ["2","3","4"] | [],
-     "text": "...", "items": [Item, ...]}
+     "text": "...", "items": [Item, ...],
+     "continued": 2,        (only if) unnumbered paragraphs after the
+                            numbered one that were merged into it
+     "satzMax": 3 | null}   highest official sentence number
+                            (<SUP class="Rec">) in the Absatz, if printed
+Text: block elements (table cells, list labels, paragraphs) are
+separated by one space; <SUP class="Rec"> sentence numbers are left
+out of the text.
 Item: {"label": "1" | "a" | "aa", "labels": ["1"] | ["3","4","5","6"],
        "text": "...", "items": [...]}  ("3. bis 6. (weggefallen)" is one
        item with label "3" and labels 3 to 6)
@@ -78,21 +88,49 @@ def data_dir():
         "~/Documents/coding/lean-german-law-data")
 
 
-def text_of(el):
-    """All text inside el, whitespace-normalised, BR -> space."""
+# Block-level elements: their text is separated by a space from its
+# neighbours. Without this, table cells run together ("§ 5" + "12" in the
+# next cell read as "§ 512", "KWG" + "nach" as "KWGnach").
+BLOCK_TAGS = {"BR", "P", "DT", "DD", "LA", "entry", "row", "Title",
+              "Subtitle", "pre", "Footnote", "table", "DL", "TOC", "Ident"}
+
+
+def is_satz_number(e):
+    """<SUP class="Rec">2</SUP>: an official sentence number (EStG, KStG
+    and others print them). Not legal text: kept out of "text" and
+    counted in the Absatz's "satzMax"."""
+    return e.tag == "SUP" and e.get("class") == "Rec"
+
+
+def satz_max(el):
+    nums = [int(x.text) for x in el.iter("SUP")
+            if is_satz_number(x) and (x.text or "").strip().isdigit()]
+    return max(nums) if nums else None
+
+
+def text_of(el, skip=()):
+    """All text inside el, whitespace-normalised. Block elements and
+    footnote superscripts are separated by spaces; sentence numbers are
+    left out. Children whose tag is in `skip` are left out."""
     if el is None:
         return ""
     parts = []
 
     def walk(e):
-        if e.tag in ("BR",):
+        if is_satz_number(e):
+            parts.append(" ")
+            return
+        if e.tag in BLOCK_TAGS or e.tag == "SUP":
             parts.append(" ")
         if e.text:
             parts.append(e.text)
         for c in e:
-            walk(c)
+            if c.tag not in skip:
+                walk(c)
             if c.tail:
                 parts.append(c.tail)
+        if e.tag in BLOCK_TAGS:
+            parts.append(" ")
     walk(el)
     return re.sub(r"\s+", " ", "".join(parts)).strip()
 
@@ -101,7 +139,7 @@ def norm_label(s):
     """'§ 823' -> '823', 'Art 74' -> '74', '§ 5a' -> '5a'."""
     s = re.sub(r"\s+", " ", s or "").strip()
     s = re.sub(r"^\(X+\)\s*", "", s)
-    s = re.sub(r"^(§§?|Artikel|Art\.?|Anlagen|Anlage|Anl\.?)\s*", "", s)
+    s = re.sub(r"^(§§?|Artikel|Art\.?|Anlagen|Anlage|Anl\.?|Anhänge|Anhang)\s*", "", s)
     # repeated prefixes inside ranges and lists: "1 bis Art 7" -> "1 bis 7"
     s = re.sub(r"((?:\bbis|\bund|\bu\.|,)\s*)(§§?|Artikel|Art\.?|Anlagen|Anlage|Anl\.?)\s*"
                r"(?=[0-9IVX])", r"\1", s)
@@ -119,6 +157,8 @@ def unit_type(enbez):
         return "art"
     if re.match(r"^(Anlage|Anl\.)", e2):
         return "anlage"
+    if re.match(r"^Anh(ang|änge)\b", e2):
+        return "anhang"
     if e2.startswith("Präambel"):
         return "praeambel"
     if e2.startswith("Eingangsformel"):
@@ -260,7 +300,10 @@ def split_nested(el):
             nested.extend(parse_dl(e))
             parts.append(" … ")
             return
-        if e.tag == "BR":
+        if is_satz_number(e):
+            parts.append(" ")
+            return
+        if e.tag in BLOCK_TAGS or e.tag == "SUP":
             parts.append(" ")
         if e.text:
             parts.append(e.text)
@@ -268,6 +311,8 @@ def split_nested(el):
             walk(c, False)
             if c.tail:
                 parts.append(c.tail)
+        if e.tag in BLOCK_TAGS and not top:
+            parts.append(" ")
     walk(el, True)
     return re.sub(r"\s+", " ", "".join(parts)).strip(), nested
 
@@ -283,12 +328,27 @@ def parse_content(content):
     out = []
     if content is None:
         return out
+
+    def add(a):
+        # A paragraph without "(n)" after a numbered Absatz continues that
+        # Absatz (text after a list or table, a table inside the Absatz).
+        prev = out[-1] if out else None
+        if prev is not None and prev["label"] and not a["label"]:
+            prev["text"] = (prev["text"] + " " + a["text"]).strip()
+            prev["fulltext"] = (prev["fulltext"] + " " + a["fulltext"]).strip()
+            prev["items"] = prev["items"] + a["items"]
+            sm = [x for x in (prev.get("satzMax"), a.get("satzMax")) if x]
+            prev["satzMax"] = max(sm) if sm else None
+            prev["continued"] = prev.get("continued", 0) + 1
+            return
+        out.append(a)
     for p in content:
         if p.tag not in ("P",):
             # tables, pre etc. are kept as unlabelled text
             t = text_of(p)
             if t:
-                out.append({"label": "", "labels": [], "text": t, "items": [], "fulltext": t})
+                add({"label": "", "labels": [], "text": t, "items": [], "fulltext": t,
+                     "satzMax": satz_max(p)})
             continue
         own, nested = split_nested(p)
         full = text_of(p)
@@ -306,8 +366,8 @@ def parse_content(content):
             full = ABS_RE.sub("", full, count=1)
         if not own and not nested and not label:
             continue
-        out.append({"label": label, "labels": labels, "text": own, "items": nested,
-                    "fulltext": full})
+        add({"label": label, "labels": labels, "text": own, "items": nested,
+             "fulltext": full, "satzMax": satz_max(p)})
     return out
 
 
@@ -345,6 +405,8 @@ def parse_file(path, slug, root=None):
         "stand": [{"typ": s.findtext("standtyp"), "text": text_of(s.find("standkommentar"))}
                   for s in head.findall("standangabe")],
         "preambleText": text_of(norms[0].find("textdaten/text")),
+        # notes on the whole law: "(+++ Textnachweis ... +++)" etc.
+        "footnotes": text_of(norms[0].find("textdaten/fussnoten")),
     }
     law["kind"] = law_kind(law["title"], law["jurabk"])
     units = []
@@ -386,7 +448,7 @@ def parse_file(path, slug, root=None):
         content = n.find("textdaten/text/Content")
         absaetze = parse_content(content)
         if content is None:
-            t = text_of(n.find("textdaten/text"))
+            t = text_of(n.find("textdaten/text"), skip=("Footnotes",))
             if t:
                 absaetze = [{"label": "", "labels": [], "text": t, "items": [],
                              "fulltext": t}]
@@ -408,8 +470,8 @@ def parse_file(path, slug, root=None):
             "id": len(units),
             "doknr": n.get("doknr"),
             "type": ut,
-            "label": norm_label(enbez) if ut in ("para", "art", "anlage") else "",
-            "labels": expand_labels(enbez) if ut in ("para", "art", "anlage") else [],
+            "label": norm_label(enbez) if ut in ("para", "art", "anlage", "anhang") else "",
+            "labels": expand_labels(enbez) if ut in ("para", "art", "anlage", "anhang") else [],
             "enbez": enbez,
             "title": title,
             "repealed": repealed,
@@ -417,6 +479,9 @@ def parse_file(path, slug, root=None):
             "anlageCtx": anlage if ut != "anlage" else None,
             "absaetze": absaetze,
             "footnotes": text_of(n.find("textdaten/fussnoten")),
+            # footnotes printed inside the text (<Footnotes> next to
+            # <Content>): "Amtlicher Hinweis", pending amendments
+            "textFootnotes": text_of(n.find("textdaten/text/Footnotes")),
             "_art": arts[-1] if arts and ut == "para" else None,
         }
         units.append(u)
