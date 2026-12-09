@@ -1,0 +1,980 @@
+{
+ "method": "Independent reading of a seeded stratified sample (seed 20261213); each field judged right / wrong / debatable against the GII text. 'Strict' counts only 'right' as right; 'lenient' counts 'debatable' as right. Intervals: Wilson score, 95 %.",
+ "n_rules": 45,
+ "overall": {
+  "strict": {
+   "all_fields": {
+    "right": 35,
+    "n": 45,
+    "share": 0.7778,
+    "wilson95": [
+     0.6373,
+     0.8746
+    ]
+   },
+   "per_field": {
+    "kind": {
+     "right": 43,
+     "n": 45,
+     "share": 0.9556,
+     "wilson95": [
+      0.8517,
+      0.9877
+     ]
+    },
+    "statement": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "conditions": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "consequence": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "addressee": {
+     "right": 44,
+     "n": 45,
+     "share": 0.9778,
+     "wilson95": [
+      0.8843,
+      0.9961
+     ]
+    },
+    "edges": {
+     "right": 36,
+     "n": 45,
+     "share": 0.8,
+     "wilson95": [
+      0.6618,
+      0.891
+     ]
+    }
+   }
+  },
+  "lenient": {
+   "all_fields": {
+    "right": 41,
+    "n": 45,
+    "share": 0.9111,
+    "wilson95": [
+     0.7927,
+     0.9649
+    ]
+   },
+   "per_field": {
+    "kind": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "statement": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "conditions": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "consequence": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "addressee": {
+     "right": 45,
+     "n": 45,
+     "share": 1.0,
+     "wilson95": [
+      0.9213,
+      1.0
+     ]
+    },
+    "edges": {
+     "right": 41,
+     "n": 45,
+     "share": 0.9111,
+     "wilson95": [
+      0.7927,
+      0.9649
+     ]
+    }
+   }
+  },
+  "counts": {
+   "kind": {
+    "right": 43,
+    "debatable": 2,
+    "wrong": 0
+   },
+   "statement": {
+    "right": 45,
+    "debatable": 0,
+    "wrong": 0
+   },
+   "conditions": {
+    "right": 45,
+    "debatable": 0,
+    "wrong": 0
+   },
+   "consequence": {
+    "right": 45,
+    "debatable": 0,
+    "wrong": 0
+   },
+   "addressee": {
+    "right": 44,
+    "debatable": 1,
+    "wrong": 0
+   },
+   "edges": {
+    "right": 36,
+    "debatable": 5,
+    "wrong": 4
+   }
+  }
+ },
+ "per_law": {
+  "gg": {
+   "strict": {
+    "all_fields": {
+     "right": 20,
+     "n": 25,
+     "share": 0.8,
+     "wilson95": [
+      0.6087,
+      0.9114
+     ]
+    },
+    "per_field": {
+     "kind": {
+      "right": 24,
+      "n": 25,
+      "share": 0.96,
+      "wilson95": [
+       0.8046,
+       0.9929
+      ]
+     },
+     "statement": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "conditions": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "consequence": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "addressee": {
+      "right": 24,
+      "n": 25,
+      "share": 0.96,
+      "wilson95": [
+       0.8046,
+       0.9929
+      ]
+     },
+     "edges": {
+      "right": 20,
+      "n": 25,
+      "share": 0.8,
+      "wilson95": [
+       0.6087,
+       0.9114
+      ]
+     }
+    }
+   },
+   "lenient": {
+    "all_fields": {
+     "right": 23,
+     "n": 25,
+     "share": 0.92,
+     "wilson95": [
+      0.7503,
+      0.9778
+     ]
+    },
+    "per_field": {
+     "kind": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "statement": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "conditions": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "consequence": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "addressee": {
+      "right": 25,
+      "n": 25,
+      "share": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "edges": {
+      "right": 23,
+      "n": 25,
+      "share": 0.92,
+      "wilson95": [
+       0.7503,
+       0.9778
+      ]
+     }
+    }
+   },
+   "counts": {
+    "kind": {
+     "right": 24,
+     "debatable": 1,
+     "wrong": 0
+    },
+    "statement": {
+     "right": 25,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "conditions": {
+     "right": 25,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "consequence": {
+     "right": 25,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "addressee": {
+     "right": 24,
+     "debatable": 1,
+     "wrong": 0
+    },
+    "edges": {
+     "right": 20,
+     "debatable": 3,
+     "wrong": 2
+    }
+   }
+  },
+  "bgb": {
+   "strict": {
+    "all_fields": {
+     "right": 6,
+     "n": 10,
+     "share": 0.6,
+     "wilson95": [
+      0.3127,
+      0.8318
+     ]
+    },
+    "per_field": {
+     "kind": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "statement": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "conditions": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "consequence": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "addressee": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "edges": {
+      "right": 6,
+      "n": 10,
+      "share": 0.6,
+      "wilson95": [
+       0.3127,
+       0.8318
+      ]
+     }
+    }
+   },
+   "lenient": {
+    "all_fields": {
+     "right": 8,
+     "n": 10,
+     "share": 0.8,
+     "wilson95": [
+      0.4902,
+      0.9433
+     ]
+    },
+    "per_field": {
+     "kind": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "statement": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "conditions": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "consequence": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "addressee": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "edges": {
+      "right": 8,
+      "n": 10,
+      "share": 0.8,
+      "wilson95": [
+       0.4902,
+       0.9433
+      ]
+     }
+    }
+   },
+   "counts": {
+    "kind": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "statement": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "conditions": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "consequence": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "addressee": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "edges": {
+     "right": 6,
+     "debatable": 2,
+     "wrong": 2
+    }
+   }
+  },
+  "stgb": {
+   "strict": {
+    "all_fields": {
+     "right": 9,
+     "n": 10,
+     "share": 0.9,
+     "wilson95": [
+      0.5958,
+      0.9821
+     ]
+    },
+    "per_field": {
+     "kind": {
+      "right": 9,
+      "n": 10,
+      "share": 0.9,
+      "wilson95": [
+       0.5958,
+       0.9821
+      ]
+     },
+     "statement": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "conditions": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "consequence": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "addressee": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "edges": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     }
+    }
+   },
+   "lenient": {
+    "all_fields": {
+     "right": 10,
+     "n": 10,
+     "share": 1.0,
+     "wilson95": [
+      0.7225,
+      1.0
+     ]
+    },
+    "per_field": {
+     "kind": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "statement": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "conditions": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "consequence": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "addressee": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "edges": {
+      "right": 10,
+      "n": 10,
+      "share": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     }
+    }
+   },
+   "counts": {
+    "kind": {
+     "right": 9,
+     "debatable": 1,
+     "wrong": 0
+    },
+    "statement": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "conditions": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "consequence": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "addressee": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    },
+    "edges": {
+     "right": 10,
+     "debatable": 0,
+     "wrong": 0
+    }
+   }
+  }
+ },
+ "implicit_edge_rules": {
+  "strict": {
+   "all_fields": {
+    "right": 15,
+    "n": 22,
+    "share": 0.6818,
+    "wilson95": [
+     0.4732,
+     0.8364
+    ]
+   },
+   "per_field": {
+    "kind": {
+     "right": 20,
+     "n": 22,
+     "share": 0.9091,
+     "wilson95": [
+      0.7219,
+      0.9747
+     ]
+    },
+    "statement": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "conditions": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "consequence": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "addressee": {
+     "right": 21,
+     "n": 22,
+     "share": 0.9545,
+     "wilson95": [
+      0.782,
+      0.9919
+     ]
+    },
+    "edges": {
+     "right": 16,
+     "n": 22,
+     "share": 0.7273,
+     "wilson95": [
+      0.5185,
+      0.8685
+     ]
+    }
+   }
+  },
+  "lenient": {
+   "all_fields": {
+    "right": 19,
+    "n": 22,
+    "share": 0.8636,
+    "wilson95": [
+     0.6667,
+     0.9525
+    ]
+   },
+   "per_field": {
+    "kind": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "statement": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "conditions": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "consequence": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "addressee": {
+     "right": 22,
+     "n": 22,
+     "share": 1.0,
+     "wilson95": [
+      0.8513,
+      1.0
+     ]
+    },
+    "edges": {
+     "right": 19,
+     "n": 22,
+     "share": 0.8636,
+     "wilson95": [
+      0.6667,
+      0.9525
+     ]
+    }
+   }
+  },
+  "counts": {
+   "kind": {
+    "right": 20,
+    "debatable": 2,
+    "wrong": 0
+   },
+   "statement": {
+    "right": 22,
+    "debatable": 0,
+    "wrong": 0
+   },
+   "conditions": {
+    "right": 22,
+    "debatable": 0,
+    "wrong": 0
+   },
+   "consequence": {
+    "right": 22,
+    "debatable": 0,
+    "wrong": 0
+   },
+   "addressee": {
+    "right": 21,
+    "debatable": 1,
+    "wrong": 0
+   },
+   "edges": {
+    "right": 16,
+    "debatable": 3,
+    "wrong": 3
+   }
+  }
+ },
+ "wrong_fields": [
+  {
+   "id": "GG-14-2",
+   "field": "edges",
+   "note": "verfassungsschranke means 'limit stated by the constitution itself, no statute needed'. On the prevailing reading Abs. 2 does not limit property without a statute; it guides the legislature under Abs. 1 S. 2. This also contradicts the rule's own consequence. Correct: an edge to GG-14-1-2 (the Inhalts- und Schrankenbestimmung it directs), e.g. verweis or nachMassgabe, explicit = False; not a verfassungsschranke on GG-14-1-1."
+  },
+  {
+   "id": "GG-19-3",
+   "field": "edges",
+   "note": "No edge, though the text creates a relation: 'Die Grundrechte gelten auch für ...' extends every Grundrecht to domestic legal persons. Correct: E('entsprechend', O('the basic rights (Art. 1 to 19 GG)'), 'Die Grundrechte gelten auch für inländische juristische Personen'), explicit = True, as GG-1-3 and GG-94-1-4a do for the same class."
+  },
+  {
+   "id": "BGB-253-1",
+   "field": "edges",
+   "note": "Wrong target. § 253 Abs. 1 bars 'Entschädigung in Geld' (compensation, § 251), not the sum needed for restoration under § 249 Abs. 2 S. 1, which is a form of restitution and recoverable for non-pecuniary interests too (prevailing view). The encoding's own note names § 251. Correct: E('beschraenkt', P('bgb', 'para', '251', ''), 'Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen', explicit=False); § 251 is already in EXTRA_UNITS."
+  },
+  {
+   "id": "BGB-827-1",
+   "field": "edges",
+   "note": "Incomplete. §§ 827, 828 govern every liability that rests on the defendant's fault, including the presumed own fault of the principal under § 831 (the principal must be verschuldensfähig; the helper need not be). Correct: add haftungsausschluss edges (explicit = False) to BGB-831-1-1 and BGB-831-2. The encoding's reason, that the principal does not himself 'Schaden zufügen', reads the words too narrowly."
+  }
+ ],
+ "debatable_fields": [
+  {
+   "id": "GG-13-4-1",
+   "field": "edges",
+   "note": "Target and rel are defensible (Abs. 4 is usually counted among the qualified limits of Art. 13). But the words that qualify the limit are the purpose clause 'Zur Abwehr dringender Gefahren für die öffentliche Sicherheit'; 'nur auf Grund richterlicher Anordnung' is a procedural safeguard, and Abs. 4 names no statute, so calling it a statutory reservation rests on the general Vorbehalt des Gesetzes, not on these words."
+  },
+  {
+   "id": "GG-14-2",
+   "field": "kind",
+   "note": "Text-literal reading ('Eigentum verpflichtet') gives a duty; the prevailing reading (BVerfGE 37, 132; 52, 1) treats Abs. 2 as a directive to the legislature for the Inhalts- und Schrankenbestimmung, closer to a principle than to an owner's duty."
+  },
+  {
+   "id": "GG-14-2",
+   "field": "addressee",
+   "note": "Literally the owner; on the prevailing reading the legislature (and courts interpreting statutes), which the rule's own consequence presupposes."
+  },
+  {
+   "id": "GG-16-1-2",
+   "field": "edges",
+   "note": "A qualified reservation is right for loss (Verlust) of citizenship, but the target GG-16-1-1 is stated as the ban on deprivation (Entziehung), which on the prevailing reading (BVerfGE 116, 24) is absolute and not subject to S. 2. The edge makes the Entziehungsverbot look limitable by statute; a target 'protection of citizenship against loss' or a note would be needed."
+  },
+  {
+   "id": "GG-16a-5",
+   "field": "edges",
+   "note": "Rel and words are right, but 'Die Absätze 1 bis 4' covers every rule of Abs. 1-4 and the edges reach only the first rule of Abs. 2 (GG-16a-2-1); GG-16a-2-2 and GG-16a-2-3 are missing."
+  },
+  {
+   "id": "BGB-249-2-2",
+   "field": "edges",
+   "note": "Target (Abs. 2 S. 1) and rel beschraenkt are right, but the quoted words 'der nach Satz 1 erforderliche Geldbetrag' only name the target; the words that narrow it are 'schließt ... die Umsatzsteuer nur mit ein, wenn und soweit sie tatsächlich angefallen ist'."
+  },
+  {
+   "id": "BGB-827-2-1",
+   "field": "edges",
+   "note": "ausnahme to S. 1 is right. The fiktion edge to § 823 Abs. 2 holds only for protective statutes that can be breached negligently; deemed negligence does not satisfy a Schutzgesetz that requires intent, and the edge's note ('deemed negligence supplies it') overstates. By the reasoning under BGB-827-1, § 831 would also be a target."
+  },
+  {
+   "id": "StGB-16-1-1",
+   "field": "kind",
+   "note": "The sentence delimits intent negatively (it is the counterpart to the unwritten definition of Vorsatz); `definition` fits at least as well as `exception`. The rule's own edge note says it is not an exception to § 15."
+  }
+ ],
+ "theorems": {
+  "n": 33,
+  "counts": {
+   "right": 23,
+   "debatable": 9,
+   "wrong": 1
+  },
+  "wrong_or_debatable": [
+   {
+    "law": "GG",
+    "theorem": "grundrechte_eq",
+    "verdict": "debatable",
+    "note": "The 35 'right' rules of section I are a defensible list but involve choices: Art. 1 Abs. 1 counted as a Grundrecht (BVerfG yes, part of the literature no); Art. 6 Abs. 5 encoded as a duty although BVerfG treats it as a special equality right (BVerfGE 25, 167); Art. 12 Abs. 3 counted as a right of its own and Art. 7 Abs. 3 S. 3 as a right. The count depends on the granularity of the rules."
+   },
+   {
+    "law": "GG",
+    "theorem": "with_statutory_reservation",
+    "verdict": "debatable",
+    "note": "Holds for 2-2-1, 2-2-2, 5-1-1, 5-1-2, 6-2-1, 8-1, 10-1, 11-1, 12-1-1 (single-right reading), 13-1, 14-1-1, 16-2-1, 17 (via Art. 17a). Disputed entries: GG-6-1 (Art. 6 Abs. 1 is usually classed as vorbehaltlos; Art. 6 Abs. 3 is the qualified reservation of the parental right, though its words 'von der Familie getrennt' support the encoding); GG-16-1-1 (the Entziehungsverbot of S. 1 is absolute; S. 2 reserves only loss (Verlust)); GG-16a-1 (Abs. 2-5 are usually read as constitutional limits of a vorbehaltlos right, Abs. 3 does call for a statute); GG-7-4-1 (Genehmigung and Landesgesetze, defensible)."
+   },
+   {
+    "law": "GG",
+    "theorem": "without_statutory_reservation",
+    "verdict": "debatable",
+    "note": "Position taken: Art. 2 Abs. 1 is vorbehaltlos because the text does not say 'durch Gesetz'. On the prevailing reading (BVerfGE 6, 32) 'verfassungsmäßige Ordnung' is every constitutional statute, so Art. 2 Abs. 1 works as a general Gesetzesvorbehalt; listing it as vorbehaltlos is the minority/text-literal position. Art. 4 Abs. 1, 2 listed as vorbehaltlos: follows BVerfG (Art. 136 Abs. 1 WRV not a reservation), disputed by part of the literature and BVerwG. Art. 5 Abs. 3 vorbehaltlos: settled (Mephisto). GG-6-1 and GG-16-1-1 belong here on the usual classification (see previous claim). Equality rights (Art. 3) fit neither class."
+   },
+   {
+    "law": "GG",
+    "theorem": "constitutionally_limited_only",
+    "verdict": "debatable",
+    "note": "Lists Art. 2 Abs. 1 as limited by the constitution only; on the prevailing reading its Schrankentrias includes every constitutional statute (see above). Leaves out Art. 19 Abs. 4 S. 1, which Art. 10 Abs. 2 S. 2 limits directly (encoded as 'abweichend', which the query does not count), and Art. 12 Abs. 3, whose own sentence carries its limit. Art. 5 Abs. 3, Art. 9 Abs. 1 (Art. 9 Abs. 2) and Art. 12 Abs. 2 are right."
+   },
+   {
+    "law": "GG",
+    "theorem": "eternity_not_on_other_grundrechte",
+    "verdict": "debatable",
+    "note": "True of direct textual targets. In law Art. 79 Abs. 3 also protects the human-dignity core of the other Grundrechte via Art. 1 Abs. 1 and 3 (BVerfGE 109, 279 tested Art. 13 Abs. 3 against Art. 79 Abs. 3); read as 'no other Grundrecht is entrenched' the claim is too strong."
+   },
+   {
+    "law": "GG",
+    "theorem": "forfeitable",
+    "verdict": "debatable",
+    "note": "The Articles are right, but the targets are coarser than the forfeitable rights: GG-5-3-1 covers art, science and research, only Lehrfreiheit is forfeitable; GG-14-1-1 covers the right of inheritance, only Eigentum is listed; GG-5-1-1 includes the freedom of information, which is not 'Freiheit der Meinungsäußerung'. Whether Art. 9 Abs. 3 is included is open (the rule notes it)."
+   },
+   {
+    "law": "GG",
+    "theorem": "schranken_schranken_general",
+    "verdict": "debatable",
+    "note": "Art. 19 Abs. 1 (only for statutory reservations) and Abs. 2 (every limitation) are general, and the Zensurverbot targets Art. 5 Abs. 2: right. As a statement of which provisions are Schranken-Schranken it is incomplete: the Junktimklausel of Art. 14 Abs. 3 S. 2, 'soweit rechtsstaatliche Grundsätze gewahrt sind' in Art. 16 Abs. 2 S. 2 and Art. 12a Abs. 2 S. 2-3 are commonly read as such; the encoding carries them as conditions of qualified reservations."
+   },
+   {
+    "law": "BGB",
+    "theorem": "no_exclusion_831",
+    "verdict": "wrong",
+    "note": "Wrong in law. § 831 is liability for the principal's own (presumed) fault in selection and supervision; the principal must be verschuldensfähig, so § 827 S. 1 and § 828 Abs. 1 and 3 exclude his liability (prevailing view; the helper's capacity is irrelevant). Correct: sourcesOf .haftungsausschluss 'BGB-831-1-1' = ['BGB-827-1', 'BGB-828-1', 'BGB-828-3'] (§ 828 Abs. 2 arguably not, since it concerns the child's own conduct in traffic); same for BGB-831-2."
+   },
+   {
+    "law": "BGB",
+    "theorem": "restorable_by_827",
+    "verdict": "debatable",
+    "note": "Right that deemed negligence cannot supply the intent § 826 requires. Over-general for § 823 Abs. 2: where the protective statute requires intent (e.g. a criminal offence of intent), deemed negligence does not restore liability; § 827 S. 2 restores § 823 Abs. 2 only for Schutzgesetze that negligence can breach."
+   },
+   {
+    "law": "BGB",
+    "theorem": "fiction_edges_match",
+    "verdict": "debatable",
+    "note": "Same reservation as restorable_by_827 for § 823 Abs. 2."
+   }
+  ]
+ }
+}

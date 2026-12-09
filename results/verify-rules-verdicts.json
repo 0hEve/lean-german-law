@@ -1,0 +1,1690 @@
+{
+ "about": "Independent second reading of the rules pilot. One verdict per field (kind, statement, conditions, consequence, addressee, edges) per sampled rule, judged against the GII text of the provision and of the provisions its edges point to; one verdict per combination theorem claim (Rules/*.lean). 'wrong' notes give the correct value. Written without reading results/rules-second-reading.json or results/rules-summary.json.",
+ "rules": [
+  {
+   "id": "GG-1-3",
+   "law": "gg",
+   "stratum": "kind:duty",
+   "has_implicit_edge": false,
+   "reading": "Art. 1 Abs. 3 binds all three powers to the Grundrechte that follow.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "A binding of state power: duty."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'Die nachfolgenden Grundrechte' names Art. 2 to 19 as a class; Target.other is apt."
+    }
+   }
+  },
+  {
+   "id": "GG-3-2-2",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 3 Abs. 2 S. 2, the Förderauftrag of 1994.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "A binding state mandate (Staatsziel); duty is defensible, it states no individual claim, as the consequence says."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'Gleichberechtigung' takes up 'gleichberechtigt' of S. 1; not a citation, so explicit = False is correct."
+    }
+   }
+  },
+  {
+   "id": "GG-5-1-2",
+   "law": "gg",
+   "stratum": "kind:right",
+   "has_implicit_edge": false,
+   "reading": "Art. 5 Abs. 1 S. 2, press and broadcast freedom.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Limits in Abs. 2 are correctly noted."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "GG-5-1-3",
+   "law": "gg",
+   "stratum": "kind:prohibition",
+   "has_implicit_edge": true,
+   "reading": "Art. 5 Abs. 1 S. 3, Zensurverbot.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "A ban on the state, not a separate right: prohibition fits."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Vorzensur reading (BVerfGE 33, 52) correctly stated."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Schranken-Schranke for the allgemeine Gesetze of Abs. 2 is the settled reading; the text does not name Abs. 2, so explicit = False is correct."
+    }
+   }
+  },
+  {
+   "id": "GG-5-3-2",
+   "law": "gg",
+   "stratum": "kind:limitation",
+   "has_implicit_edge": false,
+   "reading": "Art. 5 Abs. 3 S. 2, Treueklausel.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Read as a limit stated by the constitution itself on Lehrfreiheit."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "The words name 'Die Freiheit der Lehre' of S. 1; verfassungsschranke fits."
+    }
+   }
+  },
+  {
+   "id": "GG-7-3-2",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 7 Abs. 3 S. 2, religious instruction according to the tenets of the community.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "A duty of the state as provider of religious instruction; also read as a right of the religious communities. Defensible."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'staatliches Aufsichtsrecht' is the school supervision of Abs. 1; the text does not cite it, explicit = False is correct."
+    }
+   }
+  },
+  {
+   "id": "GG-7-6",
+   "law": "gg",
+   "stratum": "kind:prohibition",
+   "has_implicit_edge": false,
+   "reading": "Art. 7 Abs. 6.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "GG-9-3-2",
+   "law": "gg",
+   "stratum": "kind:sanction",
+   "has_implicit_edge": false,
+   "reading": "Art. 9 Abs. 3 S. 2, direct third-party effect of Koalitionsfreiheit.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Nullity and unlawfulness are the legal consequence; sanction is apt."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Binds private parties (unmittelbare Drittwirkung)."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'dieses Recht' points to S. 1."
+    }
+   }
+  },
+  {
+   "id": "GG-12-1-2",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 12 Abs. 1 S. 2, Regelungsvorbehalt.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Gesetzesvorbehalt for the single Berufsfreiheit (BVerfGE 7, 377); the words speak of Berufsausübung only, so explicit = False is right and the note says so."
+    }
+   }
+  },
+  {
+   "id": "GG-12a-1",
+   "law": "gg",
+   "stratum": "kind:power",
+   "has_implicit_edge": true,
+   "reading": "Art. 12a Abs. 1, Wehrpflicht.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Empowers the (federal) legislature to impose service."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Art. 12a is the special rule to Art. 12 Abs. 2; the trigger 'verpflichtet werden' only marks the compulsion, which is acceptable for an edge flagged explicit = False."
+    }
+   }
+  },
+  {
+   "id": "GG-12a-2-1",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 12a Abs. 2 S. 1, Ersatzdienst.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "The words repeat Art. 4 Abs. 3 S. 1 ('Kriegsdienst mit der Waffe', 'Gewissen'); verweis with explicit = False is correct."
+    }
+   }
+  },
+  {
+   "id": "GG-13-3-1",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 13 Abs. 3 S. 1, acoustic surveillance for prosecution (großer Lauschangriff).",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "All five elements of S. 1 are listed; Satz 2-4 are separate rules."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Qualified reservation on Art. 13 Abs. 1; the quoted words carry the statutory element ('durch Gesetz einzeln bestimmte')."
+    }
+   }
+  },
+  {
+   "id": "GG-13-4-1",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 13 Abs. 4 S. 1, preventive surveillance.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "'acute' for 'dringend' is loose ('urgent'), not wrong."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "debatable",
+     "note": "Target and rel are defensible (Abs. 4 is usually counted among the qualified limits of Art. 13). But the words that qualify the limit are the purpose clause 'Zur Abwehr dringender Gefahren für die öffentliche Sicherheit'; 'nur auf Grund richterlicher Anordnung' is a procedural safeguard, and Abs. 4 names no statute, so calling it a statutory reservation rests on the general Vorbehalt des Gesetzes, not on these words."
+    }
+   }
+  },
+  {
+   "id": "GG-13-5-1",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 13 Abs. 5 S. 1, surveillance to protect officers.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Limit for a named end (protection of deployed persons) with a statutorily designated body; qualifiziert, explicit = False, is defensible."
+    }
+   }
+  },
+  {
+   "id": "GG-14-2",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 14 Abs. 2, Sozialbindung.",
+   "fields": {
+    "kind": {
+     "verdict": "debatable",
+     "note": "Text-literal reading ('Eigentum verpflichtet') gives a duty; the prevailing reading (BVerfGE 37, 132; 52, 1) treats Abs. 2 as a directive to the legislature for the Inhalts- und Schrankenbestimmung, closer to a principle than to an owner's duty."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Correctly says it shapes the limits the legislature may set."
+    },
+    "addressee": {
+     "verdict": "debatable",
+     "note": "Literally the owner; on the prevailing reading the legislature (and courts interpreting statutes), which the rule's own consequence presupposes."
+    },
+    "edges": {
+     "verdict": "wrong",
+     "note": "verfassungsschranke means 'limit stated by the constitution itself, no statute needed'. On the prevailing reading Abs. 2 does not limit property without a statute; it guides the legislature under Abs. 1 S. 2. This also contradicts the rule's own consequence. Correct: an edge to GG-14-1-2 (the Inhalts- und Schrankenbestimmung it directs), e.g. verweis or nachMassgabe, explicit = False; not a verfassungsschranke on GG-14-1-1."
+    }
+   }
+  },
+  {
+   "id": "GG-16-1-2",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 16 Abs. 1 S. 2, Verlust der Staatsangehörigkeit.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "debatable",
+     "note": "A qualified reservation is right for loss (Verlust) of citizenship, but the target GG-16-1-1 is stated as the ban on deprivation (Entziehung), which on the prevailing reading (BVerfGE 116, 24) is absolute and not subject to S. 2. The edge makes the Entziehungsverbot look limitable by statute; a target 'protection of citizenship against loss' or a note would be needed."
+    }
+   }
+  },
+  {
+   "id": "GG-16a-2-3",
+   "law": "gg",
+   "stratum": "kind:permission",
+   "has_implicit_edge": false,
+   "reading": "Art. 16a Abs. 2 S. 3.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'In den Fällen des Satzes 1' names S. 1."
+    }
+   }
+  },
+  {
+   "id": "GG-16a-5",
+   "law": "gg",
+   "stratum": "kind:exception",
+   "has_implicit_edge": false,
+   "reading": "Art. 16a Abs. 5, treaty opening clause.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "'stehen ... nicht entgegen' is an opening clause; exception is defensible."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "debatable",
+     "note": "Rel and words are right, but 'Die Absätze 1 bis 4' covers every rule of Abs. 1-4 and the edges reach only the first rule of Abs. 2 (GG-16a-2-1); GG-16a-2-2 and GG-16a-2-3 are missing."
+    }
+   }
+  },
+  {
+   "id": "GG-18-1",
+   "law": "gg",
+   "stratum": "kind:sanction",
+   "has_implicit_edge": false,
+   "reading": "Art. 18 S. 1, Verwirkung.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Includes the declaration by the Court (S. 2), which is constitutive."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Each listed right is matched to its Article as quoted. GG-5-3-1 and GG-14-1-1 are coarser than the forfeitable rights (Lehrfreiheit only; Eigentum, not Erbrecht); acceptable at rule granularity, noted under the theorem 'forfeitable'."
+    }
+   }
+  },
+  {
+   "id": "GG-19-3",
+   "law": "gg",
+   "stratum": "kind:definition",
+   "has_implicit_edge": false,
+   "reading": "Art. 19 Abs. 3, juristische Personen.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "A rule fixing the personal scope of the Grundrechte; definition is defensible."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "wrong",
+     "note": "No edge, though the text creates a relation: 'Die Grundrechte gelten auch für ...' extends every Grundrecht to domestic legal persons. Correct: E('entsprechend', O('the basic rights (Art. 1 to 19 GG)'), 'Die Grundrechte gelten auch für inländische juristische Personen'), explicit = True, as GG-1-3 and GG-94-1-4a do for the same class."
+    }
+   }
+  },
+  {
+   "id": "GG-19-4-2",
+   "law": "gg",
+   "stratum": "kind:procedural",
+   "has_implicit_edge": true,
+   "reading": "Art. 19 Abs. 4 S. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Fills in the court for the recourse of S. 1."
+    }
+   }
+  },
+  {
+   "id": "GG-19-4-3",
+   "law": "gg",
+   "stratum": "kind:saving",
+   "has_implicit_edge": false,
+   "reading": "Art. 19 Abs. 4 S. 3.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Named explicitly."
+    }
+   }
+  },
+  {
+   "id": "GG-20-2",
+   "law": "gg",
+   "stratum": "kind:principle",
+   "has_implicit_edge": false,
+   "reading": "Art. 20 Abs. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "GG-20-4",
+   "law": "gg",
+   "stratum": "kind:right",
+   "has_implicit_edge": false,
+   "reading": "Art. 20 Abs. 4, Widerstandsrecht.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "The person against whom the right is directed, consistent with how the encoding states the addressee of rights."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'diese Ordnung' is the order of Art. 20 Abs. 1-3 (prevailing reading)."
+    }
+   }
+  },
+  {
+   "id": "GG-80-1-4",
+   "law": "gg",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "Art. 80 Abs. 1 S. 4, Subdelegation.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'eine Ermächtigung' is the authorisation of S. 1."
+    }
+   }
+  },
+  {
+   "id": "BGB-249-2-1",
+   "law": "bgb",
+   "stratum": "kind:right",
+   "has_implicit_edge": false,
+   "reading": "§ 249 Abs. 2 S. 1, Ersetzungsbefugnis.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'statt der Herstellung' derogates from Abs. 1."
+    }
+   }
+  },
+  {
+   "id": "BGB-249-2-2",
+   "law": "bgb",
+   "stratum": "kind:limitation",
+   "has_implicit_edge": false,
+   "reading": "§ 249 Abs. 2 S. 2, VAT.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "debatable",
+     "note": "Target (Abs. 2 S. 1) and rel beschraenkt are right, but the quoted words 'der nach Satz 1 erforderliche Geldbetrag' only name the target; the words that narrow it are 'schließt ... die Umsatzsteuer nur mit ein, wenn und soweit sie tatsächlich angefallen ist'."
+    }
+   }
+  },
+  {
+   "id": "BGB-253-1",
+   "law": "bgb",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "§ 253 Abs. 1.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "wrong",
+     "note": "Wrong target. § 253 Abs. 1 bars 'Entschädigung in Geld' (compensation, § 251), not the sum needed for restoration under § 249 Abs. 2 S. 1, which is a form of restitution and recoverable for non-pecuniary interests too (prevailing view). The encoding's own note names § 251. Correct: E('beschraenkt', P('bgb', 'para', '251', ''), 'Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen', explicit=False); § 251 is already in EXTRA_UNITS."
+    }
+   }
+  },
+  {
+   "id": "BGB-253-2",
+   "law": "bgb",
+   "stratum": "kind:right",
+   "has_implicit_edge": true,
+   "reading": "§ 253 Abs. 2, Schmerzensgeld.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Exception to Abs. 1 and consequence of the liability rules; explicit = False is correct for both."
+    }
+   }
+  },
+  {
+   "id": "BGB-823-2-1",
+   "law": "bgb",
+   "stratum": "kind:duty",
+   "has_implicit_edge": false,
+   "reading": "§ 823 Abs. 2 S. 1.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'Die gleiche Verpflichtung' applies the consequence of Abs. 1."
+    }
+   }
+  },
+  {
+   "id": "BGB-823-2-2",
+   "law": "bgb",
+   "stratum": "kind:limitation",
+   "has_implicit_edge": false,
+   "reading": "§ 823 Abs. 2 S. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "BGB-827-1",
+   "law": "bgb",
+   "stratum": "kind:exception",
+   "has_implicit_edge": true,
+   "reading": "§ 827 S. 1.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "wrong",
+     "note": "Incomplete. §§ 827, 828 govern every liability that rests on the defendant's fault, including the presumed own fault of the principal under § 831 (the principal must be verschuldensfähig; the helper need not be). Correct: add haftungsausschluss edges (explicit = False) to BGB-831-1-1 and BGB-831-2. The encoding's reason, that the principal does not himself 'Schaden zufügen', reads the words too narrowly."
+    }
+   }
+  },
+  {
+   "id": "BGB-827-2-1",
+   "law": "bgb",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "§ 827 S. 2, first half.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "debatable",
+     "note": "ausnahme to S. 1 is right. The fiktion edge to § 823 Abs. 2 holds only for protective statutes that can be breached negligently; deemed negligence does not satisfy a Schutzgesetz that requires intent, and the edge's note ('deemed negligence supplies it') overstates. By the reasoning under BGB-827-1, § 831 would also be a target."
+    }
+   }
+  },
+  {
+   "id": "BGB-828-2-1",
+   "law": "bgb",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "§ 828 Abs. 2 S. 1.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "The three fault-liability targets are right. Leaving out § 831 is defensible here: the privilege concerns the child's own conduct in traffic (BGH, the overstrain of the child must materialise)."
+    }
+   }
+  },
+  {
+   "id": "BGB-828-2-2",
+   "law": "bgb",
+   "stratum": "kind:exception",
+   "has_implicit_edge": false,
+   "reading": "§ 828 Abs. 2 S. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "StGB-13-2",
+   "law": "stgb",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "§ 13 Abs. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "§ 49 Abs. 1 cited; 'Die Strafe' is the penalty for the omission of Abs. 1."
+    }
+   }
+  },
+  {
+   "id": "StGB-16-1-1",
+   "law": "stgb",
+   "stratum": "kind:exception",
+   "has_implicit_edge": true,
+   "reading": "§ 16 Abs. 1 S. 1, Tatbestandsirrtum.",
+   "fields": {
+    "kind": {
+     "verdict": "debatable",
+     "note": "The sentence delimits intent negatively (it is the counterpart to the unwritten definition of Vorsatz); `definition` fits at least as well as `exception`. The rule's own edge note says it is not an exception to § 15."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Verweis to § 15 with explicit = False is apt."
+    }
+   }
+  },
+  {
+   "id": "StGB-16-1-2",
+   "law": "stgb",
+   "stratum": "kind:saving",
+   "has_implicit_edge": true,
+   "reading": "§ 16 Abs. 1 S. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Keeps negligence liability, which § 15 admits where a statute expressly penalises it; target § 15 is defensible, explicit = False is correct."
+    }
+   }
+  },
+  {
+   "id": "StGB-16-2",
+   "law": "stgb",
+   "stratum": "kind:limitation",
+   "has_implicit_edge": false,
+   "reading": "§ 16 Abs. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "StGB-17-2",
+   "law": "stgb",
+   "stratum": "kind:sanction",
+   "has_implicit_edge": false,
+   "reading": "§ 17 S. 2.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'den Irrtum' takes up S. 1; § 49 Abs. 1 cited."
+    }
+   }
+  },
+  {
+   "id": "StGB-32-2",
+   "law": "stgb",
+   "stratum": "kind:definition",
+   "has_implicit_edge": false,
+   "reading": "§ 32 Abs. 2, definition of Notwehr.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Gebotenheit sits in Abs. 1, correctly not listed here."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "A definition binds no one in particular; 'the Act' is a conventional value."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "StGB-33",
+   "law": "stgb",
+   "stratum": "kind:excuse",
+   "has_implicit_edge": false,
+   "reading": "§ 33, Notwehrexzess.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Excuse is the prevailing reading of 'wird nicht bestraft'; the note says so."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "'a self-defence situation exists' takes the prevailing position (intensive excess; the extensive excess is disputed)."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "StGB-34-1",
+   "law": "stgb",
+   "stratum": "kind:justification",
+   "has_implicit_edge": false,
+   "reading": "§ 34 S. 1.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "StGB-35-1-2",
+   "law": "stgb",
+   "stratum": "kind:exception",
+   "has_implicit_edge": false,
+   "reading": "§ 35 Abs. 1 S. 2, first half.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "Matches the text."
+    }
+   }
+  },
+  {
+   "id": "StGB-35-1-3",
+   "law": "stgb",
+   "stratum": "implicit-edge",
+   "has_implicit_edge": true,
+   "reading": "§ 35 Abs. 1 S. 2, second half.",
+   "fields": {
+    "kind": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "statement": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "conditions": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "consequence": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "addressee": {
+     "verdict": "right",
+     "note": "Matches the text."
+    },
+    "edges": {
+     "verdict": "right",
+     "note": "'jedoch' ties the mitigation to the excluded excuse; explicit = False is correct."
+    }
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "law": "GG",
+   "theorem": "grundrechte_eq",
+   "verdict": "debatable",
+   "note": "The 35 'right' rules of section I are a defensible list but involve choices: Art. 1 Abs. 1 counted as a Grundrecht (BVerfG yes, part of the literature no); Art. 6 Abs. 5 encoded as a duty although BVerfG treats it as a special equality right (BVerfGE 25, 167); Art. 12 Abs. 3 counted as a right of its own and Art. 7 Abs. 3 S. 3 as a right. The count depends on the granularity of the rules."
+  },
+  {
+   "law": "GG",
+   "theorem": "with_statutory_reservation",
+   "verdict": "debatable",
+   "note": "Holds for 2-2-1, 2-2-2, 5-1-1, 5-1-2, 6-2-1, 8-1, 10-1, 11-1, 12-1-1 (single-right reading), 13-1, 14-1-1, 16-2-1, 17 (via Art. 17a). Disputed entries: GG-6-1 (Art. 6 Abs. 1 is usually classed as vorbehaltlos; Art. 6 Abs. 3 is the qualified reservation of the parental right, though its words 'von der Familie getrennt' support the encoding); GG-16-1-1 (the Entziehungsverbot of S. 1 is absolute; S. 2 reserves only loss (Verlust)); GG-16a-1 (Abs. 2-5 are usually read as constitutional limits of a vorbehaltlos right, Abs. 3 does call for a statute); GG-7-4-1 (Genehmigung and Landesgesetze, defensible)."
+  },
+  {
+   "law": "GG",
+   "theorem": "without_statutory_reservation",
+   "verdict": "debatable",
+   "note": "Position taken: Art. 2 Abs. 1 is vorbehaltlos because the text does not say 'durch Gesetz'. On the prevailing reading (BVerfGE 6, 32) 'verfassungsmäßige Ordnung' is every constitutional statute, so Art. 2 Abs. 1 works as a general Gesetzesvorbehalt; listing it as vorbehaltlos is the minority/text-literal position. Art. 4 Abs. 1, 2 listed as vorbehaltlos: follows BVerfG (Art. 136 Abs. 1 WRV not a reservation), disputed by part of the literature and BVerwG. Art. 5 Abs. 3 vorbehaltlos: settled (Mephisto). GG-6-1 and GG-16-1-1 belong here on the usual classification (see previous claim). Equality rights (Art. 3) fit neither class."
+  },
+  {
+   "law": "GG",
+   "theorem": "constitutionally_limited_only",
+   "verdict": "debatable",
+   "note": "Lists Art. 2 Abs. 1 as limited by the constitution only; on the prevailing reading its Schrankentrias includes every constitutional statute (see above). Leaves out Art. 19 Abs. 4 S. 1, which Art. 10 Abs. 2 S. 2 limits directly (encoded as 'abweichend', which the query does not count), and Art. 12 Abs. 3, whose own sentence carries its limit. Art. 5 Abs. 3, Art. 9 Abs. 1 (Art. 9 Abs. 2) and Art. 12 Abs. 2 are right."
+  },
+  {
+   "law": "GG",
+   "theorem": "petition_limited_only_by_17a",
+   "verdict": "right",
+   "note": "Art. 17 has no reservation; Art. 17a Abs. 1 allows statutes on military and alternative service to restrict the collective petition right."
+  },
+  {
+   "law": "GG",
+   "theorem": "assembly_limits",
+   "verdict": "right",
+   "note": "Art. 8 Abs. 2 (open air) and Art. 17a Abs. 1 are the only statutory limits in the text. Note: assemblies in enclosed spaces have no reservation; the rule-level encoding cannot show that."
+  },
+  {
+   "law": "GG",
+   "theorem": "eternity_targets",
+   "verdict": "right",
+   "note": "Art. 79 Abs. 3 protects the principles of Art. 1 and Art. 20; excluding Art. 20 Abs. 4 follows the prevailing view (added 1968, a right, not a Grundsatz), and the rule's note says it is a choice. Whether Art. 1 Abs. 3 is protected in full or only to the extent the Grundrechte are needed for dignity is disputed; the encoding takes the wide view."
+  },
+  {
+   "law": "GG",
+   "theorem": "eternity_covers_art1",
+   "verdict": "right",
+   "note": "Follows from the text 'die in den Artikeln 1 ... niedergelegten Grundsätze'."
+  },
+  {
+   "law": "GG",
+   "theorem": "eternity_not_on_other_grundrechte",
+   "verdict": "debatable",
+   "note": "True of direct textual targets. In law Art. 79 Abs. 3 also protects the human-dignity core of the other Grundrechte via Art. 1 Abs. 1 and 3 (BVerfGE 109, 279 tested Art. 13 Abs. 3 against Art. 79 Abs. 3); read as 'no other Grundrecht is entrenched' the claim is too strong."
+  },
+  {
+   "law": "GG",
+   "theorem": "rechtsweg_loop",
+   "verdict": "right",
+   "note": "Art. 19 Abs. 4 S. 3 saves Art. 10 Abs. 2 S. 2, which replaces recourse to the courts."
+  },
+  {
+   "law": "GG",
+   "theorem": "forfeitable",
+   "verdict": "debatable",
+   "note": "The Articles are right, but the targets are coarser than the forfeitable rights: GG-5-3-1 covers art, science and research, only Lehrfreiheit is forfeitable; GG-14-1-1 covers the right of inheritance, only Eigentum is listed; GG-5-1-1 includes the freedom of information, which is not 'Freiheit der Meinungsäußerung'. Whether Art. 9 Abs. 3 is included is open (the rule notes it)."
+  },
+  {
+   "law": "GG",
+   "theorem": "forfeitable_are_grundrechte",
+   "verdict": "right",
+   "note": "All listed rights are in section I."
+  },
+  {
+   "law": "GG",
+   "theorem": "complaint_reaches_resistance",
+   "verdict": "right",
+   "note": "Art. 94 Abs. 1 Nr. 4a (consolidated text) names Art. 20 Abs. 4; Art. 20 is outside section I."
+  },
+  {
+   "law": "GG",
+   "theorem": "complaint_in_art94_not_93",
+   "verdict": "right",
+   "note": "Checked against the GII XML: Art. 93 now holds the Court's status and organisation (Abs. 1-5), Art. 94 Abs. 1 the jurisdiction catalogue with Nr. 4a."
+  },
+  {
+   "law": "GG",
+   "theorem": "schranken_schranken_general",
+   "verdict": "debatable",
+   "note": "Art. 19 Abs. 1 (only for statutory reservations) and Abs. 2 (every limitation) are general, and the Zensurverbot targets Art. 5 Abs. 2: right. As a statement of which provisions are Schranken-Schranken it is incomplete: the Junktimklausel of Art. 14 Abs. 3 S. 2, 'soweit rechtsstaatliche Grundsätze gewahrt sind' in Art. 16 Abs. 2 S. 2 and Art. 12a Abs. 2 S. 2-3 are commonly read as such; the encoding carries them as conditions of qualified reservations."
+  },
+  {
+   "law": "BGB",
+   "theorem": "exclusions_823_1",
+   "verdict": "right",
+   "note": "§§ 827 S. 1 and 828 Abs. 1, 2 S. 1, 3 exclude responsibility for § 823 Abs. 1."
+  },
+  {
+   "law": "BGB",
+   "theorem": "exclusions_same_for_fault_liability",
+   "verdict": "right",
+   "note": "§§ 827, 828 apply equally to § 823 Abs. 2 and § 826."
+  },
+  {
+   "law": "BGB",
+   "theorem": "no_exclusion_831",
+   "verdict": "wrong",
+   "note": "Wrong in law. § 831 is liability for the principal's own (presumed) fault in selection and supervision; the principal must be verschuldensfähig, so § 827 S. 1 and § 828 Abs. 1 and 3 exclude his liability (prevailing view; the helper's capacity is irrelevant). Correct: sourcesOf .haftungsausschluss 'BGB-831-1-1' = ['BGB-827-1', 'BGB-828-1', 'BGB-828-3'] (§ 828 Abs. 2 arguably not, since it concerns the child's own conduct in traffic); same for BGB-831-2."
+  },
+  {
+   "law": "BGB",
+   "theorem": "exclusions_are_exceptions",
+   "verdict": "right",
+   "note": "Kind choice consistent with the text 'nicht verantwortlich'."
+  },
+  {
+   "law": "BGB",
+   "theorem": "minors_order",
+   "verdict": "right",
+   "note": "'sofern seine Verantwortlichkeit nicht nach Absatz 1 oder 2 ausgeschlossen ist'."
+  },
+  {
+   "law": "BGB",
+   "theorem": "restorable_by_827",
+   "verdict": "debatable",
+   "note": "Right that deemed negligence cannot supply the intent § 826 requires. Over-general for § 823 Abs. 2: where the protective statute requires intent (e.g. a criminal offence of intent), deemed negligence does not restore liability; § 827 S. 2 restores § 823 Abs. 2 only for Schutzgesetze that negligence can breach."
+  },
+  {
+   "law": "BGB",
+   "theorem": "fiction_edges_match",
+   "verdict": "debatable",
+   "note": "Same reservation as restorable_by_827 for § 823 Abs. 2."
+  },
+  {
+   "law": "BGB",
+   "theorem": "restitution_for_all_liability",
+   "verdict": "right",
+   "note": "§ 249 applies to every obligation to pay damages."
+  },
+  {
+   "law": "BGB",
+   "theorem": "pain_and_suffering_goods",
+   "verdict": "right",
+   "note": "Right as to the text of § 253 Abs. 2. Note that money for the general right of personality (a 'sonstiges Recht') is granted outside § 253, from Art. 1, 2 GG, and Hinterbliebenengeld from § 844 Abs. 3."
+  },
+  {
+   "law": "BGB",
+   "theorem": "immaterial_exception",
+   "verdict": "right",
+   "note": "§ 253 Abs. 2 is a case 'durch das Gesetz bestimmt'."
+  },
+  {
+   "law": "BGB",
+   "theorem": "culpa_profile",
+   "verdict": "right",
+   "note": "As the texts state them. § 831 S. 1 states no mental element; the principal's fault is presumed and rebuttable under S. 2, which the claim does not deny."
+  },
+  {
+   "law": "StGB",
+   "theorem": "justifications",
+   "verdict": "right",
+   "note": "§ 32 Abs. 1 and § 34 'handelt nicht rechtswidrig'."
+  },
+  {
+   "law": "StGB",
+   "theorem": "excuses",
+   "verdict": "right",
+   "note": "§ 17 S. 1 and § 35 Abs. 1 S. 1 'ohne Schuld'; § 33 and § 35 Abs. 2 by prevailing reading. (§ 17 is strictly a Schuldausschließungsgrund, not an Entschuldigungsgrund; both remove guilt, which is what the kind means.)"
+  },
+  {
+   "law": "StGB",
+   "theorem": "notwehr_vs_excess",
+   "verdict": "right",
+   "note": "Justification removes unlawfulness, excuse removes guilt."
+  },
+  {
+   "law": "StGB",
+   "theorem": "necessity_goods",
+   "verdict": "right",
+   "note": "§ 35 lists Leben, Leib, Freiheit; § 34 adds Ehre, Eigentum, anderes Rechtsgut."
+  },
+  {
+   "law": "StGB",
+   "theorem": "notwehr_term",
+   "verdict": "right",
+   "note": "§ 32 Abs. 1 and § 33 use the term defined in § 32 Abs. 2."
+  },
+  {
+   "law": "StGB",
+   "theorem": "mitigation_rules",
+   "verdict": "right",
+   "note": "§ 13 Abs. 2, § 17 S. 2, § 35 Abs. 1 S. 2 and § 35 Abs. 2 S. 2 are the only citations of § 49 Abs. 1 in the slice (§ 35 Abs. 2 S. 2 mandatory, the others optional)."
+  },
+  {
+   "law": "StGB",
+   "theorem": "attached_limits",
+   "verdict": "right",
+   "note": "§ 34 S. 2 'jedoch nur'; § 35 Abs. 1 S. 2 'Dies gilt nicht'."
+  }
+ ]
+}
