@@ -61,6 +61,19 @@ def _strip(s, noun):
     m = re.match(r"^(.*nis)(?:s|se|sen|ses)?$", s)
     if noun and m and len(m.group(1)) >= 5:
         return m.group(1)
+    if noun:
+        # Latin plurals: "Materialien"/"Material", "Kriterien"/"Kriterium"
+        if s.endswith("ialien") and len(s) > 7:
+            return s[:-3]
+        if s.endswith("ium") and len(s) > 5:
+            return s[:-2]
+        # nominalised adjectives and participles: "Schutzberechtigter",
+        # "Angehöriger", "Verantwortlicher", "Versicherter" lose -er like
+        # "Schutzberechtigte"/"Schutzberechtigten" lose -e/-en; "Mieter",
+        # "Arbeiter", "Vertreter" keep it
+        m = re.match(r"^(.*(?:ig|lich|isch|[^ei]t))er$", s)
+        if m and len(m.group(1)) >= 5:
+            return m.group(1)
     for _ in range(2):
         for suf in (NOUN_SUFFIXES if noun else ADJ_SUFFIXES + ("n", "s")):
             if s.endswith(suf) and len(s) - len(suf) >= 3:

@@ -52,7 +52,8 @@ from def_text import (ADJ_RE, ARTICLES, CONJ, LINKS, is_noun, np_forward,  # noq
 
 SKIP_UNIT_TYPES = {"inhalt", "eingangsformel", "schlussformel", "praeambel"}
 
-VERB = (r"(?P<verb>ist\s+oder\s+sind|sind\s+oder\s+ist|ist|sind|bedeutet|bedeuten|"
+VERB = (r"(?P<verb>liegt\s+(?:auch\s+|nur\s+|insbesondere\s+)?vor|liegen\s+(?:auch\s+|nur\s+|"
+        r"insbesondere\s+)?vor|ist\s+oder\s+sind|sind\s+oder\s+ist|ist|sind|bedeutet|bedeuten|"
         r"bezeichnet|bezeichnen|umfasst|umfassen|gilt|gelten|gehören|zählen|"
         r"versteht\s+man|werden)")
 SCOPE_BODY = r"(?:[^;,:]|,\s*(?=§|Art|Abs|Nr|Satz|der\s+§|des\s+§|und\s|sowie\s|oder\s))"
@@ -78,6 +79,10 @@ R_DETERMINER = re.compile(
     r"^(?P<pre>(?:(?:Ein|Eine|Der|Die|Das)\s+)?)(?P<np>[^,;:()]{1,100}?)\s+"
     r"(?P<verb>ist|sind)(?:\s*,\s*wer\b|\s+(?:jede|jeder|jedes|jeden|jedermann|alle|"
     r"sämtliche|diejenigen|diejenige|derjenige|dasjenige)\b)", re.S)
+R_LIEGT_VOR = re.compile(
+    r"^(?P<pre>(?:(?:Ein|Eine|Der|Die|Das)\s+)?)(?P<np>[^,;:()]{1,100}?)\s+"
+    r"(?P<verb>liegt|liegen)\s+(?:auch\s+|nur\s+|insbesondere\s+|stets\s+|regelmäßig\s+)?"
+    r"vor\s*,\s*(?:wenn|soweit|sofern|falls)\b", re.S)
 R_BEDEUTET = re.compile(
     r"^(?P<pre>(?:(?:Der|Die|Das)\s+)?)(?P<np>[^,;:()]{1,100}?)\s+(?P<verb>bedeutet|bedeuten)"
     r"\s+(?:der|die|das|den|dem|ein|eine|einen|jede|jeder|jedes|alle)\b", re.S)
@@ -129,7 +134,7 @@ REJECT_END = re.compile(
     r"zulässig|unzulässig|unberührt|ausgeschlossen|erlaubt|untersagt|verboten|anwendbar|"
     r"entsprechend\s+anzuwenden|nicht\s+anzuwenden|zuständig|befugt)\s*[.;:]?\s*$")
 ACCEPT_AFTER_VERB = re.compile(
-    r"^\s*(?:,\s*wer\b|,|:|…|$|(?:der|die|das|den|dem|des|ein|eine|einer|eines|einem|einen|"
+    r"^\s*(?:,\s*(?:wenn|soweit|sofern|falls)\b|,\s*wer\b|,|:|…|$|(?:der|die|das|den|dem|des|ein|eine|einer|eines|einem|einen|"
     r"jede|jeder|jedes|jeden|jedermann|alle|allen|sämtliche|diejenige|diejenigen|"
     r"derjenige|dasjenige|solche|solcher|auch|insbesondere|nur|ferner|neben|"
     r"unabhängig|abweichend|vorbehaltlich|unbeschadet|wer|als|folgende|natürliche|"
@@ -295,6 +300,9 @@ class Extractor:
                 ok = False
             if verb in ("werden",) and pre != "Unter":
                 ok = False
+            if verb.startswith(("liegt", "liegen")) and not re.match(
+                    r"\s*,\s*(?:wenn|soweit|sofern|falls)\b", rest):
+                ok = False
             if verb in ("gilt", "gelten") and pre != "Als":
                 # "T im Sinne des § 5 gilt entsprechend" is no definition
                 ok = ok and re.match(r"\s*(?:auch\s+|ferner\s+)?als\b", rest) is not None
@@ -329,7 +337,7 @@ class Extractor:
                             self.add(seg, t, "scopeFirst", m.group("scope"), ss, off)
                             found = True
         if not found:
-            m = R_DETERMINER.match(ss) or R_BEDEUTET.match(ss)
+            m = R_DETERMINER.match(ss) or R_BEDEUTET.match(ss) or R_LIEGT_VOR.match(ss)
             if m and np_valid(m.group("np")) and not REJECT_END.search(ss):
                 self.add(seg, m.group("np"), "determiner", None, ss, off)
                 found = True
@@ -410,7 +418,7 @@ class Extractor:
             if t and t[0].isupper() and np_valid(t, max_words=6):
                 self.add(seg, t, "folgend", None, sentence_around(text, m.start()), m.start())
 
-    def item_rules(self, seg, text, scope_phrase):
+    def item_rules(self, seg, text, scope_phrase, confirmed=True):
         t = text.lstrip()
         m = ITEM_QUOTED.match(t)
         if m and np_valid(m.group("t"), allow_adj_term=True, max_words=10):
@@ -421,8 +429,19 @@ class Extractor:
             self.add(seg, m.group("t"), "listItem", scope_phrase, t, 0)
             return
         t2 = re.sub(r"^(?:ist|sind)\s+", "", t)
+        if re.match(r"(?:der|die|das|ein|eine|einer|eines|dem|den|des)\s", t2) or \
+                re.match(r"\(?weggefallen|\(?aufgehoben", t2):
+            return
         term, e = np_forward(t2, 0)
-        if term and np_valid(term) and is_noun(t2[:1] or "a") and ITEM_DET.match(t2[e:]):
+        if not term or not np_valid(term):
+            return
+        if ITEM_DET.match(t2[e:]):
+            self.add(seg, term, "listItem", scope_phrase, t, 0)
+        elif confirmed and re.match(r"\s*(?:im\s+\w+\s+)?(?:\(|[A-ZÄÖÜ„]|[a-zäöüß]+(?:e|en|er|es|em)\s)",
+                                    t2[e:]):
+            # a term list ("Im Sinne dieses Gesetzes ist oder sind …"):
+            # "Ausspeisekapazität im Gasbereich das maximale Volumen ...",
+            # "Abrechnungsinformationen Informationen, die ..."
             self.add(seg, term, "listItem", scope_phrase, t, 0)
 
     def run(self):
@@ -449,7 +468,7 @@ class Extractor:
             if parent is not None and (seg["unit"], parent) in self.list_intro:
                 self.item_rules(seg, text, self.list_intro[(seg["unit"], parent)])
             elif parent is not None and gated and (seg["unit"], parent) in self.gated_open:
-                self.item_rules(seg, text, None)
+                self.item_rules(seg, text, None, confirmed=False)
             is_first = seg["unit"] not in first_seen
             first_seen.add(seg["unit"])
             for i, (a, b) in enumerate(sentences(text)):
