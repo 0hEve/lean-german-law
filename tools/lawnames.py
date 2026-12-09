@@ -232,6 +232,11 @@ def name_forms(law):
             if ok and re.search(r"(gesetz|ordnung|verordnung|buch|vertrag|abkommen)$",
                                 inner.lower()):
                 names.append(inner)
+            elif re.match(r"(Verordnung|Gesetz)\s", inner) and head.endswith(
+                    inner.split(" ")[0].lower()):
+                # "Achtunddreißigste Verordnung zur Durchführung ...
+                # (Verordnung zur Festlegung weiterer Bestimmungen ...)"
+                names.append(inner)
     for n in dict.fromkeys(names):
         out.append((n, "name"))
         forms, _art = genitive_phrase(n)
@@ -407,7 +412,7 @@ INTL_ABBRS = {"EMRK", "GFK", "NTS", "ZA-NTS", "NATO-Truppenstatut", "CMR",
               "OECD-MA", "OECD-Musterabkommen", "DBA", "ZA-NTS-Abk", "ADR/RID",
               "RID/ADR", "ADN/ADR", "MLI", "BEPS-MLI", "ES-TRIN", "IMDG-Code",
               "STCW-Code", "ISM-Code", "ISPS-Code", "IBC-Code", "IGC-Code",
-              "HSC-Code", "FSS-Code", "LSA-Code", "IMSBC-Code", "CSC"}
+              "HSC-Code", "FSS-Code", "LSA-Code", "IMSBC-Code", "CSC", "CDNI"}
 
 LANDER_ADJ = (r"(?:Badisch|Württembergisch|Preußisch|Bayerisch|Baden-Württembergisch|Berliner|Brandenburgisch|"
               r"Bremisch|Hamburgisch|Hessisch|Mecklenburg-Vorpommersch|"

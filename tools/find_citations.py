@@ -94,9 +94,10 @@ REL_START_WORDS = re.compile(r"Ziffer|Ziffern|Ziff\.")
 
 LABEL_RE = {
     "unit": re.compile(r"\d+(?:\.\d+[a-z]?)+(?![\wäöüß])"
-                       r"|\d+(?:[a-z]{1,2}|\s[a-eg-z](?![\wäöüß.)]))?(?![\wäöüß])(?!\.\d)"
+                       r"|\d+(?:(?!ff?(?![a-z]))[a-z]{1,2}|\s[a-eg-z](?![\wäöüß.)]))?"
+                       r"(?![\wäöüß])(?!\.\d)"
                        r"|[IVX]+(?![\wäöüß])"),
-    "anlage": re.compile(r"\d+[a-z]?(?:\.\d+)*(?![\wäöüß])|[IVX]+\s?[A-D]?(?![\wäöüß])"
+    "anlage": re.compile(r"\d+[a-z]?(?:\.\d+)*(?![\wäöüß])|[IVX]+(?:\s?[A-D]|[a-z])?(?![\wäöüß])"
                          r"|[A-Z](?![\wäöüß.])"),
     "abs": re.compile(r"\d+[a-z]?(?:\.\d+)*(?![\wäöüß])"),
     "uabs": re.compile(r"\d+(?![\wäöüß])"),
@@ -137,7 +138,8 @@ DOCID_BEFORE = re.compile(
     r"VkBl|MinBl\w*|Ministerialbl\w*|GMBl|RGBl|Drucksache|Drs|BR-Drs|BT-Drs|"
     r"Heft|Blatt|Ausgabe|Jahrgang|Band|Bd\.|Vordruck|Muster|Formblatt|"
     r"UN-Regelung|ECE-Regelung|Position|Tarifstelle|Kennzahl|Kennziffer|"
-    r"Zolltarifnummer|Codenummer|Unterposition|Warennummer|TARIC|"
+    r"Zolltarifnummer|Codenummer|Unterposition|Warennummer|TARIC|Reichsanzeiger|"
+    r"Staatsanzeiger|Anzeiger|Gazette|Zeitung|Mitteilungen|Verfügungen|"
     r"DIN|ISO|EN|IEC|VDE|VDI|Az\.|Aktenzeichen)"
     r"[^;:()§]{0,28}$")
 NORM_BEFORE = re.compile(r"(?<![\wäöüß])(DIN|EN|ISO|IEC|VDE|VDI|DVGW|ASTM|CEN|ECE)"
@@ -153,7 +155,8 @@ INTERNAL_RE = re.compile(
     r"Abschnitts|Abschnittes|Unterabschnitts|Kapitels|Titels|Artikels|"
     r"Gesetz|Gesetzbuch|Buch|Vertrag|Abkommen|Übereinkommen|Erlass)(?![\wäöüß])")
 GENERIC_RE = re.compile(
-    r"(des|der)\s+(Gesetzes|Verordnung|Rechtsverordnung|Anordnung|"
+    r"(des|der)\s+(?:(?:Ersten|Zweiten|Dritten|Vierten|Fünften|Sechsten|Siebten|Achten|"
+    r"Neunten|Zehnten|[A-ZÄÖÜ][a-zäöüß]+(?:zehnten|zigsten|ßigsten))\s+)?(Gesetzes|Verordnung|Rechtsverordnung|Anordnung|"
     r"Durchführungsverordnung|Bekanntmachung|Einführungsgesetzes|Grundgesetzes|"
     r"Ausführungsgesetzes|Änderungsgesetzes|Änderungsverordnung|Erlasses|"
     r"Mantelgesetzes|Stammgesetzes|Gesetzbuchs|Gesetzbuches|Buches)(?![\wäöüß])")
@@ -164,7 +167,8 @@ ANAPHORIC_RE = re.compile(
     r"zugrunde\s+liegenden|ermächtigenden|in\s+(?:\S+\s+){1,4}(?:genannten|bezeichneten|"
     r"geänderten|aufgeführten|erwähnten))|"
     r"desselben|derselben|jenes|jener)\s+"
-    r"(Gesetzes|Verordnung|Rechtsverordnung|Anordnung|Vertrages|Vertrags|Abkommens|"
+    r"(Gesetzes|Verordnungen|Verordnung|Rechtsverordnungen|Rechtsverordnung|Anordnung|Vertrages|"
+    r"Vertrags|Abkommens|Gesetze|Vorschriften|"
     r"Übereinkommens|Richtlinie|Bestimmung|Vorschrift|Satzung|Gesetzbuchs|"
     r"Gesetzbuches|Buches|Regelung|Bekanntmachung|Durchführungsverordnung)")
 DATED_RE = re.compile(r"vom\s+\d{1,2}\.\s*(?:[A-ZÄÖÜ][a-zäöü]+|\d{1,2}\.)\s*\d{4}"
@@ -198,13 +202,16 @@ LAND_RE = re.compile(
     r"(des|der|dem)\s+(?:[A-ZÄÖÜ][\wäöüß-]*(?:en|er)\s+)?(?:" + lawnames.LANDER_ADJ +
     r"\w*|Landes\w+|Landesverfassung|Verfassung\s+des\s+(?:Landes|Freistaates)|"
     r"Staatsvertrag(?:e)?s|\w+staatsvertrag(?:e)?s|Kommunalabgabengesetzes|"
+    r"(?:preußischen|bayerischen|badischen|württembergischen|sächsischen|hessischen|"
+    r"hamburgischen|bremischen|oldenburgischen|braunschweigischen|thüringischen)\s+\w+|"
     r"Gemeindeordnung|Kommunalverfassung|Bauordnung|Landkreisordnung|"
     r"Schulgesetzes|Polizeigesetzes|Hochschulgesetzes|Gesetzes\s+des\s+Landes)")
 DDR_RE = re.compile(r"(der\s+(?:ehemaligen\s+)?Deutschen\s+Demokratischen\s+Republik|der\s+DDR|"
                     r"(?:des|der)\s+(?:Zivilgesetzbuch|Arbeitsgesetzbuch|Familiengesetzbuch)"
                     r"(?:e?s)?\s+der)")
 OTHER_INSTR_RE = re.compile(
-    r"(des|der)\s+(?:Satzung|Geschäftsordnung|Tarifvertrag(?:e)?s|Gesellschaftsvertrag(?:e)?s|"
+    r"(des|der)\s+(?:[\wäöüß-]*[Tt]arifvertrag(?:e)?s|[\wäöüß-]*[Tt]arifvertrag\b|Satzung|"
+    r"Geschäftsordnung|Tarifvertrag(?:e)?s|Gesellschaftsvertrag(?:e)?s|"
     r"Dienstvereinbarung|Betriebsvereinbarung|Hauptsatzung|Gemeinsamen\s+Geschäftsordnung|"
     r"Leitlinien|Richtlinien|Grundsätze|Norm|Verwaltungsvorschrift|"
     r"Allgemeinen\s+Verwaltungsvorschrift|Vereinbarung|Rahmenvereinbarung|"
@@ -217,16 +224,20 @@ UNKNOWN_NAME_RE = re.compile(
     r"[A-ZÄÖÜ][\wäöüß-]*(?:gesetz(?:es)?|gesetzbuch(?:e?s)?|ordnung|verordnung|"
     r"abkommens|statuts|Gesetzes|Verordnung)(?![\wäöüß]))")
 TITLE_CONT_RE = re.compile(r"\s+(über|zur|zum|zu|betreffend|für|vom|zwischen|"
-                           r"des|der|von|auf|gegen|bei|mit|im|in\s+der\s+Fassung)\b")
+                           r"in\s+der\s+Fassung)\b")
 FORMER_RE = re.compile(
-    r"^[\s,]*(?:vom\s+\d{1,2}\.\s*\S+\s+\d{4}\s*)?(?:\([^()]{0,80}\)\s*)?(?:,\s*)?(?:jeweils\s+)?"
+    r"^[\s,]*(?:vom\s+\d{1,2}\.\s*\S+\s+\d{4}\s*)?(?:\([^()]{0,80}\)\s*)?(?:,\s*)?"
+    r"(?:(?:gilt|gelten|ist|sind|bleibt|bleiben|findet|finden)\s+(?:auch\s+)?)?(?:jeweils\s+)?"
+    r"(?:in\s+der\s+Fassung\s+(?:des|der)\s+(?:Artikels?\s+[\dIVX]+|Nummer\s+\S+|"
+    r"[A-ZÄÖÜ][\wäöüß-]*(?:gesetzes|verordnung))(?=[\s,.;)])|in\s+der\s+Fassung\s+"
+    r"(?:dieses|dieser)\s+(?:Gesetzes|Verordnung)|"
     r"(?:in\s+der\s+Fassung\s+(?:des|der)\s+(?:Gesetzes|Artikels|Verordnung\s+vom|"
     r"Gesetzes\s+vom)[^;]{0,80}?\d{4}|"
     r"in\s+(?:der|seiner|ihrer)\s+"
     r"(?!jeweils|jeweiligen|aktuellen|derzeit)(?:(?!Fassung)[^;]){0,90}?"
     r"(?:geltenden|gültigen|anzuwendenden|maßgeblichen|maßgebenden|gültig\s+gewesenen|"
     r"geltend\s+gewesenen|bisherigen|früheren|alten)\s+Fassung|"
-    r"a\.\s?F\.|aF(?![\wäöüß])|alter\s+Fassung|in\s+der\s+(?:bis|vor)\s)")
+    r"a\.\s?F\.|aF(?![\wäöüß])|alter\s+Fassung|in\s+der\s+(?:bis|vor)\s))")
 MONTHS = ("Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
           "August", "September", "Oktober", "November", "Dezember")
 MONTH_NUM = {m: i + 1 for i, m in enumerate(MONTHS)}
@@ -242,8 +253,13 @@ def parse_date(m):
 
 FASSUNG_VOM_RE = re.compile(r"^[\s,]*(?:vom\s+\d{1,2}\.\s*\S+\s+\d{4}\s*)?"
                             r"in\s+der\s+Fassung\s+vom\s+\d{1,2}\.\s*\S+\s+\d{4}")
+BEK_AFTER_RE = re.compile(r"\s*,?\s*in\s+der\s+Fassung\s+der\s+Bekanntmachung\s+vom\s+"
+                          r"(\d{1,2})\.\s*(?:(" + "|".join(MONTHS) + r")|(\d{1,2})\.)\s*(\d{4})")
+FORMER_BEFORE = re.compile(r"(?:in\s+der|die|der)\s+(?:am|bis\s+zum|bis|vor\s+dem)\s[^;]{0,60}?"
+                           r"(?:geltenden|gültigen)\s+Fassung(?:en)?\s+(?:des|der|von)\s*$")
 TREATY_LAW_RE = re.compile(r"^(?:Gesetz|Verordnung)\s+zu\s+(?:dem|den|der)\s")
-FORMER_NEEDS_DATE = re.compile(r"\d{4}|Inkrafttreten|Verkündung|Tag|bisherigen|früheren|"
+FORMER_NEEDS_DATE = re.compile(r"Fassung\s+(?:des|der|dieses|dieser)\s+(?:Artikel|Nummer|Gesetzes|"
+                               r"Verordnung|[A-ZÄÖÜ])|Datum|\d{4}|Inkrafttreten|Verkündung|Tag|bisherigen|früheren|"
                                r"alten|a\.\s?F\.|aF|alter|gewesenen")
 
 AMEND_SENT_RE = re.compile(
@@ -259,12 +275,17 @@ STARTER_RE = re.compile(
     r"Nummern|Nr\.|Nrn\.|Buchstabe|Buchstaben|"
     r"Buchst\.|Doppelbuchstabe|Doppelbuchstaben|Doppelbuchst\.|"
     r"Dreifachbuchstabe|Halbsatz|Halbs\.)")
+IVM_BEFORE = re.compile(r"(?:in\s+Verbindung\s+mit|i\.\s?V\.\s?m\.)\s*(?:den|dem|der|des)?\s*$")
 LFD_ANY = re.compile(r"laufende[nr]?\s+Nummer|lfd\.\s?Nr\.")
+ABSCHNITT_BEFORE = re.compile(r"(?<![\wäöüß])(?:Abschnitt|Abschnitts|Teil|Teils|Kapitel|Kapitels|"
+                              r"Unterabschnitt|Spalte|Tabelle|Position)\s+[\w.]{1,8}\s*$"
+                              r"|(?<![\wäöüß])(?:Unterposten|Posten|Aktivposten|Passivposten)\s+$")
 LFD_BEFORE = re.compile(r"(?:laufende[nr]?|lfd\.)\s+$")
 DOC_IMMEDIATE = re.compile(r"(?<![\wäöüß])(?:Gesetz|Gesetzes|Anordnung|Regelung|Richtlinie|"
                            r"Beschluss|Entscheidung|Empfehlung|Liste|Rundschreiben|"
                            r"Verfügung|Mitteilung|Verzeichnis|Formular|Merkblatt|"
-                           r"Erlass|Tarifvertrag|Protokoll)\s+$")
+                           r"Erlass|Tarifvertrag|Protokoll|Exemplare?|Exemplars|Aktivposten|"
+                           r"Passivposten|Posten|Unterposten|Formblatt|Formblattes)\s+$")
 REL_CONTAINER_AFTER = re.compile(
     r"\s+(?:des|der)\s+(?!Anlage|Anhang|Absatz|Absatzes|Satz|Satzes|Nummer|Buchstabe|"
     r"Gesetzes\b|Verordnung\b|Vorschrift\b|Bestimmung\b)[A-ZÄÖÜ][\wäöüß-]+")
@@ -279,7 +300,8 @@ MENTION_RE = re.compile(r"(?<![\wäöüß])(?:des|der|dem|das|die|den|im|zum|zur
                         r"(?=[A-ZÄÖÜ])")
 ABBR_MENTION_RE = re.compile(r"(?<![\wäöüß])[A-ZÄÖÜ][\wäöüß-]*[A-ZÄÖÜ][\wäöüß-]*"
                              r"(?: [IVX]+(?![\wäöüß]))?")
-EU_MENTION_RE = re.compile(r"\((?:EU|EG|EWG|Euratom)\)|\d{2,4}/\d+/(?:EU|EG|EWG)|"
+EU_MENTION_RE = re.compile(r"\((?:EU|EG|EWG|Euratom)\)|Arbeitsweise\s+der\s+Europäischen\s+Union|"
+                           r"Vertrag(?:es)?\s+über\s+die\s+Europäische\s+Union|\d{2,4}/\d+/(?:EU|EG|EWG)|"
                            r"(?:Richtlinie|Verordnung)\s+(?:\(\w+\)\s+)?(?:Nr\.\s*)?\d+/\d+|"
                            r"AEUV|Delegierten\s+Verordnung|Durchführungsverordnung\s+\(EU\)")
 UNKNOWN_MENTION_RE = re.compile(
@@ -332,7 +354,7 @@ def norm_unit_label(lab):
 def anlage_key(lab):
     """Normalise an Anlage designation: '1 (zu § 2)' -> '1', '(zu § 3)' -> ''."""
     lab = (lab or "").strip()
-    m = re.match(r"^(\d+[a-zA-Z]?(?:\.\d+)*|[IVX]+\s?[A-D]?|[A-Z])(?![\wäöüß])", lab)
+    m = re.match(r"^(\d+[a-zA-Z]?(?:\.\d+)*|[IVX]+(?:\s?[A-D]|[a-z])?|[A-Z])(?![\wäöüß])", lab)
     if m:
         return re.sub(r"\s+", "", m.group(1))
     return ""
@@ -378,7 +400,7 @@ def count_sentences(text):
     if not t:
         return 0
     n = 1
-    for m in re.finditer(r"([.?!])\s+(?=[A-ZÄÖÜ§„(\"])", t):
+    for m in re.finditer(r"([.?!])\s+(?=[A-ZÄÖÜ§„(\"]|\d+\s+[A-Za-zäöü])", t):
         before = t[max(0, m.start() - 60): m.start() + 1]
         if m.group(1) == "." and SENT_ABBR.search(before):
             continue
@@ -391,7 +413,8 @@ def count_sentences(text):
             prev = mnum.group(1) if mnum else ""
             if len(num) == 4:
                 pass  # a year ends the sentence
-            elif not re.match(r"^(§§?|Nr\.|Nrn\.|Nummer|Nummern|Satz|Sätze|Absatz|Absätze|"
+            elif not re.match(r"^(§§?|Nr\.|Nrn\.|Nummer|Nummern|Satz|Satzes|Sätze|Absatz|Absatzes|"
+                              r"Absätze|Buchstabe|Buchstaben|Halbsatzes|Artikels|Paragraphen|"
                               r"Abs\.|Artikel|Art\.|Anlage|Halbsatz|Ziffer|und|bis|oder|"
                               r"sowie|Buchst\.|Kapitel|Teil|Abschnitt|Prozent|Spalte|"
                               r"Zeile|Tabelle|.*,)$", prev):
@@ -400,30 +423,19 @@ def count_sentences(text):
     return n
 
 
-def abs_labels(u):
-    """Effective Absatz label of every entry of u['absaetze']: an
-    unlabelled paragraph continues the previous Absatz; a first
-    unlabelled paragraph followed by '(2)' with no '(1)' is Absatz 1
-    (GII sometimes omits the '(1)')."""
+def implicit_abs1(u):
+    """GII sometimes prints Absatz 1 without "(1)": the first paragraph is
+    unnumbered and the next one is "(2)"."""
     labs = [a["label"] for a in u["absaetze"]]
-    out = []
-    cur = None
-    implicit_one = (labs and not labs[0] and "2" in labs and "1" not in labs
-                    and labs.index("2") == next(i for i, x in enumerate(labs) if x))
-    for i, lab in enumerate(labs):
-        if lab:
-            cur = lab
-        elif implicit_one and cur is None:
-            out.append(("1", True))
-            continue
-        out.append((cur, False))
-    return out
+    return bool(labs and not labs[0] and "1" not in labs
+                and next((x for x in labs if x), None) == "2")
 
 
 # ---------------------------------------------------------------- segments
 
 def iter_segments(law):
-    """Yield every text field to scan, with its location."""
+    """Yield every text field to scan, with its location. Paths use the
+    model's own designations (as tools/generate_lean.py unit_paths)."""
     for u in law["units"]:
         if u["type"] == "inhalt":
             continue
@@ -431,14 +443,9 @@ def iter_segments(law):
                 "anlageCtx": u["anlageCtx"]}
         if u.get("title"):
             yield dict(base, path=[], fieldPath="title", text=u["title"], note=None)
-        eff = abs_labels(u)
         for i, a in enumerate(u["absaetze"]):
-            cur, implicit = eff[i]
-            path = [("abs", cur)] if cur else []
-            if a["label"] or implicit:
-                fp = f"abs:{cur}"
-            else:
-                fp = (f"abs:{cur}/" if cur else "") + f"p:{i}"
+            path = [("abs", a["label"])] if a["label"] else []
+            fp = f"abs:{a['label']}" if a["label"] else f"p:{i}"
             yield dict(base, path=path, fieldPath=fp, text=a["text"], note=None)
 
             def walk(items, path, fp):
@@ -469,42 +476,50 @@ TEXT_NR = re.compile(r"(?:^|(?<=\s))(\d+[a-z]?(?:\.\d+)*)\.(?=\s)(?!\s+(?:"
                      + "|".join(MONTHS) + r"))")
 TEXT_DEC = re.compile(r"(?<!\S)(\d+(?:\.\d+)+)\.?(?=\s)")
 TEXT_BST = re.compile(r"(?:^|(?<=\s))([a-z]{1,3})\)(?=\s)")
+KINDS = ("para", "art", "anlage", "anhang")
+EMBEDDED_PARA = re.compile(r"(?:^|\s)§\s?(\d+)\s+(?!Abs\b|Absatz|Satz|Nr\b|Nummer)"
+                           r"[A-ZÄÖÜ][a-zäöüß]{3,}(?![\wäöüß]*[A-Z])")
 
 
 def build_struct(law):
-    """Compact structure of a law for resolving targets."""
+    """Compact structure of a law for resolving targets. Unit keys and
+    paths follow tools/generate_lean.py exactly: key (anlageCtx or "",
+    type, label) for every label in "labels"; paths as unit_paths()."""
     keys = collections.defaultdict(list)
+    ctx_anlagen = {}      # Anlage that is only a heading: label -> (ctx, first uid)
+    unlabelled = {}       # "Anlage" with no number: type -> [uid]
+    sub_anlagen = {}      # "Anlage I Kap VI F III": "I" -> first uid
+    art_ctx = {}          # "229" -> "Art 229" (§§ numbered per Artikel)
     units = {}
     for u in law["units"]:
         t = u["type"]
-        info = {"rep": u["repealed"], "type": t}
-        if t in ("para", "art"):
-            for lab in (u["labels"] or [u["label"]]):
-                keys[(u["anlageCtx"], t, norm_unit_label(lab))].append(u["id"])
-                m = re.match(r"^([IVX]+|\d+[a-z]?)\s*§\s*(\S+)$", lab)
-                if t == "art" and m:
-                    g = (u["anlageCtx"], "art", m.group(1))
-                    if u["id"] not in keys[g]:
-                        keys[g].append(u["id"])
-        elif t == "anlage":
-            labs = u["labels"] or [u["label"]]
-            for lab in labs:
-                keys[(None, "anlage", anlage_key(lab))].append(u["id"])
-        elif t == "other" and re.match(r"^Anhang", u["enbez"] or ""):
-            lab = re.sub(r"^Anhang\s*", "", u["enbez"])
-            keys[(None, "anhang", anlage_key(lab))].append(u["id"])
-        if u["anlageCtx"]:
-            m = re.match(r"^Anlagen?\s*(.*)$", u["anlageCtx"])
+        ctx = u["anlageCtx"] or ""
+        info = {"rep": u["repealed"], "type": t, "ctx": ctx}
+        if t in KINDS:
+            for lab in u["labels"] or []:
+                if lab:
+                    keys[(ctx, t, norm_unit_label(lab))].append(u["id"])
+            if t in ("anlage", "anhang"):
+                if not u["label"]:
+                    unlabelled.setdefault(t, []).append(u["id"])
+                else:
+                    m = re.match(r"^(\S+)\s+\S", u["label"])
+                    if m:
+                        sub_anlagen.setdefault((t, anlage_key(m.group(1))), u["id"])
+        for part in ctx.split(" > ") if ctx else []:
+            m = re.match(r"^(?:Artikel|Art\.?|Unterartikel)\s+(\S+)$", part)
             if m:
-                k = (None, "anlage", anlage_key(m.group(1)))
-                if not keys.get(k):
-                    keys[k].append(u["id"])
-        # paths, repealed paths, Satz counts, list labels seen in text
-        paths, rpaths, satz, tlabels = set(), set(), {}, {}
-        eff = abs_labels(u)
-        numbered = any(lab for lab, _ in eff)
-        full = collections.defaultdict(list)
-        recmax = {}
+                art_ctx.setdefault(m.group(1), part if " > " not in ctx else ctx)
+            m = re.match(r"^Anlagen?\s*(.*)$", part)
+            if m:
+                ctx_anlagen.setdefault(anlage_key(m.group(1)), u["id"])
+        paths, rpaths, satz, tlabels = [], set(), {}, {}
+        seen = set()
+
+        def add(p):
+            if p not in seen:
+                seen.add(p)
+                paths.append(p)
 
         def walk(items, prefix):
             for it in items:
@@ -513,17 +528,22 @@ def build_struct(law):
                     walk(it["items"], prefix)
                     continue
                 p = (prefix + "/" if prefix else "") + f"{lvl}:{it['label']}"
-                paths.add(p)
-                if parse_gii.WEGGEFALLEN.match(it["text"] or "") and not it["items"]:
-                    rpaths.add(p)
+                add(p)
+                rep = parse_gii.WEGGEFALLEN.match(it["text"] or "") and not it["items"]
+                for lab in it.get("labels") or [it["label"]]:
+                    q = (prefix + "/" if prefix else "") + f"{lvl}:{lab}"
+                    if rep:
+                        rpaths.add(q)
                 walk(it["items"], p)
-        for i, a in enumerate(u["absaetze"]):
-            cur = eff[i][0]
-            prefix = f"abs:{cur}" if cur else ""
-            if cur and (a["label"] or eff[i][1]):
-                paths.add(prefix)
+        full = collections.defaultdict(list)
+        recmax = {}
+        for a in u["absaetze"]:
+            prefix = f"abs:{a['label']}" if a["label"] else ""
+            if a["label"]:
+                add(prefix)
                 if parse_gii.WEGGEFALLEN.match(a["text"] or "") and not a["items"]:
-                    rpaths.add(prefix)
+                    for lab in a.get("labels") or [a["label"]]:
+                        rpaths.add(f"abs:{lab}")
             walk(a["items"], prefix)
             full[prefix].append(a.get("fulltext") or a["text"])
             if a.get("satzMax"):
@@ -535,11 +555,30 @@ def build_struct(law):
                 set(TEXT_DEC.findall(txt))
             if tl:
                 tlabels[k] = tl
-        info.update(paths=paths, rpaths=rpaths, satz=satz, numbered=numbered,
-                    tlabels=tlabels, satzExact=bool(recmax))
+        body = " ".join(a.get("fulltext") or a["text"] for a in u["absaetze"])
+        emb = set(EMBEDDED_PARA.findall(body)) if t in ("anlage", "anhang", "other") else set()
+        info.update(paths=set(paths), rpaths=rpaths, satz=satz,
+                    numbered=any(a["label"] for a in u["absaetze"]),
+                    tlabels=tlabels, satzExact=bool(recmax),
+                    implicit1=implicit_abs1(u),
+                    # an Anlage reproducing a document with its own §§
+                    # (collective agreements, statutes): "§ 1 Geltungsbereich
+                    # § 2 ..." printed in the text
+                    embedsParas={"1", "2", "3", "4"} <= emb,
+                    title=u.get("title") or "")
         units[u["id"]] = info
-    return {"slug": law["slug"], "kind": law["kind"], "keys": dict(keys),
-            "units": units, "title": law["title"]}
+    neuf = None
+    for st_ in law.get("stand") or []:
+        m = re.search(r"Neugefasst\s+durch\s+Bek\.?\s+v\.\s*(\d{1,2})\.(\d{1,2})\.(\d{4})",
+                      st_.get("text") or "")
+        if m:
+            neuf = f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+    return {"slug": law["slug"], "kind": law["kind"], "keys": dict(keys), "neuf": neuf,
+            "units": units, "title": law["title"], "ctxAnlagen": ctx_anlagen,
+            "unlabelled": unlabelled, "subAnlagen": sub_anlagen,
+            "artCount": sum(1 for k in keys if k[1] == "art"),
+            "artCtx": art_ctx,
+            "hasKinds": sorted({k[1] for k in keys})}
 
 
 # ---------------------------------------------------------------- the parser
@@ -596,7 +635,7 @@ class NameTable:
             if cut == 0:
                 cut = len(lt)
             end = pos + last.start() + cut
-            if first in self.generic_first:
+            if first in self.generic_first and nwords <= 5:
                 rest = text[end:end + 60]
                 mcont = re.match(r"\s+(und|über|zur|zum|sowie)\s+(\S+)", rest)
                 if mcont and not re.match(r"(§|Art|Artikel|Anlage|der|des|den|dem|die|"
@@ -628,7 +667,7 @@ class NameTable:
                 if not cand:
                     continue
                 end = pos + len(s) - (len(s) - len(s.rstrip(".,;:)")) if cand != s else 0)
-                if cand in self.abbr:
+                if cand in self.abbr and len(cand) > 1:
                     return "law", self.abbr[cand], end, cand
                 if cand in self.rep_abbr:
                     return "repealed", cand, end, cand
@@ -647,6 +686,11 @@ class Finder:
         self.is_vo = law["kind"] == "verordnung"
         self.unit_ctx = {}
         self.unit_last = {}
+        self.title_mentions = []
+        for t in (law.get("title"), law.get("kurztitel")):
+            if t:
+                self.title_mentions += [e for _, e in self.find_mentions(t)
+                                        if e.get("slugs") != [law["slug"]]]
         self.unit_lfd = set()
 
     # -- labels
@@ -730,6 +774,14 @@ class Finder:
                 if not r:
                     break
                 utype, labels, lend = r
+                prevf = next((frames[i] for i in reversed(cur + closed) if frames[i]["unit"]),
+                             None)
+                if (utype == "para" and not first and prevf and prevf["unit"][0] == "art"
+                        and "§" in prevf["unit"][1]):
+                    # "Artikel V § 1 Abs. 1 Nr. 4, § 3 Abs. 1": § 3 of Artikel V
+                    art = prevf["unit"][1].split("§")[0].strip()
+                    utype = "art"
+                    labels = [[f"{art} § {x[0]}", x[1], x[2], x[3]] for x in labels]
                 if pending_range and cur and frames[cur[-1]]["unit"] \
                         and frames[cur[-1]]["unit"][0] == utype and len(labels) == 1:
                     prev = frames[cur[-1]]
@@ -999,6 +1051,12 @@ class Finder:
                 d = parse_date(md)
                 if d:
                     attr = dict(attr, dated=d)
+            mb = BEK_AFTER_RE.match(text, end)
+            if mb:
+                d = parse_date(mb)
+                tail = text[mb.end():mb.end() + 200]
+                attr = dict(attr, bekDate=d,
+                            bekPinned=not re.search(r"zuletzt|geändert|jeweils", tail))
         return attr, end
 
     def _read_attribution(self, text, pos):
@@ -1007,6 +1065,17 @@ class Finder:
         rest = text[p:p + 400]
         if not rest:
             return None, pos
+        m = re.match(r"(?:dieser|der)\s+Richtlinie(?:\s+(?=[A-ZÄÖÜ(]|\d)|(?![\wäöüß]))", rest)
+        if m and (m.group(0).startswith("dieser") or re.match(
+                r"[A-ZÄÖÜ][\wäöüß-]+(?:\s|$)|\(|\d", rest[m.end():])):
+            # "Anhang II dieser Richtlinie", "der Richtlinie Europäische
+            # Ermittlungsanordnung": a directive is EU law
+            return {"kind": "oos", "cls": "eu", "text": m.group(0).strip()}, p + m.end()
+        # "Art. 1 Nr. 1 V v. 15.1.2003": a dated amending act (in notes)
+        m = re.match(r"(?:d\.\s+)?(?:G|V|VO|Bek\.?|AnO|Vertr\.?|Abk\.?)\s+v\.\s*\d{1,2}\.\s*\d{1,2}\.\s*\d{2,4}",
+                     rest)
+        if m:
+            return {"kind": "oos", "cls": "datedAct", "text": m.group(0)}, p + m.end()
         # explicit internal
         m = INTERNAL_RE.match(rest)
         if m:
@@ -1027,6 +1096,9 @@ class Finder:
         m = re.match(r"(?:zu|zum|zur)\s+(?:diesem|dieser)\s+(Gesetz|Verordnung|"
                      r"Anordnung|Bekanntmachung|Abkommen|Vertrag|Übereinkommen)\b", rest)
         if m:
+            if (m.group(1) == "Gesetz" and self.law["kind"] == "verordnung") or \
+                    (m.group(1) == "Verordnung" and self.law["kind"] == "gesetz"):
+                return {"kind": "demonstrative", "text": m.group(0)}, p + m.end()
             return {"kind": "internal", "text": m.group(0)}, p + m.end()
         # abbreviation directly after the chain
         if rest[:1].isupper() or rest[:1].isdigit():
@@ -1245,6 +1317,12 @@ class Finder:
                 pos = m.end()
                 continue
             frames, end = res
+            if seg["utype"] in ("anlage", "anhang", "other") and self.is_heading(text, s, end,
+                                                                               frames):
+                # "§ 25 Eintragung ... § 26 Nachweis der Kosten": the table of
+                # contents of a document reproduced in an Anlage
+                pos = max(end, m.end())
+                continue
             # a relative chain after "in Verbindung mit" continues the unit
             # cited just before it: "§ 5 Absatz 1 in Verbindung mit Absatz 3"
             if chains and any(fr["unit"] is None for fr in frames):
@@ -1259,6 +1337,36 @@ class Finder:
                             fr["unit"] = prev["unit"]
                             fr["attr"] = fr.get("relAttr") or prev["attr"]
                             fr["inherited"] = True
+            if chains and any(fr["unit"] is None for fr in frames) and (
+                    IVM_BEFORE.search(text[max(0, s - 25):s])
+                    or re.fullmatch(r"\s*", text[chains[-1][1]:s])
+                    or (re.fullmatch(r"\.\s*", text[chains[-1][1]:s])
+                        and text[chains[-1][1] - 1:chains[-1][1]].isdigit())
+                    or (re.fullmatch(r"\s*,\s*(?:und\s+|sowie\s+|oder\s+)?",
+                                     text[chains[-1][1]:s])
+                        and chains[-1][2][-1].get("unanchored"))):
+                # "§ 1.03 Nummer 3 ... in Verbindung mit Satz 2", "Anhang II
+                # Nummer 5.7. Satz 2": the relative part continues the
+                # citation before it
+                prev = chains[-1][2][-1]
+                for fr in frames:
+                    if fr["unit"] is not None:
+                        continue
+                    if prev.get("unanchored") or (prev["unit"] is None and prev.get("relAttr")):
+                        fr["unanchored"] = True
+                    elif prev["unit"] is not None:
+                        first_rank = RANK[fr["levels"][0][0]] if fr["levels"] else 99
+                        fr["levels"] = [lv for lv in prev["levels"]
+                                        if RANK[lv[0]] < first_rank] + fr["levels"]
+                        fr["unit"] = prev["unit"]
+                        fr["attr"] = fr.get("relAttr") or prev["attr"]
+                        fr["inherited"] = True
+            if re.search(r"(?<![\wäöüß])(?:Gesetz|Gesetzes|Verordnung|VO)\s*$", text[max(0, s - 12):s]):
+                # "(Gesetz §§ 10, 11)": the enabling law, named generically
+                for fr in frames:
+                    if fr["unit"] is not None and fr["attr"] is None:
+                        fr["attr"] = {"kind": "oos", "cls": "generic",
+                                      "text": text[max(0, s - 12):s].strip()}
             possessive = bool(POSSESSIVE_RE.search(text[max(0, s - 30):s]))
             rel = any(fr["unit"] is None for fr in frames)
             if rel and kw not in ("§", "Art.", "Artikel", "Anlage", "Anl.", "Anhang",
@@ -1272,6 +1380,12 @@ class Finder:
                 continue
             if lfd_pos is not None and lfd_pos < s:
                 self.unit_lfd.add(ukey)
+            if rel and ABSCHNITT_BEFORE.search(text[max(0, s - 30):s]):
+                # "Abschnitt II Nr. 2", "Teil B Nummer 3": a part of something
+                # this parser did not read as a unit
+                for fr in frames:
+                    if fr["unit"] is None:
+                        fr["unanchored"] = True
             if rel and (LFD_BEFORE.search(text[max(0, s - 12):s])
                         or REL_CONTAINER_AFTER.match(text, end)
                         or (ukey in self.unit_lfd and frames[0]["levels"]
@@ -1309,13 +1423,25 @@ class Finder:
                                             "levels": list(fr["levels"])}
             chains.append((s, end, frames, possessive))
             for fr in frames:
-                at = fr.get("attr")
+                at = fr.get("attr") or fr.get("relAttr")
                 if at and at["kind"] == "law":
                     mentions.append((s, {"slugs": at["slugs"], "text": at["text"]}))
-                elif at and at["kind"] == "oos" and at["cls"] in ("eu", "international"):
+                elif at and at["kind"] == "oos":
                     mentions.append((s, {"cls": at["cls"], "text": at["text"]}))
+                elif at and at["kind"] == "unknownLaw":
+                    mentions.append((s, {"cls": "unknownInstrument", "text": at["text"]}))
             pos = max(end, m.end())
         mentions.sort(key=lambda x: x[0])
+        for i in range(1, len(chains)):
+            # "des § 24 Abs. 2 in Verbindung mit Abs. 3 des Pfandbriefgesetzes":
+            # the name after the construction belongs to both parts
+            if IVM_GAP.fullmatch(text[chains[i - 1][1]:chains[i][0]]):
+                inh = [fr for fr in chains[i][2] if fr.get("inherited") and fr.get("relAttr")]
+                if inh:
+                    for fr in chains[i - 1][2]:
+                        if fr["unit"] is not None and fr["attr"] is None:
+                            fr["attr"] = inh[0]["relAttr"]
+                            fr["attrShared"] = True
         for i, (s, end, frames, possessive) in enumerate(chains):
             cands = []
             if i + 1 < len(chains) and IVM_GAP.fullmatch(text[end:chains[i + 1][0]]):
@@ -1340,6 +1466,8 @@ class Finder:
                         yield dict(e, by="after")
                 for e in reversed(uctx):
                     yield dict(e, by="unit")
+                for e in self.title_mentions:
+                    yield dict(e, by="lawTitle")
             seen, cl = set(), []
             for c in gen():
                 k = tuple(c["slugs"]) if "slugs" in c else c["cls"]
@@ -1351,6 +1479,9 @@ class Finder:
                     break
             chain_text = text[s:end].strip()
             former = self.former_version(text, end)
+            mpre = FORMER_BEFORE.search(text[max(0, s - 120):s])
+            if not former and mpre:
+                former = mpre.group(0).strip()
             ctx = text[max(0, s - 90):min(len(text), end + 90)]
             in_note = seg["note"] or next(("textnachweis" for a, b in note_spans
                                            if a <= s < b), None)
@@ -1361,7 +1492,24 @@ class Finder:
                             "amend": in_amend, "possessive": possessive,
                             "context": cl})
         uctx.extend(e for _, e in mentions)
+        if lfd_pos is not None:
+            self.unit_lfd.add(ukey)
         return out
+
+    @staticmethod
+    def is_heading(text, s, end, frames):
+        if len(frames) != 1 or frames[0]["unit"] is None or frames[0]["levels"] \
+                or frames[0].get("attr") or frames[0]["unit"][0] != "para":
+            return False
+        if not re.match(r"\s+[A-ZÄÖÜ][a-zäöüß]", text[end:end + 3]):
+            return False
+        m = re.match(r"(\d+)", frames[0]["unit"][1])
+        if not m:
+            return False
+        n = int(m.group(1))
+        win = text[max(0, s - 300):end + 300]
+        return bool(re.search(rf"§\s?{n - 1}[a-z]?\s+[A-ZÄÖÜ]", win)
+                    or re.search(rf"§\s?{n + 1}[a-z]?\s+[A-ZÄÖÜ]", win))
 
     @staticmethod
     def former_version(text, end):
@@ -1384,9 +1532,10 @@ class Finder:
         for sm in re.finditer(r"[^.;]*(?:[.;]|$)", text):
             s = sm.group(0)
             if s and AMEND_SENT_RE.search(s) and (
-                    "„" in s or '"' in s or "wie folgt" in s or "Fassung" in s
+                    "„" in s or '"' in s or "wie folgt" in s or "folgende Fassung" in s
                     or re.search(r"\b(die|der|das)\s+(Angabe|Wörter|Wort|Zahl|Zahlen)\b", s)
-                    or re.search(r"(wird|werden)\s+aufgehoben", s)):
+                    or re.search(r"(?:§|Artikel|Absatz|Satz|Nummer|Buchstabe)\s+\S+\s+"
+                                 r"(?:wird|werden)\s+aufgehoben", s)):
                 spans.append((sm.start(), sm.end()))
         return spans
 
@@ -1429,9 +1578,9 @@ def expand_range(a, b, kind):
 G = {}
 
 
-def init_worker(table, raw_dir):
+def init_worker(table, model_dir):
     G["T"] = NameTable(table)
-    G["raw"] = raw_dir
+    G["model"] = model_dir
 
 
 NONPATH_LEVELS = {"teil", "kap", "abschn", "unterabschn", "tabelle", "spalte", "zeile",
@@ -1496,8 +1645,10 @@ def make_row(seg, hit, law):
     if relative:
         own = [k for k, _ in levels]
         ranks = [RANK[k] for k in own if k in PATH_LEVELS]
+        decimal = any(k in ("nr", "abs") and re.match(r"\d+\.\d", v) for k, v in levels)
         if fr.get("unanchored") or not any(k in PATH_LEVELS or k == "satz" for k in own) \
-                or ranks != sorted(ranks):
+                or ranks != sorted(ranks) or seg["fieldPath"] == "title" or (
+                    decimal and not seg.get("unitHasDecimal")):
             # "laufende Nummer 3", "Nummer 9 Abs. 3": not a part of this unit
             row["_unanchored"] = True
         if fr.get("relAttr"):
@@ -1514,10 +1665,11 @@ def make_row(seg, hit, law):
 
 def process_law(slug):
     """Parse one law: its structure and its unresolved citation rows."""
-    path = os.path.join(G["raw"], slug + ".xml")
+    path = os.path.join(G["model"], slug + ".json")
     t0 = time.time()
     try:
-        law = parse_gii.parse_file(path, slug)
+        with open(path, encoding="utf-8") as fh:
+            law = json.load(fh)
     except Exception as e:  # noqa: BLE001
         return slug, None, None, repr(e)
     struct = build_struct(law)
@@ -1527,9 +1679,12 @@ def process_law(slug):
     amend_units = {u["id"] for u in law["units"]
                    if u["title"] and re.match(r"^\(?(Änderung|Aufhebung)\s+(des|der|von)\b",
                                               u["title"])}
+    decimal_units = {u["id"] for u in law["units"]
+                     if any("." in x for x in struct["units"][u["id"]]["paths"])}
     for seg in iter_segments(law):
         if seg["unit"] in amend_units and seg["note"] is None:
             seg["utitle_amend"] = True
+        seg["unitHasDecimal"] = seg["unit"] in decimal_units
         for hit in f.scan(seg):
             rows.append(make_row(seg, hit, law))
     struct["seconds"] = round(time.time() - t0, 2)
@@ -1546,82 +1701,154 @@ def pick_law(slugs, dates):
     return best, True
 
 
-def find_unit(struct, utype, label, src_ctx, src_label=None, same_law=False):
-    """uids for a target designation, preferring the source's anlageCtx."""
-    keys = struct["keys"]
+def find_unit(st, utype, label, src_ctx, same_law):
+    """Units for a target designation. Returns (uids, ctx, how) or None.
+    ctx is the numbering context the unit was found in ("" = body); how
+    is None for a unit of the model, "heading" for an Anlage or Artikel
+    that the model has only as a heading (units inside it carry its name
+    in anlageCtx)."""
+    keys = st["keys"]
+    src_ctx = src_ctx or ""
+    raw = (label or "").strip()
+    m = re.match(r"^([IVX]+|\d+[a-z]?)\s*§\s*(\S+)$", raw)
+    if m and utype == "art":
+        # "Artikel 229 § 6 EGBGB": § 6 numbered inside Artikel 229
+        ctx = st["artCtx"].get(m.group(1))
+        lab = norm_unit_label(m.group(2))
+        if ctx is not None and keys.get((ctx, "para", lab)):
+            return keys[(ctx, "para", lab)], ctx, "artPara"
+        u = keys.get(("", "art", norm_unit_label(raw)))
+        return (u, "", None) if u else None
+    lab = norm_unit_label(raw)
     if utype in ("anlage", "anhang"):
-        k = anlage_key(label) if label else ""
-        u = keys.get((None, utype, k))
-        if u:
-            return u
-        if k == "":
-            anl = [v for kk, v in keys.items() if kk[1] == utype]
-            if anl:
-                return anl[0]
+        k = anlage_key(lab) if lab else ""
+        if k:
+            order = [src_ctx, ""] if same_law else [""]
+            for ctx in order:
+                if keys.get((ctx, utype, k)):
+                    return keys[(ctx, utype, k)], ctx, None
+            for kk, v in keys.items():
+                if kk[1] == utype and kk[2] == k:
+                    return v, kk[0], None
+            if utype == "anlage" and k in st["ctxAnlagen"]:
+                return [st["ctxAnlagen"][k]], "", "heading"
+            if (utype, k) in st["subAnlagen"]:
+                # "Anlage I" of the Einigungsvertrag: printed as "Anlage I
+                # Kap VI F III" etc.
+                return [st["subAnlagen"][(utype, k)]], "", "heading"
+            return None
+        if st["unlabelled"].get(utype):
+            # "die Anlage zu diesem Gesetz": the one unnumbered Anlage
+            return st["unlabelled"][utype], "", "unlabelled"
+        for kk, v in keys.items():
+            if kk[1] == utype:
+                return v, kk[0], None
+        if utype == "anlage" and st["ctxAnlagen"]:
+            return [next(iter(st["ctxAnlagen"].values()))], "", "heading"
+        # a single unlabelled "Anlage" has no key in the model
         return None
-    lab = norm_unit_label(label)
-    # "§ 5" inside "Art 1 § 3" of an Artikelgesetz: "Art 1 § 5"
-    if same_law and utype == "para" and src_label:
-        m = re.match(r"^([IVX]+|\d+[a-z]?)\s*§", src_label)
-        if m:
-            u = keys.get((src_ctx, "art", f"{m.group(1)}§{lab}")) or \
-                keys.get((None, "art", f"{m.group(1)}§{lab}"))
-            if u:
-                return u
-    for ctx in ((src_ctx, None) if same_law else (None,)):
-        u = keys.get((ctx, utype, lab))
-        if u:
-            return u
+    order = [src_ctx, ""] if same_law and src_ctx else [""]
+    for ctx in order:
+        if keys.get((ctx, utype, lab)):
+            return keys[(ctx, utype, lab)], ctx, None
     if not same_law:
-        cands = [v for kk, v in keys.items() if kk[1] == utype and kk[2] == lab]
-        if cands:
-            return cands[0]
+        for kk, v in keys.items():
+            if kk[1] == utype and kk[2] == lab:
+                return v, kk[0], None
+    if utype == "art" and lab in st["artCtx"]:
+        ctx = st["artCtx"][lab]
+        first = next((v for kk, v in keys.items() if kk[0] == ctx), None)
+        if first:
+            return first, "", "heading"
     return None
 
 
 def check_target(st, utype, label, path, satz, src, same_law, relative):
     """Executable verdict for one target in one law structure.
-    Returns (status, extras)."""
+    Returns (status, extras). extras may rewrite the target: "ctx" (the
+    numbering context it was found in), "label2"/"path2" (what the
+    citation designates in the model's terms), "pathUnchecked" (the part
+    of the cited path that the model cannot show; only the rest, "path2",
+    is checked)."""
     ex = {}
     if relative:
-        uids = [src["unit"]] if src["unit"] is not None else None
+        if src["unit"] is None:
+            return "unitMissing", ex
+        uids, ctx, how = [src["unit"]], src["anlageCtx"] or "", None
     else:
-        uids = find_unit(st, utype, label or "", src["anlageCtx"], src["label"], same_law)
-    if not uids:
-        return "unitMissing", ex
+        r = find_unit(st, utype, label, src["anlageCtx"], same_law)
+        if not r:
+            # "Artikel 115 Buchstabe a" = Artikel 115a (older style)
+            mb = re.fullmatch(r"bst:([a-z])", path or "")
+            if mb and utype in ("para", "art"):
+                r2 = find_unit(st, utype, (label or "") + mb.group(1), src["anlageCtx"],
+                               same_law)
+                if r2:
+                    ex.update(label2=(label or "") + mb.group(1), path2="", ctx=r2[1],
+                              pathNote="letterUnit")
+                    return check_target(st, utype, ex["label2"], "", None, src, same_law,
+                                        False)[0], ex
+            return "unitMissing", ex
+        uids, ctx, how = r
+    ex["ctx"] = ctx
+    if how == "artPara":
+        # "Artikel 229 § 6": the model's unit is § 6 in context "Art 229"
+        ex.update(type2="para", label2=re.split(r"§\s*", label or "")[-1].strip())
+    elif how:
+        ex["targetVia"] = how
     infos = [st["units"][u] for u in uids]
     if len(uids) > 1 and utype in ("para", "art"):
         ex["targetUnits"] = len(uids)
+    if how in ("heading", "unlabelled"):
+        if path:
+            ex.update(path2="", pathUnchecked=path)
+        return "resolved", ex
     if all(i["rep"] for i in infos):
         return "repealedTarget", ex
-    if utype in ("anlage", "anhang") or any(i["type"] in ("anlage", "other") for i in infos):
+    if utype in ("anlage", "anhang") or any(i["type"] in ("anlage", "anhang", "other")
+                                            for i in infos):
+        # Anlagen are mostly tables; their inner numbering is not checked
+        if path:
+            ex.update(path2="", pathUnchecked=path)
         return "resolved", ex
     infos = [i for i in infos if not i["rep"]]
     if path:
         ex["pathChecked"] = True
-        if any(path in i["paths"] for i in infos):
+        allp = set().union(*(i["paths"] for i in infos))
+        if path in allp:
             if all(path in i["rpaths"] for i in infos if path in i["paths"]):
+                ex["repealedLevel"] = "path"
                 return "repealedTarget", ex
+        elif any(path in i["rpaths"] for i in infos):
+            # "3. bis 6. (weggefallen)": Nummer 4 is in the repealed range
+            ex["repealedLevel"] = "path"
+            return "repealedTarget", ex
         else:
-            # list labels printed in text (tables used as lists)
             pre, _, rest = path.partition("/") if path.startswith("abs:") else ("", "", path)
             want = [x.split(":", 1)[1] for x in rest.split("/") if x]
-            if (not pre or pre in set().union(*(i["paths"] for i in infos))) and want and any(
+            m_other = re.fullmatch(r"abs:[^/]+/(nr:[^/]+)", path)
+            others = [x for x in allp if m_other and x.endswith("/" + m_other.group(1))
+                      and re.fullmatch(r"abs:[^/]+/nr:[^/]+", x)] if m_other else []
+            if pre == "abs:1" and any(i["implicit1"] for i in infos):
+                # Absatz 1 printed without "(1)": its items hang under the unit
+                p2 = rest if rest in allp else ""
+                ex.update(path2=p2, pathUnchecked=path, pathNote="implicitAbs1")
+            elif (not pre or pre in allp) and want and any(
                     all(w in i["tlabels"].get(pre, ()) for w in want) for i in infos):
-                ex["pathNote"] = "textLabel"
-            elif re.fullmatch(r"bst:[a-z]", path) and find_unit(
-                    st, utype, (label or "") + path[-1], src["anlageCtx"], src["label"],
-                    same_law):
-                # "Artikel 115 Buchstabe a" = Artikel 115a (older style)
-                ex["pathNote"] = "letterUnit"
-            elif relative and re.fullmatch(r"abs:[^/]+/nr:[^/]+", path) and \
-                    not any(x.startswith(path.split("/")[0] + "/") for i in infos
-                            for x in i["paths"]) and \
-                    sum(1 for i in infos for x in i["paths"]
-                        if re.fullmatch(r"abs:[^/]+/" + re.escape(path.split("/")[1]), x)) == 1:
+                # list labels printed in the text (a table used as a list)
+                ex.update(path2=pre, pathUnchecked=path, pathNote="textLabel")
+            elif re.fullmatch(r"bst:[a-z]", path) and utype in ("para", "art") and \
+                    find_unit(st, utype, (label or "") + path[-1], src["anlageCtx"], same_law):
+                # "Artikel 115 Buchstabe a des Grundgesetzes" = Artikel 115a
+                r2 = find_unit(st, utype, (label or "") + path[-1], src["anlageCtx"],
+                               same_law)
+                ex.update(label2=(label or "") + path[-1], path2="", ctx=r2[1],
+                          pathNote="letterUnit")
+            elif relative and len(others) == 1:
                 # "die unter Nummern 4 bis 6 bezeichneten Personen" in an
-                # Absatz without a list: the one list of the § that has it
-                ex["pathNote"] = "nrInOtherAbs"
+                # Absatz whose own list has no such Nummer: the one list of
+                # the § that has it
+                ex.update(path2=others[0], pathNote="nrInOtherAbs")
             else:
                 if path.startswith(("nr:", "bst:")) and any(
                         i["numbered"] and any(x.endswith("/" + path) for x in i["paths"])
@@ -1643,19 +1870,38 @@ def check_target(st, utype, label, path, satz, src, same_law, relative):
     return "resolved", ex
 
 
+def apply_ex(tgt, row, ex):
+    """Write a reading's extras into the target and row."""
+    if "ctx" in ex:
+        tgt["anlageCtx"] = ex["ctx"]
+    if "label2" in ex:
+        tgt["label"] = ex["label2"]
+    if "type2" in ex:
+        tgt["unitType"] = ex["type2"]
+    if "path2" in ex:
+        tgt["path"] = ex["path2"]
+    for k, v in ex.items():
+        if k not in ("ctx", "label2", "path2", "type2"):
+            row[k] = v
+
+
+FAULTS = ("unitMissing", "pathMissing", "repealedTarget", "satzMissing")
+INKRAFT_RE = re.compile(r"Inkrafttreten|Außerkrafttreten|Geltungsdauer")
+
+
 def resolve_row(row, structs, dates):
     attr = row["_attr"]
     tgt = {"slug": None, "lawText": None, "unitType": None, "label": None,
-           "path": "", "satz": row["_satz"]}
+           "anlageCtx": None, "path": "", "satz": row["_satz"]}
     status, cls = None, None
     src = row["src"]
     src_slug = src["slug"]
+    own_st = structs[src_slug]
+    src_info = own_st["units"].get(src["unit"]) if src["unit"] is not None else None
     utype, label = row["_utype"], row["_label"]
     relative = row["form"] == "relative"
-    tgt["unitType"] = {"anhang": "anlage"}.get(utype, utype)
+    tgt["unitType"] = utype
     tgt["label"] = label
-    if utype == "anhang":
-        row["anhang"] = True
     tgt["path"] = path_str(row["_pathLevels"])
     if row["_other"]:
         row["subdiv"] = row["_other"]
@@ -1665,12 +1911,23 @@ def resolve_row(row, structs, dates):
         attr = None
     bare = not relative and (attr is None)
     ex = {}
+
+    def check(slug, same, ut=utype, lab=label, path=None, rel=False):
+        return check_target(structs[slug], ut, lab, tgt["path"] if path is None else path,
+                            tgt["satz"], src, same, rel)
+
     if relative or attr is None or attr["kind"] == "internal":
         tgt["slug"] = src_slug
         if attr and attr["kind"] == "internal":
             tgt["lawText"] = attr["text"]
-        status, ex = check_target(structs[src_slug], utype, label, tgt["path"], tgt["satz"],
-                                  src, True, relative)
+        if bare and utype == "para" and src_info and src_info.get("embedsParas"):
+            # "§ 9" inside an Anlage that reproduces a collective agreement
+            # with its own §§: the agreement's § 9
+            status, cls = "outOfScope", "anlageText"
+            row["noteStatus"] = "notChecked"
+            bare = False
+        else:
+            status, ex = check(src_slug, True, rel=relative)
     elif attr["kind"] == "law":
         slug, amb = pick_law(attr["slugs"], dates)
         tgt["slug"] = slug
@@ -1680,29 +1937,45 @@ def resolve_row(row, structs, dates):
         if slug not in structs:
             status = "lawUnresolved"
             row["lawNotLoaded"] = True
-        elif slug != src_slug and utype in ("para", "art", "anhang") and not any(
-                k[1] == utype for k in structs[slug]["keys"]):
+        elif row.get("_attrShared") and utype in ("para", "art") and \
+                utype not in structs[slug]["hasKinds"]:
+            # "entgegen Artikel 14 Abs. 2, auch in Verbindung mit Artikel 14
+            # Abs. 3 oder § 63d Nr. 3 der Luftverkehrs-Zulassungs-Ordnung": the
+            # name belongs to the § only
+            tgt["slug"], tgt["lawText"] = src_slug, None
+            status, ex = check(src_slug, True)
+            bare = True
+            row["form"] = "internal"
+            row["attrNotShared"] = True
+        elif slug != src_slug and utype in ("para", "art", "anhang") and \
+                utype not in structs[slug]["hasKinds"] and not (
+                    utype == "art" and structs[slug]["artCtx"]):
             # "Artikel 3 des Gesetzes über X" where X (as consolidated) has
             # only §§: the article of the original act, not checkable here
             status, cls = "outOfScope", "unitTypeAbsent"
         else:
-            status, ex = check_target(structs[slug], utype, label, tgt["path"], tgt["satz"],
-                                      src, slug == src_slug, False)
+            status, ex = check(slug, slug == src_slug)
             if status != "resolved" and row.get("_attrShared") and slug != src_slug:
                 # "§ 93 Absatz 1a und § 4 des Betriebsrentengesetzes": the
                 # name may belong to the last § only
-                st2, ex2 = check_target(structs[src_slug], utype, label, tgt["path"],
-                                        tgt["satz"], src, True, False)
+                st2, ex2 = check(src_slug, True)
                 if st2 == "resolved":
                     status, ex = st2, ex2
                     tgt["slug"] = src_slug
                     tgt["lawText"] = None
                     row["form"] = "internal"
                     row["attrNotShared"] = True
+            law_date = dates.get(tgt["slug"]) or ""
             dated = attr.get("dated")
-            if dated and dates.get(tgt["slug"]) and dated != dates.get(tgt["slug"]) \
-                    and status != "resolved":
-                row["citedDate"] = dated
+            bek = attr.get("bekDate")
+            neuf = structs[tgt["slug"]].get("neuf") or ""
+            if status in FAULTS and ((dated and law_date and dated != law_date)
+                                     or (bek and law_date and bek < law_date)
+                                     or (bek and neuf and bek < neuf)
+                                     or attr.get("bekPinned")):
+                # "des Pflanzenschutzgesetzes in der Fassung der Bekanntmachung
+                # vom 14. Mai 1998": an earlier law or version of that name
+                row["citedDate"] = dated or bek
                 row["noteStatus"] = status
                 status, cls = "outOfScope", "pinnedVersion"
     elif attr["kind"] == "unknownLaw":
@@ -1716,11 +1989,7 @@ def resolve_row(row, structs, dates):
     else:
         tgt["lawText"] = attr["text"]
         status, cls = "outOfScope", attr["cls"]
-    row.update(ex)
-    # a bare citation that does not resolve in its own law may belong to an
-    # instrument named nearby ("die Vorschriften der Zivilprozessordnung
-    # über Zustellungen (§§ 166 bis 190)", "§ 543 in Verbindung mit § 569
-    # des Bürgerlichen Gesetzbuchs", the enabling law in an Eingangsformel)
+    chosen = ex
     if relative and (row.get("_relAttr") or row.get("_unanchored")):
         ra = row.get("_relAttr")
         row["noteStatus"] = status
@@ -1730,8 +1999,7 @@ def resolve_row(row, structs, dates):
         if ra:
             tgt["lawText"] = ra["text"]
             tgt["slug"] = None
-        for k in ex:
-            row.pop(k, None)
+        chosen = {}
     elif relative and status != "resolved" and row.get("_alt"):
         # in a list ("1. entgegen § 5 Absatz 1 ..., 2. entgegen Absatz 3
         # ..."), a relative reference may continue the § cited before it
@@ -1747,44 +2015,47 @@ def resolve_row(row, structs, dates):
             first_rank = RANK[own[0][0]] if own else 99
             lv = [x for x in alt["levels"] if RANK[x[0]] < first_rank] + own
             apath = path_str([x for x in lv if x[0] in PATH_LEVELS])
-            st2, ex2 = check_target(structs[aslug], alt["unit"][0], alt["unit"][1], apath,
-                                    tgt["satz"], src, aslug == src_slug, False)
+            st2, ex2 = check(aslug, aslug == src_slug, ut=alt["unit"][0],
+                             lab=alt["unit"][1], path=apath)
             if st2 == "resolved":
-                for k in ex:
-                    row.pop(k, None)
-                row.update(ex2)
-                status = st2
+                status, chosen = st2, ex2
                 tgt.update(slug=aslug, unitType=alt["unit"][0], label=alt["unit"][1],
                            path=apath, lawText=at["text"] if at else None)
                 row["form"] = "internal" if aslug == src_slug else "external"
                 row["inherited"] = "list"
-            else:
+            elif status in ("unitMissing", "pathMissing"):
                 row["noteStatus"] = status
                 row["altTarget"] = f"{alt['unit'][0]} {alt['unit'][1]} {apath}".strip()
                 status, cls = "outOfScope", "ambiguousContext"
+    # a bare citation that does not resolve in its own law may belong to an
+    # instrument named nearby ("die Vorschriften der Zivilprozessordnung
+    # über Zustellungen (§§ 166 bis 190)", "§ 543 in Verbindung mit § 569
+    # des Bürgerlichen Gesetzbuchs", the enabling law in an Eingangsformel)
     context_first = src["type"] == "eingangsformel" or row["_possessive"] or demonstrative
-    if bare and (status != "resolved" or context_first):
-        own_status, own_ex = status, ex
+    if bare and (row["_former"] or row["_amend"]) and status in FAULTS:
+        bare = False      # classified as pinned version / amendment below
+    if bare and (status in FAULTS or context_first):
+        own_status = status
         for c in row["_context"]:
             if "slugs" not in c:
                 continue
             slug, _ = pick_law(c["slugs"], dates)
             if slug == src_slug or slug not in structs:
                 continue
-            st2, ex2 = check_target(structs[slug], utype, label, tgt["path"], tgt["satz"],
-                                    src, False, False)
+            st2, ex2 = check(slug, False)
             if st2 == "resolved":
-                for k in own_ex:
-                    row.pop(k, None)
-                row.update(ex2)
-                status = st2
+                status, chosen = st2, ex2
                 tgt["slug"] = slug
                 tgt["lawText"] = c["text"]
                 row["form"] = "external"
                 row["attrBy"] = "context:" + c["by"]
                 break
         else:
-            if row["_context"] and (own_status != "resolved" or context_first):
+            keep_own = own_status in ("repealedTarget", "satzMissing", "resolved") \
+                and not context_first
+            if keep_own:
+                pass
+            elif row["_context"]:
                 row["noteStatus"] = own_status
                 near = row["_context"][0]
                 if "cls" in near and near["cls"] in ("eu", "international", "repealedLaw"):
@@ -1794,22 +2065,44 @@ def resolve_row(row, structs, dates):
                 else:
                     status, cls = "outOfScope", "ambiguousContext"
                 row["contextNames"] = [c["text"] for c in row["_context"][:3]]
+                chosen = {}
             elif row["_possessive"] or demonstrative:
                 row["noteStatus"] = own_status
                 status, cls = "outOfScope", "anaphoric"
-            elif own_status != "resolved" and (src["type"] == "anlage" or src["anlageCtx"]):
+                chosen = {}
+            elif own_status == "unitMissing" and utype not in own_st["hasKinds"] and not (
+                    utype == "art" and own_st["artCtx"]):
+                # "Artikel 101" in a law of §§ only, nothing named nearby
+                row["noteStatus"] = own_status
+                status, cls = "outOfScope", "unitTypeAbsent"
+                chosen = {}
+            elif own_status in ("unitMissing", "pathMissing") and src["fieldPath"] != "title" \
+                    and (src["type"] in ("anlage", "anhang") or src["anlageCtx"]):
                 row["noteStatus"] = own_status
                 status, cls = "outOfScope", "anlageText"
-            elif own_status != "resolved" and utype == "art" and TREATY_LAW_RE.match(
-                    structs[src_slug].get("title") or ""):
+                chosen = {}
+            elif own_status == "unitMissing" and utype == "art" and TREATY_LAW_RE.match(
+                    own_st.get("title") or ""):
+                # "Artikel 49" in a Vertragsgesetz: the treaty's Artikel
                 row["noteStatus"] = own_status
                 status, cls = "outOfScope", "international"
                 row["attrBy"] = "treatyLaw"
-    elif (attr and attr["kind"] == "internal" and status not in ("resolved", None)
-          and (src["type"] == "anlage" or src["anlageCtx"])):
+                chosen = {}
+    elif (attr and attr["kind"] == "internal" and status in ("unitMissing", "pathMissing")
+          and src["fieldPath"] != "title"
+          and (src["type"] in ("anlage", "anhang") or src["anlageCtx"])):
         # "dieses Gesetzes" inside an Anlage that reproduces another text
         row["noteStatus"] = status
         status, cls = "outOfScope", "anlageText"
+        chosen = {}
+    if (status in FAULTS and utype == "art" and tgt["slug"] == src_slug and src_info
+            and (INKRAFT_RE.search(src_info.get("title") or "") or own_st["artCount"] >= 3)):
+        # "Artikel 1 § 50 tritt am Tag nach der Verkündung in Kraft" in an
+        # amending act: its amending articles are consumed, not loose ends
+        row["noteStatus"] = status
+        status, cls = "outOfScope", "amendingArticle"
+        chosen = {}
+    apply_ex(tgt, row, chosen)
     if row.get("_truncated"):
         row["pathChecked"] = False
     row.setdefault("pathChecked", False)
@@ -1831,6 +2124,8 @@ def resolve_row(row, structs, dates):
         row["noteKind"] = row["_note"]
         row["noteStatus"] = row.get("noteStatus", status)
         status, cls = "outOfScope", "note"
+    if tgt["anlageCtx"] is None and tgt["slug"] and status != "outOfScope" and not relative:
+        tgt["anlageCtx"] = ""
     row["target"] = tgt
     row["status"] = status
     row["outOfScopeClass"] = cls
@@ -1903,15 +2198,15 @@ def main(argv):
     if len(argv) > 1 and argv[1] not in ("--all",):
         only = set(argv[1].split(","))
         write_results = "--results" in argv
-    raw = os.path.join(d, "raw", "gii")
+    model = os.path.join(d, "model")
     slugs = [law["slug"] for law in laws
-             if os.path.exists(os.path.join(raw, law["slug"] + ".xml"))]
+             if os.path.exists(os.path.join(model, law["slug"] + ".json"))]
     # targets need the structure of every law, so all laws are parsed even
     # when only some are written
     structs, rows_by = {}, {}
     errors = {}
     with Pool(int(os.environ.get("DELAW_PROCS", "16")), initializer=init_worker,
-              initargs=(table, raw)) as pool:
+              initargs=(table, model)) as pool:
         for slug, struct, rows, err in pool.imap_unordered(process_law, slugs, chunksize=4):
             if err:
                 errors[slug] = err
