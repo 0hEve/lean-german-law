@@ -21,7 +21,7 @@ Output (results/, all generated):
   neuris-gliederung.csv      Nummer/Buchstabe paths that differ
   neuris-text.csv            unit text that differs (whitespace ignored)
   neuris-sample-<class>.csv  rows to read by hand: every candidate row if
-                             there are at most 30, else 20 drawn with a fixed
+                             there are at most 40, else 20 drawn with a fixed
                              seed; plus 20 seeded benign rows
   neuris-summary.json        counts per class and category
 
@@ -355,7 +355,8 @@ def unit_keys_for(enbez, anlage_ctx, label, raw_enbez):
         labs = [ws(x) for x in labs]
         return [(a, t, x) for x in labs if x], len(labs) > 1
     dn = desig_norm(e)
-    if not dn:
+    if not dn or re.fullmatch(r"x+", dn):
+        # "XXXX" alone is GII's placeholder for an undesignated text
         return [], False
     if dn in TOC_NAMES:
         return [(a, "inhalt", "toc")], False
@@ -622,7 +623,7 @@ def compare_pair(slug, key, g, n, gii_raw_path, stand_same, rows):
 
 # ---------- sampling ----------
 
-def sample_rows(rows, seed, n=SAMPLE_N, census=30):
+def sample_rows(rows, seed, n=SAMPLE_N, census=40):
     """Candidate rows: all of them if there are at most `census`, else a
     seeded sample of n. Benign rows: a seeded sample of n (or all)."""
     rng = random.Random(seed)

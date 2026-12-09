@@ -84,6 +84,45 @@ Compare (`tools/compare_neuris.py`): instrument matching, unit
 comparison, benign/candidate categories, seeded samples. Its
 docstring defines every class and category.
 
+Reproduce (the fetcher needs an OpenSSL Python, see above; the rest
+runs on any Python 3.9+):
+
+```sh
+python3 -I tools/fetch_neuris.py      # ~5,500 works, about 860 MB of XML
+python3 -I tools/parse_neuris.py      # -> $DELAW_DATA/model-neuris/
+python3 -I tools/compare_neuris.py    # -> results/neuris-*
+```
+
+`compare_neuris.py` reads the shared GII model (`$DELAW_DATA/model/`)
+and records the mtime of its `index.json` in
+`results/neuris-summary.json` (`giiModel`). Rerun it after the GII
+model is rebuilt. The summary's `precision` block counts the
+hand-read verdicts in `results/neuris-verdicts.json` that still match
+the current sample rows; rows without a matching verdict are listed
+as `unjudged`, so a changed sample shows up instead of being counted.
+
+What the comparison found (counts: `results/neuris-summary.json`):
+
+- Coverage: the NeuRIS test phase lists fewer works than GII. Most
+  GII-only instruments are simply not in the test phase yet (among
+  them GG, BGB, StGB, ZPO, InsO, MarkenG). That is a coverage gap of
+  the portal, not a defect of the law.
+- Where both sources hold a law, they come from the same
+  documentation (identical juris abbreviation and, in all but a few
+  cases, identical Stand notes), and almost every unit agrees.
+- Real divergences (hand-checked in the raw XML of both sources):
+  §§ and Artikel missing from the NeuRIS text while GII has them
+  with text and the Stand is the same (AktG § 76, IfSG §§ 18, 39,
+  73, six §§ of the IRegG, ...; several of them are still listed in
+  NeuRIS's own Inhaltsübersicht), and parenthesised numbers that
+  NeuRIS drops ("sehr gut (1)" becomes "sehr gut ", "Gleichung (1)"
+  becomes "Gleichung "). One case runs the other way: GII prints
+  "(5) (5)" in BLEG § 10.
+- Benign classes: Anlagen (tables, lists in table cells, Absatz
+  numbers as plain text), list-placement order, Inhaltsübersichten,
+  repealed placeholders that one source omits, and differences in
+  consolidation date (Stand).
+
 ## 3. Not used, and why
 
 - juris, beck-online: paid.

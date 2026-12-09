@@ -1,0 +1,209 @@
+{
+ "generatedBy": "tools/compare_neuris.py",
+ "neurisListing": {
+  "mostRelevantOn": "2026-12-09",
+  "fetched": "2026-12-09T09:12:23",
+  "totalItems": 5498
+ },
+ "instruments": {
+  "gii": 6153,
+  "neuris": 5498,
+  "matched": 5497,
+  "matchedBy": {
+   "jurabk": 5497
+  },
+  "onlyGii": 656,
+  "onlyNeuris": 1,
+  "neurisTextDownloaded": 5498,
+  "neurisTextMissing": 0,
+  "pairsCompared": 5497,
+  "pairsNotCompared": 0,
+  "standSame": 5493,
+  "fallbackValidation": {
+   "fundstelle+date": {
+    "same": 4918
+   },
+   "title+date": {
+    "same": 573
+   },
+   "abbreviation+date": {
+    "same": 2
+   },
+   "abbreviation=jurabk+date": {
+    "same": 4
+   }
+  }
+ },
+ "units": {
+  "unitsGii": 81581,
+  "unitsNeuris": 81557
+ },
+ "classes": {
+  "unmatched": {
+   "rows": 657,
+   "benign": 0,
+   "candidate": 613,
+   "byCategory": {
+    "candidate": 613,
+    "same-title-other-date": 44
+   },
+   "candidateStandSame": 0
+  },
+  "stand": {
+   "rows": 4,
+   "benign": 4,
+   "candidate": 0,
+   "byCategory": {
+    "gii-newer": 3,
+    "neuris-newer": 1
+   },
+   "candidateStandSame": 0
+  },
+  "law-title": {
+   "rows": 0,
+   "benign": 0,
+   "candidate": 0,
+   "byCategory": {},
+   "candidateStandSame": 0
+  },
+  "unit-presence": {
+   "rows": 28,
+   "benign": 10,
+   "candidate": 18,
+   "byCategory": {
+    "candidate": 18,
+    "designation": 4,
+    "repealed-placeholder": 4,
+    "toc": 2
+   },
+   "candidateStandSame": 18
+  },
+  "repealed": {
+   "rows": 0,
+   "benign": 0,
+   "candidate": 0,
+   "byCategory": {},
+   "candidateStandSame": 0
+  },
+  "unit-title": {
+   "rows": 2,
+   "benign": 2,
+   "candidate": 0,
+   "byCategory": {
+    "punctuation": 1,
+    "toc": 1
+   },
+   "candidateStandSame": 0
+  },
+  "absatz": {
+   "rows": 104,
+   "benign": 104,
+   "candidate": 0,
+   "byCategory": {
+    "anlage": 104
+   },
+   "candidateStandSame": 0
+  },
+  "gliederung": {
+   "rows": 77,
+   "benign": 77,
+   "candidate": 0,
+   "byCategory": {
+    "anlage": 74,
+    "toc": 3
+   },
+   "candidateStandSame": 0
+  },
+  "text": {
+   "rows": 641,
+   "benign": 610,
+   "candidate": 31,
+   "byCategory": {
+    "anlage": 448,
+    "candidate": 31,
+    "order": 152,
+    "punctuation": 1,
+    "toc": 9
+   },
+   "candidateStandSame": 31
+  }
+ },
+ "samples": {
+  "unmatched": 40,
+  "unit-presence": 28,
+  "absatz": 20,
+  "gliederung": 20,
+  "text": 51
+ },
+ "benignCategories": [
+  "anlage",
+  "designation",
+  "gii-model-gap",
+  "inside-other-work",
+  "order",
+  "punctuation",
+  "repealed-placeholder",
+  "stand-differs",
+  "toc"
+ ],
+ "giiModel": {
+  "source": "$DELAW_DATA/model",
+  "indexJsonMtime": "2026-12-09T11:24:32-0500",
+  "indexJsonBytes": 5971205
+ },
+ "textCandidateKinds": {
+  "digits-missing-in-neuris": 31
+ },
+ "precision": {
+  "unmatched": {
+   "candidate": {
+    "n": 20,
+    "tp": 20,
+    "categoryCorrect": 20
+   },
+   "benign": {
+    "n": 20,
+    "tp": 20,
+    "categoryCorrect": 20
+   }
+  },
+  "unit-presence": {
+   "candidate": {
+    "n": 18,
+    "tp": 18,
+    "categoryCorrect": 18
+   },
+   "benign": {
+    "n": 10,
+    "tp": 10,
+    "categoryCorrect": 6
+   }
+  },
+  "absatz": {
+   "benign": {
+    "n": 20,
+    "tp": 20,
+    "categoryCorrect": 20
+   }
+  },
+  "gliederung": {
+   "benign": {
+    "n": 20,
+    "tp": 20,
+    "categoryCorrect": 20
+   }
+  },
+  "text": {
+   "candidate": {
+    "n": 31,
+    "tp": 31,
+    "categoryCorrect": 31
+   },
+   "benign": {
+    "n": 20,
+    "tp": 20,
+    "categoryCorrect": 20
+   }
+  }
+ }
+}
