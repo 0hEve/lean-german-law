@@ -4,8 +4,8 @@ counts computed from them.
 
     python3 tools/rules_second_reading.py   # writes results/rules-second-reading.json
 
-Method. After the first-pass encoding was committed (commit tagged
-`rules-first-pass` locally; the encoding at that commit is the one judged),
+Method. After the first-pass encoding was committed (commit
+cb07431; the encoding at that commit is the one judged),
 every rule was re-read in a separate pass against the full text of its
 unit, printed straight from the official XML (tools/rules_text.py), field
 by field: kind, addressee, statement, conditions, consequence, edges.
