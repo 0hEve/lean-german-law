@@ -1581,8 +1581,13 @@ class Finder:
                 end <= p < end + len(sent_after) and ("slugs" in e or e.get("cls") in (
                     "eu", "international", "repealedLaw", "unknownInstrument"))
                 for p, e in mentions)
-            mstart = max(text.rfind(". ", 0, s), text.rfind("; ", 0, s))
-            former_sentence = bool(SENT_FORMER_RE.search(text[max(0, mstart):end + len(sent_after)]))
+            msf = SENT_FORMER_RE.search(sent_after)
+            # the former version must belong to this citation, not to the
+            # citing law ("ist auf ihn diese Verordnung in der bis zum ...
+            # geltenden Fassung anzuwenden")
+            former_sentence = bool(msf) and not re.search(
+                r"(?<![\wäöüß])(?:diese[rs]?|diesem)\s+(?:Verordnung|Gesetz|Gesetzes)\b",
+                sent_after[:msf.start()])
             former = self.former_version(text, end)
             mpre = FORMER_BEFORE.search(text[max(0, s - 120):s])
             if not former and mpre:
