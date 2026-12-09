@@ -347,9 +347,14 @@ def cmd_show(ids, limit=1800):
         print(f"  neighbours: {neighbours(ts, r['target_kind'], r['target_label'])}")
         if not hits:
             print("  TARGET: no norm with this designation in raw XML")
-        for i in hits[:4]:
+        allnorms = law_norms(ts)
+        if len(allnorms) <= 25:
+            print("  all norms:", " ; ".join(e or gb[:30] for e, gb, t, n in allnorms[1:]))
+        for i in hits[:3]:
             enb, gb, tit, n = law_norms(ts)[i]
-            s, f = norm_text(n, limit if r["file"] == "path-missing" else 500)
+            s, f = norm_text(n, limit if r["file"] == "path-missing" else 400)
+            if r["file"] != "path-missing":
+                s = " ".join(s.split())
             print(f"  TARGET norm#{i} enbez={enb!r} glied={gb[:80]!r} title={tit!r}:\n    {s}")
             if f:
                 print(f"    [fussnote] {f[:400]}")
@@ -365,6 +370,10 @@ def wilson(k, n, z=1.959963984540054):
     c = (p + z * z / (2 * n)) / d
     h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
     return [round(c - h, 3), round(c + h, 3)]
+
+
+def ids_of(rows, name):
+    return [i for i, r in rows.items() if r["file"] == name]
 
 
 def cmd_summary():
@@ -408,17 +417,44 @@ def cmd_summary():
         rc = Counter(V[i].get("class") for i in ids if V[i]["verdict"] == "real")
         f["realClasses"] = dict(rc.most_common())
         out["files"][name] = f
-    causes = defaultdict(list)
-    for i in sorted(rows):
-        v = V[i]
-        if v["verdict"] == "artefact":
-            causes[v["cause"]].append(i)
-    out["artefactCauses"] = [
-        {"cause": c, "count": len(ids), "rows": ids,
-         "byFile": dict(Counter(rows[i]["file"] for i in ids)),
-         "example": {"id": ids[0], "law": rows[ids[0]]["law"], "site": rows[ids[0]]["site"],
-                     "text": rows[ids[0]]["text"], "note": V[ids[0]]["note"]}}
-        for c, ids in sorted(causes.items(), key=lambda kv: (-len(kv[1]), kv[0]))]
+    # duplicate-designation rows repeat a key once per extra unit; judge
+    # them also per distinct (law, key)
+    keys = defaultdict(list)
+    for i in ids_of(rows, "duplicate-designation"):
+        r = rows[i]
+        keys[(r["law"], r["target_ctx"], r["target_kind"], r["target_label"])].append(i)
+    kv = [V[ids[0]]["verdict"] for ids in keys.values()]
+    out["files"]["duplicate-designation"]["byDistinctKey"] = {
+        "n": len(kv), "real": kv.count("real"), "artefact": kv.count("artefact"),
+        "shareReal": round(kv.count("real") / len(kv), 3), "wilson95": wilson(kv.count("real"), len(kv))}
+    # mechanical counts over the whole fault lists for the two largest
+    # artefact causes (not verdicts: they size the causes for the builders)
+    ind = {}
+    for name in FILES:
+        rs = read_csv(name)
+        ind[name] = {
+            "rows": len(rs),
+            "targetEinigVtrAnlage": sum(r["target_slug"] == "einigvtr" and r["target_kind"] == "anlage"
+                                        for r in rs),
+            "citingEingangsformel": sum(r["site"].startswith("eingangsformel") for r in rs),
+            "executableResolved": sum(r["status_executable"] == "resolved" for r in rs)}
+    out["populationIndicators"] = ind
+    out["faultKindWrong"] = [i for i in sorted(rows) if V[i].get("faultKindCorrect") is False]
+
+    def ranking(idset, weight=None):
+        causes = defaultdict(list)
+        for i in sorted(idset):
+            if V[i]["verdict"] == "artefact":
+                causes[V[i]["cause"]].append(i)
+        return [
+            {"cause": c, "count": len(ids), "rows": ids,
+             "byFile": dict(Counter(rows[i]["file"] for i in ids)),
+             "example": {"id": ids[0], "law": rows[ids[0]]["law"], "site": rows[ids[0]]["site"],
+                         "text": rows[ids[0]]["text"], "note": V[ids[0]]["note"]}}
+            for c, ids in sorted(causes.items(), key=lambda kv: (-len(kv[1]), kv[0]))]
+    cit = [i for i in rows if rows[i]["file"] in FILES]
+    out["artefactCausesCitations"] = ranking(cit)
+    out["artefactCausesDuplicates"] = ranking(ids_of(rows, "duplicate-designation"))
     out["unclear"] = [{"id": i, "note": V[i]["note"]} for i in sorted(rows)
                       if V[i]["verdict"] == "unclear"]
     with open(SUMMARY, "w", encoding="utf-8") as fh:
@@ -426,8 +462,12 @@ def cmd_summary():
         fh.write("\n")
     print(json.dumps({k: {"all": v["all"], "byForm": v["byForm"]} for k, v in out["files"].items()},
                      ensure_ascii=False, indent=1))
-    for c in out["artefactCauses"]:
-        print(c["count"], c["cause"], c["rows"])
+    for k in ("artefactCausesCitations", "artefactCausesDuplicates"):
+        print(k)
+        for c in out[k]:
+            print(" ", c["count"], c["cause"], c["rows"])
+    print("weighted:", {k: v["weightedShareReal"] for k, v in out["files"].items()})
+    print("dup keys:", out["files"]["duplicate-designation"]["byDistinctKey"])
 
 
 def main():

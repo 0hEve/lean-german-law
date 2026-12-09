@@ -1,0 +1,822 @@
+{
+ "meta": {
+  "reader": "independent verifier (Claude), read against the raw GII XML in $DELAW_DATA/raw/gii",
+  "sample": "results/verify-faults-sample.csv (tools/verify_faults_sample.py sample, seed 20261212)",
+  "definitions": {
+   "real": "the cited target does not exist / is repealed / the designation is duplicated in the official consolidated (GII) text, and the citation was read and attributed correctly",
+   "artefact": "the fault comes from the parser or the model (cause named); the law itself has no loose end there",
+   "unclear": "not decidable from the official text"
+  },
+  "realClasses": {
+   "stale-historical": "a spent or transitional provision (or treaty text) cites the law as it stood when enacted; the target has since been repealed or renumbered",
+   "stale-repeal": "a provision still operative cites a target that has been repealed",
+   "stale-renumbered": "a provision still operative cites an Absatz/Nummer/§ that moved or disappeared when the target was restructured",
+   "stale-law-replaced": "the cited law was replaced by a new law with new numbering (BBG 2009, BSIG 2025, SVG 2025, LSV 2026)",
+   "drafting-error": "the reference was wrong when written (wrong Absatz, 'Nummer' for 'Absatz')",
+   "dangling-unknown": "the target does not exist and the text gives no clue why",
+   "not-yet-in-force": "the target exists in the enacted law but is not yet in force, so GII prints a placeholder",
+   "duplicate-numbering": "two units carry the same designation in the consolidated text",
+   "gii-consolidation": "a repealed placeholder was left in place after a new unit with the same number was inserted"
+  },
+  "faultKindCorrect": "false where the loose end is real but the fault kind is wrong (e.g. unitMissing for a target inside an unexpanded '(weggefallen)' range)"
+ },
+ "verdicts": {
+  "U01": {
+   "verdict": "artefact",
+   "cause": "omitted-articles-placeholder",
+   "note": "BAusfAmtG Art 7 cites Art 3 and 4 of the same Mantelgesetz. GII prints them as the textless placeholder \"Art 2 bis 6\" (spent amending articles not reproduced). They exist in the law; the model drops the textless range heading."
+  },
+  "U02": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "EinigVtr Art 11 cites Anlage I. Anlage I exists; GII splits it into chapter norms (\"Anlage I Kap I\" ...), so the model has no key \"Anlage I\"."
+  },
+  "U03": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "Anlage I cited in the GII Fundstelle line \"(Fundstelle in der Anlage I des EinigVtr ...)\" of Anlage I Kap II. Anlage I exists as chapter norms; also an editorial note, not legal text."
+  },
+  "U04": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "\"Anlage I Kapitel III\" is the citing norm's own heading (Anlage I Kap III C III). Anlage I exists as chapter norms."
+  },
+  "U05": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "\"Anlage I Kapitel V\" is the citing norm's own heading. Anlage I exists as chapter norms."
+  },
+  "U06": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "\"Anlage I Kapitel XI\" is the citing norm's own heading. Anlage I exists as chapter norms."
+  },
+  "U07": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "\"Anlage I Kapitel XII\" is the citing norm's own heading. Anlage I exists as chapter norms."
+  },
+  "U08": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "\"Anlage I\" in the GII retrieval note of Anlage I Kap XIV (\"abrufbar ... EinigVtr Anlage I Kap XIV III\"), an editorial note. Anlage I exists as chapter norms."
+  },
+  "U09": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "\"Anlage II Kapitel XIV\" is the citing norm's own heading. Anlage II exists as chapter norms."
+  },
+  "U10": {
+   "verdict": "artefact",
+   "cause": "dieses-gesetzes-other-law",
+   "note": "FinÄndG 1967 Art 12 is a Maßgabe to the Bundesrückerstattungsgesetz named at its start; \"§§ 44 und 44a dieses Gesetzes\" means BRüG §§ 44, 44a, not the FinÄndG."
+  },
+  "U11": {
+   "verdict": "artefact",
+   "cause": "dieses-gesetzes-other-law",
+   "note": "Bekanntmachung nach Art. 11 Abs. 2a SchAnpG: \"Artikel 6 bis 10 dieses Gesetzes\" refers to the Seeschiffahrtsanpassungsgesetz named in the same sentence, not to the Bekanntmachung."
+  },
+  "U12": {
+   "verdict": "artefact",
+   "cause": "law-name-not-recognised",
+   "note": "SprAuG § 28 Abs 1 cites \"§ 126a Absatz 2 des Bürgerlichen Gesetzesbuchs\" (typo in the official text for Gesetzbuchs). The parser did not recognise the misspelt name and took it as internal. BGB § 126a Abs. 2 exists. (The typo itself is a real drafting slip, but the cited target exists.)"
+  },
+  "U13": {
+   "verdict": "artefact",
+   "cause": "anlage-suffix-designation",
+   "note": "2. SprengV Anhang 4.1 cites \"Anlagen 6 und 7\"; they exist as \"Anlage 6 zum Anhang\" / \"Anlage 7 zum Anhang\". The model does not key them as Anlage 6/7."
+  },
+  "U14": {
+   "verdict": "artefact",
+   "cause": "anlage-suffix-designation",
+   "note": "Same as U13 for Anlage 7 (\"Anlage 7 zum Anhang\" exists)."
+  },
+  "U15": {
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "note": "WpHG § 130 cites \"§ 30i Absatz 3 der vorgenannten Fassung dieses Gesetzes\", i.e. § 30i in the version of 6.12.2011 (named in the heading and Satz 1). A deliberate reference to a former version, not to current law."
+  },
+  "U16": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "BesVNG 1 (1971) Art IV § 3 cites § 48a Abs. 3 BBesG, i.e. the BBesG as it stood in 1971. The current BBesG (1975, Neufassung 2009) has no § 48a (44 ... 48, 49, 50, 50a). Spent transitional rule; the reference is dead in the consolidated text."
+  },
+  "U17": {
+   "verdict": "real",
+   "class": "stale-law-replaced",
+   "note": "BMASZustAnO (2006) II cites § 174 Abs. 3 BBG, the Vertretung rule of the old BBG. The BBG was replaced by BBG 2009 (now § 127); BBG 2009 has no § 174 (ends near § 147). Anordnung still listed in force; reference not updated."
+  },
+  "U18": {
+   "verdict": "real",
+   "class": "stale-law-replaced",
+   "note": "BMIBGebV Anlage Nr. 9 cites § 5b BSIG (BSIG 2009). BSIG 2025 replaced BSIG 2009 with new numbering and has no § 5b. Fee schedule not updated (GII notes a later amendment not yet fully processed)."
+  },
+  "U19": {
+   "verdict": "real",
+   "class": "stale-law-replaced",
+   "note": "BMinGSZustAnO (2004) II cites § 174 Abs. 3 BBG (old BBG). BBG 2009 has no § 174."
+  },
+  "U20": {
+   "verdict": "real",
+   "class": "stale-law-replaced",
+   "note": "BVertrBMBAnO (1970) Nr 2 cites § 174 BBG (old BBG). BBG 2009 has no § 174. Spent Anordnung for a ministry that no longer exists."
+  },
+  "U21": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "DrechslAusbV § 11 Berlin-Klausel cites § 128 HwO (old Berlin clause). Current HwO has no § 128 (ends near § 126 plus Anlagen). Obsolete Berlin clause left in the text."
+  },
+  "U22": {
+   "verdict": "artefact",
+   "cause": "law-misattributed",
+   "note": "ErsatzbaustoffV Anlage 8 form cites \"Anlage 2 oder 3 EBV\", meaning the ErsatzbaustoffV itself (informal short form). The resolver mapped EBV to EntgBV (lawAmbiguous ebv/entgbv). ErsatzbaustoffV Anlage 2 and 3 exist."
+  },
+  "U23": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "HStruktG 2 (1981) Art 1 Abs 2 cites § 41a BBesG of 1981. Current BBesG has § 41, § 42, § 42a, no § 41a. Spent provision."
+  },
+  "U24": {
+   "verdict": "real",
+   "class": "dangling-unknown",
+   "note": "KAGB § 45 cites \"§§ 289b bis 289e und 289g des Handelsgesetzbuchs\". The consolidated HGB has §§ 289 to 289f and no § 289g (no placeholder, no footnote). Either a drafting error or a reference to an HGB amendment not yet in the GII text; the official consolidated KAGB/HGB pair does not resolve it."
+  },
+  "U25": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "LotsO Anhang EV heading \"Auszug aus EinigVtr Anlage I Kapitel XI ...\". Anlage I exists as chapter norms; also the citation is a GII heading."
+  },
+  "U26": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "PfandBrAUmwG (1988) § 3 Abs 2 applies § 383 AktG. AktG §§ 339 to 393 (old Verschmelzung/Umwandlung) were repealed by the UmwBerG 1994; GII prints no unit between § 338 and § 393a. Dead reference in the consolidated text."
+  },
+  "U27": {
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "note": "RAG 12 § 9 Abs 4 cites §§ 565, 566 RVO \"in der Fassung des Sechsten Gesetzes über Änderungen in der Unfallversicherung vom 9. März 1942\": a deliberate reference to a historical version. (Also: RVO \"§§ 537 bis 1160 (weggefallen)\" is one unit the model does not expand because the span exceeds 500, so even unpinned it would be repealed, not missing.)"
+  },
+  "U28": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 20 Art 1 § 11 cites § 575 Abs. 2 RVO. RVO §§ 537 to 1160 are \"(weggefallen)\" (moved to SGB VII). Real dead reference, but the fault kind is wrong: the model does not expand the range \"§§ 537 bis 1160\" (span > 500), so the row says unitMissing where it should be repealedTarget.",
+   "faultKindCorrect": false
+  },
+  "U29": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 7 § 14 Abs 3 cites §§ 627 and 1300 RVO; the GII footnote itself says they were repealed by G v. 18.8.1980 mWv 1.1.1981 (printed in italics). Real dead reference, but the kind is wrong: RVO \"§§ 537 bis 1160 (weggefallen)\" is not expanded (span > 500), so unitMissing instead of repealedTarget.",
+   "faultKindCorrect": false
+  },
+  "U30": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAV 1995 § 2 Abs 2 cites § 1153 RVO; RVO §§ 537 to 1160 are \"(weggefallen)\" (since SGB VII, 1997). Spent 1995 adjustment ordinance. Kind wrong (unexpanded range), should be repealedTarget.",
+   "faultKindCorrect": false
+  },
+  "U31": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "RAV 2 Eingangsformel cites \"Anlage II Kapitel VIII Sachgebiet F Abschnitt III Nr. 1 des Einigungsvertrages\". Exists as the EinigVtr chapter norm \"Anlage II Kap VIII F III\"; model has no key \"Anlage II\"."
+  },
+  "U32": {
+   "verdict": "artefact",
+   "cause": "law-misattributed",
+   "note": "SGB V § 20i Abs 3 cites \"§ 12a des Haushaltsgesetzes 2021\". The resolver ignored the year and attributed it to HG 2026. The 2021 budget law is a different (expired) act."
+  },
+  "U33": {
+   "verdict": "artefact",
+   "cause": "einigvtr-anlage-heading",
+   "note": "StUG § 47 cites \"Anlage I Kapitel II Sachgebiet B Abschnitt II Nummer 2 Buchstabe b des Einigungsvertrages\". Exists as chapter norm \"Anlage I Kap II B II\"."
+  },
+  "U34": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SVOrgSaarG (1960) § 14 extends RVO §§ ... 689 bis 701 ... to the Saarland. RVO §§ 537 to 1160 are \"(weggefallen)\". Dead reference; kind wrong (unexpanded range, should be repealedTarget).",
+   "faultKindCorrect": false
+  },
+  "U35": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SVOrgSaarG § 14 cites RVO § 704. RVO §§ 537 to 1160 are \"(weggefallen)\". Kind wrong (unexpanded range, should be repealedTarget).",
+   "faultKindCorrect": false
+  },
+  "U36": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SVOrgSaarG § 14 cites RVO \"1081 bis 1083\". RVO §§ 537 to 1160 are \"(weggefallen)\". Kind wrong (unexpanded range, should be repealedTarget).",
+   "faultKindCorrect": false
+  },
+  "U37": {
+   "verdict": "real",
+   "class": "stale-law-replaced",
+   "note": "VEPPGewG (2022) § 1 Abs 1 Nr 1 cites §§ 55 and 55a SVG (the 1957 SVG then in force). The SVG was replaced by SVG 2025 with new numbering; SVG 2025 has § 55 but no § 55a, and the old SVG is not in GII. One-off 2022 payment law, spent."
+  },
+  "U38": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "VSchwKrSchV § 9 Abs 2 Nr 3 b cites § 19b ViehVerkV (earlier version). The ViehVerkV 2007 (Neufassung 2020) has no § 19b (… § 19, § 20 …). Not adjusted after the ViehVerkV was renumbered."
+  },
+  "U39": {
+   "verdict": "artefact",
+   "cause": "article-with-paras-heading",
+   "note": "ZAG § 60 cites Artikel 248 EGBGB. Art 248 EGBGB exists: GII prints it as a heading over its §§ 1 to 19 (Informationspflichten bei Zahlungsdiensten); the model keeps it only as anlageCtx \"Art 248\", not as an Art key."
+  },
+  "U40": {
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "note": "Eingangsformel of ZO-ZahnärzteÄndV 2 (1977): \"§ 368c Abs. 1 RVO in der ... bereinigten Fassung, der durch Artikel 1 des Gesetzes vom 28. Dezember 1976 ... geändert worden ist\". An enabling clause that names the version then in force; not a loose end. (RVO § 368c is repealed; the model misses it because the range \"§§ 368 bis 376d\" does not list lettered inner units.)"
+  },
+  "P01": {
+   "verdict": "artefact",
+   "cause": "compound-item-label-misread",
+   "note": "ÜblG 1 § 21a Abs 2 cites \"§ 10 Ziff. 1, 2, 3a und 3c\". § 10 has Nr. 1, 2, 3 with Buchstaben a to c under Nr. 3; \"3c\" means Nr. 3 Buchst. c, which exists. The parser read it as an item \"3c\"."
+  },
+  "P02": {
+   "verdict": "real",
+   "class": "drafting-error",
+   "note": "ÜbPrV § 15 Abs 2 Nr 1 cites \"§ 10 Absatz 3 Nummer 1 bis 3\". § 10 Abs 3 has no numbered items; the three written tasks are § 10 Abs 1 Satz 2 Nr 1 to 3 (and Abs 3 itself refers to \"Absatz 1 Satz 2 Nummer 1 bis 3\"). Wrong Absatz in the official text."
+  },
+  "P03": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "BMG § 33 Abs 2 cites \"§ 3 Absatz 2 Nummer 1, 2 Buchstabe d, Nummer 3, 4, 7, 8 und 11\". § 3 Abs 2 now has Nr 1 to 10 and Nr 2 only Buchst. a to c. Nr 11 (and Nr 2 Buchst. d) no longer exist; § 33 was not adjusted."
+  },
+  "P04": {
+   "verdict": "real",
+   "class": "dangling-unknown",
+   "note": "BTÄO § 15c Abs 2 Nr 2 cites \"§ 15a Absatz 1 Satz 2 Nummer 1 Buchstabe a\". § 15a Abs 1 is one sentence without a list; no Abs of § 15a has Satz 2 Nr 1 Buchst. a. Dangling in the official text (probably a stale reference after § 15a was rewritten)."
+  },
+  "P05": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "EnEfG § 19 Abs 1 Nr 3 (Bußgeld) cites \"§ 9 Absatz 2 Satz 1\". § 9 in the GII text has no numbered Absätze at all (one paragraph; the confirmation duty is now its Satz 5). The fine provision was not adjusted when § 9 was restructured."
+  },
+  "P06": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "HwO § 119 Abs 1 cites \"§ 7 Abs. 5 oder 6\"; § 7 prints \"(4) bis (6) (weggefallen)\". Transitional rule about the state on 1.4.1998, target Absätze repealed. Real, but the kind is repealed (path level), not missing: the model has the Absatz \"(4) bis (6)\" with labels 4,5,6, yet the Lean path table only has abs:4.",
+   "faultKindCorrect": false
+  },
+  "P07": {
+   "verdict": "artefact",
+   "cause": "indirect-law-naming",
+   "note": "NPBefVMVK § 10 repeals \"§ 6 Abs. 4 Nr. 12, § 8 der in § 1 Abs. 1 Nr. 3 genannten Verordnung\": the target is another Verordnung named indirectly via § 1 Abs 1 Nr 3, not this Verordnung. Taken as internal."
+  },
+  "P08": {
+   "verdict": "real",
+   "class": "not-yet-in-force",
+   "note": "PflFAssG § 45 (in force) cites \"§ 11 Absatz 2 Satz 1\". §§ 4 to 13 are printed as the placeholder \"(XXXX) §§ 4 bis 13 (zukünftig in Kraft)\", in force on 1.1.2027. The target exists in the enacted law but not yet in the consolidated text; the model has § 11 as a textless range label, hence pathMissing."
+  },
+  "P09": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "AELV 2022 § 1 Abs 2 Nr 2 cites \"§ 32 Absatz 6 Satz 1 Nummer 2 ALG\". ALG § 32 now has Absätze 1 to 4 only. Ordinance for the year 2022, spent; reference dead in the current text."
+  },
+  "P10": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "AsylbLG § 5b Abs 2 cites \"§ 11 Absatz 4 Satz 1 Nummer 3 SGB XII\" (the \"sonstiger wichtiger Grund\" for Zumutbarkeit). SGB XII § 11 now has Abs 1 to 4, and Abs 4 is about Beratung by Verbände, without Satz 1 Nr 3. AsylbLG not adjusted after § 11 SGB XII was restructured."
+  },
+  "P11": {
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "note": "AtAV 2009 Eingangsformel cites \"§ 11 Absatz 1 Nummer 6 ... des Atomgesetzes, der durch Artikel 1 Nummer 10 des Gesetzes vom 6. April 1998 eingefügt wurde\". AtG § 11 Abs 1 now ends at Nr 4. An enabling clause states the legal basis at the time of enactment (and here even names the version); not a loose end of the operative law."
+  },
+  "P12": {
+   "verdict": "real",
+   "class": "drafting-error",
+   "note": "BinSchPersV § 91 Abs 1 cites \"§ 3 Nummer 3 und 4 der Seeschifffahrtsstraßen-Ordnung\". SeeSchStrO § 3 has Absätze (1) to (4)+ and no Nummern; the meant rules (impairment, alcohol limits) are § 3 Absatz 3 and 4. \"Nummer\" for \"Absatz\" in the official text."
+  },
+  "P13": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "BMWKBGebKAIV Anlage Nr 8 cites \"§ 76 Absatz 1, § 76a Nummer 2 AWV\". AWV § 76a has Absätze 1 to 3 (Nummern only inside Abs 2 and 3); there is no \"§ 76a Nummer 2\". The fee schedule (2023) does not match the current § 76a (AWV amended 2026)."
+  },
+  "P14": {
+   "verdict": "real",
+   "class": "stale-law-replaced",
+   "note": "BSIG 2025 Anlage 1 Nr 1.1.9 cites \"§ 2 Nummer 8 LSV\" (Ladepunktbetreiber, old LSV 2016). LSV 2026 replaced it three weeks later; its § 2 has Nr 1 to 4 only."
+  },
+  "P15": {
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "note": "EG-FGV 2011 Eingangsformel cites \"§ 6 Absatz 1 Nummer 2 Buchstabe ... k ... des Straßenverkehrsgesetzes in der Fassung der Bekanntmachung vom 5. März 2003\". Enabling clause naming the version then in force; StVG § 6 has since been rewritten (Nr 2 no longer has letters)."
+  },
+  "P16": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "EinigVtr Anlage I Kap III B II Nr 1 (Maßgabe on leases) applies \"§ 556a Abs. 2, 3, 5 bis 7 ... BGB\" (the 1990 Sozialklausel). Current BGB § 556a (Betriebskosten) has Abs 1 to 4. Treaty text referring to the BGB of 1990, never adjusted."
+  },
+  "P17": {
+   "verdict": "artefact",
+   "cause": "citing-text-repealed",
+   "note": "EinigVtr Anlage II Kap III D I Nr 2 cites HGB § 249 Abs 3 (repealed 2009). The GII footnote says this part (Abschn. I Nr. 2, printed in italics) was itself repealed by G v. 30.1.2002. The citing text is no longer law, so this is not a loose end in force."
+  },
+  "P18": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "GSG (1992) Art 34 § 3 Abs 1 applies \"§ 313 Abs. 10 Buchstabe a SGB V\" (a 1992 transitional rule). Current SGB V § 313 is about the Telematik directory and has no Abs 10 Buchst. a. Spent provision; dead reference."
+  },
+  "P19": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "HBauStatG § 9 Abs 4 cites \"§ 6 Abs. 1 Nr. 1 des Gesetzes über die Preisstatistik\". PreisStatG § 6 Abs 1 is now a single sentence without Nummern (the Mieten statistic is § 2 Nummer 4 / § 6). HBauStatG not adjusted after the 2025 PreisStatG change."
+  },
+  "P20": {
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "note": "HdlRegVfg § 9 Abs 5 cites \"§ 8a Abs. 3 oder Abs. 4 HGB in der bis zum Inkrafttreten des Gesetzes über elektronische Handelsregister ... am 1. Januar 2007 geltenden Fassung\": explicit reference to a former version."
+  },
+  "P21": {
+   "verdict": "artefact",
+   "cause": "pinned-version-flag-ignored",
+   "note": "HGBEG Art 68 cites \"§ 289 Absatz 2 Nummer 5 HGB in der Fassung des Gesetzes zur Angemessenheit der Vorstandsvergütung vom 31. Juli 2009\". The parser set pinnedVersion, but the row was still checked against the current HGB (status pathMissing, not skipped)."
+  },
+  "P22": {
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "note": "LASaarEinfDV (1961) Eingangsformel cites \"§ 351 Abs. 3 Sätze 2 und 3 ... des Lastenausgleichsgesetzes vom 14. August 1952 ..., zuletzt geändert durch ...\". Enabling clause naming the 1960 version; current LAG § 351 is one sentence."
+  },
+  "P23": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "MarVerstMeldV § 3 Abs 2 Nr 3 cites \"§ 4d Absatz 3 bis 5 FinDAG\". FinDAG § 4d now has Abs 1 and 2 only (confidentiality rules moved out when the Hinweisgeberschutzgesetz came in). Ordinance not adjusted."
+  },
+  "P24": {
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "note": "OGAV Eingangsformel cites \"§ 110b Abs. 1 Satz 1, 2 und 4, Abs. 2 bis 4 OWiG, der durch Artikel 7 Nr. 6 des Gesetzes vom 22. März 2005 eingefügt worden ist\". Enabling clause naming the 2005 version; OWiG § 110b has since been replaced by a one-paragraph rule."
+  },
+  "P25": {
+   "verdict": "artefact",
+   "cause": "eingangsformel-historical",
+   "note": "SBBFestV 2014 Eingangsformel cites \"§ 46 Absatz 7a Satz 2 SGB II, der durch Artikel 4 des Gesetzes vom 2. Dezember 2014 eingefügt worden ist\". Enabling clause of a spent 2014 ordinance naming the version then in force."
+  },
+  "P26": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "SGB XI § 5 Abs 2 cites \"§ 18 Absatz 1 des Vierten Buches\". SGB IV § 18 is now one unnumbered paragraph (Abs 2, Bezugsgröße Ost, was removed). Meaning still clear, but the reference was not adjusted (minor)."
+  },
+  "P27": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "SGB V § 400 Abs 1 Nr 1 cites \"§ 18 Abs. 1 des Vierten Buches\". SGB IV § 18 no longer has Absätze. Minor stale reference, same cause as P26."
+  },
+  "P28": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SVBezGrV 2022 § 2 Abs 2 sets the \"Bezugsgröße (Ost) im Sinne des § 18 Absatz 2 SGB IV\" for 2022. § 18 Abs 2 was removed when the separate Ost value ended. Spent yearly ordinance."
+  },
+  "P29": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "VVG § 193 Abs 8 cites \"§ 291a Absatz 1a SGB V\". SGB V § 291a was rewritten (now eGK as Versicherungsnachweis, Abs 1 to 8 without 1a). VVG not adjusted."
+  },
+  "P30": {
+   "verdict": "real",
+   "class": "stale-renumbered",
+   "note": "WeinV § 20a heading \"(zu § 22c Absatz 9 Satz 3 des Weingesetzes)\". WeinG § 22c is now about contributions to Erzeugervereinigungen with Abs 1 to 3. Stale (GII notes a 2026 WeinV amendment not yet fully processed, which may fix it)."
+  },
+  "P31": {
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "note": "ZPOEG § 22 Abs 9 applies \"§ 20 Nr. 17 des Rechtspflegergesetzes in der jeweils bis zum 1. Januar 1999 geltenden Fassung\": explicit former version."
+  },
+  "P32": {
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "note": "ZPOEG § 46 applies ZPO §§ 606 to 614 \"einschließlich der auf Grund des § 609 Absatz 7 ... erlassenen ... Verordnung ... in der bis einschließlich 12. Oktober 2023 geltenden Fassung\": explicit former version."
+  },
+  "P33": {
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "note": "GPSGV 2 § 16 Abs 1: \"Modul B, Nummer 2, zweiter Gedankenstrich des Beschlusses Nr. 768/2008/EG\". The Nummer belongs to the EU decision named after it, not to § 16 of the citing ordinance."
+  },
+  "P34": {
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "note": "HwOuaÜG § 1 Abs 4: \"Nummer 10 Maler und Lackierer ... der Anlage A zur Handwerksordnung\". The Nummer is an entry of HwO Anlage A, named at the end of the list; read as a Nummer of § 1 Abs 4."
+  },
+  "P35": {
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "note": "HwOuaÜG § 1 Abs 4: \"Nummer 44 Estrichleger ... der Anlage A zur Handwerksordnung\". HwO Anlage A entry, not a Nummer of § 1 Abs 4."
+  },
+  "P36": {
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "note": "KAGB § 30a Abs 1: \"die Instrumente der Nummern 5 und 6 in Anhang IIA der Richtlinie 2009/65/EG\". EU directive annex, not § 30a."
+  },
+  "P37": {
+   "verdict": "artefact",
+   "cause": "relative-prefix-dropped",
+   "note": "KARBV § 13 Abs 3: \"dem Posten unter Absatz 1 Gliederungsziffer I Nummer 3 Buchstabe b\". The target (Abs 1, I, Nr 3 b \"Mittelabflüsse aus Anteilschein-Rücknahmen\") exists; the parser dropped \"Absatz 1 Gliederungsziffer I\" and resolved \"Nummer 3 Buchstabe b\" against the citing Absatz 3."
+  },
+  "P38": {
+   "verdict": "artefact",
+   "cause": "non-citation-number",
+   "note": "NatPMüritzV § 2 Abs 2 Nr 1 k: \"bis zum Schlag Nr. 3138\" is a field (Schlag) number of an LPG in a boundary description, not a provision."
+  },
+  "P39": {
+   "verdict": "artefact",
+   "cause": "relative-belongs-to-named-instrument",
+   "note": "StmStbAusbV § 5 Nr 1 d: \"Nummer 7 Buchstabe b bis d\" continues \"nach der Anlage Abschnitt A\" from the lead-in of Nr 1. It refers to the Anlage, not to § 5."
+  },
+  "P40": {
+   "verdict": "artefact",
+   "cause": "non-citation-number",
+   "note": "UmstBauSparkV § 6 Abs 2: \"Öffentlicher Anzeiger für das Vereinigte Wirtschaftsgebiet Nr. 36 vom 7. Mai 1949 und Nr. 55 vom 9. Juli 1949\" are gazette issue numbers."
+  },
+  "R01": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "BesVNG 1 Art II § 11 (Stufenregelung zu den §§ 4 bis 8, valid to 30.6.1972) says \"Beträge wie § 6\". Art II §§ 1 to 9 are printed as \"(XXXX) §§ 1 bis 9 (weggefallen)\". Spent provision citing repealed ones; correctly resolved to Art II § 6."
+  },
+  "R02": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "BImSchV 38 Anlage 3 heading \"(zu § 5 Absatz 3 und § 11 Absatz 2)\"; § 11 is \"(weggefallen)\". Heading not updated (GII notes a 2026 amendment not yet fully processed)."
+  },
+  "R03": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "EnWG § 50d Abs 2 (Versorgungsreserve, Abruf until 31.3.2024) refers to \"Anlagen, die aufgrund von § 50a befristet am Strommarkt teilnehmen\"; § 50a is \"(weggefallen)\". Expired temporary rule citing a repealed one."
+  },
+  "R04": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "LAG § 258 Abs 1 Nr 3 cites \"§ 254 Abs. 3\"; LAG §§ 253 to 257 are \"(weggefallen)\"."
+  },
+  "R05": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "RheinMainDonSchStrG § 4 Abs 1 assigns ownership of \"den in § 1 Abs. 1 und 2 bezeichneten Strecken\"; § 1 (and § 2) are \"(weggefallen)\". The operative ownership rule now points at a repealed definition."
+  },
+  "R06": {
+   "verdict": "artefact",
+   "cause": "law-named-in-list-lead-in",
+   "note": "StRSaarEG § 45 Abs 1 Nr 3 k: \"der in § 31 Abs. 3 Ziff. 3 bezeichnete Betrag\". Nr 3 is headed \"Vorschriften der Lohnsteuer-Durchführungsverordnung in der für 1959 geltenden Fassung\", so the target is LStDV 1959 § 31, not StRSaarEG § 31 (which is inside the repealed range §§ 9 to 41)."
+  },
+  "R07": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "StVZO § 58 Abs 2: digits \"entsprechend Anlage V Seite 4\". StVZO prints \"(XXXX) Anlage I bis VII (weggefallen)\". Live provision (speed plates) pointing at a repealed Anlage."
+  },
+  "R08": {
+   "verdict": "artefact",
+   "cause": "pinned-version-missed",
+   "note": "TierSchNutztV § 45 Abs 4: \"§ 13b in der bis zum Ablauf des 31. März 2012 anwendbaren Fassung dieser Verordnung\": explicit former version."
+  },
+  "R09": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "AufsRatAbkCHEG (1957) Berlin clause cites \"§ 14 des Dritten Überleitungsgesetzes\". ÜblG 3 prints only \"(XXXX) §§ 1 bis 15\" without text (only § 16 kept); the Berlin-clause mechanism is obsolete. Dead reference (the placeholder carries no \"(weggefallen)\" title; the model treats it as repealed)."
+  },
+  "R10": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "BauNVO § 25f (transitional rule for plans published before 1.1.2023) cites \"§ 3 Absatz 1 des Planungssicherstellungsgesetzes\". PlanSiG §§ 1 to 5 expired on 31.12.2024 (\"(XXXX) §§ 1 bis 5 (weggefallen)\"). Historical procedure reference in a transitional rule."
+  },
+  "R11": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "EinigVtr Anlage II Kap X A III Nr 1 keeps AGB DDR §§ 242, 243, 248, 249 in force until 31.12.1990. AGB DDR prints \"(XXXX) §§ 248 und 249 (weggefallen)\". Treaty text referring to provisions long expired."
+  },
+  "R12": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "ItalKultInstVorRV § 2 Berlin clause cites \"§ 14 des Dritten Überleitungsgesetzes\". ÜblG 3 §§ 1 to 15 are not reproduced (\"(XXXX) §§ 1 bis 15\", no text); obsolete Berlin clause."
+  },
+  "R13": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "JBeitrO § 6 Abs 1 Nr 1 lists ZPO § 761 among provisions applied sinngemäß; ZPO § 761 is \"(weggefallen)\". Live enforcement rule (Neufassung 2017) still lists a repealed ZPO section."
+  },
+  "R14": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "KohleUGrV § 6 Berlin clause cites § 14 ÜblG 3 (not reproduced, \"(XXXX) §§ 1 bis 15\"). Obsolete Berlin clause."
+  },
+  "R15": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "KVKG (1977) Art 2 § 4 Abs 3 transitional rule cites § 205a RVO; RVO \"§§ 205 bis 205d (weggefallen)\"."
+  },
+  "R16": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "LAGÄndG 11 § 9 Abs 2 (Inkrafttreten) lists \"Nummer 10 (§ 268 LAG)\". LAG § 268 is \"(weggefallen)\"; the GII footnote itself says § 9 Abs 2 is gegenstandslos since § 268 was repealed in 1974."
+  },
+  "R17": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "LAGÄndG 14 § 14 Berlin clause cites \"§ 12 Abs. 1 und des § 13 Abs. 1 des Dritten Überleitungsgesetzes\". ÜblG 3 §§ 1 to 15 not reproduced; obsolete Berlin clause."
+  },
+  "R18": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "LAGÄndG 4 (1955) § 2 Nr 3: Härtefonds loans count \"als Aufbaudarlehen nach § 254 des Lastenausgleichsgesetzes\". LAG \"(XXXX) §§ 253 bis 257 (weggefallen)\"."
+  },
+  "R19": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "NiederlFrhEWGDG 2 § 5 Berlin clause cites \"§ 13 Abs. 1 des Dritten Überleitungsgesetzes\"; ÜblG 3 §§ 1 to 15 not reproduced. Obsolete Berlin clause."
+  },
+  "R20": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "OldenbG (1976) § 2 Berlin clause cites \"§ 13 Abs. 1 des Dritten Überleitungsgesetzes\"; ÜblG 3 §§ 1 to 15 not reproduced. Obsolete Berlin clause."
+  },
+  "R21": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 10 (1967) § 6 Abs 3 cites RVO §§ 1278, 1279 (pension caps); RVO \"§§ 1226 bis 1500 (weggefallen)\" (moved to SGB VI). Spent adjustment law."
+  },
+  "R22": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 14 (1971) § 6 cites RVO §§ 1278, 1279; RVO \"§§ 1226 bis 1500 (weggefallen)\". Spent adjustment law."
+  },
+  "R23": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 16 (1973) Art 1 § 6 Abs 3 cites RVO §§ 1278, 1279; RVO \"§§ 1226 bis 1500 (weggefallen)\". Spent adjustment law."
+  },
+  "R24": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 17 (1974) § 6 Abs 3 cites RVO §§ 1278, 1279; RVO \"§§ 1226 bis 1500 (weggefallen)\". Spent adjustment law."
+  },
+  "R25": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 18 (1975) § 6 cites RVO §§ 1278, 1279; RVO \"§§ 1226 bis 1500 (weggefallen)\". Spent adjustment law."
+  },
+  "R26": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 20 (1977) Art 1 § 4 Abs 2 cites RVO §§ 1278 und 1279; RVO \"§§ 1226 bis 1500 (weggefallen)\". Spent adjustment law."
+  },
+  "R27": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 21 (1978) Art 1 § 6 Abs 3 cites RVO §§ 1278 und 1279; RVO \"§§ 1226 bis 1500 (weggefallen)\". Spent adjustment law."
+  },
+  "R28": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RAG 9 (1966) § 14 Abs 3 cites RVO §§ 627 und 1300; the GII footnote says they were repealed with effect from 1.1.1981 (italic print)."
+  },
+  "R29": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "RTrAbwG§11Abs3DV § 8 Berlin clause cites § 14 ÜblG 3 (not reproduced, \"(XXXX) §§ 1 bis 15\"). Obsolete Berlin clause."
+  },
+  "R30": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "SGB4ErgG Art 18 Berlin-Klausel cites \"§ 13 Abs. 1 des Dritten Überleitungsgesetzes\"; ÜblG 3 §§ 1 to 15 not reproduced. Obsolete Berlin clause."
+  },
+  "R31": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "SGB V § 33a Abs 2 (DiGA, live) defines low risk classes \"nach § 13 Absatz 1 des Medizinproduktegesetzes\"; MPG §§ 4 to 14 were repealed with effect from 26.5.2021 (\"(XXXX) §§ 4 bis 14 (weggefallen)\"). The alternative MDR reference keeps the rule workable, but the MPG reference is dead."
+  },
+  "R32": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "Bekanntmachung for the Antragsjahr 2020 cites § 55 EnergieStG; § 55 is now \"(weggefallen)\". Spent announcement."
+  },
+  "R33": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "WindSeeG § 3 Nr 2 defines \"Cluster\" via the Bundesfachplan Offshore \"nach § 17a des Energiewirtschaftsgesetzes\"; EnWG § 17a is \"(weggefallen)\". Live definition pointing at a repealed provision."
+  },
+  "R34": {
+   "verdict": "real",
+   "class": "stale-repeal",
+   "note": "WindSeeG § 37 Abs 1 Nr 2 b cites the Offshore-Netzentwicklungsplan \"nach den §§ 17b und 17c des Energiewirtschaftsgesetzes\"; EnWG §§ 17b, 17c are \"(weggefallen)\"."
+  },
+  "R35": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "WSVZustNeuOV Art 3 Berlin clause cites § 14 ÜblG 3 (not reproduced). Obsolete Berlin clause."
+  },
+  "R36": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "ZDVÜV (1991) § 2 Nr 2 applies Maßgaben to the Versorgung \"nach den §§ 47, 47a und 47b des Zivildienstgesetzes\"; ErsDiG §§ 47 to 49 are \"(weggefallen)\". Spent transitional ordinance."
+  },
+  "R37": {
+   "verdict": "real",
+   "class": "stale-historical",
+   "note": "ZPOEG § 36 Nr 5 (transitional rule of the 2008 maintenance reform) cites \"§ 621 Abs. 1 Nr. 4, 5 oder Nr. 11 ZPO\"; ZPO \"(XXXX) §§ 615 bis 687 (weggefallen)\" (family procedure moved to FamFG in 2009)."
+  },
+  "R38": {
+   "verdict": "artefact",
+   "cause": "duplicate-designation-wrong-unit",
+   "note": "VerkFinG Art 4 (Abschnitt III) Abs 4 Nr 1: \"Betriebe im Sinne des Absatzes 1\" refers to its own Abs 1, which exists. VerkFinG restarts Art numbering per Abschnitt (Art 4 occurs in Abschnitt II as \"-\", III and IV); the key (art, 4) resolves to the repealed Abschnitt II unit."
+  },
+  "R39": {
+   "verdict": "artefact",
+   "cause": "duplicate-designation-wrong-unit",
+   "note": "VerkFinG Art 4 (Abschnitt IV) Abs 3: \"nach Absatz 1\" refers to its own Abs 1, which exists. Same restart-per-Abschnitt numbering; resolved to the repealed Abschnitt II Art 4."
+  },
+  "R40": {
+   "verdict": "artefact",
+   "cause": "duplicate-designation-wrong-unit",
+   "note": "ZHG § 12 Abs 1: \"in Satz 1\" refers to the live § 12 itself. GII prints two § 12 norms (one \"(weggefallen)\", one live); the relative reference was resolved to the repealed one."
+  },
+  "D01": {
+   "verdict": "real",
+   "class": "duplicate-numbering",
+   "note": "BSIG 2025 prints two § 66 in Teil 9: \"Anwendungsbestimmungen und Übergangsregelung\" and \"Notifizierung und Akkreditierung\" (different doknr, no footnote). Two paragraphs with the same number in the consolidated text, most likely two amendments each adding a § 66."
+  },
+  "D02": {
+   "verdict": "artefact",
+   "cause": "gii-split-unit",
+   "note": "BTGO 2025 Anlage 5 is one Anlage (Immunitätsangelegenheiten) in two parts, the Beschluss and the Grundsätze; GII publishes them as two documents \"Anlage 5\" with texts \"BTGO2025Anl 5/Bes\" and \"5/Grds\". Not two Anlagen with the same number."
+  },
+  "D03": {
+   "verdict": "real",
+   "class": "duplicate-numbering",
+   "note": "EuAuskÜbkG prints two § 11: Inkrafttreten and the Berlin clause (doknr sequence 15 and 14). Duplicate number in the consolidated text; origin (original numbering or GII) not determinable from the XML."
+  },
+  "D04": {
+   "verdict": "real",
+   "class": "gii-consolidation",
+   "note": "KredWG prints \"(XXXX) §§ 48a bis 48s (weggefallen)\" and a live § 48a (Maßnahmen bei Risiko einer übermäßigen Konzentration ...). The repealed-range placeholder was not narrowed to §§ 48b bis 48s when the new § 48a was inserted."
+  },
+  "D05": {
+   "verdict": "real",
+   "class": "duplicate-numbering",
+   "note": "LmhFortbPrüfV prints § 26 \"Übergangsvorschriften\" and § 26 \"Wiederholung der Prüfung ...\" (the latter from the 2019 amending ordinance), followed by § 27. Two § 26 in the consolidated text."
+  },
+  "D06": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "LwAltschV has two Anhänge (Kalenderjahr / Wirtschaftsjahr), each followed by its own Anlagen 1, 2, 3, 4.1, 4.2, 4.3. \"Anlage 1\" restarts per Anhang; the model has no Anhang context for these Anlagen."
+  },
+  "D07": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "LwAltschV Anlage 2, once per Anhang (see D06)."
+  },
+  "D08": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "LwAltschV Anlage 3, once per Anhang (see D06)."
+  },
+  "D09": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "LwAltschV Anlage 4.1, once per Anhang (see D06)."
+  },
+  "D10": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "LwAltschV Anlage 4.2, once per Anhang (see D06)."
+  },
+  "D11": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "LwAltschV Anlage 4.3, once per Anhang (see D06)."
+  },
+  "D12": {
+   "verdict": "real",
+   "class": "duplicate-numbering",
+   "note": "RückAbzinsV prints § 8 \"Inkrafttreten\" and § 8 \"Übergangsvorschrift zum Gesetz zur Umsetzung der Wohnimmobilienkreditrichtlinie\" (added 2016). Two § 8 in the consolidated text; the 2016 amendment added a § 8 although § 8 existed."
+  },
+  "D13": {
+   "verdict": "real",
+   "class": "duplicate-numbering",
+   "note": "UERV prints § 52 \"Übergangsregelung\" (Teil 4, added 2024) and § 52 \"Inkrafttreten\" (Teil 5). Two § 52 in the consolidated text."
+  },
+  "D14": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG 1955 numbers its Artikel afresh in each Abschnitt (I to IX); Art 1 occurs in Abschnitte I (range), II, III (range), IV, V, VI, IX. Not a duplicate; the model has no Abschnitt context. (The CSV also repeats the key once per extra unit: 6 rows for Art 1.)"
+  },
+  "D15": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 1, restart per Abschnitt (see D14)."
+  },
+  "D16": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 1, restart per Abschnitt (see D14)."
+  },
+  "D17": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 1, restart per Abschnitt (see D14)."
+  },
+  "D18": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 1, restart per Abschnitt (see D14)."
+  },
+  "D19": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 1, restart per Abschnitt (see D14)."
+  },
+  "D20": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 2, restart per Abschnitt (see D14)."
+  },
+  "D21": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 2, restart per Abschnitt (see D14)."
+  },
+  "D22": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 2, restart per Abschnitt (see D14)."
+  },
+  "D23": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 2, restart per Abschnitt (see D14)."
+  },
+  "D24": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 2, restart per Abschnitt (see D14)."
+  },
+  "D25": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 2, restart per Abschnitt (see D14)."
+  },
+  "D26": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 3, restart per Abschnitt (see D14)."
+  },
+  "D27": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 3, restart per Abschnitt (see D14)."
+  },
+  "D28": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 3, restart per Abschnitt (see D14)."
+  },
+  "D29": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 3, restart per Abschnitt (see D14)."
+  },
+  "D30": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 3, restart per Abschnitt (see D14)."
+  },
+  "D31": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 3, restart per Abschnitt (see D14)."
+  },
+  "D32": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 4 in Abschnitte II, III, IV, V, IX (see D14)."
+  },
+  "D33": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 4, restart per Abschnitt (see D14)."
+  },
+  "D34": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 4, restart per Abschnitt (see D14)."
+  },
+  "D35": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 4, restart per Abschnitt (see D14)."
+  },
+  "D36": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 5 in Abschnitte IV and V (see D14)."
+  },
+  "D37": {
+   "verdict": "artefact",
+   "cause": "numbering-restart-context",
+   "note": "VerkFinG Art 6 in Abschnitte IV and V (see D14)."
+  },
+  "D38": {
+   "verdict": "real",
+   "class": "gii-consolidation",
+   "note": "ZHG prints § 12 \"(weggefallen)\" and, right after it, a live § 12 (Anerkennung ausländischer Berufsqualifikationen, inserted later). The repealed placeholder was not removed when the new § 12 was inserted."
+  }
+ }
+}
