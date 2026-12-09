@@ -3098,6 +3098,10 @@ def d_l_zpo.t1 : Tree DefEntry := .node 31 d_l_zpo.t2
   d_l_zpo.t5
 def d_l_zpo : DefTable := ⟨"zpo", d_l_zpo.t1⟩
 theorem d_l_zpo.valid : DefTable.valid d_l_zpo = true := by decide +kernel
+-- metallbinstrmmausbv: MetallbInstrmMAusbV
+def r_l_metallbinstrmmausbv.tables : List DefTable := [d_l_bbig_2005]
+def r_l_metallbinstrmmausbv.defsRefs : List DRef := [⟨"para:4/abs:2", 0, ⟨"", .para, "1"⟩, "abs:2", [⟨"auszubildend zur ausubung ein qualifiziert beruflich tatigkeit", 0, 0⟩, ⟨"auszubildend", 0, 0⟩, ⟨"qualifiziert beruflich tatigkeit", 1, 1⟩, ⟨"tatigkeit", 1, 1⟩]⟩]
+theorem r_l_metallbinstrmmausbv.defs : dcheck r_l_metallbinstrmmausbv.tables r_l_metallbinstrmmausbv.defsRefs = ⟨[("para:4/abs:2", "bbig_2005", ⟨"", .para, "1"⟩, "abs:2", "auszubildend zur ausubung ein qualifiziert beruflich tatigkeit")], []⟩ := by decide +kernel
 -- mettechausbv: MetTechAusbV
 def r_l_mettechausbv.tables : List DefTable := [d_l_bbig_2005]
 def r_l_mettechausbv.defsRefs : List DRef := [⟨"para:5/abs:1", 0, ⟨"", .para, "1"⟩, "abs:3", [⟨"auszubildend zur ausubung ein qualifiziert beruflich tatigkeit", 0, 0⟩, ⟨"auszubildend", 0, 0⟩, ⟨"qualifiziert beruflich tatigkeit", 1, 1⟩, ⟨"tatigkeit", 1, 1⟩]⟩]
@@ -3184,8 +3188,8 @@ def r_l_min_ldatg.defsRefs : List DRef := [⟨"para:2/abs:4", 0, ⟨"", .para, "
 theorem r_l_min_ldatg.defs : dcheck r_l_min_ldatg.tables r_l_min_ldatg.defsRefs = ⟨[("para:2/abs:4", "min_ldatg", ⟨"", .para, "2"⟩, "abs:4", "auslandisch vorratspflichtig")], []⟩ := by decide +kernel
 -- min_tafelwv: Min/TafelWV
 def r_l_min_tafelwv.tables : List DefTable := [d_l_lfgb, d_l_min_tafelwv]
-def r_l_min_tafelwv.defsRefs : List DRef := [⟨"para:1/abs:2", 1, ⟨"", .para, "1"⟩, "abs:1", [⟨"sie erzeugnis", 0, 0⟩, ⟨"erzeugnis", 0, 0⟩]⟩, ⟨"para:17/abs:5", 0, ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:a", [⟨"ordnungswidrig", 25, 25⟩]⟩, ⟨"para:17/abs:6", 0, ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:b", [⟨"ordnungswidrig", 25, 25⟩]⟩]
-theorem r_l_min_tafelwv.defs : dcheck r_l_min_tafelwv.tables r_l_min_tafelwv.defsRefs = ⟨[("para:1/abs:2", "min_tafelwv", ⟨"", .para, "1"⟩, "abs:1", "sie erzeugnis"), ("para:17/abs:5", "lfgb", ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:a", "ordnungswidrig"), ("para:17/abs:6", "lfgb", ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:b", "ordnungswidrig")], []⟩ := by decide +kernel
+def r_l_min_tafelwv.defsRefs : List DRef := [⟨"para:1/abs:2", 1, ⟨"", .para, "1"⟩, "abs:1", [⟨"sie erzeugnis", 0, 0⟩, ⟨"erzeugnis", 0, 0⟩]⟩, ⟨"para:7/abs:1", 0, ⟨"", .para, "3"⟩, "abs:1/nr:4", [⟨"abgab an verbraucher", 6, 6⟩, ⟨"abgab", 6, 6⟩, ⟨"verbraucher", 18, 18⟩]⟩, ⟨"para:17/abs:5", 0, ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:a", [⟨"ordnungswidrig", 25, 25⟩]⟩, ⟨"para:17/abs:6", 0, ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:b", [⟨"ordnungswidrig", 25, 25⟩]⟩]
+theorem r_l_min_tafelwv.defs : dcheck r_l_min_tafelwv.tables r_l_min_tafelwv.defsRefs = ⟨[("para:1/abs:2", "min_tafelwv", ⟨"", .para, "1"⟩, "abs:1", "sie erzeugnis"), ("para:7/abs:1", "lfgb", ⟨"", .para, "3"⟩, "abs:1/nr:4", "abgab an verbraucher"), ("para:17/abs:5", "lfgb", ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:a", "ordnungswidrig"), ("para:17/abs:6", "lfgb", ⟨"", .para, "60"⟩, "abs:2/nr:26/bst:b", "ordnungswidrig")], []⟩ := by decide +kernel
 -- mindzv_2016: MindZV 2016
 def r_l_mindzv_2016.tables : List DefTable := [d_l_rechversv]
 def r_l_mindzv_2016.defsRefs : List DRef := [⟨"para:13", 0, ⟨"", .para, "28"⟩, "abs:8/nr:2/bst:h", [⟨"ungebunden teil der ruckstellung fur beitragsruckerstattung", 2, 2⟩, ⟨"teil", 2, 2⟩, ⟨"ungebunden teil", 2, 2⟩, ⟨"beitragsruckerstattung", 1, 1⟩]⟩, ⟨"para:13", 0, ⟨"", .para, "28"⟩, "abs:8/nr:2/bst:a", [⟨"festgelegt teil der ruckstellung fur beitragsruckerstattung", 1, 1⟩, ⟨"teil", 2, 2⟩, ⟨"festgelegt teil", 1, 1⟩, ⟨"beitragsruckerstattung", 1, 1⟩]⟩, ⟨"para:13", 0, ⟨"", .para, "28"⟩, "abs:8/nr:2/bst:b", [⟨"festgelegt teil der ruckstellung fur beitragsruckerstattung", 1, 1⟩, ⟨"teil", 2, 2⟩, ⟨"festgelegt teil", 1, 1⟩, ⟨"beitragsruckerstattung", 1, 1⟩]⟩, ⟨"para:13", 0, ⟨"", .para, "28"⟩, "abs:8/nr:2/bst:c", [⟨"festgelegt teil der ruckstellung fur beitragsruckerstattung", 1, 1⟩, ⟨"teil", 2, 2⟩, ⟨"festgelegt teil", 1, 1⟩, ⟨"beitragsruckerstattung", 1, 1⟩]⟩, ⟨"para:13", 0, ⟨"", .para, "28"⟩, "abs:8/nr:2/bst:d", [⟨"festgelegt teil der ruckstellung fur beitragsruckerstattung", 1, 1⟩, ⟨"teil", 2, 2⟩, ⟨"festgelegt teil", 1, 1⟩, ⟨"beitragsruckerstattung", 1, 1⟩]⟩]
@@ -4070,9 +4074,5 @@ theorem r_l_pta_aprv.defs : dcheck r_l_pta_aprv.tables r_l_pta_aprv.defsRefs = �
 def r_l_ptag.tables : List DefTable := [d_l_betrvg, d_l_bpersvg_2021]
 def r_l_ptag.defsRefs : List DRef := [⟨"para:18/abs:3/nr:4", 0, ⟨"", .para, "5"⟩, "", [⟨"arbeitnehmer", 32, 34⟩]⟩, ⟨"para:18/abs:3/nr:4", 1, ⟨"", .para, "4"⟩, "", [⟨"arbeitnehmer", 16, 16⟩]⟩]
 theorem r_l_ptag.defs : dcheck r_l_ptag.tables r_l_ptag.defsRefs = ⟨[("para:18/abs:3/nr:4", "bpersvg_2021", ⟨"", .para, "4"⟩, "", "arbeitnehmer")], []⟩ := by decide +kernel
--- ptstiftg: PTStiftG
-def r_l_ptstiftg.tables : List DefTable := [d_l_bbg_2009]
-def r_l_ptstiftg.defsRefs : List DRef := [⟨"para:11/abs:3", 0, ⟨"", .para, "144"⟩, "", [⟨"zustandig oberst bundesbehord", 3, 3⟩, ⟨"bundesbehord", 3, 3⟩]⟩]
-theorem r_l_ptstiftg.defs : dcheck r_l_ptstiftg.tables r_l_ptstiftg.defsRefs = ⟨[("para:11/abs:3", "bbg_2009", ⟨"", .para, "144"⟩, "", "zustandig oberst bundesbehord")], []⟩ := by decide +kernel
 end
 end DeLaw.GenDefs

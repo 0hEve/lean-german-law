@@ -16,40 +16,40 @@
   "head": 1
  },
  "regulationsWithCitations": 2254,
- "citations": 6168,
+ "citations": 6171,
  "citationsByRole": {
-  "basis": 4020,
+  "basis": 4023,
   "ivm": 2148
  },
  "citationsByClass": {
-  "a": 950,
-  "b": 327,
+  "a": 953,
+  "b": 326,
   "c": 184,
-  "d": 19,
+  "d": 14,
   "e": 570,
-  "ok": 3998,
+  "ok": 4004,
   "satz": 36,
   "unattributed": 27,
   "unchecked": 57
  },
  "citationsByClassSub": {
   "a/earlierLaw": 569,
-  "a/notFound": 129,
-  "a/repealedListed": 252,
-  "b/unitMissing": 91,
+  "a/notFound": 131,
+  "a/repealedListed": 253,
+  "b/unitMissing": 90,
   "b/unitRepealed": 236,
-  "c/pathMissing": 149,
-  "c/pathRepealed": 35,
-  "d/pathMissing": 13,
+  "c/pathMissing": 147,
+  "c/pathRepealed": 37,
+  "d/pathMissing": 8,
   "d/pathRepealed": 1,
   "d/unitMissing": 3,
   "d/unitRepealed": 2,
-  "e/pathMissing": 22,
+  "e/pathMissing": 21,
   "e/repealedTarget": 30,
-  "e/resolved": 512,
+  "e/resolved": 513,
   "e/satzMissing": 3,
   "e/unitMissing": 3,
-  "ok/": 3998,
+  "ok/": 4004,
   "satz/satzMissing": 36,
   "unattributed/noLawNamed": 27,
   "unchecked/actNotInIndex": 39,
@@ -57,16 +57,16 @@
   "unchecked/unitTypeAbsent": 13
  },
  "citationsByClassRole": {
-  "a/basis": 550,
+  "a/basis": 553,
   "a/ivm": 400,
-  "b/basis": 176,
+  "b/basis": 175,
   "b/ivm": 151,
   "c/basis": 128,
   "c/ivm": 56,
-  "d/basis": 19,
+  "d/basis": 14,
   "e/basis": 413,
   "e/ivm": 157,
-  "ok/basis": 2653,
+  "ok/basis": 2659,
   "ok/ivm": 1345,
   "satz/basis": 33,
   "satz/ivm": 3,
@@ -76,21 +76,21 @@
   "unchecked/ivm": 26
  },
  "regulationsByClass": {
-  "a": 445,
-  "b": 138,
+  "a": 447,
+  "b": 137,
   "c": 120,
-  "d": 15,
+  "d": 13,
   "e": 246,
-  "ok": 1667,
+  "ok": 1668,
   "satz": 31,
   "unattributed": 10,
   "unchecked": 49
  },
  "citationsByHow": {
-  "explicit": 4884,
-  "explicitUnresolved": 150,
+  "explicit": 4886,
+  "explicitUnresolved": 152,
   "after": 834,
-  "date": 126,
+  "date": 125,
   "after:titlePrefix": 26,
   "titlePrefix": 40,
   "cContext": 55,
@@ -100,7 +100,7 @@
  },
  "citationsByVersion": {
   "current": 4577,
-  "": 447,
+  "": 450,
   "formerVersion": 570,
   "earlierLaw": 569,
   "dateMismatch": 5
@@ -147,73 +147,5 @@
   "signal_titleOther": 1724,
   "signal_titleV": 261
  },
- "seconds": 20.1,
- "precision": {
-  "seed": "20261212",
-  "samples": {
-   "former-version": {
-    "class": "e (classification)",
-    "n": 20,
-    "correct": 20,
-    "precision": 1.0,
-    "reportedAs": "observation/classification"
-   },
-   "law-gone-earlier": {
-    "class": "a/earlierLaw",
-    "n": 20,
-    "correct": 20,
-    "precision": 1.0,
-    "reportedAs": "fault"
-   },
-   "law-gone-listed": {
-    "class": "a/repealedListed",
-    "n": 20,
-    "correct": 19,
-    "precision": 0.95,
-    "reportedAs": "fault"
-   },
-   "law-gone-notfound": {
-    "class": "a/notFound",
-    "n": 20,
-    "correct": 14,
-    "precision": 0.7,
-    "reportedAs": "observation"
-   },
-   "no-basis": {
-    "class": "class 2 (classification)",
-    "n": 20,
-    "correct": 20,
-    "precision": 1.0,
-    "reportedAs": "observation/classification"
-   },
-   "path-gone": {
-    "class": "c",
-    "n": 20,
-    "correct": 20,
-    "precision": 1.0,
-    "reportedAs": "fault"
-   },
-   "renumbered": {
-    "class": "d",
-    "n": 19,
-    "correct": 18,
-    "precision": 0.947,
-    "reportedAs": "fault"
-   },
-   "unit-gone": {
-    "class": "b",
-    "n": 20,
-    "correct": 20,
-    "precision": 1.0,
-    "reportedAs": "fault"
-   },
-   "unused-powers": {
-    "class": "class 3 (observation)",
-    "n": 20,
-    "correct": 16,
-    "precision": 0.8,
-    "reportedAs": "observation/classification"
-   }
-  }
- }
+ "seconds": 19.4
 }

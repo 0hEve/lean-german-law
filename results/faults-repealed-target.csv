@@ -21,8 +21,6 @@ DeLaw.Gen.l__blg_5.ext,_blg_5,external,para:12,_blg_3,,para,13,abs:1,11,12,§ 12
 DeLaw.Gen.l__blg_5.ext,_blg_5,external,para:12,_blg_3,,para,14,,11,12,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l__blg_6.ext,_blg_6,external,para:4/abs:2,fvg_1971,,para,9,abs:2,4,4,§ 9 Abs. 2 Satz 1 des Finanzverwaltungsgesetzes,repealedTarget
 DeLaw.Gen.l__dzustg.int,_dzustg,internal,para:5,_dzustg,,para,2,,4,5,§§ 1 und 2,repealedTarget
-DeLaw.Gen.l__dzustg.int,_dzustg,internal,para:7/abs:1,_dzustg,,para,2,,6,7,§ 2,repealedTarget
-DeLaw.Gen.l__dzustg.int,_dzustg,internal,para:7/abs:2,_dzustg,,para,2,,6,7,§ 2,repealedTarget
 DeLaw.Gen.l__dzustg.ext,_dzustg,external,para:6,_blg_3,,para,13,abs:1,5,6,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l__zv.ext,_zv,external,para:4,_blg_3,,para,14,,4,4,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_aa_g_ndg.ext,aa_g_ndg,external,art:6,aa_g,,anlage,4,,4,6,Anlage 4 des Anspruchs- und Anwartschaftsüberführungsgesetzes,repealedTarget
@@ -77,34 +75,10 @@ DeLaw.Gen.l_aktgeg.ext,aktgeg,external,para:13,aktg,,para,337,abs:2,14,13,§ 175
 DeLaw.Gen.l_aktgeg.ext,aktgeg,external,para:13,aktg,,para,337,abs:3,14,13,§ 175 und § 337 Abs. 2 und 3 des Aktiengesetzes,repealedTarget
 DeLaw.Gen.l_aktgeg.ext,aktgeg,external,para:26c,aktg,,para,150a,,30,26c,§ 150a des Aktiengesetzes,repealedTarget
 DeLaw.Gen.l_aktgeg.ext,aktgeg,external,para:45,_blg_3,,para,13,abs:1,52,45,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_albeitrbek_2012.ext,albeitrbek_2012,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2012.ext,albeitrbek_2012,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2013.ext,albeitrbek_2013,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2013.ext,albeitrbek_2013,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2014.ext,albeitrbek_2014,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2014.ext,albeitrbek_2014,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2015.ext,albeitrbek_2015,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2015.ext,albeitrbek_2015,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2016.ext,albeitrbek_2016,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2016.ext,albeitrbek_2016,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2017.ext,albeitrbek_2017,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2017.ext,albeitrbek_2017,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2018.ext,albeitrbek_2018,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2018.ext,albeitrbek_2018,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2019.ext,albeitrbek_2019,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2019.ext,albeitrbek_2019,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2020.ext,albeitrbek_2020,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2020.ext,albeitrbek_2020,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2021.ext,albeitrbek_2021,external,other,alg,,para,114,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2021.ext,albeitrbek_2021,external,other,alg,,para,120,,0,,"§ 33 Absatz 1 und der §§ 68, 114 und 120 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
-DeLaw.Gen.l_albeitrbek_2022.ext,albeitrbek_2022,external,other,alg,,para,114,,0,,§ 68 Satz 1 bis 3 und des § 114 des Gesetzes über die Alterssicherung der Landwirte,repealedTarget
-DeLaw.Gen.l_albeitrbek_2023.ext,albeitrbek_2023,external,other,alg,,para,114,,0,,§ 68 Satz 1 bis 3 und des § 114 des Gesetzes über die Alterssicherung der Landwirte,repealedTarget
-DeLaw.Gen.l_albeitrbek_2024.ext,albeitrbek_2024,external,other,alg,,para,114,,0,,§ 68 Satz 1 bis 3 und des § 114 des Gesetzes über die Alterssicherung der Landwirte,repealedTarget
 DeLaw.Gen.l_altersverserhv.ext,altersverserhv,external,para:5,_blg_3,,para,14,,5,5,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_altersverserhv_2.ext,altersverserhv_2,external,para:5,_blg_3,,para,14,,6,5,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_altschg.ext,altschg,external,para:4/abs:1,bvo_2,,para,44,,3,4,§§ 42 und 44 der Zweiten Berechnungsverordnung,repealedTarget
 DeLaw.Gen.l_altschg.ext,altschg,external,para:12/abs:2/nr:3,wobindg,,para,12,,12,12,"§§ 2 bis 7, 12, 18, 19 bis 21, 24 bis 27 und 29 des Wohnungsbindungsgesetzes",repealedTarget
-DeLaw.Gen.l_alttzg_1996.int,alttzg_1996,internal,para:15g,alttzg_1996,,para,15,,22,15g,§ 15,repealedTarget
 DeLaw.Gen.l_altzertg.ext,altzertg,external,para:7/abs:5,kagb,,para,301,,9,7,"§§ 297 bis 299, 301 und 303 des Kapitalanlagegesetzbuches",repealedTarget
 DeLaw.Gen.l_ambg.int,ambg,internal,para:15,ambg,,para,14,,14,15,§ 14,repealedTarget
 DeLaw.Gen.l_amg_1976.int,amg_1976,internal,para:105/abs:4,amg_1976,,para,23,abs:3,167,105,§ 22 Abs. 2 Satz 2 und Abs. 4 bis 7 und § 23 Abs. 3,repealedTarget
@@ -130,8 +104,6 @@ DeLaw.Gen.l_arznrav.ext,arznrav,external,para:1,sgb_5,,para,311a,abs:1,1,1,§ 31
 DeLaw.Gen.l_arznrav.ext,arznrav,external,para:1,sgb_5,,para,311a,abs:2,1,1,§ 311a Abs. 1 und 2 des Fünften Buches Sozialgesetzbuch,repealedTarget
 DeLaw.Gen.l_arznrav_1993_11.ext,arznrav_1993-11,external,para:1,sgb_5,,para,311a,abs:1,1,1,§ 311a Abs. 1 und 2 des Fünften Buches Sozialgesetzbuch,repealedTarget
 DeLaw.Gen.l_arznrav_1993_11.ext,arznrav_1993-11,external,para:1,sgb_5,,para,311a,abs:2,1,1,§ 311a Abs. 1 und 2 des Fünften Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_asig.int,asig,internal,para:23/abs:1,asig,,para,21,,23,23,§ 14 und § 21,repealedTarget
-DeLaw.Gen.l_asig.int,asig,internal,para:23/abs:1,asig,,para,21,,23,23,§ 14 und § 21,repealedTarget
 DeLaw.Gen.l_asig.ext,asig,external,para:22,_blg_3,,para,13,abs:1,22,22,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_asig.ext,asig,external,para:22,_blg_3,,para,14,,22,22,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_asphausbv.ext,asphausbv,external,para:11,_blg_3,,para,14,,11,11,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -332,7 +304,6 @@ DeLaw.Gen.l_bewg_39dv_3.ext,bewg_39dv_3,external,para:2,_blg_3,,para,14,,2,2,§ 
 DeLaw.Gen.l_bewg_81dv.ext,bewg_81dv,external,para:5,_blg_3,,para,14,,5,5,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_bewg_ndg.ext,bewg_ndg,external,art:2/abs:1,bewg,,para,21,abs:1/nr:1,1,2,§ 21 Abs. 1 Nr. 1 des Bewertungsgesetzes,repealedTarget
 DeLaw.Gen.l_bewg_ndg.ext,bewg_ndg,external,art:2/abs:4,bewg,,para,22,,1,2,§ 22 des Bewertungsgesetzes,repealedTarget
-DeLaw.Gen.l_bewg_ndg.ext,bewg_ndg,external,art:2/abs:9,bewg,,para,35,,1,2,§ 35 des Bewertungsgesetzes,repealedTarget
 DeLaw.Gen.l_bewg_ndg.ext,bewg_ndg,external,art:8,_blg_3,,para,12,abs:1,7,8,§ 12 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_bewg_ndg.ext,bewg_ndg,external,art:8,_blg_3,,para,14,,7,8,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_bezeichnungsv.ext,bezeichnungsv,external,para:14,_blg_3,,para,14,,14,14,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -381,7 +352,6 @@ DeLaw.Gen.l_bgl_2004.ext,bgl_2004,external,para:2/abs:1,alg,,anlage,1,,1,2,Anlag
 DeLaw.Gen.l_bgl_2004.ext,bgl_2004,external,para:2/abs:2,alg,,anlage,1,,1,2,Anlage 1 des Gesetzes über die Alterssicherung der Landwirte,repealedTarget
 DeLaw.Gen.l_bgl_2007.ext,bgl_2007,external,para:2/abs:1,alg,,anlage,1,,1,2,Anlage 1 des Gesetzes über die Alterssicherung der Landwirte,repealedTarget
 DeLaw.Gen.l_bgl_2007.ext,bgl_2007,external,para:2/abs:2,alg,,anlage,1,,1,2,Anlage 1 des Gesetzes über die Alterssicherung der Landwirte,repealedTarget
-DeLaw.Gen.l_bgspersg.int,bgspersg,internal,para:3/abs:1,bgspersg,,para,1,nr:2,2,3,§ 1 Nr. 2,repealedTarget
 DeLaw.Gen.l_bgsvvermg.ext,bgsvvermg,external,para:12/abs:2/nr:3,rvo,,para,406,,11,12,§ 406 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_bho.ext,bho,external,para:117,_blg_3,,para,13,abs:1,121,117,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_bimschg.ext,bimschg,external,para:7/abs:2,gewo,,para,16,abs:4,8,7,§ 16 Absatz 4 der Gewerbeordnung,repealedTarget
@@ -506,8 +476,6 @@ DeLaw.Gen.l_chemg_28bek94.ext,chemg_28bek94,external,other,chemg,,para,16a,,0,,"
 DeLaw.Gen.l_chemg_28bek94.ext,chemg_28bek94,external,other,chemg,,para,16b,,0,,"§§ 16a, 16b und 22 des Chemikaliengesetzes",repealedTarget
 DeLaw.Gen.l_chirurgmausbv.ext,chirurgmausbv,external,para:12,_blg_3,,para,14,,12,12,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_coronatestv_2021_10.int,coronatestv_2021-10,internal,para:18,coronatestv_2021-10,,para,6,abs:1/nr:2,23,18,§ 6 Absatz 1 Nummer 2,repealedTarget
-DeLaw.Gen.l_cov19vorsorgv.int,cov19vorsorgv,internal,para:4/abs:2,cov19vorsorgv,,para,1,,4,4,§ 1,repealedTarget
-DeLaw.Gen.l_cov19vorsorgv.int,cov19vorsorgv,internal,para:4/abs:2,cov19vorsorgv,,para,3,,4,4,§ 3,repealedTarget
 DeLaw.Gen.l_covinsag.ext,covinsag,external,para:2/abs:1/nr:1,gmbhg,,para,64,,1,2,"§ 64 Satz 2 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung, des § 92 Absatz 2 Satz 2 des Aktiengesetzes, des § 130a Absatz 1 Satz 2",repealedTarget
 DeLaw.Gen.l_covinsag.ext,covinsag,external,para:2/abs:1/nr:1,geng,,para,99,,1,2,"§ 177a Satz 1, des Handelsgesetzbuchs und des § 99 Satz 2 des Genossenschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_cscgkosto_ndv.ext,cscgkosto_ndv,external,para:3,_blg_3,,para,14,,3,3,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -546,8 +514,6 @@ DeLaw.Gen.l_dmbilg.ext,dmbilg,external,para:56e/abs:1,gmbhg,,para,32a,,67,56e,§
 DeLaw.Gen.l_dmbilg.ext,dmbilg,external,para:56e/abs:1,gmbhg,,para,32b,,67,56e,§§ 32a und 32b des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung,repealedTarget
 DeLaw.Gen.l_dollbberabk2g.ext,dollbberabk2g,external,art:7,_blg_3,,para,14,,6,7,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_drechslausbv.ext,drechslausbv,external,para:11,_blg_3,,para,14,,11,11,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_drig.int,drig,internal,para:126,drig,,para,114,,118,126,§§ 114 und 116,repealedTarget
-DeLaw.Gen.l_drig.int,drig,internal,para:126,drig,,para,116,,118,126,§§ 114 und 116,repealedTarget
 DeLaw.Gen.l_dslbumwg.ext,dslbumwg,external,para:13/abs:2,bvfg,,para,46,abs:2,12,13,§ 4 des Gesetzes zur Förderung der landwirtschaftlichen Siedlung vom 15. Mai 1953 und des § 46 Abs. 2 des Bundesvertriebenengesetzes,repealedTarget
 DeLaw.Gen.l_dtfrjwstbefrv.ext,dtfrjwstbefrv,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_dtfrjwvorrv.ext,dtfrjwvorrv,external,para:3,_blg_3,,para,14,,3,3,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -558,13 +524,10 @@ DeLaw.Gen.l_edl_g.ext,edl-g,external,para:8c/abs:7/nr:1,stromstg,,para,10,abs:7,
 DeLaw.Gen.l_eeg_2014.int,eeg_2014,internal,para:70,eeg_2014,,para,62,,154,70,§ 11 Absatz 1 Satz 2 und den §§ 56 bis 62,repealedTarget
 DeLaw.Gen.l_eeg_2014.int,eeg_2014,internal,para:70,eeg_2014,,para,62,,154,70,§ 62,repealedTarget
 DeLaw.Gen.l_eeg_2014.int,eeg_2014,internal,para:101/abs:1,eeg_2014,,para,47,,201,101,"§ 19 Absatz 3c, § 22 Absatz 3 Satz 2, § 28b Absatz 2, § 30 Absatz 2, § 36h Absatz 3 Satz 2 und 3, § 37 Absatz 3, § 37b Absatz 2, § 37d, § 38a Absatz 1 Nummer 5, § 38h Satz 2, § 46 Absatz 3, § 48 Absatz 1b, 2 und 4 Satz 2, § 85a Absatz 1 Satz 2 und § 100 Absatz 35 und 47",repealedTarget
-DeLaw.Gen.l_eginso.ext,eginso,external,art:110/abs:2,inso,,para,7,abs:3,68,110,§ 2 Abs. 2 und § 7 Abs. 3 der Insolvenzordnung,repealedTarget
 DeLaw.Gen.l_eginso.ext,eginso,external,art:110/abs:2,inso,,para,313,,68,110,"§ 21 Abs. 2 Nr. 1, § 73 Abs. 2, § 274 Abs. 1, § 293 Abs. 2 und § 313 der Insolvenzordnung",repealedTarget
-DeLaw.Gen.l_eherg_1.ext,eherg_1,external,art:12/nr:13/bst:c/nr:3,rvo,,para,1304c,abs:3,12,12,§ 1304c Abs. 3 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_eheschlrwirkgg.ext,eheschlrwirkgg,external,para:1/abs:1/nr:3,bgb,,para,1720,,0,1,§ 1720 des Bürgerlichen Gesetzbuchs,repealedTarget
 DeLaw.Gen.l_eidkg.ext,eidkg,external,para:11,pauswg,,para,13,,12,11,§§ 12 und 13 des Personalausweisgesetzes,repealedTarget
 DeLaw.Gen.l_eigv.int,eigv,internal,para:42/abs:1,eigv,,para,38,abs:1,54,42,§ 38 Absatz 1,repealedTarget
-DeLaw.Gen.l_eigv.int,eigv,internal,para:43,eigv,,para,38,,55,43,§ 38,repealedTarget
 DeLaw.Gen.l_eigzulg.ext,eigzulg,external,para:19/abs:2,estg,,para,10h,,18,19,"§§ 10e, 10h und 34f des Einkommensteuergesetzes",repealedTarget
 DeLaw.Gen.l_eigzulg.ext,eigzulg,external,para:19/abs:2,estg,,para,10h,,18,19,§ 10e Abs. 1 bis 5 oder § 10h des Einkommensteuergesetzes,repealedTarget
 DeLaw.Gen.l_eigzulg.ext,eigzulg,external,para:19/abs:2,estg,,para,10h,,18,19,§ 10e Abs. 6 oder § 10h Satz 3 des Einkommensteuergesetzes,repealedTarget
@@ -588,6 +551,7 @@ DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II/nr:30/bst:d,bewg
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap VIII B II/nr:9/bst:a,gewo,,para,24,,115,I Kap VIII B II,§ 24 der Gewerbeordnung,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap VIII H I/nr:11,rvo,,para,1255,,128,I Kap VIII H I,§ 1255 der Reichsversicherungsordnung und des § 32 des Angestelltenversicherungsgesetzes,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap VIII H I/nr:14,rvo,,para,1295,,128,I Kap VIII H I,§ 1295 der Reichsversicherungsordnung,repealedTarget
+DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap XI G II/nr:1/bst:c/nr:1,st_ndg_1966,,para,1,,165,I Kap XI G II,Artikels 8 § 1 des Steueränderungsgesetzes 1966,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap XI G II/nr:1/bst:c/nr:2,verkfing_1971,Art 1,para,1,,165,I Kap XI G II,Artikels 1 § 1 des Verkehrsfinanzgesetzes 1971,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:II Kap III D I/nr:4,hgb,,para,4,,224,II Kap III D I,§ 4 des Handelsgesetzbuchs,repealedTarget
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:II Kap III D I/nr:5,hgb,,para,4,,224,II Kap III D I,§ 4 des Handelsgesetzbuchs,repealedTarget
@@ -723,7 +687,6 @@ DeLaw.Gen.l_fanpg.ext,fanpg,external,art:16,_blg_3,,para,12,abs:1,7,16,§ 12 Abs
 DeLaw.Gen.l_fanpg.ext,fanpg,external,art:16,_blg_3,,para,13,abs:1,7,16,§ 12 Abs. 1 und des § 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_fanpg.ext,fanpg,external,art:16,_blg_3,,para,14,,7,16,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_feleg.int,feleg,internal,para:3/abs:1,feleg,,para,21,abs:2,3,3,§ 21 Abs. 2 Satz 3,repealedTarget
-DeLaw.Gen.l_feleg.int,feleg,internal,para:23/abs:2,feleg,,para,21,,29,23,§ 21,repealedTarget
 DeLaw.Gen.l_feleg.ext,feleg,external,para:3/abs:1,alg,,para,21,abs:1,3,3,"§ 21 Abs. 1, 2, 3, 7 und 8 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
 DeLaw.Gen.l_feleg.ext,feleg,external,para:3/abs:1,alg,,para,21,abs:2,3,3,"§ 21 Abs. 1, 2, 3, 7 und 8 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
 DeLaw.Gen.l_feleg.ext,feleg,external,para:3/abs:1,alg,,para,21,abs:3,3,3,"§ 21 Abs. 1, 2, 3, 7 und 8 des Gesetzes über die Alterssicherung der Landwirte",repealedTarget
@@ -798,9 +761,7 @@ DeLaw.Gen.l_geev_2017.ext,geev_2017,external,para:19,eeg_2014,,para,36g,,19,19,�
 DeLaw.Gen.l_geev_2017.ext,geev_2017,external,para:19/nr:1,eeg_2014,,para,36g,,19,19,§ 36g des Erneuerbare-Energien-Gesetzes,repealedTarget
 DeLaw.Gen.l_geldwnog.ext,geldwnog,external,para:9/abs:1,_blg_3,,para,13,,8,9,§§ 13 und 14 des Gesetzes über die Stellung des Landes Berlin im Finanzsystem des Bundes,repealedTarget
 DeLaw.Gen.l_geldwnog.ext,geldwnog,external,para:9/abs:1,_blg_3,,para,14,,8,9,§§ 13 und 14 des Gesetzes über die Stellung des Landes Berlin im Finanzsystem des Bundes,repealedTarget
-DeLaw.Gen.l_gendg.int,gendg,internal,para:27/abs:2,gendg,,para,24,,27,27,"§§ 6, 20 Abs. 3, die §§ 23 und 24",repealedTarget
 DeLaw.Gen.l_gentg.int,gentg,internal,para:41/abs:9,gentg,,para,5a,,52,41,§§ 5 und 5a,repealedTarget
-DeLaw.Gen.l_geswzustg.int,geswzustg,internal,para:5/abs:1,geswzustg,,para,3,,4,5,§ 3,repealedTarget
 DeLaw.Gen.l_geswzustg.ext,geswzustg,external,para:4,_blg_3,,para,13,abs:1,3,4,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_gewo.int,gewo,internal,para:13c/abs:6,gewo,,para,17,,23,13c,§ 17,repealedTarget
 DeLaw.Gen.l_gewo.int,gewo,internal,para:139b/abs:1,gewo,,para,120e,,128,139b,§ 120e oder des § 139h,repealedTarget
@@ -840,7 +801,6 @@ DeLaw.Gen.l_gpev.ext,gpev,external,para:3/abs:1,bgbeg,Art 240,para,6,abs:1,3,3,A
 DeLaw.Gen.l_gpev.ext,gpev,external,para:3/abs:1,bgbeg,Art 240,para,6,abs:1,3,3,Artikel 240 § 6 Absatz 1 Satz 5 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche,repealedTarget
 DeLaw.Gen.l_grabfertautvtrg_1967.ext,grabfertautvtrg_1967,external,art:5,_blg_3,,para,14,,4,5,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_grabfertdnkvtrg.ext,grabfertdnkvtrg,external,art:4,_blg_3,,para,14,,3,4,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_grdstvg.int,grdstvg,internal,para:39/abs:1,grdstvg,,para,30,,33,39,§ 30,repealedTarget
 DeLaw.Gen.l_grdstvg.int,grdstvg,internal,para:39/abs:2/nr:2,grdstvg,,para,34,,33,39,"§§ 34 bis 38, 44 Abs. 3 und 4, § 45 Abs. 4 bis 6, § 56 Abs. 4 Satz 3, §§ 58, 59, 61 und 63",repealedTarget
 DeLaw.Gen.l_grdstvg.int,grdstvg,internal,para:39/abs:2/nr:2,grdstvg,,para,38,,33,39,"§§ 34 bis 38, 44 Abs. 3 und 4, § 45 Abs. 4 bis 6, § 56 Abs. 4 Satz 3, §§ 58, 59, 61 und 63",repealedTarget
 DeLaw.Gen.l_grdstvg.ext,grdstvg,external,para:4/nr:3,bvfg,,para,37,,3,4,§ 37 des Bundesvertriebenengesetzes,repealedTarget
@@ -944,7 +904,6 @@ DeLaw.Gen.l_hiwerkbehkg_ndg.ext,hiwerkbehkg_ndg,external,para:2,_blg_3,,para,12,
 DeLaw.Gen.l_hiwerkbehkg_ndg.ext,hiwerkbehkg_ndg,external,para:2,_blg_3,,para,13,abs:1,2,2,§ 12 Abs. 1 und des § 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_hkwabfv.ext,hkwabfv,external,para:7,_blg_3,,para,14,,7,7,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_hohesee_bkg.ext,hohesee_bkg,external,art:6,_blg_3,,para,14,,5,6,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_hoheseeeinbrg.ext,hoheseeeinbrg,external,para:12/nr:2,stgbeg,,art,279,,13,12,Artikel 279 des Einführungsgesetzes zum Strafgesetzbuch,repealedTarget
 DeLaw.Gen.l_hohseeeinbrv.ext,hohseeeinbrv,external,para:4,_blg_3,,para,14,,4,4,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_hstruktg.int,hstruktg,internal,Art 9|para:3,hstruktg,Art 9,para,1,,17,3,§§ 1 und 2,repealedTarget
 DeLaw.Gen.l_hstruktg.int,hstruktg,internal,Art 10|para:7,hstruktg,Art 10,para,1,,24,7,§§ 1 bis 6,repealedTarget
@@ -1103,8 +1062,6 @@ DeLaw.Gen.l_krglaskennzg.ext,krglaskennzg,external,para:9,_blg_3,,para,13,abs:1,
 DeLaw.Gen.l_krglaskennzg.ext,krglaskennzg,external,para:9,_blg_3,,para,14,,8,9,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_kschg.ext,kschg,external,para:25a,_blg_3,,para,13,abs:1,26,25a,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_kschg.ext,kschg,external,para:25a,_blg_3,,para,14,,26,25a,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_kstg_1977.int,kstg_1977,internal,para:34/abs:13,kstg_1977,,para,40,abs:5,42,34,§§ 38 und 40 Absatz 5 und 6,repealedTarget
-DeLaw.Gen.l_kstg_1977.int,kstg_1977,internal,para:34/abs:13,kstg_1977,,para,40,abs:6,42,34,§§ 38 und 40 Absatz 5 und 6,repealedTarget
 DeLaw.Gen.l_kstg_1977.int,kstg_1977,internal,para:38/abs:1,kstg_1977,,para,40,abs:1,46,38,§ 40 Abs. 1 oder Abs. 2,repealedTarget
 DeLaw.Gen.l_kstg_1977.int,kstg_1977,internal,para:38/abs:1,kstg_1977,,para,40,abs:2,46,38,§ 40 Abs. 1 oder Abs. 2,repealedTarget
 DeLaw.Gen.l_ktgwv_1963.ext,ktgwv_1963,external,para:1/abs:1,strsaareg,,para,7,abs:1,1,1,"§ 7 Abs. 1 und 2 des Gesetzes über die Einführung des deutschen Rechts auf dem Gebiete der Steuern, Zölle und Finanzmonopole im Saarland",repealedTarget
@@ -1115,12 +1072,6 @@ DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:7,kvkg,Art 1,para,1,nr:18/bst:a,9,
 DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:7,kvkg,Art 1,para,1,nr:18/bst:b,9,7,Artikels 1 § 1 Nr. 18 Buchstabe a oder b oder § 3 Nr. 13 Buchstabe a oder b,repealedTarget
 DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:7,kvkg,Art 1,para,3,nr:13/bst:a,9,7,Artikels 1 § 1 Nr. 18 Buchstabe a oder b oder § 3 Nr. 13 Buchstabe a oder b,repealedTarget
 DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:7,kvkg,Art 1,para,3,nr:13/bst:b,9,7,Artikels 1 § 1 Nr. 18 Buchstabe a oder b oder § 3 Nr. 13 Buchstabe a oder b,repealedTarget
-DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:17/abs:2,kvkg,Art 1,para,1,nr:10,19,17,"Artikel 1 § 1 Nr. 10 und 40, § 3 Nr. 8, 20 und 21 sowie § 5",repealedTarget
-DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:17/abs:2,kvkg,Art 1,para,1,nr:40,19,17,"Artikel 1 § 1 Nr. 10 und 40, § 3 Nr. 8, 20 und 21 sowie § 5",repealedTarget
-DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:17/abs:2,kvkg,Art 1,para,3,nr:8,19,17,"Artikel 1 § 1 Nr. 10 und 40, § 3 Nr. 8, 20 und 21 sowie § 5",repealedTarget
-DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:17/abs:2,kvkg,Art 1,para,3,nr:20,19,17,"Artikel 1 § 1 Nr. 10 und 40, § 3 Nr. 8, 20 und 21 sowie § 5",repealedTarget
-DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:17/abs:2,kvkg,Art 1,para,3,nr:21,19,17,"Artikel 1 § 1 Nr. 10 und 40, § 3 Nr. 8, 20 und 21 sowie § 5",repealedTarget
-DeLaw.Gen.l_kvkg.int,kvkg,internal,Art 2|para:17/abs:2,kvkg,Art 1,para,5,,19,17,"Artikel 1 § 1 Nr. 10 und 40, § 3 Nr. 8, 20 und 21 sowie § 5",repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:1/abs:1,rvo,,para,165,abs:1/nr:3,3,1,§ 165 Abs. 1 Nr. 3 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:1/abs:1,rvo,,para,165,abs:1/nr:3,3,1,§ 165 Abs. 1 Nr. 3 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_kvkg.ext,kvkg,external,Art 2|para:1/abs:2,rvo,,para,165,abs:1/nr:3,3,1,§ 165 Abs. 1 Nr. 3 der Reichsversicherungsordnung,repealedTarget
@@ -1239,8 +1190,6 @@ DeLaw.Gen.l_lngg.int,lngg,internal,para:13/abs:1,lngg,,para,2,abs:1/nr:6,8,13,§
 DeLaw.Gen.l_lngg.int,lngg,internal,para:13/abs:3,lngg,,para,3,,8,13,§§ 3 bis 10,repealedTarget
 DeLaw.Gen.l_lngg.int,lngg,internal,para:13/abs:3,lngg,,para,10,,8,13,§§ 3 bis 10,repealedTarget
 DeLaw.Gen.l_lngg.int,lngg,internal,para:13/abs:5,lngg,,para,2,,8,13,§ 2,repealedTarget
-DeLaw.Gen.l_lngg.int,lngg,internal,para:14/abs:2,lngg,,para,1,,9,14,§§ 1 bis 10,repealedTarget
-DeLaw.Gen.l_lngg.int,lngg,internal,para:14/abs:2,lngg,,para,10,,9,14,§§ 1 bis 10,repealedTarget
 DeLaw.Gen.l_lngg.int,lngg,internal,anlage,lngg,,para,2,,10,,§ 2,repealedTarget
 DeLaw.Gen.l_lngg.int,lngg,internal,anlage,lngg,,para,2,abs:1/nr:1,10,,§ 2 Absatz 1 Nr. 1,repealedTarget
 DeLaw.Gen.l_lngg.int,lngg,internal,anlage,lngg,,para,2,abs:1/nr:2,10,,§ 2 Absatz 1 Nr. 2,repealedTarget
@@ -1319,7 +1268,6 @@ DeLaw.Gen.l_maindonwasstrg_2.int,maindonwasstrg_2,internal,para:4/abs:1,maindonw
 DeLaw.Gen.l_maindonwasstrg_2.int,maindonwasstrg_2,internal,para:4/abs:2,maindonwasstrg_2,,para,1,abs:1/nr:1,3,4,§ 1 Abs. 1 Nr. 1,repealedTarget
 DeLaw.Gen.l_maindonwasstrg_2.int,maindonwasstrg_2,internal,para:4/abs:2,maindonwasstrg_2,,para,1,abs:1/nr:2,3,4,§ 1 Abs. 1 Nr. 2 und 3,repealedTarget
 DeLaw.Gen.l_maindonwasstrg_2.int,maindonwasstrg_2,internal,para:4/abs:2,maindonwasstrg_2,,para,1,abs:1/nr:3,3,4,§ 1 Abs. 1 Nr. 2 und 3,repealedTarget
-DeLaw.Gen.l_masernischimpfansprv.int,masernischimpfansprv,internal,para:3,masernischimpfansprv,,para,1,,3,3,§ 1,repealedTarget
 DeLaw.Gen.l_mietrverbg.ext,mietrverbg,external,Art 11|para:1,_blg_3,,para,13,abs:1,4,1,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_mietrverbg.ext,mietrverbg,external,Art 11|para:1,_blg_3,,para,14,,4,1,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_milchfettg.int,milchfettg,internal,para:23/abs:1,milchfettg,,para,12,,19,23,§ 12,repealedTarget
@@ -1377,15 +1325,12 @@ DeLaw.Gen.l_nsverbg.ext,nsverbg,external,para:33,_blg_3,,para,13,abs:1,33,33,§ 
 DeLaw.Gen.l_ofdaufg_bertrv.ext,ofdaufg_bertrv,external,para:1,fvg_1971,,para,8,abs:4,1,1,§ 8 Abs. 4 des Finanzverwaltungsgesetzes,repealedTarget
 DeLaw.Gen.l_ofdaufg_bertrv.ext,ofdaufg_bertrv,external,para:2,fvg_1971,,para,8,abs:5,2,2,§ 8 Abs. 5 des Finanzverwaltungsgesetzes,repealedTarget
 DeLaw.Gen.l_ofdaufg_bertrv_2004.ext,ofdaufg_bertrv_2004,external,para:1,fvg_1971,,para,8,abs:4,1,1,§ 8 Abs. 4 des Finanzverwaltungsgesetzes,repealedTarget
-DeLaw.Gen.l_ofdaufg_bertrv_2004.ext,ofdaufg_bertrv_2004,external,para:1,sgb_3,,para,304,,1,1,"§§ 107 und 112 des Vierten Buches Sozialgesetzbuch, den §§ 304, 306 und 405 des Dritten Buches Sozialgesetzbuch, den §§ 2 und 5 des Arbeitnehmer-Entsendegesetzes, § 13 des Altersteilzeitgesetzes, den §§ 1 und 6 des Gesetzes zur Bekämpfung der Schwarzarbeit und § 16 des Arbeitnehmer-Überlassungsgesetzes",repealedTarget
-DeLaw.Gen.l_ofdaufg_bertrv_2004.ext,ofdaufg_bertrv_2004,external,para:1,sgb_3,,para,306,,1,1,"§§ 107 und 112 des Vierten Buches Sozialgesetzbuch, den §§ 304, 306 und 405 des Dritten Buches Sozialgesetzbuch, den §§ 2 und 5 des Arbeitnehmer-Entsendegesetzes, § 13 des Altersteilzeitgesetzes, den §§ 1 und 6 des Gesetzes zur Bekämpfung der Schwarzarbeit und § 16 des Arbeitnehmer-Überlassungsgesetzes",repealedTarget
+DeLaw.Gen.l_ofdaufg_bertrv_2004.ext,ofdaufg_bertrv_2004,external,para:1,sgb_3,,para,304,,1,1,"§§ 107 und 112 des Vierten Buches Sozialgesetzbuch, den §§ 304, 306 und 405 des Dritten Buches Sozialgesetzbuch, den §§ 2 und 5 des Arbeitnehmer-Entsendegesetzes, § 13 des Altersteilzeitgesetzes, den §§ 1 und 6 des Gesetzes zur Bekämpfung der Schwarzarbeit und",repealedTarget
+DeLaw.Gen.l_ofdaufg_bertrv_2004.ext,ofdaufg_bertrv_2004,external,para:1,sgb_3,,para,306,,1,1,"§§ 107 und 112 des Vierten Buches Sozialgesetzbuch, den §§ 304, 306 und 405 des Dritten Buches Sozialgesetzbuch, den §§ 2 und 5 des Arbeitnehmer-Entsendegesetzes, § 13 des Altersteilzeitgesetzes, den §§ 1 und 6 des Gesetzes zur Bekämpfung der Schwarzarbeit und",repealedTarget
 DeLaw.Gen.l_ofdbremaufgv.ext,ofdbremaufgv,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_ofdkoaufg_bertrv.ext,ofdkoaufg_bertrv,external,para:1,fvg_1971,,para,8,abs:4,1,1,§ 8 Abs. 4 des Finanzverwaltungsgesetzes,repealedTarget
 DeLaw.Gen.l_ofdsaarbraufgv.ext,ofdsaarbraufgv,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_oldenbg.ext,oldenbg,external,para:2,_blg_3,,para,13,abs:1,2,2,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_ordenerl_4.ext,ordenerl_4,external,art:1,stgbeg,,art,33,,0,1,Artikel 33 des Einführungsgesetzes zum Strafgesetzbuch,repealedTarget
-DeLaw.Gen.l_ordenerl_5.ext,ordenerl_5,external,art:1,stgbeg,,art,33,,0,1,Artikel 33 des Einführungsgesetzes zum Strafgesetzbuch,repealedTarget
-DeLaw.Gen.l_ordeng.int,ordeng,internal,para:19,ordeng,,para,11,,19,19,§ 11,repealedTarget
 DeLaw.Gen.l_ordeng.ext,ordeng,external,para:18,_blg_3,,para,13,abs:1,18,18,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_ordeng.ext,ordeng,external,para:18,_blg_3,,para,14,,18,18,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_ordennachwv.ext,ordennachwv,external,para:23,_blg_3,,para,14,,23,23,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -1397,7 +1342,6 @@ DeLaw.Gen.l_pbefg_45av_5.ext,pbefg_45av_5,external,para:2,_blg_3,,para,14,,2,2,�
 DeLaw.Gen.l_pbefg_ndg_6.ext,pbefg_ndg_6,external,art:4,_blg_3,,para,13,abs:1,4,4,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_pbv.ext,pbv,external,para:11/abs:2,hgb,,para,279,,12,11,§ 279 des Handelsgesetzbuchs,repealedTarget
 DeLaw.Gen.l_pbzugv.int,pbzugv,internal,para:6/abs:2,pbzugv,,anlage,6,,7,6,Anlage 6,repealedTarget
-DeLaw.Gen.l_pbzugv.int,pbzugv,internal,para:11/abs:1,pbzugv,,para,8,,12,11,§§ 3 bis 8,repealedTarget
 DeLaw.Gen.l_pelzvausbv.ext,pelzvausbv,external,para:11,_blg_3,,para,14,,10,11,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_persbg.ext,persbg,external,para:2,bbesg,,para,26,,2,2,§ 26 des Bundesbesoldungsgesetzes,repealedTarget
 DeLaw.Gen.l_persbg.ext,persbg,external,para:2,bbesg,,para,26,abs:6,2,2,§ 26 Abs. 6 des Bundesbesoldungsgesetzes,repealedTarget
@@ -1420,9 +1364,6 @@ DeLaw.Gen.l_pkdbsa.ext,pkdbsa,external,para:37/abs:7,rvo,,para,1322,nr:4,72,37,"
 DeLaw.Gen.l_plansig.int,plansig,internal,para:6/abs:2,plansig,,para,2,,2,6,§§ 2 bis 5,repealedTarget
 DeLaw.Gen.l_plansig.int,plansig,internal,para:6/abs:2,plansig,,para,5,,2,6,§§ 2 bis 5,repealedTarget
 DeLaw.Gen.l_plansig.int,plansig,internal,para:6/abs:3,plansig,,para,1,,2,6,§ 1,repealedTarget
-DeLaw.Gen.l_plansig.int,plansig,internal,para:7/abs:2,plansig,,para,1,,3,7,§§ 1 bis 5 des Planungssicherstellungsgesetzes,repealedTarget
-DeLaw.Gen.l_plansig.int,plansig,internal,para:7/abs:2,plansig,,para,5,,3,7,§§ 1 bis 5 des Planungssicherstellungsgesetzes,repealedTarget
-DeLaw.Gen.l_post_azv_2003.int,post-azv_2003,internal,para:10/abs:2,post-azv_2003,,para,3,,10,10,§ 3,repealedTarget
 DeLaw.Gen.l_postpersrg.ext,postpersrg,external,para:9/abs:2,bbesg,,para,26,abs:1,9,9,§ 26 Absatz 1 des Bundesbesoldungsgesetzes,repealedTarget
 DeLaw.Gen.l_postpersrg.ext,postpersrg,external,para:9/abs:2,bbesg,,para,26,abs:3,9,9,§ 26 Absatz 3 des Bundesbesoldungsgesetzes,repealedTarget
 DeLaw.Gen.l_postumwg.ext,postumwg,external,para:15/abs:1,postpersrg,,para,19,,15,15,§ 19 des Postpersonalrechtsgesetzes,repealedTarget
@@ -1503,7 +1444,6 @@ DeLaw.Gen.l_rag_12.ext,rag_12,external,para:12/abs:1,rvo,,para,1282,abs:1,12,12,
 DeLaw.Gen.l_rag_12.ext,rag_12,external,para:14/abs:3,rvo,,para,627,,14,14,"§§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_12.ext,rag_12,external,para:14/abs:3,rvo,,para,1300,,14,14,"§§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_13.int,rag_13,internal,para:10/abs:3,rag_13,,para,15,,10,10,§ 15 dieses Gesetzes,repealedTarget
-DeLaw.Gen.l_rag_13.int,rag_13,internal,para:20,rag_13,,para,15,,18,20,§ 15,repealedTarget
 DeLaw.Gen.l_rag_13.ext,rag_13,external,para:2/abs:1,rvo,,para,1255,abs:1,2,2,"§ 1255 Abs. 1 letzter Halbsatz der Reichsversicherungsordnung, § 32 Abs. 1 letzter Halbsatz des Angestelltenversicherungsgesetzes und § 54 Abs. 1 letzter Halbsatz des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_13.ext,rag_13,external,para:2/abs:1,rvo,,para,1282,abs:2,2,2,"§ 1282 Abs. 2 der Reichsversicherungsordnung, § 59 Abs. 2 des Angestelltenversicherungsgesetzes oder § 79 Abs. 2 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_13.ext,rag_13,external,para:2/abs:1,rvo,,para,1278,,2,2,"§§ 1278, 1279 der Reichsversicherungsordnung, §§ 55, 56 des Angestelltenversicherungsgesetzes oder §§ 75, 76 des Reichsknappschaftsgesetzes",repealedTarget
@@ -1525,7 +1465,6 @@ DeLaw.Gen.l_rag_13.ext,rag_13,external,para:12/abs:1,rvo,,para,1282,abs:1,12,12,
 DeLaw.Gen.l_rag_13.ext,rag_13,external,para:14/abs:3,rvo,,para,627,,14,14,"§§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_13.ext,rag_13,external,para:14/abs:3,rvo,,para,1300,,14,14,"§§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_13.ext,rag_13,external,para:19,_blg_3,,para,13,abs:1,17,19,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_rag_14.int,rag_14,internal,para:17,rag_14,,para,15,,17,17,§ 15,repealedTarget
 DeLaw.Gen.l_rag_14.ext,rag_14,external,para:2/abs:1,rvo,,para,1255,abs:1,2,2,"§ 1255 Abs. 1 letzter Halbsatz der Reichsversicherungsordnung, § 32 Abs. 1 letzter Halbsatz des Angestelltenversicherungsgesetzes und § 54 Abs. 1 letzter Halbsatz des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_14.ext,rag_14,external,para:2/abs:1,rvo,,para,1282,abs:2,2,2,"§ 1282 Abs. 2 der Reichsversicherungsordnung, § 59 Abs. 2 des Angestelltenversicherungsgesetzes oder § 79 Abs. 2 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_14.ext,rag_14,external,para:2/abs:1,rvo,,para,1278,,2,2,"§§ 1278, 1279 der Reichsversicherungsordnung, §§ 55, 56 des Angestelltenversicherungsgesetzes oder §§ 75, 76 des Reichsknappschaftsgesetzes",repealedTarget
@@ -1587,9 +1526,6 @@ DeLaw.Gen.l_rag_16.ext,rag_16,external,Art 1|para:12/abs:1,rvo,,para,1282,abs:1,
 DeLaw.Gen.l_rag_16.ext,rag_16,external,Art 1|para:13/abs:3,rvo,,para,627,,13,13,"§§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_16.ext,rag_16,external,Art 1|para:13/abs:3,rvo,,para,1300,,13,13,"§§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_16.ext,rag_16,external,Art 3|para:2,_blg_3,,para,13,abs:1,17,2,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_rag_17.int,rag_17,internal,para:19,rag_17,,para,15,nr:1,18,19,§ 15 Nr. 1,repealedTarget
-DeLaw.Gen.l_rag_17.int,rag_17,internal,para:19,rag_17,,para,15,nr:2,18,19,§ 15 Nr. 2 und § 16,repealedTarget
-DeLaw.Gen.l_rag_17.int,rag_17,internal,para:19,rag_17,,para,16,,18,19,§ 15 Nr. 2 und § 16,repealedTarget
 DeLaw.Gen.l_rag_17.ext,rag_17,external,para:2/abs:1,rvo,,para,1255,abs:1,2,2,"§ 1255 Abs. 1 letzter Halbsatz der Reichsversicherungsordnung, § 32 Abs. 1 letzter Halbsatz des Angestelltenversicherungsgesetzes und § 54 Abs. 1 letzter Halbsatz des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_17.ext,rag_17,external,para:2/abs:1,rvo,,para,1282,abs:2,2,2,"§ 1282 Abs. 2 der Reichsversicherungsordnung, § 59 Abs. 2 des Angestelltenversicherungsgesetzes oder § 79 Abs. 2 des Reichsknappschaftsgesetzes",repealedTarget
 DeLaw.Gen.l_rag_17.ext,rag_17,external,para:2/abs:1,rvo,,para,1278,,2,2,"§§ 1278, 1279 der Reichsversicherungsordnung, §§ 55, 56 des Angestelltenversicherungsgesetzes oder §§ 75, 76 des Reichsknappschaftsgesetzes",repealedTarget
@@ -1909,8 +1845,6 @@ DeLaw.Gen.l_sachenrberg.ext,sachenrberg,external,para:120/abs:3,bbaug,,para,21,,
 DeLaw.Gen.l_sachvratg.ext,sachvratg,external,para:12,_blg_3,,para,13,abs:1,11,12,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_sag.int,sag,internal,para:152g,sag,,para,151,,170,152g,"§ 10 Absatz 1, die §§ 11, 77 Absatz 9, § 137 Absatz 1 Satz 2, Absatz 2 und 3 sowie die §§ 139 bis 143, 145, 148, 151, 152",repealedTarget
 DeLaw.Gen.l_sag.int,sag,internal,para:152g,sag,,para,152,,170,152g,"§ 10 Absatz 1, die §§ 11, 77 Absatz 9, § 137 Absatz 1 Satz 2, Absatz 2 und 3 sowie die §§ 139 bis 143, 145, 148, 151, 152",repealedTarget
-DeLaw.Gen.l_satdsig.int,satdsig,internal,para:35/abs:1,satdsig,,para,26,,35,35,"§ 2 Abs. 2, § 17 Abs. 3 und § 26 Satz 2 bis 4",repealedTarget
-DeLaw.Gen.l_satdsig.int,satdsig,internal,para:35/abs:1,satdsig,,para,26,,35,35,"§ 2 Abs. 2, § 17 Abs. 3 und § 26 Satz 2 bis 4",repealedTarget
 DeLaw.Gen.l_sceag.ext,sceag,external,para:18/abs:4,geng,,para,99,,18,18,§ 99 des Genossenschaftsgesetzes,repealedTarget
 DeLaw.Gen.l_schauhv.ext,schauhv,external,para:4,_blg_3,,para,14,,4,4,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_schberg.ext,schberg,external,para:20/abs:2,zpo,,para,791,,19,20,"§§ 731, 767 bis 770, 785, 786, 791 der Zivilprozeßordnung",repealedTarget
@@ -1928,12 +1862,6 @@ DeLaw.Gen.l_seelotrevierv_1978.ext,seelotrevierv_1978,external,para:8,_blg_3,,pa
 DeLaw.Gen.l_seemg_ndg.ext,seemg_ndg,external,art:3,_blg_3,,para,13,abs:1,2,3,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_sektvo_2016.ext,sektvo_2016,external,para:66,vgv_2016,,para,83,abs:2,67,66,§ 83 Absatz 2 der Vergabeverordnung,repealedTarget
 DeLaw.Gen.l_sgb4ergg.ext,sgb4ergg,external,art:18,_blg_3,,para,13,abs:1,4,18,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_sgb_10_kap1_2.ext,sgb_10_kap1_2,external,para:40/abs:4,rvo,,para,815,,3,40,"§§ 815, 820 bis 824, 826 und 827 der Reichsversicherungsordnung",repealedTarget
-DeLaw.Gen.l_sgb_10_kap1_2.ext,sgb_10_kap1_2,external,para:40/abs:4,rvo,,para,820,,3,40,"§§ 815, 820 bis 824, 826 und 827 der Reichsversicherungsordnung",repealedTarget
-DeLaw.Gen.l_sgb_10_kap1_2.ext,sgb_10_kap1_2,external,para:40/abs:4,rvo,,para,824,,3,40,"§§ 815, 820 bis 824, 826 und 827 der Reichsversicherungsordnung",repealedTarget
-DeLaw.Gen.l_sgb_10_kap1_2.ext,sgb_10_kap1_2,external,para:40/abs:4,rvo,,para,826,,3,40,"§§ 815, 820 bis 824, 826 und 827 der Reichsversicherungsordnung",repealedTarget
-DeLaw.Gen.l_sgb_10_kap1_2.ext,sgb_10_kap1_2,external,para:40/abs:4,rvo,,para,827,,3,40,"§§ 815, 820 bis 824, 826 und 827 der Reichsversicherungsordnung",repealedTarget
-DeLaw.Gen.l_sgb_10_kap1_2.ext,sgb_10_kap1_2,external,para:40/abs:6,rvo,,para,1569b,,3,40,§ 1569b der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_sgb_11.ext,sgb_11,external,para:53c/abs:3,sgb_5,,para,412,abs:1,90,53c,§ 412 Absatz 1 Satz 4 des Fünften Buches,repealedTarget
 DeLaw.Gen.l_sgb_12.ext,sgb_12,external,para:32/abs:3a,sgb_5,,para,242b,,36,32,§ 242b des Fünften Buches,repealedTarget
 DeLaw.Gen.l_sgb_2.ext,sgb_2,external,para:83/abs:1,sgb_12,,para,54,abs:1/nr:1,153,83,§ 54 Absatz 1 Satz 1 Nummer 1 bis 3 des Zwölften Buches,repealedTarget
@@ -1998,7 +1926,6 @@ DeLaw.Gen.l_sparsichsaarg.ext,sparsichsaarg,external,para:23,_blg_3,,para,14,,22
 DeLaw.Gen.l_sparsichsaargdv.ext,sparsichsaargdv,external,para:5,_blg_3,,para,14,,5,5,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_sprengv_3.ext,sprengv_3,external,para:6,_blg_3,,para,14,,6,6,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_sprengv_3.ext,sprengv_3,external,para:6,sprengg_1976,,para,52,,6,6,§ 52 des Sprengstoffgesetzes,repealedTarget
-DeLaw.Gen.l_spurverkerprg.ext,spurverkerprg,external,para:5,zustlg,,art,26,,5,5,Artikel 26 des Zuständigkeitslockerungsgesetzes,repealedTarget
 DeLaw.Gen.l_spurverkerprg.ext,spurverkerprg,external,para:16,_blg_3,,para,13,abs:1,16,16,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_spurverkerprg.ext,spurverkerprg,external,para:16,_blg_3,,para,14,,16,16,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_st_ndg_1961.ext,st_ndg_1961,external,art:25,_blg_3,,para,12,abs:1,7,25,§ 12 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
@@ -2018,8 +1945,6 @@ DeLaw.Gen.l_staatenlmind_bkag.ext,staatenlmind_bkag,external,art:5,_blg_3,,para,
 DeLaw.Gen.l_staav.ext,staav,external,para:1/abs:1,enwg_2005,,para,50a,,1,1,§§ 50a bis 50c des Energiewirtschaftsgesetzes,repealedTarget
 DeLaw.Gen.l_staav.ext,staav,external,para:1/abs:1,enwg_2005,,para,50c,,1,1,§§ 50a bis 50c des Energiewirtschaftsgesetzes,repealedTarget
 DeLaw.Gen.l_staav.ext,staav,external,para:1/abs:1,enwg_2005,,para,50a,abs:4,1,1,§ 50a Absatz 4 Satz 2 des Energiewirtschaftsgesetzes,repealedTarget
-DeLaw.Gen.l_stabg.int,stabg,internal,para:33/abs:2,stabg,,para,26,nr:3/bst:a,28,33,§ 26 Nr. 3 Buchstabe a und des § 27 Nr. 2,repealedTarget
-DeLaw.Gen.l_stabg.int,stabg,internal,para:33/abs:2,stabg,,para,27,nr:2,28,33,§ 26 Nr. 3 Buchstabe a und des § 27 Nr. 2,repealedTarget
 DeLaw.Gen.l_stabg.ext,stabg,external,para:32,_blg_3,,para,13,abs:1,27,32,§ 12 Abs. 1 und § 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_stabg.ext,stabg,external,para:32,_blg_3,,para,14,,27,32,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_stbag.int,stbag,internal,para:10,stbag,,para,9,,10,10,§ 9,repealedTarget
@@ -2123,7 +2048,6 @@ DeLaw.Gen.l_ststatg1995_3v.ext,ststatg1995_3v,external,para:1,ststatg_1995,,para
 DeLaw.Gen.l_studaustkomrv.ext,studaustkomrv,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_stug.int,stug,internal,para:47,stug,,para,36,abs:4,49,47,§ 36 Absatz 4 bis 6,repealedTarget
 DeLaw.Gen.l_stug.int,stug,internal,para:47,stug,,para,36,abs:6,49,47,§ 36 Absatz 4 bis 6,repealedTarget
-DeLaw.Gen.l_stvg.ext,stvg,external,para:6a/abs:1/nr:2,unbefg_1979,,art,7,,27,6a,Artikel 7 des Gesetzes über die unentgeltliche Beförderung Schwerbehinderter im öffentlichen Personenverkehr,repealedTarget
 DeLaw.Gen.l_stvg.ext,stvg,external,anhang/nr:1/bst:f,stvzo_2012,,para,13a,,126,EV,§§ 29 bis 30a des Straßenverkehrsgesetzes sowie der §§ 13a bis 13d der Straßenverkehrs-Zulassungs-Ordnung,repealedTarget
 DeLaw.Gen.l_stvg.ext,stvg,external,anhang/nr:1/bst:f,stvzo_2012,,para,13d,,126,EV,§§ 29 bis 30a des Straßenverkehrsgesetzes sowie der §§ 13a bis 13d der Straßenverkehrs-Zulassungs-Ordnung,repealedTarget
 DeLaw.Gen.l_stvoausnv_9.ext,stvoausnv_9,external,para:1/nr:1/bst:d/dbst:bb,stvzo_2012,,anlage,XIX,,0,1,Anlage XIX zur Straßenverkehrs-Zulassungs-Ordnung,repealedTarget
@@ -2309,8 +2233,6 @@ DeLaw.Gen.l_svsaaranglg.int,svsaaranglg,internal,para:3/nr:3,svsaaranglg,,para,1
 DeLaw.Gen.l_svsaaranglg.int,svsaaranglg,internal,para:3/nr:6,svsaaranglg,,para,24,,3,3,§§ 24 und 72 bis 76,repealedTarget
 DeLaw.Gen.l_svsaaranglg.int,svsaaranglg,internal,para:17/abs:1,svsaaranglg,,para,4,,17,17,"§§ 1, 2 und 4",repealedTarget
 DeLaw.Gen.l_svsaaranglg.int,svsaaranglg,internal,para:18,svsaaranglg,,para,16,,18,18,§ 16 Satz 2,repealedTarget
-DeLaw.Gen.l_svsaaranglg.int,svsaaranglg,internal,para:35/abs:1/bst:b,svsaaranglg,,para,24,,34,35,§ 24,repealedTarget
-DeLaw.Gen.l_svsaaranglg.int,svsaaranglg,internal,para:35/abs:1/bst:b,svsaaranglg,,para,25,,34,35,§ 20 Nr. 6 und § 25,repealedTarget
 DeLaw.Gen.l_svsaaranglg.ext,svsaaranglg,external,para:3/nr:4,rvo,,para,183,,3,3,§ 183 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_svsaaranglg.ext,svsaaranglg,external,para:5,rvo,,para,165,abs:1/nr:3,5,5,§ 165 Abs. 1 Nr. 3 oder 4 der Reichsversicherungsordnung,repealedTarget
 DeLaw.Gen.l_svsaaranglg.ext,svsaaranglg,external,para:5,rvo,,para,165,abs:1/nr:4,5,5,§ 165 Abs. 1 Nr. 3 oder 4 der Reichsversicherungsordnung,repealedTarget
@@ -2383,7 +2305,6 @@ DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:274/abs:1,umwg_1995,,para,229,
 DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:283/abs:1,umwg_1995,,para,229,,304,283,"§§ 229 und 230 Abs. 2 Satz 1 und 2, § 231 Satz 1 und § 260 Abs. 1",repealedTarget
 DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:292/abs:1,umwg_1995,,para,229,,313,292,"§§ 229 und 230 Abs. 2 Satz 1 und 2, § 231 Satz 1 und § 260 Abs. 1",repealedTarget
 DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,45,,374,353,"§§ 45, 133 Abs. 1, 3 bis 5, §§ 157, 167, 173, 224, 237, 249 und 257",repealedTarget
-DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,45,,374,353,"§§ 45, 49 Abs. 4, §§ 56, 56f Abs. 2, § 57 Abs. 2 und § 58 Abs. 2 des Umwandlungsgesetzes",repealedTarget
 DeLaw.Gen.l_umwrg.ext,umwrg,external,para:8/abs:2b,bnatschg_2009,,para,64,,7,8,§ 64 des Bundesnaturschutzgesetzes,repealedTarget
 DeLaw.Gen.l_umwstg_1995.ext,umwstg_1995,external,para:16,kstg_1977,,para,40,abs:2,15,16,§ 40 Abs. 2 Satz 3 des Körperschaftsteuergesetzes,repealedTarget
 DeLaw.Gen.l_umwstg_2006.int,umwstg_2006,internal,para:9,umwstg_2006,,para,10,,9,9,§§ 3 bis 8 und 10,repealedTarget
@@ -2395,7 +2316,6 @@ DeLaw.Gen.l_unsorgvorrabkg.ext,unsorgvorrabkg,external,art:4,_blg_3,,para,14,,3,
 DeLaw.Gen.l_unsorgvorrv.ext,unsorgvorrv,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_unsorgvorrv_2.ext,unsorgvorrv_2,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_unsorgvorrv_3.ext,unsorgvorrv_3,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_untabschlg.ext,untabschlg,external,para:4/abs:4,r_g,,art,35,,4,4,Artikel 35 des Renten-Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_urag.ext,urag,external,anlage:1/nr:1/bst:i,gewo,,para,16,,15,1,§ 16 der Gewerbeordnung,repealedTarget
 DeLaw.Gen.l_urag.ext,urag,external,anhang/nr:1/bst:a/dbst:aa/tbst:ddd/bst:i,gewo,,para,16,,17,EV,§ 16 der Gewerbeordnung,repealedTarget
 DeLaw.Gen.l_urkbefr_bkg_haag.ext,urkbefr_bkg_haag,external,art:3,_blg_3,,para,14,,3,3,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -2405,8 +2325,6 @@ DeLaw.Gen.l_urkbefritag.ext,urkbefritag,external,art:5,_blg_3,,para,14,,5,5,§ 1
 DeLaw.Gen.l_urkbefritav.ext,urkbefritav,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_ustdv_1980.int,ustdv_1980,internal,para:68/abs:1/nr:1,ustdv_1980,,para,66,,67,68,§§ 63 bis 66 dieser Verordnung,repealedTarget
 DeLaw.Gen.l_usterstvo.ext,usterstvo,external,para:6,_blg_3,,para,14,,5,6,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_ustg_1980.ext,ustg_1980,external,para:27/abs:27,sgb_5,,para,412,abs:1,83,27,§ 412 Absatz 1 Satz 4 des Fünften Buches Sozialgesetzbuch sowie § 412 Absatz 5 Satz 9,repealedTarget
-DeLaw.Gen.l_ustg_1980.ext,ustg_1980,external,para:27/abs:27,sgb_5,,para,412,abs:1,83,27,§ 412 Absatz 1 Satz 4 des Fünften Buches Sozialgesetzbuch,repealedTarget
 DeLaw.Gen.l_uvbberg.ext,uvbberg,external,para:12/abs:2,sgb_7,,para,126,,14,12,§ 126 des Siebten Buches Sozialgesetzbuch,repealedTarget
 DeLaw.Gen.l_uvbberg.ext,uvbberg,external,para:12/abs:2,sgb_7,,para,126,,14,12,§ 126 des Siebten Buches Sozialgesetzbuch,repealedTarget
 DeLaw.Gen.l_uvkapwertv.ext,uvkapwertv,external,para:3,_blg_3,,para,14,,3,3,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -2434,19 +2352,6 @@ DeLaw.Gen.l_versansprreglg.ext,versansprreglg,external,para:16,_blg_3,,para,13,a
 DeLaw.Gen.l_versansprreglg.ext,versansprreglg,external,para:16,_blg_3,,para,13,abs:1,21,16,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_versansprreglg_ndg.ext,versansprreglg_ndg,external,art:4,_blg_3,,para,13,abs:1,3,4,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_versansprreglg_ndg_2.ext,versansprreglg_ndg_2,external,art:5,_blg_3,,para,13,abs:1,4,5,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2012.ext,versorgausglumrfaktorbek_2012,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2013.ext,versorgausglumrfaktorbek_2013,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2014.ext,versorgausglumrfaktorbek_2014,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2015.ext,versorgausglumrfaktorbek_2015,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2016.ext,versorgausglumrfaktorbek_2016,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2017.ext,versorgausglumrfaktorbek_2017,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2018.ext,versorgausglumrfaktorbek_2018,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2019.ext,versorgausglumrfaktorbek_2019,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2020.ext,versorgausglumrfaktorbek_2020,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2021.ext,versorgausglumrfaktorbek_2021,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2022.ext,versorgausglumrfaktorbek_2022,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2023.ext,versorgausglumrfaktorbek_2023,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
-DeLaw.Gen.l_versorgausglumrfaktorbek_2024.ext,versorgausglumrfaktorbek_2024,external,other,sgb_6,,para,281a,abs:3,0,,§ 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechsten Buches Sozialgesetzbuch,repealedTarget
 DeLaw.Gen.l_verstromg_3.int,verstromg_3,internal,para:2/abs:2/nr:6,verstromg_3,,para,16,,1,2,§ 16,repealedTarget
 DeLaw.Gen.l_verstromg_3.int,verstromg_3,internal,para:5/abs:1,verstromg_3,,para,16,abs:2,4,5,§ 16 Abs. 2,repealedTarget
 DeLaw.Gen.l_verstromg_3.int,verstromg_3,internal,para:13/abs:1/nr:6,verstromg_3,,para,16,abs:2,12,13,§ 16 Abs. 2,repealedTarget
@@ -2485,7 +2390,6 @@ DeLaw.Gen.l_waffghzaowiv.ext,waffghzaowiv,external,para:2,_blg_3,,para,14,,2,2,�
 DeLaw.Gen.l_waskwv.int,waskwv,internal,para:10/abs:3,waskwv,,para,8,,10,10,§ 8,repealedTarget
 DeLaw.Gen.l_waskwv_ndg.ext,waskwv_ndg,external,para:4,_blg_3,,para,12,abs:1,3,4,§ 12 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_waskwv_ndg.ext,waskwv_ndg,external,para:4,_blg_3,,para,14,,3,4,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_wasmotrv.int,wasmotrv,internal,para:2/nr:3,wasmotrv,,para,9,,2,2,§ 9 dieser Verordnung,repealedTarget
 DeLaw.Gen.l_wastrg.int,wastrg,internal,para:56/abs:4,wastrg,,para,57,abs:1/nr:5,60,56,§ 57 Abs. 1 Nr. 5,repealedTarget
 DeLaw.Gen.l_wastrg.ext,wastrg,external,para:38/abs:2,zpo,,para,791,,45,38,"§§ 731, 767 bis 770, 785, 786 und 791 der Zivilprozessordnung",repealedTarget
 DeLaw.Gen.l_wasversstatv.ext,wasversstatv,external,para:5,_blg_3,,para,14,,5,5,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -2592,9 +2496,6 @@ DeLaw.Gen.l_zg_ndg_14.ext,zg_ndg_14,external,art:5,_blg_3,,para,12,abs:1,4,5,§ 
 DeLaw.Gen.l_zg_ndg_14.ext,zg_ndg_14,external,art:5,_blg_3,,para,14,,4,5,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_zg_ndg_4_1964.ext,zg_ndg_4_1964,external,art:3,_blg_3,,para,12,abs:1,2,3,§ 12 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_zg_ndg_4_1964.ext,zg_ndg_4_1964,external,art:3,_blg_3,,para,14,,2,3,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_zhg.ext,zhg,external,para:23,gewo,,para,40,,34,23,"§§ 29, 40, 53, 54 und 147 der Gewerbeordnung",repealedTarget
-DeLaw.Gen.l_zhg.ext,zhg,external,para:23,gewo,,para,53,,34,23,"§§ 29, 40, 53, 54 und 147 der Gewerbeordnung",repealedTarget
-DeLaw.Gen.l_zhg.ext,zhg,external,para:23,gewo,,para,54,,34,23,"§§ 29, 40, 53, 54 und 147 der Gewerbeordnung",repealedTarget
 DeLaw.Gen.l_zhg_10pro.ext,zhg_10pro,external,para:41,_blg_3,,para,14,,41,41,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_zhg_19zg.ext,zhg_19zg,external,para:6,_blg_3,,para,13,abs:1,6,6,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_zinngie_hwv.ext,zinngie_hwv,external,para:2,_blg_3,,para,14,,2,2,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
@@ -2618,8 +2519,4 @@ DeLaw.Gen.l_zustergg.ext,zustergg,external,para:17/abs:1,gvg,,para,80,,4,17,§ 8
 DeLaw.Gen.l_zustergg.ext,zustergg,external,para:18/abs:3,gvg,,para,80,,5,18,§ 80 des Gerichtsverfassungsgesetzes,repealedTarget
 DeLaw.Gen.l_zustlg.ext,zustlg,external,art:30,_blg_3,,para,13,abs:1,4,30,§ 13 Abs. 1 des Dritten Überleitungsgesetzes,repealedTarget
 DeLaw.Gen.l_zustlg.ext,zustlg,external,art:30,_blg_3,,para,14,,4,30,§ 14 des Dritten Überleitungsgesetzes,repealedTarget
-DeLaw.Gen.l_zustlg.ext,zustlg,external,anlage,stgbeg,,art,56,,6,,Artikel 56 des Einführungsgesetzes zum Strafgesetzbuch,repealedTarget
-DeLaw.Gen.l_zustlg.ext,zustlg,external,anlage,stgbeg,,art,214,,6,,Artikel 214 des Einführungsgesetzes zum Strafgesetzbuch,repealedTarget
-DeLaw.Gen.l_zustlg.ext,zustlg,external,anlage,stgbeg,,art,223,,6,,Artikel 223 des Einführungsgesetzes zum Strafgesetzbuch,repealedTarget
-DeLaw.Gen.l_zvalg.ext,zvalg,external,para:12/abs:2a,stgbeg,,art,89,,12,12,Artikel 89 des Einführungsgesetzes zum Strafgesetzbuch,repealedTarget
 DeLaw.Gen.l_zvg.ext,zvg,external,para:65/abs:1,zpo,,para,820,,73,65,"§§ 817, 820, 835 der Zivilprozeßordnung",repealedTarget

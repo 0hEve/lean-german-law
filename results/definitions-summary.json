@@ -3,7 +3,7 @@
  "laws": 6153,
  "definitions": {
   "total": 20640,
-  "enteredAtProvisionsStatedFor": 1149,
+  "enteredAtProvisionsStatedFor": 1148,
   "laws": 2614,
   "byKind": {
    "abbrev": 299,
@@ -29,28 +29,28 @@
   }
  },
  "definitionReferences": {
-  "total": 21016,
+  "total": 21017,
   "continued": 85,
   "byClass": {
-   "absent": 1013,
-   "absentDefTarget": 289,
+   "absent": 1012,
+   "absentDefTarget": 292,
    "chainCycle": 13,
    "chainDeadEnd": 299,
    "chainDefined": 53,
-   "defined": 4584,
-   "mentioned": 9296,
+   "defined": 4589,
+   "mentioned": 9304,
    "nonNoun": 612,
    "notChecked": 3536,
    "selfTarget": 1058,
-   "targetMissing": 229,
-   "wrongPath": 34
+   "targetMissing": 213,
+   "wrongPath": 36
   },
   "targetRows": {
-   "defined": 5542,
-   "missing": 345,
-   "noTerm": 183,
-   "notChecked": 4216,
-   "undefined": 16329
+   "defined": 5547,
+   "missing": 316,
+   "noTerm": 182,
+   "notChecked": 4208,
+   "undefined": 16364
   },
   "chainLengths": {
    "2": 347,
@@ -72,16 +72,16 @@
  },
  "familyMap": {
   "instruments": 6153,
-  "withEnablingLaw": 2212,
+  "withEnablingLaw": 2211,
   "byKindWithEnablingLaw": {
-   "verordnung": 2066,
+   "verordnung": 2065,
    "gesetz": 121,
    "bekanntmachung": 8,
    "sonstige": 17
   },
-  "lawsWithRegulations": 535
+  "lawsWithRegulations": 534
  },
- "seconds": 4.0,
+ "seconds": 3.6,
  "precision": {
   "extraction": {
    "read": 40,

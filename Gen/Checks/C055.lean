@@ -371,7 +371,7 @@ theorem l_lvandzust_ndg.ext : check l_lvandzust_ndg.extTables l_lvandzust_ndg.ex
 theorem l_lwaltschg.valid : Law.valid l_lwaltschg = true := by decide +kernel
 theorem l_lwaltschg.duplicates_eq : Law.duplicates l_lwaltschg = [] := by decide +kernel
 def l_lwaltschg.relTables : List Law := [l_lwaltschg]
-def l_lwaltschg.relRefs : List Ref := [⟨"para:1/abs:2", 0, ⟨"", .para, "1"⟩, "abs:1", 0, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "3"⟩, "abs:1", 7, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "3"⟩, "abs:1", 7, 0⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "4"⟩, "abs:1", 8, 0⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "4"⟩, "abs:1", 8, 0⟩, ⟨"para:4/abs:3", 0, ⟨"", .para, "4"⟩, "abs:1", 8, 0⟩, ⟨"para:4/abs:3", 0, ⟨"", .para, "4"⟩, "abs:2", 8, 1⟩, ⟨"para:5/abs:2", 0, ⟨"", .para, "5"⟩, "abs:1", 9, 0⟩, ⟨"para:7/abs:1", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:9/abs:4/nr:4", 0, ⟨"", .para, "9"⟩, "abs:2", 13, 1⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "14"⟩, "abs:1", 5, 0⟩]
+def l_lwaltschg.relRefs : List Ref := [⟨"para:1/abs:2", 0, ⟨"", .para, "1"⟩, "abs:1", 0, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "3"⟩, "abs:1", 7, 0⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "4"⟩, "abs:1", 8, 0⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "4"⟩, "abs:1", 8, 0⟩, ⟨"para:4/abs:3", 0, ⟨"", .para, "4"⟩, "abs:1", 8, 0⟩, ⟨"para:4/abs:3", 0, ⟨"", .para, "4"⟩, "abs:2", 8, 1⟩, ⟨"para:5/abs:2", 0, ⟨"", .para, "5"⟩, "abs:1", 9, 0⟩, ⟨"para:7/abs:1", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:9/abs:4/nr:4", 0, ⟨"", .para, "9"⟩, "abs:2", 13, 1⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "14"⟩, "abs:1", 5, 0⟩]
 theorem l_lwaltschg.rel : check l_lwaltschg.relTables l_lwaltschg.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_lwaltschg.intTables : List Law := [l_lwaltschg]
 def l_lwaltschg.intRefs : List Ref := [⟨"para:3/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:4/abs:1", 0, ⟨"", .para, "2"⟩, "abs:1", 6, 0⟩, ⟨"para:4/abs:1", 0, ⟨"", .para, "3"⟩, "abs:1", 7, 0⟩, ⟨"para:6", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:6", 0, ⟨"", .para, "5"⟩, "", 9, 0⟩, ⟨"para:7/abs:2", 0, ⟨"", .para, "8"⟩, "abs:1", 12, 0⟩, ⟨"para:8/abs:1", 0, ⟨"", .para, "9"⟩, "abs:4", 13, 3⟩, ⟨"para:8/abs:1", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:8/abs:1", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:8/abs:2/nr:5", 0, ⟨"", .para, "9"⟩, "abs:4", 13, 3⟩, ⟨"para:8/abs:2/nr:6", 0, ⟨"", .para, "9"⟩, "abs:4", 13, 3⟩, ⟨"para:9/abs:2", 0, ⟨"", .para, "8"⟩, "abs:1", 12, 0⟩, ⟨"para:9/abs:2", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:9/abs:2", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:9/abs:4/nr:1", 0, ⟨"", .para, "2"⟩, "abs:1", 6, 0⟩, ⟨"para:9/abs:4/nr:1", 0, ⟨"", .para, "2"⟩, "abs:1", 6, 0⟩, ⟨"para:9/abs:4/nr:2", 0, ⟨"", .para, "2"⟩, "abs:5", 6, 13⟩, ⟨"para:9/abs:4/nr:3", 0, ⟨"", .para, "8"⟩, "abs:2", 12, 1⟩, ⟨"para:9/abs:4/nr:4", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:9/abs:4/nr:4", 0, ⟨"", .para, "7"⟩, "abs:1", 11, 0⟩, ⟨"para:10/abs:1", 0, ⟨"", .para, "7"⟩, "", 11, 0⟩, ⟨"para:10/abs:2", 0, ⟨"", .para, "7"⟩, "", 11, 0⟩, ⟨"para:12/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:13", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:13", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:13", 0, ⟨"", .para, "12"⟩, "", 3, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "8"⟩, "abs:1", 12, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "12"⟩, "", 3, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "9"⟩, "abs:3", 13, 2⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "12"⟩, "", 3, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "9"⟩, "abs:3", 13, 2⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "12"⟩, "", 3, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "2"⟩, "", 6, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "3"⟩, "", 7, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "12"⟩, "", 3, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "6"⟩, "", 10, 0⟩]
@@ -880,8 +880,8 @@ theorem l_m_nz10dmbek_2001_04.duplicates_eq : Law.duplicates l_m_nz10dmbek_2001_
 theorem l_m_nz10dmbek_2001_07.valid : Law.valid l_m_nz10dmbek_2001_07 = true := by decide +kernel
 theorem l_m_nz10dmbek_2001_07.duplicates_eq : Law.duplicates l_m_nz10dmbek_2001_07 = [] := by decide +kernel
 def l_m_nz10dmbek_2001_07.extTables : List Law := [l_gg]
-def l_m_nz10dmbek_2001_07.extRefs : List Ref := [⟨"other", 0, ⟨"", .art, "I"⟩, "", 203, 0⟩]
-theorem l_m_nz10dmbek_2001_07.ext : check l_m_nz10dmbek_2001_07.extTables l_m_nz10dmbek_2001_07.extRefs = ⟨[("other", "gg", ⟨"", .art, "I"⟩, "")], [], [], []⟩ := by decide +kernel
+def l_m_nz10dmbek_2001_07.extRefs : List Ref := [⟨"other", 0, ⟨"", .art, "1"⟩, "", 0, 0⟩]
+theorem l_m_nz10dmbek_2001_07.ext : check l_m_nz10dmbek_2001_07.extTables l_m_nz10dmbek_2001_07.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- m_nz10eurobek: Münz10EuroBek Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze "Übergang zur Währungsunion - Einführung des Euro")
 theorem l_m_nz10eurobek.valid : Law.valid l_m_nz10eurobek = true := by decide +kernel
@@ -2264,6 +2264,13 @@ theorem l_m_nz50eurobek_2022_09_12.duplicates_eq : Law.duplicates l_m_nz50eurobe
 def l_m_nz50eurobek_2022_09_12.extTables : List Law := [l_m_nzg_2002]
 def l_m_nz50eurobek_2022_09_12.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "2"⟩, "", 5, 0⟩, ⟨"other", 0, ⟨"", .para, "4"⟩, "", 7, 0⟩, ⟨"other", 0, ⟨"", .para, "5"⟩, "", 8, 0⟩]
 theorem l_m_nz50eurobek_2022_09_12.ext : check l_m_nz50eurobek_2022_09_12.extTables l_m_nz50eurobek_2022_09_12.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
+
+-- m_nz50eurobek_2023-10-06: Münz50EuroBek 2023-10-06 Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 50 Euro (Goldmünze „Ernährung“)
+theorem l_m_nz50eurobek_2023_10_06.valid : Law.valid l_m_nz50eurobek_2023_10_06 = true := by decide +kernel
+theorem l_m_nz50eurobek_2023_10_06.duplicates_eq : Law.duplicates l_m_nz50eurobek_2023_10_06 = [] := by decide +kernel
+def l_m_nz50eurobek_2023_10_06.extTables : List Law := [l_m_nzg_2002]
+def l_m_nz50eurobek_2023_10_06.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "2"⟩, "", 5, 0⟩, ⟨"other", 0, ⟨"", .para, "4"⟩, "", 7, 0⟩, ⟨"other", 0, ⟨"", .para, "5"⟩, "", 8, 0⟩]
+theorem l_m_nz50eurobek_2023_10_06.ext : check l_m_nz50eurobek_2023_10_06.extTables l_m_nz50eurobek_2023_10_06.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 end
 end DeLaw.Gen

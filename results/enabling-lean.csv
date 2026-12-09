@@ -264,7 +264,7 @@ DeLaw.GenE.l_asgzustv.basis,asgzustv,ef@14,asg,,para,38,,ok,ok,,§ 38 des Arbeit
 DeLaw.GenE.l_atav_2009.basis,atav_2009,ef@14,atg,,para,10,,ok,ok,,§ 10 Satz 2 des Atomgesetzes
 DeLaw.GenE.l_atsmv.basis,atsmv,ef@14,atg,,para,12,nr:1,ok,ok,,"§ 12 Abs. 1 Satz 1 Nr. 1, 7 und 13 und des § 54 Abs. 1 Satz 1 und Abs. 2 Satz 1 des Atomgesetzes"
 DeLaw.GenE.l_atsmv.basis,atsmv,ef@14,atg,,para,12,nr:7,ok,ok,,"§ 12 Abs. 1 Satz 1 Nr. 1, 7 und 13 und des § 54 Abs. 1 Satz 1 und Abs. 2 Satz 1 des Atomgesetzes"
-DeLaw.GenE.l_atsmv.basis,atsmv,ef@14,atg,,para,12,abs:1/nr:13,pathMissing,c,pathMissing,"§ 12 Abs. 1 Satz 1 Nr. 1, 7 und 13 und des § 54 Abs. 1 Satz 1 und Abs. 2 Satz 1 des Atomgesetzes"
+DeLaw.GenE.l_atsmv.basis,atsmv,ef@14,atg,,para,12,nr:13,pathMissing,c,pathMissing,"§ 12 Abs. 1 Satz 1 Nr. 1, 7 und 13 und des § 54 Abs. 1 Satz 1 und Abs. 2 Satz 1 des Atomgesetzes"
 DeLaw.GenE.l_atsmv.basis,atsmv,ef@14,atg,,para,54,abs:1,ok,ok,,"§ 12 Abs. 1 Satz 1 Nr. 1, 7 und 13 und des § 54 Abs. 1 Satz 1 und Abs. 2 Satz 1 des Atomgesetzes"
 DeLaw.GenE.l_atsmv.basis,atsmv,ef@14,atg,,para,54,abs:2,ok,ok,,"§ 12 Abs. 1 Satz 1 Nr. 1, 7 und 13 und des § 54 Abs. 1 Satz 1 und Abs. 2 Satz 1 des Atomgesetzes"
 DeLaw.GenE.l_atz_v.basis,atz_v,ef@14,atg,,para,12,nr:10,ok,ok,,§ 12 Abs. 1 Satz 1 Nr. 10 und 11 und des § 12b Abs. 2
@@ -295,10 +295,10 @@ DeLaw.GenE.l_ausbeignmedpharmv.basis,ausbeignmedpharmv,ef@14,bbig_2005,,para,30,
 DeLaw.GenE.l_ausbeignv_2009.basis,ausbeignv_2009,ef@14,bbig_2005,,para,30,abs:5,ok,ok,,§ 30 Absatz 5 des Berufsbildungsgesetzes
 DeLaw.GenE.l_ausberstv.basis,ausberstv,ef@14,sgb_2,,para,16,abs:1b,pathMissing,d,pathMissing,§ 16 Abs. 1b Satz 2 des Zweiten Buches Sozialgesetzbuch
 DeLaw.GenE.l_ausferstv_1996.basis,ausferstv_1996,ef@426,fvg_1971,,para,12,abs:3,ok,ok,,§ 12 Abs. 3 des Finanzverwaltungsgesetzes
-DeLaw.GenE.l_ausglzav.basis,ausglzav,ef@14,khg,,para,23,nr:1,pathMissing,c,pathMissing,§ 23 Nummer 1 und 2
-DeLaw.GenE.l_ausglzav.basis,ausglzav,ef@14,khg,,para,23,nr:2,pathMissing,c,pathMissing,§ 23 Nummer 1 und 2
+DeLaw.GenE.l_ausglzav.basis,ausglzav,ef@14,khg,,para,23,abs:1/nr:1,ok,ok,,§ 23 Nummer 1 und 2
+DeLaw.GenE.l_ausglzav.basis,ausglzav,ef@14,khg,,para,23,abs:1/nr:2,ok,ok,,§ 23 Nummer 1 und 2
 DeLaw.GenE.l_ausglzav.basis,ausglzav,ef@52,khg,,para,21,abs:3,ok,ok,,§ 21 Absatz 3 des Krankenhausfinanzierungsgesetzes
-DeLaw.GenE.l_auslgrdbesstbefrv.basis,auslgrdbesstbefrv,ef@14,diplbez_bkg,,art,2,bst:a,pathMissing,d,pathMissing,Artikels 2 Buchstabe a des Gesetzes zu dem Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen
+DeLaw.GenE.l_auslgrdbesstbefrv.basis,auslgrdbesstbefrv,ef@14,diplbez_bkg,,art,2,abs:1/bst:a,ok,ok,,Artikels 2 Buchstabe a des Gesetzes zu dem Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen
 DeLaw.GenE.l_auslgrdbesstbefrv.basis,auslgrdbesstbefrv,ef@188,kons_bkg,,art,2,bst:a,ok,ok,,Artikels 2 Buchstabe a des Gesetzes zu dem Wiener Übereinkommen vom 24. April 1963 über konsularische Beziehungen
 DeLaw.GenE.l_auslwbgdv_10.basis,auslwbgdv_10,ef@14,auslwbg,,para,21,abs:2,ok,ok,,§ 21 Abs. 2
 DeLaw.GenE.l_auslwbgdv_10.basis,auslwbgdv_10,ef@44,auslwbg,,para,76,abs:3,ok,ok,,§ 76 Abs. 3 des Bereinigungsgesetzes für deutsche Auslandsbonds
@@ -482,6 +482,7 @@ DeLaw.GenE.l_bargeldpr_fv.basis,bargeldpr_fv,ef@204,bbankg_36ae_v,,para,1,,ok,ok
 DeLaw.GenE.l_batzv.basis,batzv,ef@14,bbg_2009,,para,93,abs:5,ok,ok,,§ 93 Absatz 5 des Bundesbeamtengesetzes
 DeLaw.GenE.l_baumeistervablv.basis,baumeistervablv,ef@140,gg,,art,129,abs:1,ok,ok,,Artikel 129 Abs. 1 des Grundgesetzes
 DeLaw.GenE.l_bausparkv_2015.basis,bausparkv_2015,ef@14,bausparkg,,para,10,,ok,ok,,§ 10 des Gesetzes über Bausparkassen
+DeLaw.GenE.l_bausparkv_2015.basis,bausparkv_2015,ef@273,bausparkg,,para,10,,ok,ok,,§ 10 Satz 1 des Gesetzes über Bausparkassen
 DeLaw.GenE.l_baustellv.basis,baustellv,ef@14,arbschg,,para,19,,ok,ok,,§ 19 des Arbeitsschutzgesetzes
 DeLaw.GenE.l_bbankg_36ae_v.basis,bbankg_36ae_v,ef@14,bbankg,,para,36a,,ok,ok,,§ 36a Satz 4 des Gesetzes über die Deutsche Bundesbank
 DeLaw.GenE.l_bbankge_v.basis,bbankge_v,ef@14,bbankg,,para,31,abs:4,ok,ok,,§ 31 Absatz 4 Satz 3 und Absatz 6 Satz 3 des Gesetzes über die Deutsche Bundesbank
@@ -522,7 +523,7 @@ DeLaw.GenE.l_bebu_aktev.basis,bebu_aktev,ef@14,owig_1968,,para,110a,abs:1,ok,ok,
 DeLaw.GenE.l_bebu_aktev.basis,bebu_aktev,ef@14,owig_1968,,para,110a,abs:1,ok,ok,,§ 110a Absatz 1 Satz 2 und 3 des Gesetzes über Ordnungswidrigkeiten
 DeLaw.GenE.l_becv.basis,becv,ef@14,behg,,para,11,abs:3,ok,ok,,§ 11 Absatz 3 des Brennstoffemissionshandelsgesetzes
 DeLaw.GenE.l_bedv.basis,bedv,ef@14,behg,,para,11,abs:2,ok,ok,,§ 11 Absatz 2 des Brennstoffemissionshandelsgesetzes
-DeLaw.GenE.l_befbedv.basis,befbedv,ef@14,pbefg,,para,58,abs:1/nr:3,pathMissing,c,pathMissing,§ 58 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes
+DeLaw.GenE.l_befbedv.basis,befbedv,ef@14,pbefg,,para,58,nr:3,pathMissing,c,pathMissing,§ 58 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes
 DeLaw.GenE.l_befzustv_1979.basis,befzustv_1979,ef@14,mog,,para,26,abs:3,pathMissing,c,pathMissing,§ 26 Abs. 3 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen vom 31. August 1972
 DeLaw.GenE.l_beg_172dv_63.basis,beg_172dv_63,ef@14,beg,,para,172,abs:4,ok,ok,,§ 172 Absatz 4 des Bundesentschädigungsgesetzes
 DeLaw.GenE.l_beg_172dv_63.basis,beg_172dv_63,ef@186,begschlg,,art,V,,ok,ok,,Artikel V Nummer 5 Absatz 1 des BEG-Schlussgesetzes
@@ -614,7 +615,7 @@ DeLaw.GenE.l_berversv_2017.basis,berversv_2017,ef@149,vag_2016,,para,234,abs:1,o
 DeLaw.GenE.l_berversv_2017.basis,berversv_2017,ef@431,vag_2016,,para,39,abs:1/nr:2,ok,ok,,§ 39 Absatz 1 Satz 1 Nummer 2
 DeLaw.GenE.l_beschussv.basis,beschussv,ef@14,beschg,,para,14,,ok,ok,,§§ 14 und 15 des Beschussgesetzes
 DeLaw.GenE.l_beschussv.basis,beschussv,ef@14,beschg,,para,15,,ok,ok,,§§ 14 und 15 des Beschussgesetzes
-DeLaw.GenE.l_beschussv.basis,beschussv,ef@221,waffg_2002,,para,25,abs:1/nr:1/bst:c,pathMissing,c,pathMissing,§ 25 Abs. 1 Nr. 1 Buchstabe c und des § 36 Abs. 5 des Waffengesetzes
+DeLaw.GenE.l_beschussv.basis,beschussv,ef@221,waffg_2002,,para,25,nr:1/bst:c,pathMissing,c,pathMissing,§ 25 Abs. 1 Nr. 1 Buchstabe c und des § 36 Abs. 5 des Waffengesetzes
 DeLaw.GenE.l_beschussv.basis,beschussv,ef@221,waffg_2002,,para,36,abs:5,ok,ok,,§ 25 Abs. 1 Nr. 1 Buchstabe c und des § 36 Abs. 5 des Waffengesetzes
 DeLaw.GenE.l_beschussv.basis,beschussv,ef@369,zustanpg_2002,,para,1,,ok,ok,,§ 1 des Zuständigkeitsanpassungsgesetzes
 DeLaw.GenE.l_bestausbv.basis,bestausbv,ef@14,bbig_2005,,para,4,abs:1,ok,ok,,§ 4 Abs. 1
@@ -832,7 +833,7 @@ DeLaw.GenE.l_bodverkfkrv.basis,bodverkfkrv,ef@14,bbig_2005,,para,58,,ok,ok,,§ 5
 DeLaw.GenE.l_bodverkfkrv.basis,bodverkfkrv,ef@171,zustanpg_2002,,para,1,abs:2,ok,ok,,§ 1 Absatz 2 des Zuständigkeitsanpassungsgesetzes
 DeLaw.GenE.l_bokraft_1975.basis,bokraft_1975,ef@14,pbefg,,para,57,abs:1,ok,ok,,§ 57 Abs. 1 und 3 sowie des § 58 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes
 DeLaw.GenE.l_bokraft_1975.basis,bokraft_1975,ef@14,pbefg,,para,57,abs:3,ok,ok,,§ 57 Abs. 1 und 3 sowie des § 58 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes
-DeLaw.GenE.l_bokraft_1975.basis,bokraft_1975,ef@14,pbefg,,para,58,abs:1/nr:3,pathMissing,c,pathMissing,§ 57 Abs. 1 und 3 sowie des § 58 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes
+DeLaw.GenE.l_bokraft_1975.basis,bokraft_1975,ef@14,pbefg,,para,58,nr:3,pathMissing,c,pathMissing,§ 57 Abs. 1 und 3 sowie des § 58 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes
 DeLaw.GenE.l_bootsbausbv_2011.basis,bootsbausbv_2011,ef@14,bbig_2005,,para,4,abs:1,ok,ok,,§ 4 Absatz 1
 DeLaw.GenE.l_bootsbausbv_2011.basis,bootsbausbv_2011,ef@45,bbig_2005,,para,5,,ok,ok,,§ 5 des Berufsbildungsgesetzes
 DeLaw.GenE.l_bootsbausbv_2011.basis,bootsbausbv_2011,ef@222,hwo,,para,25,abs:1,ok,ok,,§ 25 Absatz 1 Satz 1 der Handwerksordnung
@@ -911,7 +912,7 @@ DeLaw.GenE.l_bsv_1999.basis,bsv_1999,ef@287,alg,,para,69,,repealedTarget,b,unitR
 DeLaw.GenE.l_bsv_1999.basis,bsv_1999,ef@287,alg,,para,120,,repealedTarget,b,unitRepealed,§ 35 Abs. 1 und der §§ 69 und 120 des Gesetzes über die Alterssicherung der Landwirte
 DeLaw.GenE.l_bsv_1999.basis,bsv_1999,ef@419,sgb_6,,para,188,,ok,ok,,§ 188 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_bsv_2001.basis,bsv_2001,ef@60,sgb_6,,para,188,,ok,ok,,§§ 188 und 281b Abs. 1 Satz 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_bsv_2001.basis,bsv_2001,ef@60,sgb_6,,para,281b,abs:1/nr:1,pathMissing,c,pathMissing,§§ 188 und 281b Abs. 1 Satz 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch
+DeLaw.GenE.l_bsv_2001.basis,bsv_2001,ef@60,sgb_6,,para,281b,nr:1,pathMissing,c,pathMissing,§§ 188 und 281b Abs. 1 Satz 1 Nr. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_bsv_2001.basis,bsv_2001,ef@295,sgb_6,,para,287a,,repealedTarget,b,unitRepealed,§§ 287a und 279g des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_bsv_2001.basis,bsv_2001,ef@295,sgb_6,,para,279g,,ok,ok,,§§ 287a und 279g des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_bsv_2001.basis,bsv_2001,ef@673,alg,,para,35,abs:1,repealedTarget,b,unitRepealed,§ 35 Abs. 1 und der §§ 69 und 120 des Gesetzes über die Alterssicherung der Landwirte
@@ -1448,8 +1449,7 @@ DeLaw.GenE.l_fischrdv_1998.basis,fischrdv_1998,ef@14,seefischg,,para,9,abs:4,pat
 DeLaw.GenE.l_fischverg_nstv.basis,fischverg_nstv,ef@14,mog,,para,6,abs:1/nr:9,pathMissing,c,pathMissing,§ 6 Abs. 1 Nr. 9 und 16 und des § 9 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen vom 31. August 1972
 DeLaw.GenE.l_fischverg_nstv.basis,fischverg_nstv,ef@14,mog,,para,6,abs:1/nr:16,pathMissing,c,pathMissing,§ 6 Abs. 1 Nr. 9 und 16 und des § 9 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen vom 31. August 1972
 DeLaw.GenE.l_fischverg_nstv.basis,fischverg_nstv,ef@14,mog,,para,9,,ok,ok,,§ 6 Abs. 1 Nr. 9 und 16 und des § 9 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen vom 31. August 1972
-DeLaw.GenE.l_fischverg_nstv.basis,fischverg_nstv,ef@266,mog,,para,10,abs:1,ok,ok,,§ 10 Abs. 1 und des § 12 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen sowie auf Grund des § 26 Abs. 2 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen
-DeLaw.GenE.l_fischverg_nstv.basis,fischverg_nstv,ef@266,mog,,para,12,,ok,ok,,§ 10 Abs. 1 und des § 12 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen sowie auf Grund des § 26 Abs. 2 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen
+DeLaw.GenE.l_fischverg_nstv.basis,fischverg_nstv,ef@377,mog,,para,26,abs:2,pathMissing,c,pathMissing,§ 26 Abs. 2 des Gesetzes zur Durchführung der gemeinsamen Marktorganisationen
 DeLaw.GenE.l_fischwausbsteignv.basis,fischwausbsteignv,ef@14,bbig_2005,,para,27,abs:3,ok,ok,,§ 27 Absatz 3 Satz 2
 DeLaw.GenE.l_fischwausbsteignv.basis,fischwausbsteignv,ef@53,bbig_2005,,para,27,abs:1,ok,ok,,Absatz 1 und 2 des Berufsbildungsgesetzes
 DeLaw.GenE.l_fischwausbsteignv.basis,fischwausbsteignv,ef@53,bbig_2005,,para,27,abs:2,ok,ok,,Absatz 1 und 2 des Berufsbildungsgesetzes
@@ -1530,7 +1530,7 @@ DeLaw.GenE.l_frhfgrdegv_2.basis,frhfgrdegv_2,ef@147,zollvg,,para,20,abs:2,ok,ok,
 DeLaw.GenE.l_frischzv_2021.basis,frischzv_2021,ef@14,amg_1976,,para,6,abs:2,ok,ok,,§ 6 Absatz 2 des Arzneimittelgesetzes
 DeLaw.GenE.l_friseur_mstrv.basis,friseur-mstrv,ef@14,hwo,,para,45,,ok,ok,,§ 45 der Handwerksordnung
 DeLaw.GenE.l_friseurausbv_2008.basis,friseurausbv_2008,ef@262,hwo,,para,26,,ok,ok,,§ 26 der Handwerksordnung
-DeLaw.GenE.l_frstllgv.basis,frstllgv,ef@14,pbefg,,para,58,abs:1/nr:1,pathMissing,c,pathMissing,§ 58 Abs. 1 Nr. 1 des Personenbeförderungsgesetzes
+DeLaw.GenE.l_frstllgv.basis,frstllgv,ef@14,pbefg,,para,58,nr:1,pathMissing,c,pathMissing,§ 58 Abs. 1 Nr. 1 des Personenbeförderungsgesetzes
 DeLaw.GenE.l_frumrv_4.basis,frumrv_4,ef@14,luftraabkdg,,para,2,abs:2,ok,ok,,§ 2 Abs. 2 des Gesetzes zur Durchführung des Ersten Abkommens zur Vereinheitlichung des Luftprivatrechts
 DeLaw.GenE.l_fs_auftragsv.basis,fs-auftragsv,ef@14,luftvg,,para,31b,abs:1,ok,ok,,§ 31b Abs. 1 und des § 31d Abs. 1 Satz 1 des Luftverkehrsgesetzes
 DeLaw.GenE.l_fs_auftragsv.basis,fs-auftragsv,ef@14,luftvg,,para,31d,abs:1,ok,ok,,§ 31b Abs. 1 und des § 31d Abs. 1 Satz 1 des Luftverkehrsgesetzes
@@ -1591,7 +1591,7 @@ DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@748,mog,,para,6,abs:4,ok,ok,,Absatz 
 DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@886,gapinvekosg,,para,2,,ok,ok,,§ 2
 DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@1285,gapdzg,,para,2,,ok,ok,,§§ 2 und 20 Absatz 2 des GAP-Direktzahlungen-Gesetzes
 DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@1285,gapdzg,,para,20,abs:2,ok,ok,,§§ 2 und 20 Absatz 2 des GAP-Direktzahlungen-Gesetzes
-DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@1578,gapkondg,,para,23,abs:1/nr:2,pathMissing,c,pathMissing,§ 23 Absatz 1 Nummer 2
+DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@1578,gapkondg,,para,23,nr:2,pathMissing,c,pathMissing,§ 23 Absatz 1 Nummer 2
 DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@1619,gapkondg,,para,11,abs:2,ok,ok,,§ 11 Absatz 2 des GAP-Konditionalitäten-Gesetzes
 DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@1907,gapinvekosg,,para,17,abs:1/nr:1,ok,ok,,§ 17 Absatz 1 Satz 2 Nummer 1 und 2 Buchstabe a
 DeLaw.GenE.l_gapausnv_2.basis,gapausnv_2,ef@1907,gapinvekosg,,para,17,abs:1,ok,ok,,§ 17 Absatz 1 Satz 2 Nummer 1 und 2 Buchstabe a
@@ -1754,13 +1754,13 @@ DeLaw.GenE.l_gewanzv_2014.basis,gewanzv_2014,ef@238,zustanpg_2002,,para,1,abs:2,
 DeLaw.GenE.l_gfabprv.basis,gfabprv,ef@29,bbig_2005,,para,53,abs:1,ok,ok,,§ 53 Absatz 1
 DeLaw.GenE.l_gfabprv.basis,gfabprv,ef@61,bbig_2005,,para,53,abs:2,ok,ok,,Absatz 2 des Berufsbildungsgesetzes
 DeLaw.GenE.l_gfabprv.basis,gfabprv,ef@430,bbig_2005,,para,30,abs:5,ok,ok,,§ 30 Absatz 5 des Berufsbildungsgesetzes
-DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@14,hdlklg,,para,1,abs:3/nr:1,pathMissing,c,pathMissing,§ 1 Absatz 3 Satz 1 Nummer 1
+DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@14,hdlklg,,para,1,abs:3,ok,c,pathRepealed,§ 1 Absatz 3 Satz 1 Nummer 1
 DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,2,abs:2/nr:1,ok,ok,,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
 DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,2,abs:2/nr:2,ok,ok,,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
 DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,2,abs:2/nr:3,ok,ok,,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
 DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,2,abs:2/nr:5,ok,ok,,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
 DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,2,abs:2/nr:6,ok,ok,,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
-DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,1,abs:3/nr:2,pathMissing,c,pathMissing,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
+DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,1,abs:3,ok,c,pathRepealed,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
 DeLaw.GenE.l_gflfleischv.basis,gflfleischv,ef@61,hdlklg,,para,1,abs:3,ok,c,pathRepealed,"§ 2 Absatz 2 Nummer 1, 2, 3, 5 und 6, des § 1 Absatz 3 Satz 1 Nummer 2 und des § 1 Absatz 3 Satz 2 des Handelsklassengesetzes"
 DeLaw.GenE.l_gfwtdbwvdv.basis,gfwtdbwvdv,ef@14,bbg_2009,,para,26,abs:1/nr:2,ok,ok,,§ 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes
 DeLaw.GenE.l_gfwtdbwvdv.basis,gfwtdbwvdv,ef@14,bbg_2009,,para,26,abs:2,ok,ok,,§ 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes
@@ -1929,7 +1929,6 @@ DeLaw.GenE.l_holzmechausbv_2015.basis,holzmechausbv_2015,ef@14,bbig_2005,,para,4
 DeLaw.GenE.l_holzmechausbv_2015.basis,holzmechausbv_2015,ef@179,zustanpg_2002,,para,1,abs:2,ok,ok,,§ 1 Absatz 2 des Zuständigkeitsanpassungsgesetzes
 DeLaw.GenE.l_honigv_2004.basis,honigv_2004,ef@408,zustanpg_2002,,para,1,,ok,ok,,§ 1 des Zuständigkeitsanpassungsgesetzes
 DeLaw.GenE.l_hotelmeistprv.basis,hotelmeistprv,ef@221,zustanpg_2002,,para,1,,ok,ok,,§ 1 des Zuständigkeitsanpassungsgesetzes
-DeLaw.GenE.l_hreggebv.basis,hreggebv,ef@14,cscgkosto,,para,79a,,unitMissing,b,unitMissing,§ 79a der Kostenordnung
 DeLaw.GenE.l_htdbwvaprv.basis,htdbwvaprv,ef@14,bbg_2009,,para,26,abs:1/nr:2,ok,ok,,§ 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes
 DeLaw.GenE.l_htdbwvaprv.basis,htdbwvaprv,ef@14,bbg_2009,,para,26,abs:2,ok,ok,,§ 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes
 DeLaw.GenE.l_hufbeschl_anerkennv.basis,hufbeschl-anerkennv,ef@100,hufbeschlg_2006,,para,8,abs:1,ok,ok,,§ 8 Absatz 1 des Hufbeschlaggesetzes
@@ -2824,7 +2823,7 @@ DeLaw.GenE.l_pauswv.basis,pauswv,ef@14,pauswg,,para,34,,ok,ok,,§ 34 des Persona
 DeLaw.GenE.l_pbav_2025.basis,pbav_2025,ef@14,sgb_11,,para,55,abs:1,ok,ok,,§ 55 Absatz 1 Satz 2
 DeLaw.GenE.l_pbav_2025.basis,pbav_2025,ef@53,sgb_11,,para,55,abs:1a,ok,ok,,Absatz 1a des Elften Buches Sozialgesetzbuch
 DeLaw.GenE.l_pbazv.basis,pbazv,ef@14,postpersrg,,para,3,abs:3/nr:2,ok,ok,,§ 3 Abs. 3 Satz 1 Nr. 2 des Postpersonalrechtsgesetzes
-DeLaw.GenE.l_pbefausglv.basis,pbefausglv,ef@81,pbefg,,para,58,abs:1/nr:5,pathMissing,c,pathMissing,§ 58 Abs. 1 Nr. 5 des Personenbeförderungsgesetzes
+DeLaw.GenE.l_pbefausglv.basis,pbefausglv,ef@81,pbefg,,para,58,nr:5,pathMissing,c,pathMissing,§ 58 Abs. 1 Nr. 5 des Personenbeförderungsgesetzes
 DeLaw.GenE.l_pbefg_45av_5.basis,pbefg_45av_5,ef@14,pbefg,,para,45a,abs:5,ok,ok,,§ 45a Abs. 5 Satz 3 des Personenbeförderungsgesetzes
 DeLaw.GenE.l_pbefgkostv.basis,pbefgkostv,ef@14,pbefg,,para,57,abs:1/nr:10,ok,ok,,§ 57 Abs. 1 Nr. 10 des Personenbeförderungsgesetzes
 DeLaw.GenE.l_pbefgkostv.basis,pbefgkostv,ef@252,pbefg,,para,56,,ok,ok,,§ 56 des Personenbeförderungsgesetzes
@@ -3003,6 +3002,7 @@ DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,rvo,,para,558,abs:3,repealedTarget,b
 DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,rvo,,para,579,abs:2,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@695,rvo,,para,1151,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
 DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@695,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
+DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@1159,sgb_6,,para,281b,nr:2,pathMissing,c,pathMissing,§ 281b Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,sgb_6,,para,69,abs:1,ok,satz,satzMissing,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,rvo,,para,558,abs:3,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
@@ -3039,7 +3039,7 @@ DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,rvo,,para,1153,,repealedTarget,b,uni
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,alg,,para,26,,ok,ok,,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,alg,,para,105,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@831,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,§ 102 Abs. 4 des Gesetzes über die Alterssicherung der Landwirte
-DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@942,sgb_6,,para,281b,abs:1/nr:2,pathMissing,c,pathMissing,§ 281b Abs. 1 Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
+DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@942,sgb_6,,para,281b,nr:2,pathMissing,c,pathMissing,§ 281b Abs. 1 Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@124,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@277,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@419,sgb_7,,para,44,abs:2,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
@@ -3051,7 +3051,7 @@ DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,rvo,,para,1153,,repealedTarget,b,uni
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,alg,,para,26,,ok,ok,,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,alg,,para,105,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@831,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,§ 102 Abs. 4 des Gesetzes über die Alterssicherung der Landwirte
-DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@942,sgb_6,,para,281b,abs:1/nr:2,pathMissing,c,pathMissing,§ 281b Abs. 1 Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
+DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@942,sgb_6,,para,281b,nr:2,pathMissing,c,pathMissing,§ 281b Abs. 1 Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_2.basis,rav_2,ef@125,einigvtr,,anlage,I,,ok,ok,,Anlage I Kapitel VIII
 DeLaw.GenE.l_rav_2.basis,rav_2,ef@260,einigvtrg,,art,1,,ok,ok,,Artikel 1 des Gesetzes vom 23. September 1990                              und der Anlage II Kapitel VIII
 DeLaw.GenE.l_rav_2.basis,rav_2,ef@260,einigvtr,,anlage,II,,ok,ok,,Artikel 1 des Gesetzes vom 23. September 1990                              und der Anlage II Kapitel VIII
@@ -3067,7 +3067,7 @@ DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,rvo,,para,1153,,repealedTarget,b,uni
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,alg,,para,26,,ok,ok,,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,alg,,para,105,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@1079,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,§ 102 Abs. 4 des Gesetzes über die Alterssicherung der Landwirte
-DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@1190,sgb_6,,para,281b,abs:1/nr:2,pathMissing,c,pathMissing,§ 281b Abs. 1 Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
+DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@1190,sgb_6,,para,281b,nr:2,pathMissing,c,pathMissing,§ 281b Abs. 1 Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_2001.basis,rav_2001,ef@124,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Abs. 1 und des § 255b Abs. 1
 DeLaw.GenE.l_rav_2001.basis,rav_2001,ef@124,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 69 Abs. 1 und des § 255b Abs. 1
 DeLaw.GenE.l_rav_2001.basis,rav_2001,ef@185,sgb_6,,para,255d,,ok,ok,,§ 255d des Sechsten Buches Sozialgesetzbuch
@@ -3721,10 +3721,10 @@ DeLaw.GenE.l_stimmrmv.basis,stimmrmv,ef@14,wphg,,para,33,abs:5,ok,ok,,"§ 33 Abs
 DeLaw.GenE.l_stimmrmv.basis,stimmrmv,ef@14,wphg,,para,38,abs:5,ok,ok,,"§ 33 Absatz 5 Satz 1, des § 38 Absatz 5 Satz 1 und des § 39 Absatz 2 Satz 1 des Wertpapierhandelsgesetzes"
 DeLaw.GenE.l_stimmrmv.basis,stimmrmv,ef@14,wphg,,para,39,abs:2,ok,ok,,"§ 33 Absatz 5 Satz 1, des § 38 Absatz 5 Satz 1 und des § 39 Absatz 2 Satz 1 des Wertpapierhandelsgesetzes"
 DeLaw.GenE.l_stimmrmv.basis,stimmrmv,ef@507,bafinbefugv,,para,1,nr:1,ok,ok,,§ 1 Nummer 1 der Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht
-DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,nr:1,pathMissing,d,pathMissing,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
-DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,nr:2,pathMissing,d,pathMissing,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
-DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,nr:7,pathMissing,d,pathMissing,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
-DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,nr:8,pathMissing,d,pathMissing,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
+DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,abs:1/nr:1,ok,ok,,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
+DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,abs:1/nr:2,ok,ok,,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
+DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,abs:1/nr:7,ok,ok,,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
+DeLaw.GenE.l_stipgdv.basis,stipgdv,ef@14,stipg,,para,14,abs:1/nr:8,ok,ok,,"§ 14 Nummer 1, 2, 7 und 8 des Stipendienprogramm-Gesetzes"
 DeLaw.GenE.l_stmstbausbv.basis,stmstbausbv,ef@14,hwo,,para,25,abs:1,ok,ok,,§ 25 Absatz 1 Satz 1 der Handwerksordnung
 DeLaw.GenE.l_stmstbmstrv_2008.basis,stmstbmstrv_2008,ef@14,hwo,,para,45,abs:1,ok,ok,,§ 45 Abs. 1 der Handwerksordnung
 DeLaw.GenE.l_strabblpv.basis,strabblpv,ef@14,pbefg,,para,57,abs:1/nr:3,ok,ok,,§ 57 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes

@@ -579,8 +579,8 @@ theorem l_ofdaufg_bertrv.ext : check l_ofdaufg_bertrv.extTables l_ofdaufg_bertrv
 -- ofdaufg_bertrv_2004: OFDAufgÜbertrV 2004 Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektionen Chemnitz, Cottbus, Hamburg, Hannover, Karlsruhe, Koblenz, Köln und Nürnberg
 theorem l_ofdaufg_bertrv_2004.valid : Law.valid l_ofdaufg_bertrv_2004 = true := by decide +kernel
 theorem l_ofdaufg_bertrv_2004.duplicates_eq : Law.duplicates l_ofdaufg_bertrv_2004 = [] := by decide +kernel
-def l_ofdaufg_bertrv_2004.extTables : List Law := [l_aentg_2009, l_alttzg_1996, l_fvg_1971, l_hzazustv_2023, l_sgb_3, l_sgb_4]
-def l_ofdaufg_bertrv_2004.extRefs : List Ref := [⟨"para:1", 2, ⟨"", .para, "8"⟩, "abs:4", 37, 0⟩, ⟨"para:1", 3, ⟨"", .para, "1"⟩, "abs:2/nr:3", 0, 10⟩, ⟨"para:1", 5, ⟨"", .para, "107"⟩, "", 13, 0⟩, ⟨"para:1", 5, ⟨"", .para, "112"⟩, "", 25, 0⟩, ⟨"para:1", 4, ⟨"", .para, "304"⟩, "", 238, 0⟩, ⟨"para:1", 4, ⟨"", .para, "306"⟩, "", 240, 0⟩, ⟨"para:1", 4, ⟨"", .para, "405"⟩, "", 367, 0⟩, ⟨"para:1", 0, ⟨"", .para, "2"⟩, "", 16, 0⟩, ⟨"para:1", 0, ⟨"", .para, "5"⟩, "", 44, 0⟩, ⟨"para:1", 1, ⟨"", .para, "13"⟩, "", 4, 0⟩, ⟨"para:2", 0, ⟨"", .para, "3"⟩, "abs:1", 29, 0⟩, ⟨"para:2", 0, ⟨"", .para, "3"⟩, "abs:2", 29, 0⟩, ⟨"para:2", 0, ⟨"", .para, "3"⟩, "abs:4", 29, 0⟩]
+def l_ofdaufg_bertrv_2004.extTables : List Law := [l_a_g, l_aentg_2009, l_alttzg_1996, l_fvg_1971, l_hzazustv_2023, l_sgb_3, l_sgb_4]
+def l_ofdaufg_bertrv_2004.extRefs : List Ref := [⟨"para:1", 3, ⟨"", .para, "8"⟩, "abs:4", 37, 0⟩, ⟨"para:1", 4, ⟨"", .para, "1"⟩, "abs:2/nr:3", 0, 10⟩, ⟨"para:1", 6, ⟨"", .para, "107"⟩, "", 13, 0⟩, ⟨"para:1", 6, ⟨"", .para, "112"⟩, "", 25, 0⟩, ⟨"para:1", 5, ⟨"", .para, "304"⟩, "", 238, 0⟩, ⟨"para:1", 5, ⟨"", .para, "306"⟩, "", 240, 0⟩, ⟨"para:1", 5, ⟨"", .para, "405"⟩, "", 367, 0⟩, ⟨"para:1", 1, ⟨"", .para, "2"⟩, "", 16, 0⟩, ⟨"para:1", 1, ⟨"", .para, "5"⟩, "", 44, 0⟩, ⟨"para:1", 2, ⟨"", .para, "13"⟩, "", 4, 0⟩, ⟨"para:1", 0, ⟨"", .para, "16"⟩, "", 12, 0⟩, ⟨"para:2", 1, ⟨"", .para, "3"⟩, "abs:1", 29, 0⟩, ⟨"para:2", 1, ⟨"", .para, "3"⟩, "abs:2", 29, 0⟩, ⟨"para:2", 1, ⟨"", .para, "3"⟩, "abs:4", 29, 0⟩]
 theorem l_ofdaufg_bertrv_2004.ext : check l_ofdaufg_bertrv_2004.extTables l_ofdaufg_bertrv_2004.extRefs = ⟨[], [("para:1", "hzazustv_2023", ⟨"", .para, "1"⟩, "abs:2/nr:3"), ("para:2", "aentg_2009", ⟨"", .para, "3"⟩, "abs:1"), ("para:2", "aentg_2009", ⟨"", .para, "3"⟩, "abs:2"), ("para:2", "aentg_2009", ⟨"", .para, "3"⟩, "abs:4")], [("para:1", "fvg_1971", ⟨"", .para, "8"⟩, "abs:4"), ("para:1", "sgb_3", ⟨"", .para, "304"⟩, ""), ("para:1", "sgb_3", ⟨"", .para, "306"⟩, "")], []⟩ := by decide +kernel
 
 -- ofdbremaufgv: OFDBremAufgV Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Bremen
@@ -843,9 +843,9 @@ theorem l_ordenerl_2022.duplicates_eq : Law.duplicates l_ordenerl_2022 = [] := b
 -- ordenerl_4: OrdenErl 4 Vierter Erlaß über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen
 theorem l_ordenerl_4.valid : Law.valid l_ordenerl_4 = true := by decide +kernel
 theorem l_ordenerl_4.duplicates_eq : Law.duplicates l_ordenerl_4 = [] := by decide +kernel
-def l_ordenerl_4.extTables : List Law := [l_ordeng, l_stgbeg]
-def l_ordenerl_4.extRefs : List Ref := [⟨"art:1", 0, ⟨"", .para, "3"⟩, "abs:1", 12, 0⟩, ⟨"art:1", 1, ⟨"", .art, "33"⟩, "", 274, 0⟩]
-theorem l_ordenerl_4.ext : check l_ordenerl_4.extTables l_ordenerl_4.extRefs = ⟨[], [], [("art:1", "stgbeg", ⟨"", .art, "33"⟩, "")], []⟩ := by decide +kernel
+def l_ordenerl_4.extTables : List Law := [l_ordeng]
+def l_ordenerl_4.extRefs : List Ref := [⟨"art:1", 0, ⟨"", .para, "3"⟩, "abs:1", 12, 0⟩]
+theorem l_ordenerl_4.ext : check l_ordenerl_4.extTables l_ordenerl_4.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- ordenerl_5: OrdenErl 5 Fünfter Erlaß über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen
 theorem l_ordenerl_5.valid : Law.valid l_ordenerl_5 = true := by decide +kernel
@@ -853,9 +853,9 @@ theorem l_ordenerl_5.duplicates_eq : Law.duplicates l_ordenerl_5 = [] := by deci
 def l_ordenerl_5.intTables : List Law := [l_ordenerl_5]
 def l_ordenerl_5.intRefs : List Ref := [⟨"art:2", 0, ⟨"", .art, "1"⟩, "", 0, 0⟩, ⟨"art:3", 0, ⟨"", .art, "1"⟩, "", 0, 0⟩, ⟨"art:4", 0, ⟨"", .art, "1"⟩, "", 0, 0⟩]
 theorem l_ordenerl_5.int : check l_ordenerl_5.intTables l_ordenerl_5.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
-def l_ordenerl_5.extTables : List Law := [l_ordeng, l_stgbeg]
-def l_ordenerl_5.extRefs : List Ref := [⟨"art:1", 0, ⟨"", .para, "3"⟩, "abs:1", 12, 0⟩, ⟨"art:1", 1, ⟨"", .art, "33"⟩, "", 274, 0⟩]
-theorem l_ordenerl_5.ext : check l_ordenerl_5.extTables l_ordenerl_5.extRefs = ⟨[], [], [("art:1", "stgbeg", ⟨"", .art, "33"⟩, "")], []⟩ := by decide +kernel
+def l_ordenerl_5.extTables : List Law := [l_ordeng]
+def l_ordenerl_5.extRefs : List Ref := [⟨"art:1", 0, ⟨"", .para, "3"⟩, "abs:1", 12, 0⟩]
+theorem l_ordenerl_5.ext : check l_ordenerl_5.extTables l_ordenerl_5.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- ordenerl_6: OrdenErl 6 Sechster Erlaß über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen
 theorem l_ordenerl_6.valid : Law.valid l_ordenerl_6 = true := by decide +kernel
@@ -873,8 +873,8 @@ theorem l_ordenerl_7.duplicates_eq : Law.duplicates l_ordenerl_7 = [] := by deci
 def l_ordenerl_7.intTables : List Law := [l_ordenerl_7]
 def l_ordenerl_7.intRefs : List Ref := [⟨"art:2", 0, ⟨"", .art, "1"⟩, "", 0, 0⟩, ⟨"art:3", 0, ⟨"", .art, "1"⟩, "", 0, 0⟩, ⟨"art:4", 0, ⟨"", .art, "1"⟩, "", 0, 0⟩, ⟨"art:4", 0, ⟨"", .art, "3"⟩, "", 2, 0⟩]
 theorem l_ordenerl_7.int : check l_ordenerl_7.intTables l_ordenerl_7.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
-def l_ordenerl_7.extTables : List Law := [l_einigvtr, l_ordeng]
-def l_ordenerl_7.extRefs : List Ref := [⟨"art:1", 1, ⟨"", .para, "3"⟩, "abs:1", 12, 0⟩, ⟨"art:1", 0, ⟨"", .anlage, "I"⟩, "", 45, 0⟩]
+def l_ordenerl_7.extTables : List Law := [l_ordeng]
+def l_ordenerl_7.extRefs : List Ref := [⟨"art:1", 0, ⟨"", .para, "3"⟩, "abs:1", 12, 0⟩]
 theorem l_ordenerl_7.ext : check l_ordenerl_7.extTables l_ordenerl_7.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- ordenerl_8: OrdenErl 8 Achter Erlass über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen
@@ -895,8 +895,8 @@ def l_ordeng.relTables : List Law := [l_ordeng]
 def l_ordeng.relRefs : List Ref := [⟨"para:3/abs:3", 0, ⟨"", .para, "3"⟩, "abs:1", 12, 0⟩, ⟨"para:3/abs:3", 0, ⟨"", .para, "3"⟩, "abs:2", 12, 1⟩, ⟨"para:6/abs:1/nr:3", 0, ⟨"", .para, "6"⟩, "abs:1/nr:2", 15, 2⟩, ⟨"para:6/abs:2", 0, ⟨"", .para, "6"⟩, "abs:1", 15, 0⟩, ⟨"para:6/abs:3", 0, ⟨"", .para, "6"⟩, "abs:1/nr:4", 15, 4⟩, ⟨"para:9/abs:2", 0, ⟨"", .para, "9"⟩, "abs:1", 18, 0⟩, ⟨"para:9/abs:3", 0, ⟨"", .para, "9"⟩, "abs:1", 18, 0⟩, ⟨"para:10/abs:2", 0, ⟨"", .para, "10"⟩, "abs:1", 1, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "14"⟩, "abs:1", 5, 0⟩, ⟨"para:15/abs:5", 0, ⟨"", .para, "15"⟩, "abs:2/nr:2", 6, 5⟩, ⟨"para:15/abs:5", 0, ⟨"", .para, "15"⟩, "abs:2/nr:3", 6, 6⟩]
 theorem l_ordeng.rel : check l_ordeng.relTables l_ordeng.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_ordeng.intTables : List Law := [l_ordeng]
-def l_ordeng.intRefs : List Ref := [⟨"para:3/abs:3", 0, ⟨"", .para, "6"⟩, "", 15, 0⟩, ⟨"para:5/abs:1", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:5/abs:1", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:6/abs:3", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:6/abs:3", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:8", 0, ⟨"", .para, "7"⟩, "", 16, 0⟩, ⟨"para:8", 0, ⟨"", .para, "10"⟩, "", 1, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "8"⟩, "", 17, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "9"⟩, "", 18, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "10"⟩, "", 1, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "8"⟩, "", 17, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "9"⟩, "", 18, 0⟩, ⟨"para:15/abs:1/nr:2", 0, ⟨"", .para, "6"⟩, "", 15, 0⟩, ⟨"para:15/abs:2/nr:1", 0, ⟨"", .para, "14"⟩, "abs:1", 5, 0⟩, ⟨"para:15/abs:2/nr:2", 0, ⟨"", .para, "6"⟩, "", 15, 0⟩, ⟨"para:19", 0, ⟨"", .para, "11"⟩, "", 2, 0⟩]
-theorem l_ordeng.int : check l_ordeng.intTables l_ordeng.intRefs = ⟨[], [], [("para:19", "ordeng", ⟨"", .para, "11"⟩, "")], []⟩ := by decide +kernel
+def l_ordeng.intRefs : List Ref := [⟨"para:3/abs:3", 0, ⟨"", .para, "6"⟩, "", 15, 0⟩, ⟨"para:5/abs:1", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:5/abs:1", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:6/abs:3", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:6/abs:3", 0, ⟨"", .para, "4"⟩, "", 13, 0⟩, ⟨"para:8", 0, ⟨"", .para, "7"⟩, "", 16, 0⟩, ⟨"para:8", 0, ⟨"", .para, "10"⟩, "", 1, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "8"⟩, "", 17, 0⟩, ⟨"para:14/abs:1", 0, ⟨"", .para, "9"⟩, "", 18, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "10"⟩, "", 1, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "8"⟩, "", 17, 0⟩, ⟨"para:14/abs:2", 0, ⟨"", .para, "9"⟩, "", 18, 0⟩, ⟨"para:15/abs:1/nr:2", 0, ⟨"", .para, "6"⟩, "", 15, 0⟩, ⟨"para:15/abs:2/nr:1", 0, ⟨"", .para, "14"⟩, "abs:1", 5, 0⟩, ⟨"para:15/abs:2/nr:2", 0, ⟨"", .para, "6"⟩, "", 15, 0⟩]
+theorem l_ordeng.int : check l_ordeng.intTables l_ordeng.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_ordeng.extTables : List Law := [l__blg_3]
 def l_ordeng.extRefs : List Ref := [⟨"para:18", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:18", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
 theorem l_ordeng.ext : check l_ordeng.extTables l_ordeng.extRefs = ⟨[], [], [("para:18", "_blg_3", ⟨"", .para, "13"⟩, "abs:1"), ("para:18", "_blg_3", ⟨"", .para, "14"⟩, "")], []⟩ := by decide +kernel

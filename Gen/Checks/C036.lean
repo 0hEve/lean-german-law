@@ -241,7 +241,7 @@ def l_fsaatherkv.relTables : List Law := [l_fsaatherkv]
 def l_fsaatherkv.relRefs : List Ref := [⟨"para:3/abs:2", 0, ⟨"", .para, "3"⟩, "abs:1", 2, 0⟩]
 theorem l_fsaatherkv.rel : check l_fsaatherkv.relTables l_fsaatherkv.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_fsaatherkv.intTables : List Law := [l_fsaatherkv]
-def l_fsaatherkv.intRefs : List Ref := [⟨"para:1/abs:1", 0, ⟨"", .anlage, "1"⟩, "", 4, 0⟩, ⟨"para:1/abs:1", 0, ⟨"", .anlage, "2"⟩, "", 5, 0⟩, ⟨"para:1/abs:2", 0, ⟨"", .anlage, "3"⟩, "", 6, 0⟩, ⟨"para:1/abs:2", 0, ⟨"", .anlage, "4"⟩, "", 7, 0⟩, ⟨"anlage:1", 0, ⟨"", .para, "1"⟩, "abs:1", 0, 0⟩, ⟨"anlage:2", 0, ⟨"", .para, "1"⟩, "abs:1", 0, 0⟩, ⟨"anlage:3", 0, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩, ⟨"anlage:4", 0, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩]
+def l_fsaatherkv.intRefs : List Ref := [⟨"para:1/abs:1", 0, ⟨"", .anlage, "1"⟩, "", 4, 0⟩, ⟨"para:1/abs:1", 0, ⟨"", .anlage, "2"⟩, "", 5, 0⟩, ⟨"para:1/abs:2", 0, ⟨"", .anlage, "3"⟩, "", 6, 0⟩, ⟨"para:1/abs:2", 0, ⟨"", .anlage, "4"⟩, "", 7, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩, ⟨"anlage:1", 0, ⟨"", .para, "1"⟩, "abs:1", 0, 0⟩, ⟨"anlage:2", 0, ⟨"", .para, "1"⟩, "abs:1", 0, 0⟩, ⟨"anlage:3", 0, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩, ⟨"anlage:4", 0, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩]
 theorem l_fsaatherkv.int : check l_fsaatherkv.intTables l_fsaatherkv.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_fsaatherkv.extTables : List Law := [l_fovg]
 def l_fsaatherkv.extRefs : List Ref := [⟨"para:1/abs:2", 0, ⟨"", .para, "2"⟩, "nr:1", 11, 0⟩]

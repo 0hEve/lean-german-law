@@ -133,10 +133,6 @@ theorem l_honigv_2004.basis : check l_honigv_2004.tables l_honigv_2004.refs = �
 def l_hotelmeistprv.tables : List Law := [DeLaw.Gen.l_zustanpg_2002]
 def l_hotelmeistprv.refs : List Ref := [⟨"ef@221", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩]
 theorem l_hotelmeistprv.basis : check l_hotelmeistprv.tables l_hotelmeistprv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- hreggebv: HRegGebV (2004-09-30)
-def l_hreggebv.tables : List Law := [DeLaw.Gen.l_cscgkosto]
-def l_hreggebv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "79a"⟩, "", 3, 0⟩]
-theorem l_hreggebv.basis : check l_hreggebv.tables l_hreggebv.refs = ⟨[("ef@14", "cscgkosto", ⟨"", .para, "79a"⟩, "")], [], [], []⟩ := by decide +kernel
 -- htdbwvaprv: HtDBWVAPrV (2010-03-31)
 def l_htdbwvaprv.tables : List Law := [DeLaw.Gen.l_bbg_2009]
 def l_htdbwvaprv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "26"⟩, "abs:1/nr:2", 71, 2⟩, ⟨"ef@14", 0, ⟨"", .para, "26"⟩, "abs:2", 71, 9⟩]
@@ -1053,5 +1049,9 @@ theorem l_luftvstabsenkv_2018.basis : check l_luftvstabsenkv_2018.tables l_luftv
 def l_luftvstabsenkv_2019.tables : List Law := [DeLaw.Gen.l_luftvstg, DeLaw.Gen.l_zustanpg_2002]
 def l_luftvstabsenkv_2019.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩, ⟨"ef@190", 1, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩]
 theorem l_luftvstabsenkv_2019.basis : check l_luftvstabsenkv_2019.tables l_luftvstabsenkv_2019.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- luftvstabsenkv_2020_2: LuftVStAbsenkV 2020/2 (2020-04-02)
+def l_luftvstabsenkv_2020_2.tables : List Law := [DeLaw.Gen.l_luftvstg, DeLaw.Gen.l_zustanpg_2002]
+def l_luftvstabsenkv_2020_2.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩, ⟨"ef@200", 1, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩]
+theorem l_luftvstabsenkv_2020_2.basis : check l_luftvstabsenkv_2020_2.tables l_luftvstabsenkv_2020_2.refs = ⟨[], [], [], []⟩ := by decide +kernel
 end
 end DeLaw.GenE

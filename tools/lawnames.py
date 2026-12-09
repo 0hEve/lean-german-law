@@ -388,6 +388,13 @@ REPEALED_LAWS = [
     ("GüKG 1952", "Güterkraftverkehrsgesetz 1952"),
 ]
 
+# Head noun phrases of an indexed title that, cited alone, mean an
+# instrument that is not in the index: "§ 47 der Gemeinsamen
+# Geschäftsordnung der Bundesministerien" (GGO) is not the "Gemeinsame
+# Geschäftsordnung des Bundestages und des Bundesrates für den Ausschuß
+# nach Artikel 77 des Grundgesetzes".
+HEAD_NOT_A_LAW = ["Gemeinsame Geschäftsordnung"]
+
 # Markers of EU law in an attribution phrase.
 EU_ABBRS = {"AEUV", "EUV", "EGV", "EG-Vertrag", "EGV-Nizza", "EWGV",
             "EWG-Vertrag", "EAGV", "EGKSV", "GRCh", "DSGVO", "DS-GVO",
@@ -450,8 +457,14 @@ def build(laws):
         for h in head_only_forms(law):
             head_candidates.setdefault(fold(h), set()).add(slug)
     head_added = 0
+    # a head noun phrase never stands for a law when it is also the name
+    # of a repealed law ("Kostenordnung": the KostO, not the
+    # "Kostenordnung für Maßnahmen nach dem Gesetz zu dem Übereinkommen
+    # ... über sichere Container") or of an instrument not in the index
+    blocked = {fold(f) for nm in [n for _, n in REPEALED_LAWS] + list(HEAD_NOT_A_LAW)
+               for f in [nm] + genitive_phrase(nm)[0]}
     for k, slugs in head_candidates.items():
-        if k in names or len(slugs) != 1:
+        if k in names or len(slugs) != 1 or k in blocked:
             continue
         names[k] = sorted(slugs)
         head_added += 1

@@ -285,8 +285,8 @@ def l_versch_ndg.intTables : List Law := [l_versch_ndg]
 def l_versch_ndg.intRefs : List Ref := [⟨"Art 2|para:2/abs:1", 0, ⟨"Art 2", .para, "1"⟩, "", 4, 0⟩, ⟨"Art 2|para:2/abs:3", 0, ⟨"Art 2", .para, "1"⟩, "abs:2", 4, 1⟩, ⟨"Art 2|para:3/abs:1", 0, ⟨"Art 2", .para, "1"⟩, "", 4, 0⟩, ⟨"Art 2|para:4", 0, ⟨"Art 2", .para, "2"⟩, "", 5, 0⟩, ⟨"Art 2|para:4", 0, ⟨"Art 2", .para, "3"⟩, "", 6, 0⟩, ⟨"Art 2|para:5/abs:1", 0, ⟨"Art 2", .para, "1"⟩, "", 4, 0⟩, ⟨"Art 2|para:5/abs:1", 0, ⟨"Art 2", .para, "4"⟩, "", 7, 0⟩, ⟨"Art 2|para:6", 0, ⟨"Art 2", .para, "1"⟩, "", 4, 0⟩, ⟨"Art 2|para:6", 0, ⟨"Art 2", .para, "2"⟩, "", 5, 0⟩, ⟨"Art 2|para:6", 0, ⟨"Art 2", .para, "4"⟩, "", 7, 0⟩, ⟨"Art 2|para:8", 0, ⟨"Art 2", .para, "1"⟩, "", 4, 0⟩]
 theorem l_versch_ndg.int : check l_versch_ndg.intTables l_versch_ndg.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_versch_ndg.extTables : List Law := [l_einigvtr, l_verschg]
-def l_versch_ndg.extRefs : List Ref := [⟨"Art 2|para:1/abs:3", 1, ⟨"", .para, "4"⟩, "", 39, 0⟩, ⟨"Art 2|para:1/abs:3", 1, ⟨"", .para, "8"⟩, "", 62, 0⟩, ⟨"Art 2|para:1/abs:4", 1, ⟨"", .para, "12"⟩, "abs:2", 3, 3⟩, ⟨"Art 2|para:1/abs:4", 1, ⟨"", .para, "12"⟩, "abs:3", 3, 4⟩, ⟨"Art 2|para:1/abs:4/bst:b", 1, ⟨"", .para, "16"⟩, "", 11, 0⟩, ⟨"Art 2|para:3/abs:2", 1, ⟨"", .para, "33a"⟩, "abs:2", 32, 1⟩, ⟨"Art 2|para:3/abs:2", 1, ⟨"", .para, "33a"⟩, "abs:3", 32, 2⟩, ⟨"Art 2|para:3/abs:3", 1, ⟨"", .para, "7a"⟩, "abs:3", 62, 0⟩, ⟨"Art 2|para:5/abs:2", 1, ⟨"", .para, "21"⟩, "", 17, 0⟩, ⟨"Art 2|para:5/abs:2", 1, ⟨"", .para, "43"⟩, "", 43, 0⟩, ⟨"Art 2|para:7", 1, ⟨"", .para, "15"⟩, "abs:1", 6, 0⟩, ⟨"anhang", 0, ⟨"", .anlage, "I"⟩, "", 45, 0⟩]
-theorem l_versch_ndg.ext : check l_versch_ndg.extTables l_versch_ndg.extRefs = ⟨[("Art 2|para:3/abs:3", "verschg", ⟨"", .para, "7a"⟩, "abs:3")], [], [], []⟩ := by decide +kernel
+def l_versch_ndg.extRefs : List Ref := [⟨"Art 2|para:1/abs:3", 1, ⟨"", .para, "4"⟩, "", 39, 0⟩, ⟨"Art 2|para:1/abs:3", 1, ⟨"", .para, "8"⟩, "", 62, 0⟩, ⟨"Art 2|para:1/abs:4", 1, ⟨"", .para, "12"⟩, "abs:2", 3, 3⟩, ⟨"Art 2|para:1/abs:4", 1, ⟨"", .para, "12"⟩, "abs:3", 3, 4⟩, ⟨"Art 2|para:1/abs:4/bst:b", 1, ⟨"", .para, "16"⟩, "", 11, 0⟩, ⟨"Art 2|para:3/abs:2", 1, ⟨"", .para, "33a"⟩, "abs:2", 32, 1⟩, ⟨"Art 2|para:3/abs:2", 1, ⟨"", .para, "33a"⟩, "abs:3", 32, 2⟩, ⟨"Art 2|para:5/abs:2", 1, ⟨"", .para, "21"⟩, "", 17, 0⟩, ⟨"Art 2|para:5/abs:2", 1, ⟨"", .para, "43"⟩, "", 43, 0⟩, ⟨"Art 2|para:7", 1, ⟨"", .para, "15"⟩, "abs:1", 6, 0⟩, ⟨"anhang", 0, ⟨"", .anlage, "I"⟩, "", 45, 0⟩]
+theorem l_versch_ndg.ext : check l_versch_ndg.extTables l_versch_ndg.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- verschg: VerschG Verschollenheitsgesetz
 theorem l_verschg.valid : Law.valid l_verschg = true := by decide +kernel
@@ -377,92 +377,92 @@ theorem l_versorgausglanglfaktorbek_2009.duplicates_eq : Law.duplicates l_versor
 theorem l_versorgausglumrfaktorbek_2012.valid : Law.valid l_versorgausglumrfaktorbek_2012 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2012.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2012 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2012.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2012.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2012.ext : check l_versorgausglumrfaktorbek_2012.extTables l_versorgausglumrfaktorbek_2012.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2012.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2012.ext : check l_versorgausglumrfaktorbek_2012.extTables l_versorgausglumrfaktorbek_2012.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2013: VersorgAusglUmrFaktorBek 2013 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2013.valid : Law.valid l_versorgausglumrfaktorbek_2013 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2013.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2013 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2013.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2013.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2013.ext : check l_versorgausglumrfaktorbek_2013.extTables l_versorgausglumrfaktorbek_2013.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2013.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2013.ext : check l_versorgausglumrfaktorbek_2013.extTables l_versorgausglumrfaktorbek_2013.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2014: VersorgAusglUmrFaktorBek 2014 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2014.valid : Law.valid l_versorgausglumrfaktorbek_2014 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2014.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2014 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2014.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2014.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2014.ext : check l_versorgausglumrfaktorbek_2014.extTables l_versorgausglumrfaktorbek_2014.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2014.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2014.ext : check l_versorgausglumrfaktorbek_2014.extTables l_versorgausglumrfaktorbek_2014.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2015: VersorgAusglUmrFaktorBek 2015 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2015.valid : Law.valid l_versorgausglumrfaktorbek_2015 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2015.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2015 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2015.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2015.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2015.ext : check l_versorgausglumrfaktorbek_2015.extTables l_versorgausglumrfaktorbek_2015.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2015.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2015.ext : check l_versorgausglumrfaktorbek_2015.extTables l_versorgausglumrfaktorbek_2015.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2016: VersorgAusglUmrFaktorBek 2016 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2016.valid : Law.valid l_versorgausglumrfaktorbek_2016 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2016.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2016 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2016.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2016.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2016.ext : check l_versorgausglumrfaktorbek_2016.extTables l_versorgausglumrfaktorbek_2016.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2016.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2016.ext : check l_versorgausglumrfaktorbek_2016.extTables l_versorgausglumrfaktorbek_2016.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2017: VersorgAusglUmrFaktorBek 2017 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2017.valid : Law.valid l_versorgausglumrfaktorbek_2017 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2017.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2017 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2017.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2017.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2017.ext : check l_versorgausglumrfaktorbek_2017.extTables l_versorgausglumrfaktorbek_2017.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2017.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2017.ext : check l_versorgausglumrfaktorbek_2017.extTables l_versorgausglumrfaktorbek_2017.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2018: VersorgAusglUmrFaktorBek 2018 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2018.valid : Law.valid l_versorgausglumrfaktorbek_2018 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2018.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2018 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2018.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2018.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2018.ext : check l_versorgausglumrfaktorbek_2018.extTables l_versorgausglumrfaktorbek_2018.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2018.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2018.ext : check l_versorgausglumrfaktorbek_2018.extTables l_versorgausglumrfaktorbek_2018.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2019: VersorgAusglUmrFaktorBek 2019 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2019.valid : Law.valid l_versorgausglumrfaktorbek_2019 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2019.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2019 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2019.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2019.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2019.ext : check l_versorgausglumrfaktorbek_2019.extTables l_versorgausglumrfaktorbek_2019.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2019.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2019.ext : check l_versorgausglumrfaktorbek_2019.extTables l_versorgausglumrfaktorbek_2019.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2020: VersorgAusglUmrFaktorBek 2020 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2020.valid : Law.valid l_versorgausglumrfaktorbek_2020 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2020.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2020 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2020.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2020.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2020.ext : check l_versorgausglumrfaktorbek_2020.extTables l_versorgausglumrfaktorbek_2020.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2020.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2020.ext : check l_versorgausglumrfaktorbek_2020.extTables l_versorgausglumrfaktorbek_2020.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2021: VersorgAusglUmrFaktorBek 2021 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2021.valid : Law.valid l_versorgausglumrfaktorbek_2021 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2021.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2021 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2021.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2021.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2021.ext : check l_versorgausglumrfaktorbek_2021.extTables l_versorgausglumrfaktorbek_2021.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2021.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2021.ext : check l_versorgausglumrfaktorbek_2021.extTables l_versorgausglumrfaktorbek_2021.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2022: VersorgAusglUmrFaktorBek 2022 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2022.valid : Law.valid l_versorgausglumrfaktorbek_2022 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2022.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2022 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2022.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2022.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2022.ext : check l_versorgausglumrfaktorbek_2022.extTables l_versorgausglumrfaktorbek_2022.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2022.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2022.ext : check l_versorgausglumrfaktorbek_2022.extTables l_versorgausglumrfaktorbek_2022.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2023: VersorgAusglUmrFaktorBek 2023 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung
 theorem l_versorgausglumrfaktorbek_2023.valid : Law.valid l_versorgausglumrfaktorbek_2023 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2023.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2023 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2023.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2023.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2023.ext : check l_versorgausglumrfaktorbek_2023.extTables l_versorgausglumrfaktorbek_2023.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2023.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2023.ext : check l_versorgausglumrfaktorbek_2023.extTables l_versorgausglumrfaktorbek_2023.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2024: VersorgAusglUmrFaktorBek 2024 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2024
 theorem l_versorgausglumrfaktorbek_2024.valid : Law.valid l_versorgausglumrfaktorbek_2024 = true := by decide +kernel
 theorem l_versorgausglumrfaktorbek_2024.duplicates_eq : Law.duplicates l_versorgausglumrfaktorbek_2024 = [] := by decide +kernel
 def l_versorgausglumrfaktorbek_2024.extTables : List Law := [l_sgb_6]
-def l_versorgausglumrfaktorbek_2024.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩, ⟨"other", 0, ⟨"", .para, "281a"⟩, "abs:3", 304, 0⟩]
-theorem l_versorgausglumrfaktorbek_2024.ext : check l_versorgausglumrfaktorbek_2024.extTables l_versorgausglumrfaktorbek_2024.extRefs = ⟨[], [], [("other", "sgb_6", ⟨"", .para, "281a"⟩, "abs:3")], []⟩ := by decide +kernel
+def l_versorgausglumrfaktorbek_2024.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "187"⟩, "abs:3", 127, 8⟩]
+theorem l_versorgausglumrfaktorbek_2024.ext : check l_versorgausglumrfaktorbek_2024.extTables l_versorgausglumrfaktorbek_2024.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- versorgausglumrfaktorbek_2025: VersorgAusglUmrFaktorBek 2025 Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2025
 theorem l_versorgausglumrfaktorbek_2025.valid : Law.valid l_versorgausglumrfaktorbek_2025 = true := by decide +kernel
@@ -682,11 +682,11 @@ def l_verwf_g.relTables : List Law := [l_verwf_g]
 def l_verwf_g.relRefs : List Ref := [⟨"para:2/abs:1/nr:6", 0, ⟨"", .para, "2"⟩, "abs:1/nr:3", 1, 3⟩, ⟨"para:2/abs:1/nr:7", 0, ⟨"", .para, "2"⟩, "abs:1/nr:4", 1, 4⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "3"⟩, "abs:1", 2, 0⟩, ⟨"para:3/abs:3", 0, ⟨"", .para, "3"⟩, "abs:1", 2, 0⟩, ⟨"para:4/abs:3", 0, ⟨"", .para, "4"⟩, "abs:3", 3, 4⟩, ⟨"art:3", 0, ⟨"", .art, "3"⟩, "", 6, 0⟩]
 theorem l_verwf_g.rel : check l_verwf_g.relTables l_verwf_g.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_verwf_g.intTables : List Law := [l_verwf_g]
-def l_verwf_g.intRefs : List Ref := [⟨"para:2/abs:1", 0, ⟨"", .para, "1"⟩, "nr:1/bst:a", 0, 1⟩, ⟨"para:3/abs:1", 0, ⟨"", .para, "1"⟩, "nr:1/bst:a", 0, 1⟩, ⟨"para:3/abs:3", 0, ⟨"", .para, "1"⟩, "nr:2", 0, 3⟩, ⟨"para:4/abs:1", 0, ⟨"", .para, "1"⟩, "nr:1/bst:a", 0, 1⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "2"⟩, "abs:1/nr:4", 1, 4⟩, ⟨"para:4/abs:3", 0, ⟨"", .para, "1"⟩, "nr:1/bst:b", 0, 2⟩, ⟨"art:4/abs:1", 0, ⟨"", .art, "1"⟩, "", 4, 0⟩, ⟨"art:4/abs:3", 0, ⟨"", .art, "3"⟩, "", 6, 0⟩]
+def l_verwf_g.intRefs : List Ref := [⟨"para:2/abs:1", 0, ⟨"", .para, "1"⟩, "nr:1/bst:a", 0, 1⟩, ⟨"para:3/abs:1", 0, ⟨"", .para, "1"⟩, "nr:1/bst:a", 0, 1⟩, ⟨"para:3/abs:3", 0, ⟨"", .para, "1"⟩, "nr:2", 0, 3⟩, ⟨"para:4/abs:1", 0, ⟨"", .para, "1"⟩, "nr:1/bst:a", 0, 1⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "2"⟩, "abs:1/nr:4", 1, 4⟩, ⟨"para:4/abs:3", 0, ⟨"", .para, "1"⟩, "nr:1/bst:b", 0, 2⟩, ⟨"art:4/abs:1", 0, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"art:4/abs:1", 0, ⟨"", .para, "3"⟩, "", 2, 0⟩, ⟨"art:4/abs:1", 0, ⟨"", .para, "4"⟩, "abs:1", 3, 0⟩, ⟨"art:4/abs:1", 0, ⟨"", .para, "4"⟩, "abs:3", 3, 4⟩, ⟨"art:4/abs:1", 0, ⟨"", .art, "1"⟩, "", 4, 0⟩, ⟨"art:4/abs:3", 0, ⟨"", .art, "3"⟩, "", 6, 0⟩]
 theorem l_verwf_g.int : check l_verwf_g.intTables l_verwf_g.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_verwf_g.extTables : List Law := [l_bbesg, l_bbg_2009, l_beamtvg, l_blv_2026, l_bukg_1990, l_einigvtr, l_persst_rkeg, l_sg, l_svg_2025]
-def l_verwf_g.extRefs : List Ref := [⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:1/nr:1", 1, 1⟩, ⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:1/nr:3", 1, 3⟩, ⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:2", 1, 4⟩, ⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:1/nr:2", 1, 2⟩, ⟨"para:1/nr:1/bst:a", 7, ⟨"", .para, "46"⟩, "abs:1/nr:2", 62, 1⟩, ⟨"para:2/abs:1", 1, ⟨"", .para, "7"⟩, "abs:1/nr:3/bst:b", 119, 8⟩, ⟨"para:2/abs:1", 1, ⟨"", .para, "9"⟩, "abs:1/nr:3/bst:b", 144, 0⟩, ⟨"para:2/abs:1", 1, ⟨"", .para, "21"⟩, "", 65, 0⟩, ⟨"para:2/abs:1/nr:4", 1, ⟨"", .para, "31"⟩, "", 77, 0⟩, ⟨"para:2/abs:1/nr:7", 3, ⟨"", .para, "12"⟩, "abs:5", 3, 25⟩, ⟨"para:2/abs:1/nr:7", 3, ⟨"", .para, "12"⟩, "abs:6", 3, 26⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:6", 4, 4⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:3", 4, 2⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:5", 4, 4⟩, ⟨"para:3/abs:3", 4, ⟨"", .para, "3"⟩, "abs:1/nr:1/bst:c", 9, 4⟩, ⟨"para:4/abs:1/nr:1", 6, ⟨"", .para, "2"⟩, "", 1, 0⟩, ⟨"para:4/abs:1/nr:1", 2, ⟨"", .para, "2"⟩, "", 31, 0⟩, ⟨"para:4/abs:1/nr:2", 2, ⟨"", .para, "55"⟩, "", 82, 0⟩, ⟨"para:4/abs:2", 6, ⟨"", .para, "2"⟩, "", 1, 0⟩, ⟨"para:4/abs:3", 8, ⟨"", .para, "68"⟩, "abs:2/nr:1", 101, 2⟩, ⟨"art:3", 5, ⟨"", .anlage, "I"⟩, "", 45, 0⟩]
-theorem l_verwf_g.ext : check l_verwf_g.extTables l_verwf_g.extRefs = ⟨[], [("para:1/nr:1/bst:a", "sg", ⟨"", .para, "46"⟩, "abs:1/nr:2"), ("para:2/abs:1", "bbg_2009", ⟨"", .para, "9"⟩, "abs:1/nr:3/bst:b"), ("para:3/abs:2", "bbesg", ⟨"", .para, "13"⟩, "abs:6"), ("para:3/abs:2", "bbesg", ⟨"", .para, "13"⟩, "abs:5"), ("para:4/abs:3", "svg_2025", ⟨"", .para, "68"⟩, "abs:2/nr:1")], [], []⟩ := by decide +kernel
+def l_verwf_g.extRefs : List Ref := [⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:1/nr:1", 1, 1⟩, ⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:1/nr:3", 1, 3⟩, ⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:2", 1, 4⟩, ⟨"para:1/nr:1", 6, ⟨"", .para, "2"⟩, "abs:1/nr:2", 1, 2⟩, ⟨"para:1/nr:1/bst:a", 7, ⟨"", .para, "46"⟩, "abs:1/nr:2", 62, 1⟩, ⟨"para:2/abs:1", 1, ⟨"", .para, "7"⟩, "abs:1/nr:3/bst:b", 119, 8⟩, ⟨"para:2/abs:1", 1, ⟨"", .para, "9"⟩, "nr:3/bst:b", 144, 0⟩, ⟨"para:2/abs:1", 1, ⟨"", .para, "21"⟩, "", 65, 0⟩, ⟨"para:2/abs:1/nr:4", 1, ⟨"", .para, "31"⟩, "", 77, 0⟩, ⟨"para:2/abs:1/nr:7", 3, ⟨"", .para, "12"⟩, "abs:5", 3, 25⟩, ⟨"para:2/abs:1/nr:7", 3, ⟨"", .para, "12"⟩, "abs:6", 3, 26⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:6", 4, 4⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:3", 4, 2⟩, ⟨"para:3/abs:2", 0, ⟨"", .para, "13"⟩, "abs:5", 4, 4⟩, ⟨"para:3/abs:3", 4, ⟨"", .para, "3"⟩, "abs:1/nr:1/bst:c", 9, 4⟩, ⟨"para:4/abs:1/nr:1", 6, ⟨"", .para, "2"⟩, "", 1, 0⟩, ⟨"para:4/abs:1/nr:1", 2, ⟨"", .para, "2"⟩, "", 31, 0⟩, ⟨"para:4/abs:1/nr:2", 2, ⟨"", .para, "55"⟩, "", 82, 0⟩, ⟨"para:4/abs:2", 6, ⟨"", .para, "2"⟩, "", 1, 0⟩, ⟨"para:4/abs:3", 8, ⟨"", .para, "68"⟩, "abs:2/nr:1", 101, 2⟩, ⟨"art:3", 5, ⟨"", .anlage, "I"⟩, "", 45, 0⟩]
+theorem l_verwf_g.ext : check l_verwf_g.extTables l_verwf_g.extRefs = ⟨[], [("para:1/nr:1/bst:a", "sg", ⟨"", .para, "46"⟩, "abs:1/nr:2"), ("para:2/abs:1", "bbg_2009", ⟨"", .para, "9"⟩, "nr:3/bst:b"), ("para:3/abs:2", "bbesg", ⟨"", .para, "13"⟩, "abs:6"), ("para:3/abs:2", "bbesg", ⟨"", .para, "13"⟩, "abs:5"), ("para:4/abs:3", "svg_2025", ⟨"", .para, "68"⟩, "abs:2/nr:1")], [], []⟩ := by decide +kernel
 
 -- vfausbv: VfAusbV Verordnung über die Berufsausbildung zur Fachkraft für Veranstaltungstechnik
 theorem l_vfausbv.valid : Law.valid l_vfausbv = true := by decide +kernel

@@ -9,13 +9,7 @@ DeLaw.Gen.l_aeg.int,aeg,internal,para:6c,aeg,,para,6b,nr:1,1,6c,§§ 6a und 6b N
 DeLaw.Gen.l_aeg.int,aeg,internal,para:6c,aeg,,para,6b,nr:3,1,6c,§§ 6a und 6b Nr. 1 bis 3,unitMissing
 DeLaw.Gen.l_aeg.int,aeg,internal,para:6c,aeg,,para,6b,nr:4,1,6c,§ 6b Nr. 4,unitMissing
 DeLaw.Gen.l_aknv.int,aknv,internal,para:4/abs:1,aknv,,anlage,4,,4,4,Anlage 4,unitMissing
-DeLaw.Gen.l_aktuarv_2016.ext,aktuarv_2016,external,para:2/abs:1,vagewgdg_3,,art,16§2,,2,2,§ 336 VAG und des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_aktuarv_2016.ext,aktuarv_2016,external,para:2/abs:1/nr:1,vagewgdg_3,,art,16§2,,2,2,§ 336 VAG und des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_aktuarv_2016.ext,aktuarv_2016,external,para:2/abs:1/nr:2,vagewgdg_3,,art,16§2,,2,2,§ 336 VAG und des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_aktuarv_2016.ext,aktuarv_2016,external,para:4/abs:8,vagewgdg_3,,art,16§2,,4,4,§ 336 des Versicherungsaufsichtsgesetzes und des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_aktuarv_2016.ext,aktuarv_2016,external,para:5/abs:3,vagewgdg_3,,art,16§2,,5,5,§ 336 des Versicherungsaufsichtsgesetzes und des Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
 DeLaw.Gen.l_alg.ext,alg,external,para:36/abs:1,sgb_5,,para,44c,abs:1,40,36,§ 44c Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch,unitMissing
-DeLaw.Gen.l_amwarnv.int,amwarnv,internal,para:3,amwarnv,,para,2,,2,3,§ 2,unitMissing
 DeLaw.Gen.l_ao_1977.ext,ao_1977,external,para:31b/abs:3a,gwg_2017,,para,50c,,41,31b,§ 50c des Geldwäschegesetzes,unitMissing
 DeLaw.Gen.l_ao_1977.ext,ao_1977,external,para:31b/abs:3a,gwg_2017,,para,50c,,41,31b,§ 50c des Geldwäschegesetzes,unitMissing
 DeLaw.Gen.l_arbgg.ext,arbgg,external,para:83/abs:3,bbig_2005,,para,18a,,103,83,"§§ 177, 178 und 222 des Neunten Buches Sozialgesetzbuch, dem § 18a des Berufsbildungsgesetzes",unitMissing
@@ -26,14 +20,10 @@ DeLaw.Gen.l_aufag.ext,aufag,external,para:1/abs:1,sgb_5,,para,44c,abs:4,0,1,§ 4
 DeLaw.Gen.l_ausbberaufhv.ext,ausbberaufhv,external,para:3,bbig_2005,,para,112,,3,3,§ 112 des Berufsbildungsgesetzes,unitMissing
 DeLaw.Gen.l_ausglfog_1965.ext,ausglfog_1965,external,para:11/abs:2,uergg_2,,para,15,abs:2,10,11,§ 15 Abs. 2 des Zweiten Umstellungsergänzungsgesetzes,unitMissing
 DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:24,gkg_2004,,para,30a,abs:2,24,24,§ 30a Abs. 2 des Gerichtskostengesetzes,unitMissing
-DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:89/abs:2,cscgkosto,,para,26,,91,89,§ 26 der Kostenordnung,unitMissing
-DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:89/abs:2,cscgkosto,,para,24,abs:2,91,89,§ 24 Abs. 2 der Kostenordnung,unitMissing
-DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:89/abs:3,cscgkosto,,para,123,,91,89,§ 123 der Kostenordnung,unitMissing
 DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:99/abs:2,dmbilg,,para,73,,101,99,"§§ 47, 73 bis 75 des D-Markbilanzgesetzes",unitMissing
 DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:99/abs:2,dmbilg,,para,75,,101,99,"§§ 47, 73 bis 75 des D-Markbilanzgesetzes",unitMissing
 DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:99/abs:3,dmbilg,,para,73,,101,99,"§§ 47, 73 bis 75 des D-Markbilanzgesetzes",unitMissing
 DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:99/abs:3,dmbilg,,para,75,,101,99,"§§ 47, 73 bis 75 des D-Markbilanzgesetzes",unitMissing
-DeLaw.Gen.l_auslschuldabkag.ext,auslschuldabkag,external,para:108a/abs:1,cscgkosto,,para,26,abs:3,111,108a,§ 26 Abs. 3 der Kostenordnung,unitMissing
 DeLaw.Gen.l_awv_2013.ext,awv_2013,external,para:55a/abs:1/nr:24,s_fv_2026,,para,5a,,62,55a,"§§ 5a, 5b oder § 9a der Sicherheitsüberprüfungsfeststellungsverordnung",unitMissing
 DeLaw.Gen.l_awv_2013.ext,awv_2013,external,para:55a/abs:1/nr:24,s_fv_2026,,para,5b,,62,55a,"§§ 5a, 5b oder § 9a der Sicherheitsüberprüfungsfeststellungsverordnung",unitMissing
 DeLaw.Gen.l_awv_2013.ext,awv_2013,external,para:55a/abs:1/nr:24,s_fv_2026,,para,9a,,62,55a,"§§ 5a, 5b oder § 9a der Sicherheitsüberprüfungsfeststellungsverordnung",unitMissing
@@ -70,24 +60,9 @@ DeLaw.Gen.l_beamt_besr_ndg_5.ext,beamt_besr_ndg_5,external,art:X/abs:3,svg_2025,
 DeLaw.Gen.l_beamt_besr_ndg_5.ext,beamt_besr_ndg_5,external,art:X/abs:3,svg_2025,,para,55b,abs:3,0,X,§ 56 des Beamtenversorgungsgesetzes und § 55b Abs. 3 Satz 4 des Soldatenversorgungsgesetzes,unitMissing
 DeLaw.Gen.l_beamtstg.ext,beamtstg,external,para:63/abs:4,brrg,,para,8,,64,63,§ 8 des Beamtenrechtsrahmengesetzes,unitMissing
 DeLaw.Gen.l_beamtvg.ext,beamtvg,external,para:88/abs:1,bbg_2009,,para,152,,114,88,§ 152 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:6,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:1,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:1,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:10,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:12,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:8,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:1,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:1,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:10,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:7,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:5,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
-DeLaw.Gen.l_berversv_2017.ext,berversv_2017,external,anlage:2/nr:5,vagewgdg_3,,art,16§2,,35,2,Artikels 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
 DeLaw.Gen.l_bes_v2bek_1993_06_02.int,bes_v2bek_1993-06-02,internal,anlage:II A,bes_v2bek_1993-06-02,,anlage,IV,,2,II A,Anlage IV,resolved
 DeLaw.Gen.l_bes_v2bek_1993_06_02.int,bes_v2bek_1993-06-02,internal,anlage:III A,bes_v2bek_1993-06-02,,anlage,IV,,7,III A,Anlage IV,resolved
 DeLaw.Gen.l_bes_v2bek_1993_06_02.int,bes_v2bek_1993-06-02,internal,anlage:IV A,bes_v2bek_1993-06-02,,anlage,IV,,10,IV A,Anlage IV,resolved
-DeLaw.Gen.l_besvng_1.int,besvng_1,internal,art:VII/nr:4,besvng_1,,para,3,,37,VII,"§ 3, Artikel II §§ 1 bis 3 und Abschnitt 2",unitMissing
-DeLaw.Gen.l_besvng_1.int,besvng_1,internal,art:VII/nr:4,besvng_1,,para,13,,37,VII,§ 13,unitMissing
-DeLaw.Gen.l_besvng_1.int,besvng_1,internal,art:VII/nr:6,besvng_1,,para,56,,37,VII,§ 56,unitMissing
 DeLaw.Gen.l_besvng_1.ext,besvng_1,external,Art IV|para:2/abs:2,bbesg,,anlage,VII,,13,2,Anlage VII des Bundesbesoldungsgesetzes,unitMissing
 DeLaw.Gen.l_besvng_1.ext,besvng_1,external,Art IV|para:2/abs:2,bbesg,,anlage,VII,,13,2,Anlage VII des Bundesbesoldungsgesetzes,unitMissing
 DeLaw.Gen.l_besvng_1.ext,besvng_1,external,Art IV|para:3,bbesg,,para,48a,abs:3,14,3,§ 48a Abs. 3 Satz 2 des Bundesbesoldungsgesetzes,unitMissing
@@ -108,23 +83,16 @@ DeLaw.Gen.l_bgbeg.ext,bgbeg,external,Art 229|para:2,bgb,,para,361b,,190,2,"§§ 
 DeLaw.Gen.l_bgbeg.ext,bgbeg,external,Art 229|para:2,bgb,,para,676h,,190,2,"§§ 241a, 361a, 361b, 661a und 676h des Bürgerlichen Gesetzbuchs",unitMissing
 DeLaw.Gen.l_bgbeg.ext,bgbeg,external,Art 229|para:21/abs:4,bgb,,para,899a,,209,21,§ 899a des Bürgerlichen Gesetzbuchs und § 47 Absatz 2 der Grundbuchordnung,unitMissing
 DeLaw.Gen.l_bgbeg.ext,bgbeg,external,Art 232|para:8,bgb,,para,609a,,281,8,§ 609a des Bürgerlichen Gesetzbuchs,unitMissing
-DeLaw.Gen.l_bgbeg.ext,bgbeg,external,Art 234|para:4/abs:3,cscgkosto,,para,137,nr:2,307,4,§ 137 Nr. 2 der Kostenordnung,unitMissing
 DeLaw.Gen.l_bgbeg.ext,bgbeg,external,Art 234|para:12,bgb,,para,1740e,abs:1,315,12,§ 1740e Abs. 1 Satz 1 des Bürgerlichen Gesetzbuchs,unitMissing
 DeLaw.Gen.l_bgbeg.ext,bgbeg,external,Art 234|para:14/abs:3,bgb,,para,1791b,,317,14,"§§ 1791b, 1897 Satz 1 des Bürgerlichen Gesetzbuchs",unitMissing
 DeLaw.Gen.l_bimschg.ext,bimschg,external,para:37g,biokraft-nachv_2021,,para,64,,65,37g,§ 64 der Biokraftstoff-Nachhaltigkeitsverordnung,unitMissing
 DeLaw.Gen.l_bimschv_1_2010.ext,bimschv_1_2010,external,para:27,schfhwg,,para,48,,28,27,§ 48 Satz 1 des Schornsteinfeger-Handwerksgesetzes,unitMissing
-DeLaw.Gen.l_binschpersv.ext,binschpersv,external,para:119/abs:2/nr:1,binschuo_2018,,para,7.02,nr:2,120,119,§ 7.02 Nummer 2 und § 7.03 Nummer 2 der Binnenschiffsuntersuchungsordnung,unitMissing
-DeLaw.Gen.l_binschpersv.ext,binschpersv,external,para:119/abs:2/nr:1,binschuo_2018,,para,7.03,nr:2,120,119,§ 7.02 Nummer 2 und § 7.03 Nummer 2 der Binnenschiffsuntersuchungsordnung,unitMissing
-DeLaw.Gen.l_binschpersv.ext,binschpersv,external,para:119/abs:4/nr:1,binschuo_2018,,para,7.03,nr:2,120,119,§ 7.03 Nummer 2 der Binnenschiffsuntersuchungsordnung,unitMissing
 DeLaw.Gen.l_binschuo_2018.int,binschuo_2018,internal,para:19/abs:3,binschuo_2018,,para,10.05,,19,19,§ 10.05,unitMissing
 DeLaw.Gen.l_binschuo_2018.int,binschuo_2018,internal,para:20/abs:2/nr:1/bst:d,binschuo_2018,,para,1.21,,20,20,§ 1.21,unitMissing
 DeLaw.Gen.l_binschuo_2018.int,binschuo_2018,internal,anhang,binschuo_2018,,para,7.01,nr:4,50,IX,§ 7.01 Nummer 4,unitMissing
 DeLaw.Gen.l_bkadv.ext,bkadv,external,para:5/abs:2/nr:3,bdsg_2018,,para,4a,,4,5,§ 4a des Bundesdatenschutzgesetzes,unitMissing
 DeLaw.Gen.l_bkadv.ext,bkadv,external,para:5/abs:6/nr:4,bdsg_2018,,para,4a,,4,5,§ 4a des Bundesdatenschutzgesetzes,unitMissing
 DeLaw.Gen.l_blg.ext,blg,external,para:47/nr:1,vwzg_2005,,para,15,,47,47,§ 15 des Verwaltungszustellungsgesetzes,unitMissing
-DeLaw.Gen.l_bmaszustano.ext,bmaszustano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bmaszustano.ext,bmaszustano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bmfzversano.ext,bmfzversano,external,other,bbg_2009,,para,155,abs:1,0,,§ 155 Abs. 1 Satz 2 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bmg.ext,bmg,external,para:3/abs:2/nr:5,stag,,para,40b,,3,3,§ 4 Absatz 3 oder § 40b des Staatsangehörigkeitsgesetzes,unitMissing
 DeLaw.Gen.l_bmibgebv.ext,bmibgebv,external,anlage,bpolg,,para,22a,,6,,§ 22a BPolG,unitMissing
 DeLaw.Gen.l_bmibgebv.ext,bmibgebv,external,anlage,bpolg,,para,22a,abs:1,6,,§ 22a Absatz 1 BPolG,unitMissing
@@ -132,28 +100,16 @@ DeLaw.Gen.l_bmibgebv.ext,bmibgebv,external,anlage,bsig_2025,,para,9c,abs:5,6,,§
 DeLaw.Gen.l_bmibgebv.ext,bmibgebv,external,anlage,bsig_2025,,para,8a,abs:2,6,,§ 8a Absatz 2 BSIG,unitMissing
 DeLaw.Gen.l_bmibgebv.ext,bmibgebv,external,anlage,bsig_2025,,para,8a,abs:3,6,,§ 8a Absatz 3 Satz 4 BSIG,unitMissing
 DeLaw.Gen.l_bmibgebv.ext,bmibgebv,external,anlage,bsig_2025,,para,5b,,6,,§ 5b BSIG,unitMissing
-DeLaw.Gen.l_bminfsfjwid_bvtrano_2003.ext,bminfsfjwid_bvtrano_2003,external,other,bbg_2009,,para,174,abs:3,2,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bming.ext,bming,external,para:11/abs:4,bbg_2009,,para,83a,,14,11,§ 83a des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bming.ext,bming,external,para:11/abs:4,bbg_2009,,para,87a,,14,11,§ 87a des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bming.ext,bming,external,para:20/abs:4,bbg_2009,,para,160b,,24,20,§ 160b des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bmingsbrano.ext,bmingsbrano,external,other/nr:1,bbg_2009,,para,174,abs:3,0,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bmingszustano.ext,bmingszustano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bmingszustano.ext,bmingszustano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bmingzustano.ext,bmingzustano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bmingzustano.ext,bmingzustano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bminubhvzustano.ext,bminubhvzustano,external,other,bbg_2009,,para,87a,,0,,§ 87a des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bminuwidano_2004.ext,bminuwidano_2004,external,other,bbg_2009,,para,87a,,0,,§ 87a des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bminuwidano_2004.ext,bminuwidano_2004,external,other,bbg_2009,,para,172,,1,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bminuwidano_2004.ext,bminuwidano_2004,external,other,bbg_2009,,para,174,abs:3,2,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bminuwidano_2005.ext,bminuwidano_2005,external,other,bbg_2009,,para,87a,,0,,§ 87a des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bminuwidano_2005.ext,bminuwidano_2005,external,other,bbg_2009,,para,172,,1,,§ 172 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bminuwidano_2005.ext,bminuwidano_2005,external,other,bbg_2009,,para,174,abs:3,2,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bminuwidano_2007.ext,bminuwidano_2007,external,other/abs:1,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bminuwidano_2007.ext,bminuwidano_2007,external,other/abs:1,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bmptbeamtrano.ext,bmptbeamtrano,external,other/nr:5,bbg_2009,,para,69a,abs:3,0,,§ 69a Abs. 3 Bundesbeamtengesetz,unitMissing
-DeLaw.Gen.l_bmptwid_bvtrano.ext,bmptwid_bvtrano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bmpwid_bvtrano_1979.ext,bmpwid_bvtrano_1979,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bmvgzversano.ext,bmvgzversano,external,other,bbg_2009,,para,155,abs:1,0,,§ 155 Abs. 1 Satz 2 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bmvgzversano.ext,bmvgzversano,external,other/nr:2,bbg_2009,,para,116a,,0,,"§§ 115, 116 und 116a BBG",unitMissing
 DeLaw.Gen.l_bmvgzversano.ext,bmvgzversano,external,other/nr:1,bbg_2009,,para,150,,1,,§ 150 BBG,unitMissing
 DeLaw.Gen.l_bmvgzversano.ext,bmvgzversano,external,other/nr:1,bbg_2009,,para,150,nr:1,1,,Nummer 1,unitMissing
@@ -164,8 +120,6 @@ DeLaw.Gen.l_bmvi_ws_bgebv.ext,bmvi-ws-bgebv,external,anlage,sug,,para,50,abs:4,6
 DeLaw.Gen.l_bmvi_ws_bgebv.ext,bmvi-ws-bgebv,external,anlage,seelotg,,para,9a,abs:4,6,,§ 9a Absatz 4 Satz 1 SeeLG,unitMissing
 DeLaw.Gen.l_bnatschg_2009.ext,bnatschg_2009,external,para:26/abs:3,windbg,,anlage,1,,26,26,Anlage 1 Spalte 2 des Windenergieflächenbedarfsgesetzes,unitMissing
 DeLaw.Gen.l_bnatschg_2009.ext,bnatschg_2009,external,para:45b/abs:8/nr:2,windbg,,anlage,1,,54,45b,Anlage 1 Spalte 2 des Windenergieflächenbedarfsgesetzes,unitMissing
-DeLaw.Gen.l_bpolrzustano.ext,bpolrzustano,external,other,bbg_2009,,para,172,,1,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bpr_spatgerkldgano.ext,bpr_spatgerkldgano,external,art:1,bbg_2009,,para,189,abs:1,0,1,§ 189 Abs. 1 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_brennausbv.ext,brennausbv,external,para:11,bbig_2005,,para,112,,11,11,§ 112 des Berufsbildungsgesetzes,unitMissing
 DeLaw.Gen.l_brrg.int,brrg,internal,para:122/abs:1,brrg,,para,13,,12,122,§ 13,unitMissing
 DeLaw.Gen.l_brrg.int,brrg,internal,para:123/abs:1,brrg,,para,17,,13,123,§§ 17 und 18,unitMissing
@@ -182,19 +136,12 @@ DeLaw.Gen.l_bsgav.ext,bsgav,external,para:24/abs:5,vag_2016,,para,121h,,25,24,"�
 DeLaw.Gen.l_bsgav.ext,bsgav,external,para:24/abs:5,vag_2016,,para,121i,,25,24,"§§ 106, 110a, 121h oder 121i des Versicherungsaufsichtsgesetzes",unitMissing
 DeLaw.Gen.l_bsgav.ext,bsgav,external,para:24/abs:6,vag_2016,,para,13b,abs:1/nr:3,25,24,§ 13b Absatz 1 Satz 1 Nummer 3 des Versicherungsaufsichtsgesetzes,unitMissing
 DeLaw.Gen.l_bsgav.ext,bsgav,external,para:29/nr:2,vag_2016,,para,121g,,30,29,§ 121g des Versicherungsaufsichtsgesetzes,unitMissing
-DeLaw.Gen.l_bsgwidano.ext,bsgwidano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bsgwidano.ext,bsgwidano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bsi_itsikv.ext,bsi-itsikv,external,para:1,bsig_2025,,para,9c,abs:1,1,1,§ 9c Absatz 1 Satz 1 des BSI-Gesetzes,unitMissing
 DeLaw.Gen.l_bstv.ext,bstv,external,para:1/abs:2/nr:3,aentg_2009,,para,23a,abs:1,1,1,§ 23a Absatz 1 des Arbeitnehmer-Entsendegesetzes,unitMissing
 DeLaw.Gen.l_bt_o.int,bt_o,internal,para:16a,bt_o,,para,17,,23,16a,§ 17,unitMissing
-DeLaw.Gen.l_btgo2025anl_6.ext,btgo2025anl_6,external,other/abs:7,btbrggo,,para,47,abs:3,0,,§ 47 Absatz 3 und 5 Satz 2 der Gemeinsamen Geschäftsordnung,unitMissing
-DeLaw.Gen.l_btgo2025anl_6.ext,btgo2025anl_6,external,other/abs:7,btbrggo,,para,47,abs:5,0,,§ 47 Absatz 3 und 5 Satz 2 der Gemeinsamen Geschäftsordnung,unitMissing
-DeLaw.Gen.l_bvarkano.ext,bvarkano,external,other,bbg_2009,,para,172,,0,,§§ 172 und 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_bvarkano.ext,bvarkano,external,other,bbg_2009,,para,174,abs:3,0,,§§ 172 und 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bvertrbmbano.ext,bvertrbmbano,external,other/nr:2,bbg_2009,,para,174,,0,,§ 174 des Bundesbeamtengesetzes und § 126 Abs. 3 des Beamtenrechtsrahmengesetzes,unitMissing
 DeLaw.Gen.l_bwhfv.ext,bwhfv,external,para:28/abs:2,svg_2025,,para,81a,,30,28,§§ 81a bis 81e des Soldatenversorgungsgesetzes,unitMissing
 DeLaw.Gen.l_bwhfv.ext,bwhfv,external,para:28/abs:2,svg_2025,,para,81e,,30,28,§§ 81a bis 81e des Soldatenversorgungsgesetzes,unitMissing
-DeLaw.Gen.l_bzgazustano.ext,bzgazustano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_bzgazustano.ext,bzgazustano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_chirurgmausbv.ext,chirurgmausbv,external,para:12,hwo,,para,128,,12,12,§ 128 der Handwerksordnung,unitMissing
 DeLaw.Gen.l_d_ngmprobv.ext,d_ngmprobv,external,para:10/abs:1/nr:5,d_mv_2012,,anlage,3,,9,10,Anlage 3 der Düngemittelverordnung,unitMissing
@@ -205,8 +152,6 @@ DeLaw.Gen.l_dbbeamtrano_1976.ext,dbbeamtrano_1976,external,other/nr:1/bst:f,bbah
 DeLaw.Gen.l_dbbeamtrano_1976.ext,dbbeamtrano_1976,external,other/nr:1,bbg_2009,,para,155,abs:1,4,,§ 155 Abs. 1 Satz 2 BBG,unitMissing
 DeLaw.Gen.l_dbpbeamtrano_1985.ext,dbpbeamtrano_1985,external,other/nr:3.3,bbg_2009,,para,69a,abs:3,2,,§ 69a Abs. 3 Bundesbeamtengesetz,unitMissing
 DeLaw.Gen.l_dbpdirbeamtrano.ext,dbpdirbeamtrano,external,other/nr:3.3,bbg_2009,,para,69a,abs:3,0,,§ 69a Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_dbpdirwid_bvtrano.ext,dbpdirwid_bvtrano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_defbek.ext,defbek,external,other,wwsug,,art,31§5,abs:7,0,,"Artikels 31 § 5 Abs. 7 des Gesetzes zu dem Vertrag vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik",unitMissing
 DeLaw.Gen.l_delegationsano_bev.ext,delegationsano_bev,external,other/nr:4,bbg_2009,,para,69a,abs:1,1,,§ 69a Abs. 1 und 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_delegationsano_bev.ext,delegationsano_bev,external,other/nr:4,bbg_2009,,para,69a,abs:3,1,,§ 69a Abs. 1 und 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_delegationsano_bev.ext,delegationsano_bev,external,other/nr:2,brkg_2005,,para,18,,4,,§ 18 des Bundesreisekostengesetzes,unitMissing
@@ -214,7 +159,6 @@ DeLaw.Gen.l_delegationsano_bev.ext,delegationsano_bev,external,other,bbg_2009,,p
 DeLaw.Gen.l_delegationsano_bev.ext,delegationsano_bev,external,other,bbg_2009,,para,174,abs:3,8,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_destausbv.ext,destausbv,external,para:11,bbig_2005,,para,112,,11,11,§ 112 des Berufsbildungsgesetzes,unitMissing
 DeLaw.Gen.l_dhmg.ext,dhmg,external,para:12/abs:4,bbg_2009,,para,187,,11,12,§ 187 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_dimdizustano.ext,dimdizustano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_dimdizustano.ext,dimdizustano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_drechslausbv.ext,drechslausbv,external,para:11,hwo,,para,128,,11,11,§ 128 der Handwerksordnung,unitMissing
 DeLaw.Gen.l_ebabgebv.ext,ebabgebv,external,anlage,schl_rmschg_2024,,para,10,abs:1,6,,§ 10 Absatz 1 bis 3 SchlärmschG,unitMissing
@@ -237,7 +181,6 @@ DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,564b,abs:4,69,I Kap III B II,§ 564b Abs. 4 Satz 1 des Bürgerlichen Gesetzbuchs,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,564a,abs:2,69,I Kap III B II,"§ 556a Abs. 2, 3, 5 bis 7 und § 564a Abs. 2 des Bürgerlichen Gesetzbuchs sowie § 93b Abs. 1 bis 3, § 308a Abs. 1 Satz 1 und § 708 Nr. 7 der Zivilprozeßordnung, § 16 Abs. 3 und 4 des Gerichtskostengesetzes",unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,609a,,69,I Kap III B II,§ 609a des Bürgerlichen Gesetzbuchs,unitMissing
-DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,cscgkosto,,para,137,nr:2,69,I Kap III B II,§ 137 Nr. 2 der Kostenordnung,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1740e,abs:1,69,I Kap III B II,§ 1740e Abs. 1 Satz 1 des Bürgerlichen Gesetzbuchs,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1791b,,69,I Kap III B II,"§§ 1791b, 1897 Satz 1 des Bürgerlichen Gesetzbuchs",unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:1,bgb,,para,1934a,,69,I Kap III B II,"§§ 1934a bis 1934e, 2338a des Bürgerlichen Gesetzbuchs",unitMissing
@@ -247,15 +190,11 @@ DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:2,bgb,,para,
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:2/nr:1,bgb,,para,1587a,,69,I Kap III B II,§ 1587a des Bürgerlichen Gesetzbuchs,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:2/nr:2,bgb,,para,1587l,,69,I Kap III B II,§ 1587l des Bürgerlichen Gesetzbuchs,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap III B II/nr:2/nr:3,bgb,,para,1587g,,69,I Kap III B II,§ 1587g des Bürgerlichen Gesetzbuchs,unitMissing
-DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II,vstrg,,art,10§3,,83,I Kap IV B II,Artikel 10 § 3 des Vermögensteuerreformgesetzes,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap IV B II,erbstrg,,art,10§3,,83,I Kap IV B II,Artikel 10 § 3 des Gesetzes zur Reform des Erbschaftsteuer- und Schenkungsteuerrechts,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap VIII K I/nr:2,hstruktg,,art,2§2,abs:3,133,I Kap VIII K I,Artikel 2 § 2 Abs. 3 des Gesetzes zur Verbesserung der Haushaltsstruktur,unitMissing
-DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap XI G II/nr:1/bst:c/nr:1,st_ndg_1966,,art,8§1,,165,I Kap XI G II,Artikels 8 § 1 des Steueränderungsgesetzes 1966,unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:I Kap XIX B III/nr:5/bst:d,svg_2025,,para,94c,,201,I Kap XIX B III,"§ 86 des Beamtenversorgungsgesetzes sowie der §§ 64, 67 bis 79, 91, 94 bis 94c und des § 97 des Soldatenversorgungsgesetzes",unitMissing
 DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:II Kap III C II,stgb,,para,191a,,222,II Kap III C II,§ 191a des Strafgesetzbuches,unitMissing
-DeLaw.Gen.l_einigvtr.ext,einigvtr,external,anlage:II Kap III D I/abs:3,wwsuvtr,,art,8§5,,224,II Kap III D I,"Artikel 8 § 5 des Vertrages über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik",unitMissing
 DeLaw.Gen.l_elekzeugnv.ext,elekzeugnv,external,para:2,bbig_2005,,para,112,,2,2,§ 112 des Berufsbildungsgesetzes,unitMissing
-DeLaw.Gen.l_emsschev.ext,emsschev,external,para:7/abs:3,binschuo_2018,,para,6.06,,7,7,§ 6.06 der Binnenschiffsuntersuchungsordnung,unitMissing
 DeLaw.Gen.l_emsschev.ext,emsschev,external,para:14/abs:2/nr:6,schsv_1998,,para,21,,14,14,§ 21 Satz 1 der Schiffssicherheitsverordnung,unitMissing
 DeLaw.Gen.l_emsschev.ext,emsschev,external,para:14/abs:2/nr:7,schsv_1998,,para,21,,14,14,§ 21 Satz 1 der Schiffssicherheitsverordnung,unitMissing
 DeLaw.Gen.l_ensig_1975.ext,ensig_1975,external,para:29/abs:7,fmstfg,,para,31,,36,29,§§ 29 bis 31 des Stabilisierungsfondsgesetzes,unitMissing
@@ -317,7 +256,6 @@ DeLaw.Gen.l_gpatg.ext,gpatg,external,art:12/abs:4,patg,,para,11a,abs:2,6,12,"§ 
 DeLaw.Gen.l_gpatg.ext,gpatg,external,art:12/abs:4,patg,,para,12a,,6,12,"§ 4 Abs. 3, § 5 Satz 3 bis 5, § 11a Abs. 2, die §§ 12a, 15 Abs. 1 Satz 2, die §§ 18, 30 bis 36 Abs. 1 Satz 1 des Patentgesetzes",unitMissing
 DeLaw.Gen.l_gpatg.ext,gpatg,external,art:14,patg,,para,28b,,8,14,§ 28b des Patentgesetzes,unitMissing
 DeLaw.Gen.l_gr_ndstvtr_bb_mv.int,gr_ndstvtr_bb_mv,internal,art:1/abs:4,gr_ndstvtr_bb_mv,,anlage,1,,1,1,Anlage 1,unitMissing
-DeLaw.Gen.l_gwb.ext,gwb,external,para:123/abs:1/nr:9,intbestg,,art,2§2,,176,123,Artikel 2 § 2 des Gesetzes zur Bekämpfung internationaler Bestechung,unitMissing
 DeLaw.Gen.l_gwb.ext,gwb,external,para:187/abs:9,khentgg,,para,32e,,241,187,§§ 32e und 21 Absatz 3 Satz 8 des Krankenhausentgeltgesetzes,unitMissing
 DeLaw.Gen.l_hauslg.ext,hauslg,external,para:17/abs:2,gewo,,para,56d,,16,17,§ 56d und § 42b Abs. 4 der Gewerbeordnung,unitMissing
 DeLaw.Gen.l_hgbeg.ext,hgbeg,external,art:63,hgb,,para,905,,54,63,§ 905 des Handelsgesetzbuchs,unitMissing
@@ -342,14 +280,6 @@ DeLaw.Gen.l_kapr_fbv.ext,kapr_fbv,external,para:23/abs:2/nr:9,wphg,,para,34a,,25
 DeLaw.Gen.l_kapr_fbv.ext,kapr_fbv,external,para:23/abs:2/nr:9/bst:b,wphg,,para,34a,,25,23,§ 34a des Wertpapierhandelsgesetzes,unitMissing
 DeLaw.Gen.l_kartringfv_2001.ext,kartringfv_2001,external,para:13/abs:3,pflbeschv,,para,14a,,13,13,§ 14a der Pflanzenbeschauverordnung,unitMissing
 DeLaw.Gen.l_kinvferrg.ext,kinvferrg,external,anlage,begleitg,,art,6,,9,,Artikel 6 des Begleitgesetzes,unitMissing
-DeLaw.Gen.l_kredinstndlaufhg.ext,kredinstndlaufhg,external,para:3/abs:3,cscgkosto,,para,52,,2,3,"§§ 52, 53 der Kostenordnung",unitMissing
-DeLaw.Gen.l_kredinstndlaufhg.ext,kredinstndlaufhg,external,para:3/abs:3,cscgkosto,,para,53,,2,3,"§§ 52, 53 der Kostenordnung",unitMissing
-DeLaw.Gen.l_kredinstndlaufhg.ext,kredinstndlaufhg,external,para:3/abs:4,cscgkosto,,para,26,abs:3,2,3,"§ 26 Abs. 3, § 72 der Kostenordnung",unitMissing
-DeLaw.Gen.l_kredinstndlaufhg.ext,kredinstndlaufhg,external,para:3/abs:4,cscgkosto,,para,72,,2,3,"§ 26 Abs. 3, § 72 der Kostenordnung",unitMissing
-DeLaw.Gen.l_kredinstndlg.ext,kredinstndlg,external,para:12/abs:3,cscgkosto,,para,52,,8,12,"§§ 52, 53 der Kostenordnung",unitMissing
-DeLaw.Gen.l_kredinstndlg.ext,kredinstndlg,external,para:12/abs:3,cscgkosto,,para,53,,8,12,"§§ 52, 53 der Kostenordnung",unitMissing
-DeLaw.Gen.l_kredinstndlg.ext,kredinstndlg,external,para:12/abs:4,cscgkosto,,para,26,abs:3,8,12,"§ 26 Abs. 3, § 72 der Kostenordnung",unitMissing
-DeLaw.Gen.l_kredinstndlg.ext,kredinstndlg,external,para:12/abs:4,cscgkosto,,para,72,,8,12,"§ 26 Abs. 3, § 72 der Kostenordnung",unitMissing
 DeLaw.Gen.l_kredwg.ext,kredwg,external,para:64g/abs:2/nr:3,vag_2016,,para,10a,,225,64g,"§§ 10, 10a, 53c und 104g des Versicherungsaufsichtsgesetzes",unitMissing
 DeLaw.Gen.l_kredwg.ext,kredwg,external,para:64g/abs:2/nr:3,vag_2016,,para,53c,,225,64g,"§§ 10, 10a, 53c und 104g des Versicherungsaufsichtsgesetzes",unitMissing
 DeLaw.Gen.l_kredwg.ext,kredwg,external,para:64g/abs:2/nr:3,vag_2016,,para,104g,,225,64g,"§§ 10, 10a, 53c und 104g des Versicherungsaufsichtsgesetzes",unitMissing
@@ -367,18 +297,14 @@ DeLaw.Gen.l_lbprzgleichstv.ext,lbprzgleichstv,external,para:2,bbig_2005,,para,11
 DeLaw.Gen.l_leichtflbausbv.ext,leichtflbausbv,external,para:12,bbig_2005,,para,112,,12,12,§ 112 des Berufsbildungsgesetzes,unitMissing
 DeLaw.Gen.l_leuchtrausbv.ext,leuchtrausbv,external,para:11,bbig_2005,,para,112,,11,11,§ 112 des Berufsbildungsgesetzes,unitMissing
 DeLaw.Gen.l_lhauswausbstv.ext,lhauswausbstv,external,para:4,bbig_2005,,para,112,,4,4,§ 112 des Berufsbildungsgesetzes,unitMissing
-DeLaw.Gen.l_lobbyrg.ext,lobbyrg,external,para:6/abs:3,btbrggo,,para,47,,6,6,§ 47 der Gemeinsamen Geschäftsordnung,unitMissing
 DeLaw.Gen.l_luftpersvdv_2.ext,luftpersvdv_2,external,para:5,luftpersv,,para,3a,,6,5,§ 3a LuftPersV,unitMissing
 DeLaw.Gen.l_luftpersvdv_2.ext,luftpersvdv_2,external,para:6,luftpersv,,para,3b,,7,6,§ 3b LuftPersV,unitMissing
 DeLaw.Gen.l_luftpersvdv_2.ext,luftpersvdv_2,external,anlage:2B,luftpersv,,para,3a,,29,2B,§§ 3a und 40a LuftPersV,unitMissing
 DeLaw.Gen.l_luftpersvdv_2.ext,luftpersvdv_2,external,anlage:3B,luftpersv,,para,3b,,31,3B,§ 3b LuftPersV,unitMissing
 DeLaw.Gen.l_luftr_ndv_2001.ext,luftr_ndv_2001,external,art:4/abs:3,luftgerpv_2013,,para,10a,,2,4,§ 10a der Verordnung zur Prüfung von Luftfahrtgerät,unitMissing
-DeLaw.Gen.l_m_nz10dmbek_2001_07.ext,m_nz10dmbek_2001-07,external,other,gg,,art,I,,0,,Artikel I des Grundgesetzes,unitMissing
 DeLaw.Gen.l_madg_2026.int,madg_2026,internal,para:57/abs:2,madg_2026,,para,4a,,57,57,§ 4a des MAD-Gesetzes,unitMissing
 DeLaw.Gen.l_markeng.ext,markeng,external,para:94/abs:1/nr:2,patanwo,,para,177,,107,94,§ 177 der Patentanwaltsordnung,unitMissing
-DeLaw.Gen.l_mindzv_2016.ext,mindzv_2016,external,para:2/nr:2/bst:a/dbst:aa,vagewgdg_3,,art,16§2,,2,2,Artikel 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG,unitMissing
 DeLaw.Gen.l_moselschpv_1997.int,moselschpv_1997,internal,anlage:13,moselschpv_1997,,art,28.04,nr:2/bst:c,166,13,"Artikel 28.04 Nummer 2 Buchstabe c MoselSchPV, § 8.01 Nummer 3 und 6",unitMissing
-DeLaw.Gen.l_mvzafwog.ext,mvzafwog,external,para:5,wobindg,,para,16a,abs:1,6,5,§ 16a Abs. 1 des Wohnungsbindungsgesetzes,unitMissing
 DeLaw.Gen.l_natsgmelbev.ext,natsgmelbev,external,para:5/abs:2/nr:15,bnatschg_2009,,para,20c,,5,5,§ 20c des Bundesnaturschutzgesetzes,unitMissing
 DeLaw.Gen.l_natsgmelbev.ext,natsgmelbev,external,para:5/abs:3/nr:9,bnatschg_2009,,para,20c,,5,5,§ 20c des Bundesnaturschutzgesetzes,unitMissing
 DeLaw.Gen.l_natsgrh_nv.ext,natsgrh_nv,external,para:5/abs:2/nr:4,bnatschg_2009,,para,20c,,5,5,§ 20c des Bundesnaturschutzgesetzes,unitMissing
@@ -397,11 +323,8 @@ DeLaw.Gen.l_pkdbsa.ext,pkdbsa,external,para:20b,bgb,,para,1587b,abs:2,26,20b,§ 
 DeLaw.Gen.l_pkdbsa.ext,pkdbsa,external,para:29g,bgb,,para,1587b,abs:2,49,29g,§ 1587b Abs. 2 BGB,unitMissing
 DeLaw.Gen.l_pkdbsa.ext,pkdbsa,external,para:48/abs:2/nr:9,vag_2016,,para,11a,,85,48,§ 11a VAG,unitMissing
 DeLaw.Gen.l_pkdbsa.ext,pkdbsa,external,other,bgb,,para,1587b,abs:2,109,,§ 1587b Abs. 2 BGB,unitMissing
-DeLaw.Gen.l_postdienstbeihazano.ext,postdienstbeihazano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_postdienstbeihazano.ext,postdienstbeihazano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_postdienstbrano.ext,postdienstbrano,external,other/nr:3.3,bbg_2009,,para,69a,abs:3,0,,§ 69a Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_postszv.ext,postszv,external,para:1,bbesg,,para,72a,abs:1,1,1,§ 6 Absatz 1 und § 72a Absatz 1 des Bundesbesoldungsgesetzes,unitMissing
-DeLaw.Gen.l_postumwg.ext,postumwg,external,para:10/abs:2,cscgkosto,,para,144,,10,10,§ 144 der Kostenordnung,unitMissing
 DeLaw.Gen.l_prfgzfrankrv.ext,prfgzfrankrv,external,para:2,bbig_2005,,para,112,,2,2,§ 112 des Berufsbildungsgesetzes,unitMissing
 DeLaw.Gen.l_przbrgleichstv.ext,przbrgleichstv,external,para:2,bbig_2005,,para,112,,2,2,§ 112 des Berufsbildungsgesetzes,unitMissing
 DeLaw.Gen.l_ptbbgebv.ext,ptbbgebv,external,anlage:1,beschg,,anlage,2,,5,1,Anlage 2 Abschnitt 4 Beschussgesetz,unitMissing
@@ -413,14 +336,10 @@ DeLaw.Gen.l_r_g.int,r_g,internal,art:42/abs:4,r_g,,para,1159,,49,42,"§§ 1151, 
 DeLaw.Gen.l_r_g.int,r_g,internal,art:42/abs:4,r_g,,para,1160,,49,42,"§§ 1151, 1154 Abs. 4 Satz 3, § 1156 Abs. 4, §§ 1157, 1159 und 1160, Artikel 35 Abs. 1 Nr. 1 sowie Artikel 37 Nr. 1",unitMissing
 DeLaw.Gen.l_rdfunkg_ndg_1.int,rdfunkg_ndg_1,internal,art:3/abs:2,rdfunkg_ndg_1,,para,3,abs:2,3,3,§ 3 Abs. 2 und § 7 Abs. 2 dieses Gesetzes,unitMissing
 DeLaw.Gen.l_rdfunkg_ndg_1.int,rdfunkg_ndg_1,internal,art:3/abs:2,rdfunkg_ndg_1,,para,7,abs:2,3,3,§ 3 Abs. 2 und § 7 Abs. 2 dieses Gesetzes,unitMissing
-DeLaw.Gen.l_rfbv.ext,rfbv,external,para:2/nr:3/bst:a/dbst:aa,vagewgdg_3,,art,16§2,,2,2,Artikel 16 § 2 Satz 2 des Dritten Gesetzes zur Durchführung versicherungsrechtlicher Richtlinien des Rates der Europäischen Gemeinschaften,unitMissing
 DeLaw.Gen.l_rheinschpersev.ext,rheinschpersev,external,art:3/abs:9/nr:1,binschuo_2018,,para,2.19,,3,3,§ 2.19 der Binnenschiffsuntersuchungsordnung,unitMissing
 DeLaw.Gen.l_rheinschpersv.int,rheinschpersv,internal,para:1.01/nr:33,rheinschpersv,,anlage,5,,1,1.01,Anlage 5,unitMissing
 DeLaw.Gen.l_rheinschpersv.int,rheinschpersv,internal,para:3.13/nr:1,rheinschpersv,,anlage,O,,18,3.13,Anlage O,unitMissing
-DeLaw.Gen.l_rheinschpersv.ext,rheinschpersv,external,para:1.01/nr:38,binschuo_2018,,para,2.01,,1,1.01,§ 2.01 der Binnenschiffsuntersuchungsordnung,unitMissing
 DeLaw.Gen.l_rheinschpersv.ext,rheinschpersv,external,para:9.05,binschuo_2018,,para,2.19,,87,9.05,§ 2.19 der Binnenschiffsuntersuchungsordnung,unitMissing
-DeLaw.Gen.l_rkizustano.ext,rkizustano,external,other,bbg_2009,,para,172,,0,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_rkizustano.ext,rkizustano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_rvwzpauschbeitrv.ext,rvwzpauschbeitrv,external,para:5/abs:2,sgb_6,,para,228a,,5,5,"§§ 228a, 228b des Sechsten Buches Sozialgesetzbuch",unitMissing
 DeLaw.Gen.l_rvwzpauschbeitrv.ext,rvwzpauschbeitrv,external,para:5/abs:2,sgb_6,,para,228b,,5,5,"§§ 228a, 228b des Sechsten Buches Sozialgesetzbuch",unitMissing
 DeLaw.Gen.l_sag.ext,sag,external,para:45/abs:1/nr:2,vag_2016,,para,1b,,47,45,§§ 1b und 104a Absatz 2 Nummer 4 des Versicherungsaufsichtsgesetzes,unitMissing
@@ -444,7 +363,6 @@ DeLaw.Gen.l_seelaufv_2023.ext,seelaufv_2023,external,para:11/abs:3,seelotg,,para
 DeLaw.Gen.l_seelaufv_2023.ext,seelaufv_2023,external,para:11/abs:3,seelotg,,para,9a,abs:1/nr:4,12,11,§ 9a Absatz 1 Nummer 1 bis 4 des Seelotsgesetzes,unitMissing
 DeLaw.Gen.l_seelotrevierv_1978.ext,seelotrevierv_1978,external,para:8,seelotg,,para,61,,8,8,§ 61 des Gesetzes über das Seelotswesen,unitMissing
 DeLaw.Gen.l_seeschstro_1971.int,seeschstro_1971,internal,para:1/abs:1/nr:2,seeschstro_1971,,anlage,1,,1,1,Anlage 1,unitMissing
-DeLaw.Gen.l_seeschstro_1971.ext,seeschstro_1971,external,para:9/abs:2,binschuo_2018,,para,6.06,bst:c,9,9,§ 6.06 Buchstabe c der Binnenschiffsuntersuchungsordnung,unitMissing
 DeLaw.Gen.l_seespbootv.ext,seespbootv,external,para:4/abs:1,klfzkv-binsch,,anlage,1,,4,4,Anlage 1 der Verordnung über die Kennzeichnung von auf Binnenschifffahrtsstraßen verkehrenden Kleinfahrzeugen,unitMissing
 DeLaw.Gen.l_sgb11_30bek_2025.ext,sgb11_30bek_2025,external,other,sgb_11,,para,38a,abs:1,0,,§ 38a Absatz 1 Satz 1 SGB XI,unitMissing
 DeLaw.Gen.l_sgb11_30bek_2025.ext,sgb11_30bek_2025,external,other,sgb_11,,para,38a,abs:1,0,,§ 38a Absatz 1 Satz 1 SGB XI,unitMissing
@@ -470,14 +388,6 @@ DeLaw.Gen.l_sgb_6.ext,sgb_6,external,para:137a,rrg,,art,1§4,nr:2,161,137a,Artik
 DeLaw.Gen.l_sgb_6.ext,sgb_6,external,para:166/abs:1/nr:6,sgb_5,,para,44c,abs:1,198,166,§ 44c Absatz 1 Satz 1 des Fünften Buches,unitMissing
 DeLaw.Gen.l_sgb_6.ext,sgb_6,external,para:166/abs:1/nr:6,sgb_5,,para,44c,abs:1,198,166,§ 44c Absatz 1 Satz 1 des Fünften Buches,unitMissing
 DeLaw.Gen.l_sgb_6.ext,sgb_6,external,para:233a/abs:5,r_g,,art,3§1,abs:3,284,233a,Artikels 3 § 1 Abs. 3 des Renten-Überleitungsgesetzes,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:b,sgbsvvs,,para,1400,abs:1,4,21,§ 1400 Abs. 1 Satz 2 und § 1405 Abs. 2 Satz 1,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:b,sgbsvvs,,para,1405,abs:2,4,21,§ 1400 Abs. 1 Satz 2 und § 1405 Abs. 2 Satz 1,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:d,sgbsvvs,,para,122,abs:1,4,21,§ 122 Abs. 1 Satz 2 und § 127 Abs. 3 Satz 1,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:d,sgbsvvs,,para,127,abs:3,4,21,§ 122 Abs. 1 Satz 2 und § 127 Abs. 3 Satz 1,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:e,sgbsvvs,,para,113,,4,21,§ 113 Satz 2 und 3 und § 155 Nr. 9,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:e,sgbsvvs,,para,113,,4,21,§ 113 Satz 2 und 3 und § 155 Nr. 9,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:e,sgbsvvs,,para,155,nr:9,4,21,§ 113 Satz 2 und 3 und § 155 Nr. 9,unitMissing
-DeLaw.Gen.l_sgbsvvs.int,sgbsvvs,internal,para:21/abs:3/bst:f,sgbsvvs,,para,68,abs:1,4,21,§ 68 Abs. 1,unitMissing
 DeLaw.Gen.l_sgbsvvs.ext,sgbsvvs,external,anhang/nr:1/bst:h,svwo_1997,,para,128,,5,EV,§ 128 der Wahlordnung für die Sozialversicherung und Buchstabe g,unitMissing
 DeLaw.Gen.l_sokasig.ext,sokasig,external,anlage:27/abs:2,wehrpflg,,para,54,,41,27,§ 54 Wehrpflichtgesetz,unitMissing
 DeLaw.Gen.l_sokasig.ext,sokasig,external,anlage:27/abs:2,wehrpflg,,para,6b,,41,27,§ 6b Wehrpflichtgesetz,unitMissing
@@ -496,15 +406,9 @@ DeLaw.Gen.l_solzg.ext,solzg,external,para:3/abs:1/nr:6,estg,,para,44d,,2,3,§ 44
 DeLaw.Gen.l_spiritv.int,spiritv,internal,para:14/abs:2,spiritv,,anlage,4,nr:11,13,14,Anlage 4 Nr. 11 bis 16,unitMissing
 DeLaw.Gen.l_spiritv.int,spiritv,internal,para:14/abs:2,spiritv,,anlage,4,nr:16,13,14,Anlage 4 Nr. 11 bis 16,unitMissing
 DeLaw.Gen.l_sportseeschv.int,sportseeschv,internal,para:16,sportseeschv,,para,15a,abs:1/nr:3,17,16,§ 15a Abs. 1 Nr. 3,unitMissing
-DeLaw.Gen.l_st_ndg_1969.ext,st_ndg_1969,external,para:5/abs:1,cscgkosto,,para,144,,5,5,§ 144 der Kostenordnung,unitMissing
 DeLaw.Gen.l_stabg.ext,stabg,external,para:2/abs:2,kstg_1977,,para,19c,,2,2,§ 19c des Körperschaftsteuergesetzes,unitMissing
 DeLaw.Gen.l_stabg.ext,stabg,external,para:15/abs:4,kstg_1977,,para,19c,,15,15,§ 19c des Körperschaftsteuergesetzes,unitMissing
-DeLaw.Gen.l_stabg.ext,stabg,external,para:33/abs:2,kstg_1977,,para,23a,abs:1/nr:2/bst:k,28,33,§ 23a Abs. 1 Ziff. 2 Buchstabe k des Körperschaftsteuergesetzes,unitMissing
 DeLaw.Gen.l_standregv.int,standregv,internal,para:1,standregv,,para,38,abs:1,1,1,§ 38 Abs. 1 Satz 1,unitMissing
-DeLaw.Gen.l_stgbeg.ext,stgbeg,external,art:326/abs:3,stgb,,para,361,nr:3,76,326,"§ 361 Nr. 3 bis 5, 7 und 8 des Strafgesetzbuches",unitMissing
-DeLaw.Gen.l_stgbeg.ext,stgbeg,external,art:326/abs:3,stgb,,para,361,nr:5,76,326,"§ 361 Nr. 3 bis 5, 7 und 8 des Strafgesetzbuches",unitMissing
-DeLaw.Gen.l_stgbeg.ext,stgbeg,external,art:326/abs:3,stgb,,para,361,nr:7,76,326,"§ 361 Nr. 3 bis 5, 7 und 8 des Strafgesetzbuches",unitMissing
-DeLaw.Gen.l_stgbeg.ext,stgbeg,external,art:326/abs:3,stgb,,para,361,nr:8,76,326,"§ 361 Nr. 3 bis 5, 7 und 8 des Strafgesetzbuches",unitMissing
 DeLaw.Gen.l_strabeg.ext,strabeg,external,para:1/abs:1,ao_1977,,para,370a,,0,1,"§§ 370, 370a der Abgabenordnung oder § 26c des Umsatzsteuergesetzes",unitMissing
 DeLaw.Gen.l_strabeg.ext,strabeg,external,para:5,ao_1977,,para,370a,,4,5,§§ 370 und 370a der Abgabenordnung,unitMissing
 DeLaw.Gen.l_strabeg.ext,strabeg,external,para:5,ao_1977,,para,370a,,4,5,§§ 370 und 370a der Abgabenordnung,unitMissing
@@ -536,7 +440,6 @@ DeLaw.Gen.l_svzustano.ext,svzustano,external,para:3/abs:2/nr:2,svg_2025,,para,42
 DeLaw.Gen.l_svzustano.ext,svzustano,external,para:3/abs:2/nr:4,svg_2025,,para,63a,,3,3,§ 63a oder § 63e des Soldatenversorgungsgesetzes,unitMissing
 DeLaw.Gen.l_svzustano.ext,svzustano,external,para:3/abs:2/nr:4,svg_2025,,para,63e,,3,3,§ 63a oder § 63e des Soldatenversorgungsgesetzes,unitMissing
 DeLaw.Gen.l_tarzthausbzustv.ext,tarzthausbzustv,external,para:3,bbig_2005,,para,112,,3,3,§ 112 des Berufsbildungsgesetzes,unitMissing
-DeLaw.Gen.l_telekombeihazano.ext,telekombeihazano,external,other,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_telekombrano.ext,telekombrano,external,other/nr:3.3,bbg_2009,,para,69a,abs:3,0,,§ 69a Abs. 3 des Bundesbeamtengesetzes,unitMissing
 DeLaw.Gen.l_thermmausbv.ext,thermmausbv,external,para:12,bbig_2005,,para,112,,12,12,§ 112 des Berufsbildungsgesetzes und § 128 der Handwerksordnung,unitMissing
 DeLaw.Gen.l_thermmausbv.ext,thermmausbv,external,para:12,hwo,,para,128,,12,12,§ 112 des Berufsbildungsgesetzes und § 128 der Handwerksordnung,unitMissing
@@ -544,7 +447,6 @@ DeLaw.Gen.l_tierseuchschbmv.ext,tierseuchschbmv,external,para:10/abs:1/nr:4,fisc
 DeLaw.Gen.l_tierseuchschbmv.ext,tierseuchschbmv,external,para:10/abs:1/nr:4,fischseuchv_2008,,para,12b,,12,10,§ 12a oder § 12b der Fischseuchen-Verordnung,unitMissing
 DeLaw.Gen.l_tierseuchschbmv.ext,tierseuchschbmv,external,anlage:8,viehverkv_2007,,para,24d,abs:4,66,8,§ 24d Abs. 4 Satz 1 der Viehverkehrsverordnung,unitMissing
 DeLaw.Gen.l_trd_v.ext,trd_v,external,para:4/abs:1/nr:5,wphg,,para,26a,,4,4,§§ 26 und 26a des Wertpapierhandelsgesetzes,unitMissing
-DeLaw.Gen.l_treuhabschlg.ext,treuhabschlg,external,art:5,treuhg,,para,23b,,4,5,§ 23b Satz 2 des Treuhandgesetzes,unitMissing
 DeLaw.Gen.l_uergg_3.ext,uergg_3,external,para:3/abs:3,dmbilg,,para,62,,2,3,"§§ 35 bis 59, 62, 64 bis 72, 76, 80 des D-Markbilanzgesetzes",unitMissing
 DeLaw.Gen.l_uergg_3.ext,uergg_3,external,para:3/abs:3,dmbilg,,para,64,,2,3,"§§ 35 bis 59, 62, 64 bis 72, 76, 80 des D-Markbilanzgesetzes",unitMissing
 DeLaw.Gen.l_uergg_3.ext,uergg_3,external,para:3/abs:3,dmbilg,,para,72,,2,3,"§§ 35 bis 59, 62, 64 bis 72, 76, 80 des D-Markbilanzgesetzes",unitMissing
@@ -554,8 +456,6 @@ DeLaw.Gen.l_uergg_3.ext,uergg_3,external,para:3/abs:3,dmbilg,,para,80,,2,3,§ 80
 DeLaw.Gen.l_umstbausparkv.ext,umstbausparkv,external,para:1/abs:3,dmbilg,,para,75,,1,1,§ 75 des D-Markbilanzgesetzes,unitMissing
 DeLaw.Gen.l_umstbausparkv.ext,umstbausparkv,external,para:23/nr:1,dmbilg,,para,75,,23,23,§ 75 des D-Markbilanzgesetzes,unitMissing
 DeLaw.Gen.l_umstgeldinstv.ext,umstgeldinstv,external,para:1/abs:4,dmbilg,,para,75,,1,1,§ 75 des D-Markbilanzgesetzes,unitMissing
-DeLaw.Gen.l_umwg_1995.int,umwg_1995,internal,para:353,umwg_1995,,para,56f,abs:2,374,353,"§§ 45, 49 Abs. 4, §§ 56, 56f Abs. 2, § 57 Abs. 2 und § 58 Abs. 2 des Umwandlungsgesetzes",unitMissing
-DeLaw.Gen.l_untabschlg.ext,untabschlg,external,para:4/abs:4,r_g,,art,2§10,,4,4,Artikel 2 § 10 des Renten-Überleitungsgesetzes,unitMissing
 DeLaw.Gen.l_urag.ext,urag,external,anlage:1/nr:3,whg_2009,,para,7a,,15,1,§ 7a WHG,unitMissing
 DeLaw.Gen.l_uvpg.int,uvpg,internal,para:74/abs:1,uvpg,,para,3c,,80,74,§ 3c,unitMissing
 DeLaw.Gen.l_vagewgdg_3.ext,vagewgdg_3,external,para:1,vag_2016,,para,54a,abs:4c,1,1,§ 54a Abs. 4c des Versicherungsaufsichtsgesetzes,unitMissing
@@ -565,7 +465,6 @@ DeLaw.Gen.l_veppgewg.ext,veppgewg,external,para:1/abs:1/nr:1,svg_2025,,para,55a,
 DeLaw.Gen.l_veppgewg.ext,veppgewg,external,para:2/abs:2/nr:1,svg_2025,,para,55a,abs:1/nr:1,1,2,§ 55 Absatz 1 Satz 2 Nummer 1 oder Nummer 1a des Beamtenversorgungsgesetzes oder des § 55a Absatz 1 Satz 2 Nummer 1 des Soldatenversorgungsgesetzes,unitMissing
 DeLaw.Gen.l_vereinsgdv.ext,vereinsgdv,external,para:1/abs:2/nr:2,stgb,,para,49b,,1,1,"§§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches",unitMissing
 DeLaw.Gen.l_vereinsgdv.ext,vereinsgdv,external,para:1/abs:2/nr:2,stgb,,para,96a,,1,1,"§§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches",unitMissing
-DeLaw.Gen.l_versch_ndg.ext,versch_ndg,external,Art 2|para:3/abs:3,verschg,,para,7a,abs:3,2,3,§ 7a Abs. 3 des Verschollenheitsgesetzes,unitMissing
 DeLaw.Gen.l_versr_cklg.ext,versr_cklg,external,para:6/abs:6,svg_2025,,para,20a,abs:2,6,6,"§ 20a Absatz 2, § 55a Absatz 1 oder § 107 Absatz 1 des Soldatenversorgungsgesetzes",unitMissing
 DeLaw.Gen.l_versr_cklg.ext,versr_cklg,external,para:6/abs:6,svg_2025,,para,55a,abs:1,6,6,"§ 20a Absatz 2, § 55a Absatz 1 oder § 107 Absatz 1 des Soldatenversorgungsgesetzes",unitMissing
 DeLaw.Gen.l_versr_cklg.ext,versr_cklg,external,para:16/abs:4,svg_2025,,para,20a,abs:2,16,16,"§ 20a Absatz 2, § 55a Absatz 1 oder § 107 Absatz 1 des Soldatenversorgungsgesetzes",unitMissing
@@ -594,9 +493,4 @@ DeLaw.Gen.l_wistrg_1954.int,wistrg_1954,internal,para:16,wistrg_1954,,para,104,a
 DeLaw.Gen.l_wogg.ext,wogg,external,para:42a/abs:3,usg_2020,,para,31,abs:1,46,42a,§ 31 Absatz 1 Satz 1 des Unterhaltssicherungsgesetzes,unitMissing
 DeLaw.Gen.l_wphg.int,wphg,internal,para:131,wphg,,para,37a,,155,131,§ 37a,unitMissing
 DeLaw.Gen.l_wsvzustneuov.ext,wsvzustneuov,external,art:3,seelotg,,para,61,,3,3,"§ 21 des Gesetzes über die Aufgaben des Bundes auf dem Gebiet der Seeschiffahrt, § 61 des Gesetzes über das Seelotswesen, Artikel 14 des Gesetzes zu den Internationalen Übereinkommen vom 29. November 1969",unitMissing
-DeLaw.Gen.l_wwsug.ext,wwsug,external,art:28,wwsuvtr,,art,8§5,,22,28,"Artikel 8 § 5 des Vertrages über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik",unitMissing
-DeLaw.Gen.l_zidpr_fv.ext,zidpr_fv,external,para:1/abs:1/nr:2,gwg_2017,,para,290,nr:1,1,1,Satz 1 Nummer 1 des Geldwäschegesetzes,unitMissing
 DeLaw.Gen.l_zinngie_hwv.ext,zinngie_hwv,external,para:2,hwo,,para,128,,2,2,§ 128 der Handwerksordnung,unitMissing
-DeLaw.Gen.l_zovers_bmpt.ext,zovers-bmpt,external,other/abs:3,bbg_2009,,para,174,abs:3,1,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_zustaobeih.ext,zustaobeih,external,other/nr:1,bbg_2009,,para,172,,3,,§ 172 des Bundesbeamtengesetzes,unitMissing
-DeLaw.Gen.l_zustaobeih.ext,zustaobeih,external,other/nr:2,bbg_2009,,para,174,abs:3,3,,§ 174 Abs. 3 des Bundesbeamtengesetzes,unitMissing

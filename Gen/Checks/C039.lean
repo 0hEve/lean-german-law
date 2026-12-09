@@ -228,8 +228,8 @@ def l_gfg.intTables : List Law := [l_gfg]
 def l_gfg.intRefs : List Ref := [⟨"para:7a/abs:3", 0, ⟨"", .para, "8"⟩, "abs:3", 18, 2⟩, ⟨"para:8/abs:2", 0, ⟨"", .para, "3"⟩, "", 11, 0⟩, ⟨"para:12/abs:1/nr:2", 0, ⟨"", .para, "8"⟩, "abs:2", 18, 1⟩, ⟨"para:12/abs:1/nr:3", 0, ⟨"", .para, "7a"⟩, "", 16, 0⟩, ⟨"para:12/abs:1/nr:3", 0, ⟨"", .para, "7b"⟩, "", 17, 0⟩, ⟨"para:14/abs:2/nr:1", 0, ⟨"", .para, "2"⟩, "", 10, 0⟩, ⟨"para:14/abs:2/nr:1", 0, ⟨"", .para, "3"⟩, "", 11, 0⟩, ⟨"para:14/abs:2/nr:2", 0, ⟨"", .para, "8"⟩, "abs:1", 18, 0⟩, ⟨"para:14/abs:2/nr:2", 0, ⟨"", .para, "8"⟩, "abs:2", 18, 1⟩]
 theorem l_gfg.int : check l_gfg.intTables l_gfg.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_gfg.extTables : List Law := [l__blg_3, l_baf_g, l_zpo]
-def l_gfg.extRefs : List Ref := [⟨"para:7a/abs:5", 1, ⟨"", .para, "59"⟩, "abs:2/nr:2", 68, 2⟩, ⟨"para:7a/abs:5", 1, ⟨"", .para, "59"⟩, "abs:3", 68, 2⟩, ⟨"para:10/abs:3", 2, ⟨"", .para, "811"⟩, "nr:8", 1031, 20⟩, ⟨"para:16", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:16", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
-theorem l_gfg.ext : check l_gfg.extTables l_gfg.extRefs = ⟨[], [("para:7a/abs:5", "baf_g", ⟨"", .para, "59"⟩, "abs:2/nr:2"), ("para:10/abs:3", "zpo", ⟨"", .para, "811"⟩, "nr:8")], [("para:16", "_blg_3", ⟨"", .para, "13"⟩, "abs:1"), ("para:16", "_blg_3", ⟨"", .para, "14"⟩, "")], []⟩ := by decide +kernel
+def l_gfg.extRefs : List Ref := [⟨"para:7a/abs:5", 1, ⟨"", .para, "59"⟩, "abs:2/nr:2", 68, 2⟩, ⟨"para:7a/abs:5", 1, ⟨"", .para, "59"⟩, "abs:3", 68, 2⟩, ⟨"para:10/abs:3", 2, ⟨"", .para, "811"⟩, "abs:1/nr:8", 1031, 14⟩, ⟨"para:16", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:16", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
+theorem l_gfg.ext : check l_gfg.extTables l_gfg.extRefs = ⟨[], [("para:7a/abs:5", "baf_g", ⟨"", .para, "59"⟩, "abs:2/nr:2")], [("para:16", "_blg_3", ⟨"", .para, "13"⟩, "abs:1"), ("para:16", "_blg_3", ⟨"", .para, "14"⟩, "")], []⟩ := by decide +kernel
 
 -- gflfleischv: GFlFleischV Verordnung über Vermarktungsnormen für Geflügelfleisch
 theorem l_gflfleischv.valid : Law.valid l_gflfleischv = true := by decide +kernel

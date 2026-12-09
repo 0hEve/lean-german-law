@@ -1,8 +1,8 @@
 {
  "rows": {
-  "agree": 451910,
-  "skippedByLean": 235730,
-  "byDesign:pathRepealed": 388,
+  "agree": 451897,
+  "skippedByLean": 235866,
+  "byDesign:pathRepealed": 385,
   "byDesign:headingOnly": 3,
   "byDesign:duplicateDesignation": 4
  },
