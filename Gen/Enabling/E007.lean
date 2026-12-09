@@ -25,10 +25,6 @@ namespace DeLaw.GenE
 open DeLaw
 noncomputable section
 
--- zhg_10pro: ZHG§10PrO (1954-02-16)
-def l_zhg_10pro.tables : List Law := [DeLaw.Gen.l_zhg]
-def l_zhg_10pro.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "10"⟩, "abs:2", 1, 1⟩]
-theorem l_zhg_10pro.basis : check l_zhg_10pro.tables l_zhg_10pro.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- zhg_8dv: ZHG§8DV (1952-12-17)
 def l_zhg_8dv.tables : List Law := [DeLaw.Gen.l_zhg]
 def l_zhg_8dv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "17"⟩, "", 15, 0⟩]

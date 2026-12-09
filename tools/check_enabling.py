@@ -598,12 +598,14 @@ def main():
                 "fassAct": tail.get("fassAct") or "",
                 "ctx": t[max(0, r["offset"] - 60):chain_end + 120],
             }
-            if gone == "notFound" and re.match(r"\s*(?:des|der)\s+(?:Gesetzes|Verordnung|"
-                                               r"Bekanntmachung)\s+vom\s+\d", law_text or ""):
-                # "Artikel 28 des Gesetzes vom 16. Juli 1998": an article of an
+            if gone == "notFound" and (re.match(r"\s*(?:des|der)\s+(?:Gesetzes|Verordnung|"
+                                                r"Bekanntmachung)\s+vom\s+\d", law_text or "")
+                                       or tgt.get("unitType") == "art"):
+                # "Artikel 28 des Gesetzes vom 16. Juli 1998", "Artikel 14 des
+                # Zweiten Vermögensrechtsänderungsgesetzes": an article of an
                 # amending or omnibus act; such acts are not consolidated as
                 # such, so their absence from the index says nothing
-                row_unchecked = "datedActNotInIndex"
+                row_unchecked = "actNotInIndex"
             else:
                 row_unchecked = None
             if row_unchecked:

@@ -15,26 +15,26 @@
   "head": 1
  },
  "regulationsWithCitations": 2254,
- "citations": 6186,
+ "citations": 6169,
  "citationsByRole": {
-  "basis": 4038,
-  "ivm": 2148
+  "basis": 4020,
+  "ivm": 2149
  },
  "citationsByClass": {
-  "a": 976,
+  "a": 948,
   "b": 327,
   "c": 190,
   "d": 19,
   "e": 573,
-  "ok": 3998,
+  "ok": 3992,
   "satz": 36,
   "unattributed": 27,
-  "unchecked": 40
+  "unchecked": 57
  },
  "citationsByClassSub": {
   "a/earlierLaw": 571,
-  "a/notFound": 150,
-  "a/repealedListed": 255,
+  "a/notFound": 125,
+  "a/repealedListed": 252,
   "b/unitMissing": 140,
   "b/unitRepealed": 187,
   "c/pathMissing": 155,
@@ -48,16 +48,16 @@
   "e/resolved": 515,
   "e/satzMissing": 3,
   "e/unitMissing": 3,
-  "ok/": 3998,
+  "ok/": 3992,
   "satz/satzMissing": 36,
   "unattributed/noLawNamed": 27,
+  "unchecked/actNotInIndex": 39,
   "unchecked/dateMismatch": 5,
-  "unchecked/datedActNotInIndex": 22,
   "unchecked/unitTypeAbsent": 13
  },
  "citationsByClassRole": {
-  "a/basis": 575,
-  "a/ivm": 401,
+  "a/basis": 548,
+  "a/ivm": 400,
   "b/basis": 176,
   "b/ivm": 151,
   "c/basis": 133,
@@ -65,29 +65,29 @@
   "d/basis": 19,
   "e/basis": 416,
   "e/ivm": 157,
-  "ok/basis": 2654,
-  "ok/ivm": 1344,
+  "ok/basis": 2647,
+  "ok/ivm": 1345,
   "satz/basis": 33,
   "satz/ivm": 3,
   "unattributed/basis": 17,
   "unattributed/ivm": 10,
-  "unchecked/basis": 15,
-  "unchecked/ivm": 25
+  "unchecked/basis": 31,
+  "unchecked/ivm": 26
  },
  "regulationsByClass": {
-  "a": 456,
+  "a": 445,
   "b": 138,
   "c": 121,
   "d": 15,
   "e": 247,
-  "ok": 1667,
+  "ok": 1666,
   "satz": 31,
   "unattributed": 10,
-  "unchecked": 36
+  "unchecked": 49
  },
  "citationsByHow": {
-  "explicit": 4898,
-  "explicitUnresolved": 154,
+  "explicit": 4889,
+  "explicitUnresolved": 146,
   "after": 834,
   "date": 126,
   "after:titlePrefix": 26,
@@ -98,8 +98,8 @@
   "after:date": 8
  },
  "citationsByVersion": {
-  "current": 4583,
-  "": 454,
+  "current": 4577,
+  "": 443,
   "formerVersion": 573,
   "earlierLaw": 571,
   "dateMismatch": 5
@@ -134,7 +134,7 @@
   "duplicateTarget": 186,
   "oos_eu": 5,
   "rangeInnerSkipped": 219,
-  "role_procedure": 21,
+  "role_procedure": 36,
   "role_scope": 42,
   "role_self": 6,
   "signal_efGesetz": 456,
@@ -146,5 +146,5 @@
   "signal_titleOther": 1724,
   "signal_titleV": 261
  },
- "seconds": 21.0
+ "seconds": 20.4
 }

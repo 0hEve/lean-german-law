@@ -1,0 +1,18 @@
+lean: Lean (version 4.23.0, arm64-apple-darwin23.6.0, commit 50aaf682e9b74ab92880292a25c68baa1cc81c87, Release)
+jobs: 12
+shards: 10
+Build completed successfully (5 jobs).
+tables built in 0 s
+PASS Gen/Enabling/E000.lean 4s 618MB
+PASS Gen/Enabling/E001.lean 4s 621MB
+PASS Gen/Enabling/E002.lean 4s 615MB
+PASS Gen/Enabling/E003.lean 3s 605MB
+PASS Gen/Enabling/E004.lean 4s 578MB
+PASS Gen/Enabling/E005.lean 5s 770MB
+PASS Gen/Enabling/E006.lean 4s 640MB
+PASS Gen/Enabling/E007.lean 2s 363MB
+PASS Gen/Enabling/V000.lean 9s 1500MB
+PASS Gen/Enabling/V001.lean 8s 1493MB
+shards checked in 9 s; total 9 s
+peak shard RSS: 1500 MB
+BUILD-ENABLING DONE

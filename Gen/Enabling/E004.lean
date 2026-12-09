@@ -53,10 +53,6 @@ namespace DeLaw.GenE
 open DeLaw
 noncomputable section
 
--- luftvstabsenkv_2021: LuftVStAbsenkV 2021 (2020-12-01)
-def l_luftvstabsenkv_2021.tables : List Law := [DeLaw.Gen.l_luftvstg]
-def l_luftvstabsenkv_2021.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩]
-theorem l_luftvstabsenkv_2021.basis : check l_luftvstabsenkv_2021.tables l_luftvstabsenkv_2021.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- luftvstabsenkv_2022: LuftVStAbsenkV 2022 (2021-12-01)
 def l_luftvstabsenkv_2022.tables : List Law := [DeLaw.Gen.l_luftvstg]
 def l_luftvstabsenkv_2022.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩]
@@ -751,7 +747,7 @@ def l_pauswv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "34"⟩, "", 33, 0
 theorem l_pauswv.basis : check l_pauswv.tables l_pauswv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- pbav_2025: PBAV 2025 (2024-12-20)
 def l_pbav_2025.tables : List Law := [DeLaw.Gen.l_sgb_11]
-def l_pbav_2025.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "55"⟩, "abs:1", 164, 0⟩, ⟨"ef@53", 0, ⟨"", .para, "55"⟩, "abs:1a", 164, 1⟩, ⟨"ef@312", 0, ⟨"", .para, "55"⟩, "abs:1a", 164, 1⟩, ⟨"ef@312", 0, ⟨"", .para, "55"⟩, "abs:1a", 164, 1⟩]
+def l_pbav_2025.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "55"⟩, "abs:1", 164, 0⟩, ⟨"ef@53", 0, ⟨"", .para, "55"⟩, "abs:1a", 164, 1⟩]
 theorem l_pbav_2025.basis : check l_pbav_2025.tables l_pbav_2025.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- pbazv: PBAZV (2005-06-20)
 def l_pbazv.tables : List Law := [DeLaw.Gen.l_postpersrg]
@@ -1053,5 +1049,9 @@ theorem l_pstv.basis : check l_pstv.tables l_pstv.refs = ⟨[], [], [], []⟩ :=
 def l_psychthappro.tables : List Law := [DeLaw.Gen.l_psychthg_2020]
 def l_psychthappro.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "20"⟩, "abs:1", 12, 0⟩, ⟨"ef@14", 0, ⟨"", .para, "20"⟩, "abs:2", 12, 1⟩]
 theorem l_psychthappro.basis : check l_psychthappro.tables l_psychthappro.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- ptbbgebv: PTBBGebV (2021-06-08)
+def l_ptbbgebv.tables : List Law := [DeLaw.Gen.l_bgebg]
+def l_ptbbgebv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "22"⟩, "abs:4", 14, 6⟩, ⟨"ef@53", 0, ⟨"", .para, "22"⟩, "abs:1", 14, 0⟩, ⟨"ef@53", 0, ⟨"", .para, "22"⟩, "abs:1", 14, 0⟩]
+theorem l_ptbbgebv.basis : check l_ptbbgebv.tables l_ptbbgebv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 end
 end DeLaw.GenE

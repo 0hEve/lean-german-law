@@ -1,13 +1,13 @@
 {
  "generatedBy": "tools/generate_enabling_lean.py",
  "proved": "per regulation: check tables refs = <unitMissing, pathMissing, repealed, []> by decide +kernel (Gen/Enabling/E*.lean); Law.valid for tables not reused from Gen/Tables (Gen/Enabling/V*.lean)",
- "regulations": 1776,
- "theorems": 1832,
- "basisTheorems": 1776,
+ "regulations": 1775,
+ "theorems": 1831,
+ "basisTheorems": 1775,
  "validTheorems": 56,
- "refs": 4563,
+ "refs": 4557,
  "leanVerdicts": {
-  "ok": 4062,
+  "ok": 4056,
   "pathMissing": 169,
   "repealedTarget": 189,
   "unitMissing": 143
@@ -16,7 +16,7 @@
  "leanVsExecutable": {
   "ok_vs_c/pathRepealed": 34,
   "ok_vs_d/pathRepealed": 1,
-  "ok_vs_ok/": 3991,
+  "ok_vs_ok/": 3985,
   "ok_vs_satz/satzMissing": 36,
   "pathMissing_vs_c/pathMissing": 155,
   "pathMissing_vs_c/pathRepealed": 1,
@@ -28,7 +28,7 @@
  },
  "skipped": {
   "skip_cls_unchecked": 13,
-  "skip_noLaw": 454,
+  "skip_noLaw": 443,
   "skip_targetVia": 7,
   "skip_version_dateMismatch": 5,
   "skip_version_earlierLaw": 571,

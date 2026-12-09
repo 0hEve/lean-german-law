@@ -132,7 +132,9 @@ AMEND_END = re.compile(r"vom\s+" + DATE_RX + r"|v\.\s*\d{1,2}\.\s*\d{1,2}\.\s*\d
 # relative clause: ", der zuletzt durch ... geändert worden ist"
 REL_START = re.compile(r"(?:,|^)\s*(?:(?:der|die|das|welche[rs]?)\s+(?=[a-zäöüß])|"
                        r"(?:dessen|deren|von\s+denen)\s+)")
-HIST_END = re.compile(r"\b(?:worden|wurde|wurden)(?:\s+(?:ist|sind))?(?![\wäöüß])")
+HIST_END = re.compile(r"\b(?:worden|wurde|wurden)(?:\s+(?:ist|sind))?(?![\wäöüß])|"
+                      r"\b(?:geändert|eingefügt|angefügt|neu\s+gefasst|neugefasst|neugefaßt|"
+                      r"ersetzt)\s+(?:ist|sind)(?![\wäöüß])")
 HIST_VERB = re.compile(
     r"(?<![\wäöüß])(?:geändert|eingefügt|angefügt|neu\s+gefasst|neugefasst|neugefaßt|"
     r"neu\s+gefaßt|aufgehoben|ersetzt|umbenannt|berichtigt|eingeführt|erlassen|"
@@ -267,7 +269,16 @@ def role_of(text, offset, bounds=()):
     for rx, role in ((BASIS_RE, "basis"), (IVM_RE, "ivm"), (PROC_RE, "procedure"),
                      (VERORDNET_ONLY, "after")):
         for m in rx.finditer(before):
-            marks.append((m.end(), role))
+            r = role
+            if role == "basis" and re.match(r"(?i)gemäß|gem\.|nach$", m.group(1)):
+                # "nach Anhörung des Hauptausschusses ... gemäß § 19 Nr. 1 des
+                # Berufsbildungsförderungsgesetzes": the procedure's basis
+                prev = [p for p in PROC_RE.finditer(before, 0, m.start())]
+                if prev and not re.search(r"auf\s*Grund|aufgrund|verordne|in\s+Verbindung|;",
+                                          before[prev[-1].end():m.start()], re.I) \
+                        and m.start() - prev[-1].end() < 200:
+                    r = "procedure"
+            marks.append((m.end(), r))
     if not marks:
         return "basis"     # "§ 5 des X-Gesetzes verordnet ..." (rare): the basis
     marks.sort()

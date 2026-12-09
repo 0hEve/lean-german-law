@@ -860,10 +860,6 @@ theorem l_kwgvermv.basis : check l_kwgvermv.tables l_kwgvermv.refs = ⟨[], [], 
 def l_kwmv.tables : List Law := [DeLaw.Gen.l_krwaffkontrg, DeLaw.Gen.l_owig_1968]
 def l_kwmv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "12a"⟩, "abs:1", 5, 0⟩, ⟨"ef@299", 1, ⟨"", .para, "36"⟩, "abs:3", 71, 6⟩]
 theorem l_kwmv.basis : check l_kwmv.tables l_kwmv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- l_rmschutzv: LärmschutzV (1999-01-05)
-def l_l_rmschutzv.tables : List Law := [DeLaw.Gen.l_luftvg]
-def l_l_rmschutzv.refs : List Ref := [⟨"ef@598", 0, ⟨"", .para, "32a"⟩, "", 67, 0⟩]
-theorem l_l_rmschutzv.basis : check l_l_rmschutzv.tables l_l_rmschutzv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- laarchv: LAArchV (1988-02-19)
 def l_laarchv.tables : List Law := [DeLaw.Gen.l_krarchg]
 def l_laarchv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "1"⟩, "abs:3", 0, 2⟩]
@@ -1056,5 +1052,9 @@ theorem l_luftvstabsenkv_2019.basis : check l_luftvstabsenkv_2019.tables l_luftv
 def l_luftvstabsenkv_2020_2.tables : List Law := [DeLaw.Gen.l_luftvstg, DeLaw.Gen.l_zustanpg_2002]
 def l_luftvstabsenkv_2020_2.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩, ⟨"ef@200", 1, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩]
 theorem l_luftvstabsenkv_2020_2.basis : check l_luftvstabsenkv_2020_2.tables l_luftvstabsenkv_2020_2.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- luftvstabsenkv_2021: LuftVStAbsenkV 2021 (2020-12-01)
+def l_luftvstabsenkv_2021.tables : List Law := [DeLaw.Gen.l_luftvstg]
+def l_luftvstabsenkv_2021.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩]
+theorem l_luftvstabsenkv_2021.basis : check l_luftvstabsenkv_2021.tables l_luftvstabsenkv_2021.refs = ⟨[], [], [], []⟩ := by decide +kernel
 end
 end DeLaw.GenE
