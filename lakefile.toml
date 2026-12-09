@@ -1,0 +1,6 @@
+name = "lean-german-law"
+version = "0.1.0"
+defaultTargets = ["DeLaw"]
+
+[[lean_lib]]
+name = "DeLaw"
