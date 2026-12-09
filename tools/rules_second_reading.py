@@ -97,6 +97,34 @@ NOTES = {
     "StGB-33": {"kind": "Text says 'wird nicht bestraft'; `excuse` follows the prevailing reading (noted on the edge). Whether extensive excess is covered is not settled by the text."},
 }
 
+# Fix cycle 3 (after the independent reading, results/verify-rules-*.json):
+# every rule changed, with the reader's verdict it answers and the change.
+# The self-review counts above are left as they were (over the 153 rules
+# of the first pass); rules added in cycle 3 are not counted in them.
+ADDED_CYCLE3 = {"GG-12-3-X"}
+CYCLE3 = {
+    "GG-14-2": ("wrong (edges), debatable (kind, addressee)", "Edge now `verweis` to GG-14-1-2 (directs the Inhalts- und Schrankenbestimmung), not a constitutional limit on GG-14-1-1; kind `principle`; addressee the legislature and courts (prevailing reading, BVerfGE 37, 132; 52, 1)."),
+    "GG-19-3": ("wrong (edges)", "Added `entsprechend` edge to the basic rights (Art. 1 to 19), explicit."),
+    "BGB-253-1": ("wrong (edges)", "Target is § 251 (outside the slice), not § 249 Abs. 2 S. 1."),
+    "BGB-827-1": ("wrong (edges)", "Added haftungsausschluss edges to § 831 Abs. 1 and Abs. 2."),
+    "BGB-828-1": ("follows from BGB-827-1", "Added haftungsausschluss edges to § 831 Abs. 1 and Abs. 2."),
+    "BGB-828-3": ("follows from BGB-827-1", "Added haftungsausschluss edges to § 831 Abs. 1 and Abs. 2. § 828 Abs. 2 not extended (child's own conduct in traffic)."),
+    "BGB-827-2-1": ("debatable (edges)", "Deeming edges added to § 831; the § 823 Abs. 2 edge now notes it holds only for Schutzgesetze that negligence can breach."),
+    "GG-13-4-1": ("debatable (edges)", "Trigger words now the purpose clause; note on the general Vorbehalt des Gesetzes."),
+    "GG-16-1-2": ("debatable (edges)", "Target now 'protection against loss' (other), not the absolute ban on deprivation in S. 1."),
+    "GG-16a-5": ("debatable (edges)", "Added edges to GG-16a-2-2 and GG-16a-2-3."),
+    "BGB-249-2-2": ("debatable (edges)", "Trigger words now include the narrowing clause."),
+    "StGB-16-1-1": ("debatable (kind)", "Kind `definition` (negative delimitation of intent)."),
+    "GG-2-1-S": ("theorem without_statutory_reservation (debatable)", "Split into a `gesetzesvorbehalt` edge ('gegen die verfassungsmäßige Ordnung', prevailing reading BVerfGE 6, 32) and a `verfassungsschranke` edge (rights of others, moral law)."),
+    "GG-6-3": ("theorem with_statutory_reservation (debatable)", "Edge to GG-6-1 is now a plain reference; Art. 6 Abs. 1 classed as vorbehaltlos."),
+    "GG-12-3": ("theorem constitutionally_limited_only (debatable)", "Limit split out into GG-12-3-X."),
+    "GG-12-3-X": ("theorem constitutionally_limited_only (debatable)", "New rule: the limit of Art. 12 Abs. 3, verfassungsschranke to GG-12-3."),
+    "GG-12a-2-2": ("theorem schranken_schranken_general (debatable)", "Relation now `schrankenSchranke` (was beschraenkt)."),
+    "GG-12a-2-3": ("theorem schranken_schranken_general (debatable)", "Added `schrankenSchranke` edge."),
+    "GG-14-3-1": ("theorem schranken_schranken_general (debatable)", "Added `schrankenSchranke` edge (Junktimklausel)."),
+    "GG-16-2-2": ("theorem schranken_schranken_general (debatable)", "Added `schrankenSchranke` edge (rule-of-law clause)."),
+}
+
 # Re-reading of the fixed rules after fix cycle 1: fields still not right.
 CYCLE1_STILL_WRONG = {
     "GG-14-3-3": {"addressee": "Fix 1 set 'the legislature (federal or Land)'; still incomplete, authorities and courts also fix compensation. Fixed in cycle 2."},
@@ -107,10 +135,12 @@ CYCLE1_STILL_WRONG = {
 def main():
     rules = rules_data_gg.RULES + rules_data_bgb.RULES + rules_data_stgb.RULES
     ids = [r["id"] for r in rules]
-    for rid in list(DEFECTS) + list(NOTES) + list(CYCLE1_STILL_WRONG):
+    for rid in list(DEFECTS) + list(NOTES) + list(CYCLE1_STILL_WRONG) + list(CYCLE3):
         assert rid in ids, rid
     out_rules = []
     for r in rules:
+        if r["id"] in ADDED_CYCLE3:
+            continue
         d = DEFECTS.get(r["id"], {})
         n = NOTES.get(r["id"], {})
         c1 = CYCLE1_STILL_WRONG.get(r["id"], {})
@@ -145,6 +175,12 @@ def main():
                               "with_addressee": count("after_cycle1", FIELDS)},
         "after_fix_cycle_2": {"brief_fields": count("after_cycle2", BRIEF_FIELDS),
                               "with_addressee": count("after_cycle2", FIELDS)},
+        "fix_cycle_3": {
+            "trigger": "Independent reading of a 45-rule sample (results/verify-rules-verdicts.json, results/verify-rules-summary.json; not modified here).",
+            "changes": {k: {"answers": v[0], "change": v[1]} for k, v in CYCLE3.items()},
+            "rules_added": sorted(ADDED_CYCLE3),
+            "re_read": "Every rule changed in cycle 3 was re-read against the XML text after the change; no field was found wrong. Self-review, not independent.",
+        },
         "rules_fixed": sorted(DEFECTS),
         "rules_re_read_after_fix": sorted(DEFECTS),
         "defect_classes": {

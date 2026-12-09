@@ -85,6 +85,95 @@
    }
   }
  },
+ "fix_cycle_3": {
+  "trigger": "Independent reading of a 45-rule sample (results/verify-rules-verdicts.json, results/verify-rules-summary.json; not modified here).",
+  "changes": {
+   "GG-14-2": {
+    "answers": "wrong (edges), debatable (kind, addressee)",
+    "change": "Edge now `verweis` to GG-14-1-2 (directs the Inhalts- und Schrankenbestimmung), not a constitutional limit on GG-14-1-1; kind `principle`; addressee the legislature and courts (prevailing reading, BVerfGE 37, 132; 52, 1)."
+   },
+   "GG-19-3": {
+    "answers": "wrong (edges)",
+    "change": "Added `entsprechend` edge to the basic rights (Art. 1 to 19), explicit."
+   },
+   "BGB-253-1": {
+    "answers": "wrong (edges)",
+    "change": "Target is § 251 (outside the slice), not § 249 Abs. 2 S. 1."
+   },
+   "BGB-827-1": {
+    "answers": "wrong (edges)",
+    "change": "Added haftungsausschluss edges to § 831 Abs. 1 and Abs. 2."
+   },
+   "BGB-828-1": {
+    "answers": "follows from BGB-827-1",
+    "change": "Added haftungsausschluss edges to § 831 Abs. 1 and Abs. 2."
+   },
+   "BGB-828-3": {
+    "answers": "follows from BGB-827-1",
+    "change": "Added haftungsausschluss edges to § 831 Abs. 1 and Abs. 2. § 828 Abs. 2 not extended (child's own conduct in traffic)."
+   },
+   "BGB-827-2-1": {
+    "answers": "debatable (edges)",
+    "change": "Deeming edges added to § 831; the § 823 Abs. 2 edge now notes it holds only for Schutzgesetze that negligence can breach."
+   },
+   "GG-13-4-1": {
+    "answers": "debatable (edges)",
+    "change": "Trigger words now the purpose clause; note on the general Vorbehalt des Gesetzes."
+   },
+   "GG-16-1-2": {
+    "answers": "debatable (edges)",
+    "change": "Target now 'protection against loss' (other), not the absolute ban on deprivation in S. 1."
+   },
+   "GG-16a-5": {
+    "answers": "debatable (edges)",
+    "change": "Added edges to GG-16a-2-2 and GG-16a-2-3."
+   },
+   "BGB-249-2-2": {
+    "answers": "debatable (edges)",
+    "change": "Trigger words now include the narrowing clause."
+   },
+   "StGB-16-1-1": {
+    "answers": "debatable (kind)",
+    "change": "Kind `definition` (negative delimitation of intent)."
+   },
+   "GG-2-1-S": {
+    "answers": "theorem without_statutory_reservation (debatable)",
+    "change": "Split into a `gesetzesvorbehalt` edge ('gegen die verfassungsmäßige Ordnung', prevailing reading BVerfGE 6, 32) and a `verfassungsschranke` edge (rights of others, moral law)."
+   },
+   "GG-6-3": {
+    "answers": "theorem with_statutory_reservation (debatable)",
+    "change": "Edge to GG-6-1 is now a plain reference; Art. 6 Abs. 1 classed as vorbehaltlos."
+   },
+   "GG-12-3": {
+    "answers": "theorem constitutionally_limited_only (debatable)",
+    "change": "Limit split out into GG-12-3-X."
+   },
+   "GG-12-3-X": {
+    "answers": "theorem constitutionally_limited_only (debatable)",
+    "change": "New rule: the limit of Art. 12 Abs. 3, verfassungsschranke to GG-12-3."
+   },
+   "GG-12a-2-2": {
+    "answers": "theorem schranken_schranken_general (debatable)",
+    "change": "Relation now `schrankenSchranke` (was beschraenkt)."
+   },
+   "GG-12a-2-3": {
+    "answers": "theorem schranken_schranken_general (debatable)",
+    "change": "Added `schrankenSchranke` edge."
+   },
+   "GG-14-3-1": {
+    "answers": "theorem schranken_schranken_general (debatable)",
+    "change": "Added `schrankenSchranke` edge (Junktimklausel)."
+   },
+   "GG-16-2-2": {
+    "answers": "theorem schranken_schranken_general (debatable)",
+    "change": "Added `schrankenSchranke` edge (rule-of-law clause)."
+   }
+  },
+  "rules_added": [
+   "GG-12-3-X"
+  ],
+  "re_read": "Every rule changed in cycle 3 was re-read against the XML text after the change; no field was found wrong. Self-review, not independent."
+ },
  "rules_fixed": [
   "BGB-253-2",
   "BGB-827-2-1",
