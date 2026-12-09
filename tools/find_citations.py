@@ -1648,7 +1648,8 @@ def make_row(seg, hit, law):
         decimal = any(k in ("nr", "abs") and re.match(r"\d+\.\d", v) for k, v in levels)
         if fr.get("unanchored") or not any(k in PATH_LEVELS or k == "satz" for k in own) \
                 or ranks != sorted(ranks) or seg["fieldPath"] == "title" or (
-                    decimal and not seg.get("unitHasDecimal")):
+                    decimal and not seg.get("unitHasDecimal")
+                    and seg["utype"] in ("para", "art")):
             # "laufende Nummer 3", "Nummer 9 Abs. 3": not a part of this unit
             row["_unanchored"] = True
         if fr.get("relAttr"):
