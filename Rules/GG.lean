@@ -128,7 +128,8 @@ def r_GG_2_1_S : Rule :=
     conditions := ["the holder violates the rights of others, or", "offends against the constitutional order, or", "offends against the moral law"],
     consequence := "Conduct that violates the rights of others, the constitutional order or the moral law is not protected by Art. 2 Abs. 1; under the Federal Constitutional Court's reading, 'verfassungsmäßige Ordnung' covers every formally and materially constitutional statute.",
     edges := [
-      ⟨.verfassungsschranke, .rule "GG-2-1", true, "soweit er nicht die Rechte anderer verletzt", "Carried as a limit stated by the constitution. In practice the 'verfassungsmäßige Ordnung' limb works like a general statutory reservation; the words do not say 'durch Gesetz', so it is not counted as one."⟩],
+      ⟨.gesetzesvorbehalt, .rule "GG-2-1", true, "gegen die verfassungsmäßige Ordnung", "Position (fix cycle 3): the prevailing reading since BVerfGE 6, 32 (Elfes) takes 'verfassungsmäßige Ordnung' to mean every formally and materially constitutional statute, so this limb works as a general statutory reservation. The words do not say 'durch Gesetz'; the text-literal reading would make Art. 2 Abs. 1 vorbehaltlos."⟩,
+      ⟨.verfassungsschranke, .rule "GG-2-1", true, "soweit er nicht die Rechte anderer verletzt", "The rights of others and the moral law are limits stated by the constitution itself."⟩],
     goods := [],
     culpa := .keine,
     quote := "soweit er nicht die Rechte anderer verletzt und nicht gegen die verfassungsmäßige Ordnung oder das Sittengesetz verstößt" }
@@ -425,7 +426,7 @@ def r_GG_6_3 : Rule :=
     consequence := "Separation is lawful only under these conditions.",
     edges := [
       ⟨.qualifiziert, .rule "GG-6-2-1", false, "nur auf Grund eines Gesetzes", ""⟩,
-      ⟨.qualifiziert, .rule "GG-6-1", false, "nur auf Grund eines Gesetzes", ""⟩],
+      ⟨.verweis, .rule "GG-6-1", false, "von der Familie getrennt", "Position (fix cycle 3): Abs. 3 is the qualified reservation of the parental right (Abs. 2). Art. 6 Abs. 1 is classed as vorbehaltlos, as usual; the words 'von der Familie getrennt' would also support an edge to Abs. 1, so the relation is recorded as a plain reference."⟩],
     goods := [],
     culpa := .keine,
     quote := "Gegen den Willen der Erziehungsberechtigten dürfen Kinder nur auf Grund eines Gesetzes von der Familie getrennt werden, wenn die Erziehungsberechtigten versagen oder wenn die Kinder aus anderen Gründen zu verwahrlosen drohen." }
@@ -833,13 +834,27 @@ def r_GG_12_3 : Rule :=
     src := ⟨"gg", .art, "12", "abs:3", ""⟩,
     kind := .right,
     addressee := "all state authority (legislature, executive, judiciary)",
-    statement := "Forced labour is permissible only in connection with a court-ordered deprivation of liberty; otherwise it is prohibited.",
-    conditions := ["exception: a court-ordered deprivation of liberty"],
+    statement := "Forced labour is prohibited, except as stated in the same sentence (GG-12-3-X).",
+    conditions := [],
     consequence := "Forced labour outside a court-ordered deprivation of liberty is prohibited.",
     edges := [],
     goods := [],
     culpa := .keine,
     quote := "Zwangsarbeit ist nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig." }
+
+def r_GG_12_3_X : Rule :=
+  { id := "GG-12-3-X",
+    src := ⟨"gg", .art, "12", "abs:3", ""⟩,
+    kind := .limitation,
+    addressee := "the state (courts ordering deprivation of liberty)",
+    statement := "Forced labour is permissible in connection with a court-ordered deprivation of liberty.",
+    conditions := ["a deprivation of liberty ordered by a court"],
+    consequence := "Forced labour is permitted in that case.",
+    edges := [
+      ⟨.verfassungsschranke, .rule "GG-12-3", true, "nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig", ""⟩],
+    goods := [],
+    culpa := .keine,
+    quote := "nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig" }
 
 def r_GG_12a_1 : Rule :=
   { id := "GG-12a-1",
@@ -878,7 +893,7 @@ def r_GG_12a_2_2 : Rule :=
     conditions := [],
     consequence := "A statute providing a longer alternative service is unconstitutional.",
     edges := [
-      ⟨.beschraenkt, .rule "GG-12a-2-1", true, "Die Dauer des Ersatzdienstes", ""⟩],
+      ⟨.schrankenSchranke, .rule "GG-12a-2-1", true, "Die Dauer des Ersatzdienstes darf die Dauer des Wehrdienstes nicht übersteigen", "Fix cycle 3: a limit on the power to impose alternative service, commonly read as a Schranken-Schranke (first pass: beschraenkt)."⟩],
     goods := [],
     culpa := .keine,
     quote := "Die Dauer des Ersatzdienstes darf die Dauer des Wehrdienstes nicht übersteigen." }
@@ -892,7 +907,8 @@ def r_GG_12a_2_3 : Rule :=
     conditions := [],
     consequence := "The legislature must regulate alternative service within these limits.",
     edges := [
-      ⟨.ausgestaltung, .rule "GG-12a-2-1", true, "Das Nähere regelt ein Gesetz", ""⟩],
+      ⟨.ausgestaltung, .rule "GG-12a-2-1", true, "Das Nähere regelt ein Gesetz", ""⟩,
+      ⟨.schrankenSchranke, .rule "GG-12a-2-1", true, "das die Freiheit der Gewissensentscheidung nicht beeinträchtigen darf", "Fix cycle 3: the statute may not impair freedom of conscience."⟩],
     goods := [],
     culpa := .keine,
     quote := "Das Nähere regelt ein Gesetz, das die Freiheit der Gewissensentscheidung nicht beeinträchtigen darf und auch eine Möglichkeit des Ersatzdienstes vorsehen muß, die in keinem Zusammenhang mit den Verbänden der Streitkräfte und des Bundesgrenzschutzes steht." }
@@ -1005,7 +1021,7 @@ def r_GG_13_4_1 : Rule :=
     conditions := ["the purpose is to avert acute dangers to public safety (in particular a common danger or a danger to life)", "a judicial order"],
     consequence := "Preventive surveillance of homes is permitted only on judicial order.",
     edges := [
-      ⟨.qualifiziert, .rule "GG-13-1", false, "nur auf Grund richterlicher Anordnung", ""⟩],
+      ⟨.qualifiziert, .rule "GG-13-1", false, "Zur Abwehr dringender Gefahren für die öffentliche Sicherheit", "Position (fix cycle 3): Abs. 4 is counted among the qualified limits of Art. 13; the qualifying words are the purpose clause (first pass quoted the judicial-order safeguard). Abs. 4 names no statute: the statutory basis rests on the general Vorbehalt des Gesetzes (Abs. 4 S. 2 speaks of a 'gesetzlich bestimmte Stelle')."⟩],
     goods := [],
     culpa := .keine,
     quote := "Zur Abwehr dringender Gefahren für die öffentliche Sicherheit, insbesondere einer gemeinen Gefahr oder einer Lebensgefahr, dürfen technische Mittel zur Überwachung von Wohnungen nur auf Grund richterlicher Anordnung eingesetzt werden." }
@@ -1131,13 +1147,13 @@ def r_GG_14_1_2 : Rule :=
 def r_GG_14_2 : Rule :=
   { id := "GG-14-2",
     src := ⟨"gg", .art, "14", "abs:2", "1-2"⟩,
-    kind := .duty,
-    addressee := "property owners",
+    kind := .principle,
+    addressee := "the legislature defining content and limits of property (Abs. 1 S. 2), and courts interpreting statutes",
     statement := "Property entails obligations. Its use shall also serve the public good.",
     conditions := [],
-    consequence := "Social obligation of property; it shapes the limits the legislature may set.",
+    consequence := "A directive for the legislature's definition of the content and limits of property under Abs. 1 S. 2; on the prevailing reading it does not limit property without a statute.",
     edges := [
-      ⟨.verfassungsschranke, .rule "GG-14-1-1", false, "Eigentum verpflichtet", ""⟩],
+      ⟨.verweis, .rule "GG-14-1-2", false, "Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen", "Fix cycle 3: directs the Inhalts- und Schrankenbestimmung of Abs. 1 S. 2 (BVerfGE 37, 132; 52, 1). First pass carried it as a constitutional limit on Abs. 1 S. 1, which the independent reader judged wrong."⟩],
     goods := [],
     culpa := .keine,
     quote := "Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen." }
@@ -1151,7 +1167,8 @@ def r_GG_14_3_1 : Rule :=
     conditions := ["for the public good", "by or pursuant to a statute", "the statute regulates the nature and extent of compensation"],
     consequence := "Expropriation without these conditions is unconstitutional.",
     edges := [
-      ⟨.qualifiziert, .rule "GG-14-1-1", false, "Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt", ""⟩],
+      ⟨.qualifiziert, .rule "GG-14-1-1", false, "Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt", ""⟩,
+      ⟨.schrankenSchranke, .other "the expropriating statute", true, "das Art und Ausmaß der Entschädigung regelt", "Fix cycle 3: the Junktimklausel binds the statute that limits property."⟩],
     goods := [],
     culpa := .keine,
     quote := "Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig. Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt." }
@@ -1235,7 +1252,7 @@ def r_GG_16_1_2 : Rule :=
     conditions := ["pursuant to a statute", "if against the will of the person: the person does not become stateless"],
     consequence := "Loss of citizenship is lawful only under these conditions.",
     edges := [
-      ⟨.qualifiziert, .rule "GG-16-1-1", false, "nur auf Grund eines Gesetzes", ""⟩],
+      ⟨.qualifiziert, .other "protection of German citizenship against loss (Verlust), Art. 16 Abs. 1", false, "nur auf Grund eines Gesetzes", "Position (fix cycle 3): the ban on deprivation (Entziehung) in Satz 1 is absolute (BVerfGE 116, 24); Satz 2 reserves only loss (Verlust). The edge therefore does not point at GG-16-1-1, which the classification theorems treat as vorbehaltlos."⟩],
     goods := [],
     culpa := .keine,
     quote := "Der Verlust der Staatsangehörigkeit darf nur auf Grund eines Gesetzes und gegen den Willen des Betroffenen nur dann eintreten, wenn der Betroffene dadurch nicht staatenlos wird." }
@@ -1263,7 +1280,8 @@ def r_GG_16_2_2 : Rule :=
     consequence := "Extradition is possible under such a statute.",
     edges := [
       ⟨.abweichend, .rule "GG-16-2-1", false, "eine abweichende Regelung", ""⟩,
-      ⟨.qualifiziert, .rule "GG-16-2-1", false, "Durch Gesetz kann eine abweichende Regelung", ""⟩],
+      ⟨.qualifiziert, .rule "GG-16-2-1", false, "Durch Gesetz kann eine abweichende Regelung", ""⟩,
+      ⟨.schrankenSchranke, .other "the extradition statute under Satz 2", true, "soweit rechtsstaatliche Grundsätze gewahrt sind", "Fix cycle 3: binds the statute that limits the right."⟩],
     goods := [],
     culpa := .keine,
     quote := "Durch Gesetz kann eine abweichende Regelung für Auslieferungen an einen Mitgliedstaat der Europäischen Union oder an einen internationalen Gerichtshof getroffen werden, soweit rechtsstaatliche Grundsätze gewahrt sind." }
@@ -1362,6 +1380,8 @@ def r_GG_16a_5 : Rule :=
     edges := [
       ⟨.ausnahme, .rule "GG-16a-1", true, "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen", ""⟩,
       ⟨.ausnahme, .rule "GG-16a-2-1", true, "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen", ""⟩,
+      ⟨.ausnahme, .rule "GG-16a-2-2", true, "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen", ""⟩,
+      ⟨.ausnahme, .rule "GG-16a-2-3", true, "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen", ""⟩,
       ⟨.ausnahme, .rule "GG-16a-3", true, "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen", ""⟩,
       ⟨.ausnahme, .rule "GG-16a-4", true, "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen", ""⟩],
     goods := [],
@@ -1498,7 +1518,8 @@ def r_GG_19_3 : Rule :=
     statement := "The basic rights also apply to domestic legal persons to the extent that the nature of such rights permits.",
     conditions := ["the legal person is domestic", "the right is by its nature applicable to it"],
     consequence := "Such legal persons are holders of the basic right.",
-    edges := [],
+    edges := [
+      ⟨.entsprechend, .other "the basic rights (Art. 1 to 19 GG)", true, "Die Grundrechte gelten auch für inländische juristische Personen", "Fix cycle 3: extends the basic rights to domestic legal persons (missing in the first pass)."⟩],
     goods := [],
     culpa := .keine,
     quote := "Die Grundrechte gelten auch für inländische juristische Personen, soweit sie ihrem Wesen nach auf diese anwendbar sind." }
@@ -1695,7 +1716,7 @@ def r_GG_94_1_4a : Rule :=
     culpa := .keine,
     quote := "über Verfassungsbeschwerden, die von jedermann mit der Behauptung erhoben werden können, durch die öffentliche Gewalt in einem seiner Grundrechte oder in einem seiner in Artikel 20 Absatz 4, 33, 38, 101, 103 und 104 enthaltenen Rechte verletzt zu sein" }
 
-def rules : List Rule := [r_GG_1_1_1, r_GG_1_1_2, r_GG_1_2, r_GG_1_3, r_GG_2_1, r_GG_2_1_S, r_GG_2_2_1, r_GG_2_2_2, r_GG_2_2_3, r_GG_3_1, r_GG_3_2_1, r_GG_3_2_2, r_GG_3_3_1, r_GG_3_3_2, r_GG_4_1, r_GG_4_2, r_GG_4_3_1, r_GG_4_3_2, r_GG_5_1_1, r_GG_5_1_2, r_GG_5_1_3, r_GG_5_2, r_GG_5_3_1, r_GG_5_3_2, r_GG_6_1, r_GG_6_2_1, r_GG_6_2_2, r_GG_6_3, r_GG_6_4, r_GG_6_5, r_GG_7_1, r_GG_7_2, r_GG_7_3_1, r_GG_7_3_2, r_GG_7_3_3, r_GG_7_4_1, r_GG_7_4_2, r_GG_7_4_3, r_GG_7_4_4, r_GG_7_5, r_GG_7_6, r_GG_8_1, r_GG_8_2, r_GG_9_1, r_GG_9_2, r_GG_9_3_1, r_GG_9_3_2, r_GG_9_3_3, r_GG_10_1, r_GG_10_2_1, r_GG_10_2_2, r_GG_11_1, r_GG_11_2, r_GG_12_1_1, r_GG_12_1_2, r_GG_12_2, r_GG_12_2_X, r_GG_12_3, r_GG_12a_1, r_GG_12a_2_1, r_GG_12a_2_2, r_GG_12a_2_3, r_GG_12a_5_1, r_GG_12a_6_1, r_GG_12a_6_2, r_GG_13_1, r_GG_13_2, r_GG_13_3_1, r_GG_13_3_2, r_GG_13_4_1, r_GG_13_4_2, r_GG_13_5_1, r_GG_13_5_2, r_GG_13_6_1, r_GG_13_6_2, r_GG_13_7, r_GG_14_1_1, r_GG_14_1_2, r_GG_14_2, r_GG_14_3_1, r_GG_14_3_3, r_GG_14_3_4, r_GG_15_1, r_GG_15_2, r_GG_16_1_1, r_GG_16_1_2, r_GG_16_2_1, r_GG_16_2_2, r_GG_16a_1, r_GG_16a_2_1, r_GG_16a_2_2, r_GG_16a_2_3, r_GG_16a_3, r_GG_16a_4, r_GG_16a_5, r_GG_17, r_GG_17a_1, r_GG_17a_2, r_GG_18_1, r_GG_18_2, r_GG_19_1_1, r_GG_19_1_2, r_GG_19_2, r_GG_19_3, r_GG_19_4_1, r_GG_19_4_2, r_GG_19_4_3, r_GG_20_1, r_GG_20_2, r_GG_20_3, r_GG_20_4, r_GG_79_3, r_GG_80_1_1, r_GG_80_1_2, r_GG_80_1_3, r_GG_80_1_4, r_GG_94_1_4a]
+def rules : List Rule := [r_GG_1_1_1, r_GG_1_1_2, r_GG_1_2, r_GG_1_3, r_GG_2_1, r_GG_2_1_S, r_GG_2_2_1, r_GG_2_2_2, r_GG_2_2_3, r_GG_3_1, r_GG_3_2_1, r_GG_3_2_2, r_GG_3_3_1, r_GG_3_3_2, r_GG_4_1, r_GG_4_2, r_GG_4_3_1, r_GG_4_3_2, r_GG_5_1_1, r_GG_5_1_2, r_GG_5_1_3, r_GG_5_2, r_GG_5_3_1, r_GG_5_3_2, r_GG_6_1, r_GG_6_2_1, r_GG_6_2_2, r_GG_6_3, r_GG_6_4, r_GG_6_5, r_GG_7_1, r_GG_7_2, r_GG_7_3_1, r_GG_7_3_2, r_GG_7_3_3, r_GG_7_4_1, r_GG_7_4_2, r_GG_7_4_3, r_GG_7_4_4, r_GG_7_5, r_GG_7_6, r_GG_8_1, r_GG_8_2, r_GG_9_1, r_GG_9_2, r_GG_9_3_1, r_GG_9_3_2, r_GG_9_3_3, r_GG_10_1, r_GG_10_2_1, r_GG_10_2_2, r_GG_11_1, r_GG_11_2, r_GG_12_1_1, r_GG_12_1_2, r_GG_12_2, r_GG_12_2_X, r_GG_12_3, r_GG_12_3_X, r_GG_12a_1, r_GG_12a_2_1, r_GG_12a_2_2, r_GG_12a_2_3, r_GG_12a_5_1, r_GG_12a_6_1, r_GG_12a_6_2, r_GG_13_1, r_GG_13_2, r_GG_13_3_1, r_GG_13_3_2, r_GG_13_4_1, r_GG_13_4_2, r_GG_13_5_1, r_GG_13_5_2, r_GG_13_6_1, r_GG_13_6_2, r_GG_13_7, r_GG_14_1_1, r_GG_14_1_2, r_GG_14_2, r_GG_14_3_1, r_GG_14_3_3, r_GG_14_3_4, r_GG_15_1, r_GG_15_2, r_GG_16_1_1, r_GG_16_1_2, r_GG_16_2_1, r_GG_16_2_2, r_GG_16a_1, r_GG_16a_2_1, r_GG_16a_2_2, r_GG_16a_2_3, r_GG_16a_3, r_GG_16a_4, r_GG_16a_5, r_GG_17, r_GG_17a_1, r_GG_17a_2, r_GG_18_1, r_GG_18_2, r_GG_19_1_1, r_GG_19_1_2, r_GG_19_2, r_GG_19_3, r_GG_19_4_1, r_GG_19_4_2, r_GG_19_4_3, r_GG_20_1, r_GG_20_2, r_GG_20_3, r_GG_20_4, r_GG_79_3, r_GG_80_1_1, r_GG_80_1_2, r_GG_80_1_3, r_GG_80_1_4, r_GG_94_1_4a]
 
 /-! ## Mechanical checks -/
 
@@ -1706,7 +1727,7 @@ theorem internal_edges_resolve : internalEdgesResolve rules = true := by decide 
 theorem prov_edges_exist : provEdgesExist facts rules = true := by decide +kernel
 theorem prov_edges_outside : provEdgesOutside rules = true := by decide +kernel
 theorem kinds_consistent : kindsConsistent rules = true := by decide +kernel
-theorem rule_count : rules.length = 117 := by decide +kernel
+theorem rule_count : rules.length = 118 := by decide +kernel
 
 /-! ## Combination theorems over the encoding
 
@@ -1714,7 +1735,13 @@ Facts about the encoded rules and their edges, proved by evaluation.
 They hold of the encoding; whether the encoding is faithful is what the
 second reading (results/rules-second-reading.json) measures. -/
 
-/-- The rights encoded from the Grundrechte section (Art. 1 to 19). -/
+/-- The rights encoded from the Grundrechte section (Art. 1 to 19).
+    The count depends on the granularity of the rules and on choices
+    stated in the rule notes: Art. 1 Abs. 1 counted as a Grundrecht
+    (BVerfG; part of the literature disagrees); Art. 6 Abs. 5 encoded as
+    a duty of the legislature, although the BVerfG also reads it as a
+    special equality right (BVerfGE 25, 167); Art. 7 Abs. 3 S. 3 and
+    Art. 12 Abs. 3 counted as rights of their own. -/
 def grundrechte : List String := rightsUnder facts rules "I. Die Grundrechte"
 
 theorem grundrechte_eq : grundrechte =
@@ -1727,28 +1754,51 @@ theorem grundrechte_eq : grundrechte =
 
 /-- Rights with a statutory reservation (simple or qualified) somewhere
     in the encoding, including reservations in other Articles (Art. 12a,
-    15, 17a). -/
+    15, 17a). Positions taken (fix cycle 3, after the independent reader):
+    - Art. 2 Abs. 1 is listed, following the prevailing reading of
+      "verfassungsmäßige Ordnung" as every constitutional statute
+      (BVerfGE 6, 32, Elfes); on the text-literal reading it would be
+      vorbehaltlos.
+    - Art. 6 Abs. 1 is not listed (usual classification: vorbehaltlos;
+      Art. 6 Abs. 3 is the reservation of the parental right).
+    - Art. 16 Abs. 1 S. 1 is not listed: the ban on deprivation is
+      absolute; Satz 2 reserves only loss (BVerfGE 116, 24).
+    - Art. 16a Abs. 1 is listed because Abs. 3 calls for a statute; most
+      authors read Abs. 2 to 5 as constitutional limits of a right
+      without reservation.
+    - Art. 7 Abs. 4 S. 1 is listed (approval requirement and "unterstehen
+      den Landesgesetzen"); defensible, not settled.
+    - Art. 12 Abs. 1 follows the BVerfG's single-right reading. -/
 theorem with_statutory_reservation :
     withStatutoryReservation rules grundrechte =
-    ["GG-2-2-1", "GG-2-2-2", "GG-5-1-1", "GG-5-1-2", "GG-6-1", "GG-6-2-1", "GG-7-4-1",
-     "GG-8-1", "GG-10-1", "GG-11-1", "GG-12-1-1", "GG-13-1", "GG-14-1-1", "GG-16-1-1",
+    ["GG-2-1", "GG-2-2-1", "GG-2-2-2", "GG-5-1-1", "GG-5-1-2", "GG-6-2-1", "GG-7-4-1",
+     "GG-8-1", "GG-10-1", "GG-11-1", "GG-12-1-1", "GG-13-1", "GG-14-1-1",
      "GG-16-2-1", "GG-16a-1", "GG-17"] := by decide +kernel
 
 /-- "Vorbehaltlos" rights: no statutory reservation anywhere in the
-    encoding. -/
+    encoding. Positions: Art. 4 Abs. 1 and 2 follow the BVerfG (Art. 136
+    Abs. 1 WRV is not read as a reservation; disputed by part of the
+    literature and the BVerwG); Art. 5 Abs. 3 is settled (Mephisto);
+    Art. 6 Abs. 1 and Art. 16 Abs. 1 S. 1 as stated above. The equality
+    rights of Art. 3 fit neither class well and appear here only because
+    no statute may limit them. -/
 theorem without_statutory_reservation :
     withoutStatutoryReservation rules grundrechte =
-    ["GG-1-1-1", "GG-2-1", "GG-3-1", "GG-3-2-1", "GG-3-3-1", "GG-3-3-2", "GG-4-1",
-     "GG-4-2", "GG-4-3-1", "GG-5-3-1", "GG-6-4", "GG-7-2", "GG-7-3-3", "GG-9-1",
-     "GG-9-3-1", "GG-12-2", "GG-12-3", "GG-19-4-1"] := by decide +kernel
+    ["GG-1-1-1", "GG-3-1", "GG-3-2-1", "GG-3-3-1", "GG-3-3-2", "GG-4-1",
+     "GG-4-2", "GG-4-3-1", "GG-5-3-1", "GG-6-1", "GG-6-4", "GG-7-2", "GG-7-3-3", "GG-9-1",
+     "GG-9-3-1", "GG-12-2", "GG-12-3", "GG-16-1-1", "GG-19-4-1"] := by decide +kernel
 
-/-- Of the vorbehaltlos rights, those that the constitution limits
-    directly (Schrankentrias of Art. 2 Abs. 1, Treueklausel of Art. 5
-    Abs. 3, ban of Art. 9 Abs. 2, the exception in Art. 12 Abs. 2, and
-    forfeiture under Art. 18). -/
+/-- Of the vorbehaltlos rights, those that the constitution limits or
+    derogates from directly: Art. 5 Abs. 3 (Treueklausel, forfeiture),
+    Art. 9 Abs. 1 (ban of Art. 9 Abs. 2, forfeiture), Art. 12 Abs. 2 (its
+    own exception, and Art. 12a Abs. 1), Art. 12 Abs. 3 (its own
+    exception, split out in fix cycle 3), Art. 19 Abs. 4 S. 1 (displaced
+    by Art. 10 Abs. 2 S. 2, counted since fix cycle 3). Art. 2 Abs. 1 left
+    this list when its "verfassungsmäßige Ordnung" limb was classed as a
+    statutory reservation. -/
 theorem constitutionally_limited_only :
     constitutionallyLimitedOnly rules grundrechte =
-    ["GG-2-1", "GG-5-3-1", "GG-9-1", "GG-12-2"] := by decide +kernel
+    ["GG-5-3-1", "GG-9-1", "GG-12-2", "GG-12-3", "GG-19-4-1"] := by decide +kernel
 
 /-- The petition right (Art. 17) has no reservation in its own Article;
     its only statutory limit is Art. 17a Abs. 1. -/
@@ -1771,6 +1821,10 @@ theorem eternity_covers_art1 :
     (rules.filter (fun r => r.src.label == "1")).all
       (fun r => edgeExists rules "GG-79-3" r.id .ewigkeit) = true := by decide +kernel
 
+/-- Direct textual targets only. In law Art. 79 Abs. 3 also protects the
+    human-dignity core of the other Grundrechte through Art. 1 Abs. 1 and
+    3 (BVerfGE 109, 279 tested Art. 13 Abs. 3 against it); the claim is
+    not that no other Grundrecht is entrenched. -/
 theorem eternity_not_on_other_grundrechte :
     (grundrechte.filter (fun t => edgeExists rules "GG-79-3" t .ewigkeit)) = ["GG-1-1-1"] := by
   decide +kernel
@@ -1782,8 +1836,11 @@ theorem rechtsweg_loop :
     edgeExists rules "GG-19-4-3" "GG-10-2-2" .unbeschadet = true ∧
     edgeExists rules "GG-10-2-2" "GG-19-4-1" .abweichend = true := by decide +kernel
 
-/-- Art. 18: the rights that can be forfeited, all encoded rights of
-    section I. -/
+/-- Art. 18: the rules carrying the forfeitable rights, all encoded
+    rights of section I. The targets are coarser than the rights: GG-5-3-1
+    also covers art, science and research (only Lehrfreiheit is listed),
+    GG-14-1-1 also the right of inheritance, GG-5-1-1 also the freedom of
+    information; whether Art. 9 Abs. 3 is included is open. -/
 theorem forfeitable :
     targetsOf rules "GG-18-1" .verwirkung =
     ["GG-5-1-1", "GG-5-1-2", "GG-5-3-1", "GG-8-1", "GG-9-1", "GG-10-1", "GG-14-1-1",
@@ -1806,11 +1863,15 @@ theorem complaint_in_art94_not_93 :
     provExists facts "gg" .art "94" "abs:1/nr:4a" = true ∧
     provExists facts "gg" .art "93" "abs:1/nr:4a" = false := by decide +kernel
 
-/-- Art. 19 Abs. 1 and 2 are limits on limitations, aimed at all
-    reservations, not at one provision; no encoded right is their
-    direct target. -/
+/-- The rules that carry a limit on limitations: the Zensurverbot (on
+    Art. 5 Abs. 2), Art. 12a Abs. 2 S. 2 and 3 (on the alternative-service
+    power), the Junktimklausel of Art. 14 Abs. 3 S. 2, the rule-of-law
+    clause of Art. 16 Abs. 2 S. 2 (the last three added in fix cycle 3),
+    and Art. 19 Abs. 1 and 2, which are aimed at all reservations, not at
+    one provision. -/
 theorem schranken_schranken_general :
     (rules.filter (fun r => r.edges.any (fun e => e.rel == .schrankenSchranke))).map (·.id) =
-    ["GG-5-1-3", "GG-19-1-1", "GG-19-1-2", "GG-19-2"] := by decide +kernel
+    ["GG-5-1-3", "GG-12a-2-2", "GG-12a-2-3", "GG-14-3-1", "GG-16-2-2", "GG-19-1-1",
+     "GG-19-1-2", "GG-19-2"] := by decide +kernel
 
 end DeLaw.Rules.GG

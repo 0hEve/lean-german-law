@@ -6,10 +6,13 @@ Conventions:
 - A liability rule ("ist ... zum Ersatz ... verpflichtet") is kind `duty`.
 - An exclusion of responsibility ("ist ... nicht verantwortlich") is
   kind `exception` with a `haftungsausschluss` edge to each liability
-  rule it excludes. §§ 827, 828 do not cite § 823 or § 826; they exclude
-  "Verantwortlichkeit" for damage caused, so those edges are encoder
-  judgement (`explicit = False`). § 831 is not a target: the person
-  liable under § 831 does not "einem anderen Schaden zufügen" himself.
+  rule it excludes. §§ 827, 828 do not cite § 823, § 826 or § 831; they
+  exclude "Verantwortlichkeit" for damage caused, so those edges are
+  encoder judgement (`explicit = False`). § 831 is a target of § 827 S. 1,
+  § 828 Abs. 1 and Abs. 3: it is liability for the principal's own
+  presumed fault, so the principal must be verschuldensfähig (prevailing
+  view; fix cycle 3, after the independent reader). § 828 Abs. 2 is not
+  extended to § 831: it concerns the child's own conduct in traffic.
 - § 249 and § 253 Abs. 2 attach to every obligation to pay damages by
   their own words ("Wer zum Schadensersatz verpflichtet ist"); the
   `rechtsfolge` edges to the encoded liability rules are encoder
@@ -26,6 +29,7 @@ def PA(label, path="", satz=""):
 
 LIAB = ["BGB-823-1", "BGB-823-2-1", "BGB-826", "BGB-831-1-1", "BGB-831-2"]
 FAULT = ["BGB-823-1", "BGB-823-2-1", "BGB-826"]
+FAULT_831 = FAULT + ["BGB-831-1-1", "BGB-831-2"]
 
 RULES = [
     # ---------------------------------------------------------------- § 249
@@ -47,7 +51,8 @@ RULES = [
       ["damage to a thing", "VAT has actually been incurred (only to that extent)"],
       "VAT is recoverable only as actually incurred.",
       "Bei der Beschädigung einer Sache schließt der nach Satz 1 erforderliche Geldbetrag die Umsatzsteuer nur mit ein, wenn und soweit sie tatsächlich angefallen ist.",
-      [E("beschraenkt", "BGB-249-2-1", "der nach Satz 1 erforderliche Geldbetrag")]),
+      [E("beschraenkt", "BGB-249-2-1", "schließt der nach Satz 1 erforderliche Geldbetrag die Umsatzsteuer nur mit ein, wenn und soweit sie tatsächlich angefallen ist",
+         note="Fix cycle 3: the quoted words now include the narrowing clause, not only the name of the target.")]),
 
     # ---------------------------------------------------------------- § 253
     R("BGB-253-1", PA("253", "abs:1"), "limitation", "the injured party",
@@ -55,8 +60,8 @@ RULES = [
       ["the damage is non-pecuniary", "no statutory provision grants money compensation for it"],
       "No money compensation for non-pecuniary damage outside the cases specified by law (restitution in kind stays possible).",
       "Wegen eines Schadens, der nicht Vermögensschaden ist, kann Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen gefordert werden.",
-      [E("beschraenkt", "BGB-249-2-1", "Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen", explicit=False,
-         note="Limits money compensation (also under § 251, outside the slice) for non-pecuniary loss.")]),
+      [E("beschraenkt", P(B, "para", "251"), "Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen", explicit=False,
+         note="Fix cycle 3: 'Entschädigung in Geld' is compensation under § 251 (outside the slice). The sum needed for restoration under § 249 Abs. 2 S. 1 is a form of restitution and is not barred (prevailing view); the first pass targeted § 249 Abs. 2 S. 1, which the independent reader judged wrong.")]),
     R("BGB-253-2", PA("253", "abs:2"), "right", "the injured party",
       "Where damages are payable for injury to body, health, freedom or sexual self-determination, equitable monetary compensation may also be demanded for non-pecuniary damage.",
       ["damages are owed for injury to body, health, freedom or sexual self-determination"],
@@ -107,7 +112,7 @@ RULES = [
       ["unconsciousness, or a pathological mental disturbance excluding free will", "at the time the damage is caused"],
       "No tortious responsibility for that damage.",
       "Wer im Zustand der Bewusstlosigkeit oder in einem die freie Willensbestimmung ausschließenden Zustand krankhafter Störung der Geistestätigkeit einem anderen Schaden zufügt, ist für den Schaden nicht verantwortlich.",
-      [E("haftungsausschluss", t, "ist für den Schaden nicht verantwortlich", explicit=False) for t in FAULT]),
+      [E("haftungsausschluss", t, "ist für den Schaden nicht verantwortlich", explicit=False) for t in FAULT_831]),
     R("BGB-827-2-1", PA("827", "", "2"), "exception", "a person who made himself temporarily incapable",
       "If the person put himself into a temporary state of this kind by alcoholic drinks or similar means, he is responsible for damage he unlawfully causes in that state in the same way as if negligence were imputable to him.",
       ["the person brought about a temporary state of the kind in Satz 1", "by alcoholic drinks or similar means", "the damage is caused unlawfully in that state"],
@@ -117,7 +122,10 @@ RULES = [
        E("fiktion", "BGB-823-1", "wie wenn ihm Fahrlässigkeit zur Last fiele", explicit=False,
          note="The deemed negligence suffices for liability rules that require only negligence; it does not supply intent (§ 826)."),
        E("fiktion", "BGB-823-2-1", "wie wenn ihm Fahrlässigkeit zur Last fiele", explicit=False,
-         note="Where the protective statute requires fault (§ 823 Abs. 2 Satz 2), deemed negligence supplies it.")],
+         note="Position (fix cycle 3): only for protective statutes that negligence can breach. Where the Schutzgesetz requires intent (an intentional offence), deemed negligence does not restore liability; the encoding cannot distinguish Schutzgesetze, so this edge holds for the negligence case only."),
+       E("fiktion", "BGB-831-1-1", "wie wenn ihm Fahrlässigkeit zur Last fiele", explicit=False,
+         note="Fix cycle 3: § 831 rests on the principal's own presumed negligence, so the deeming reaches it as it reaches § 823 Abs. 1."),
+       E("fiktion", "BGB-831-2", "wie wenn ihm Fahrlässigkeit zur Last fiele", explicit=False)],
       culpa="fahrlaessigkeit"),
     R("BGB-827-2-2", PA("827", "", "2"), "exception", "a person who made himself temporarily incapable",
       "Responsibility does not arise if the person got into that state without fault.",
@@ -132,7 +140,7 @@ RULES = [
       ["the person has not completed the seventh year of life"],
       "No tortious responsibility.",
       "Wer nicht das siebente Lebensjahr vollendet hat, ist für einen Schaden, den er einem anderen zufügt, nicht verantwortlich.",
-      [E("haftungsausschluss", t, "nicht verantwortlich", explicit=False) for t in FAULT]),
+      [E("haftungsausschluss", t, "nicht verantwortlich", explicit=False) for t in FAULT_831]),
     R("BGB-828-2-1", PA("828", "abs:2", "1"), "exception", "a child aged seven to nine",
       "A person who has reached seven but not ten years of age is not responsible for damage caused to another in an accident involving a motor vehicle, a railway or a suspension railway.",
       ["aged seven or over, not yet ten", "the damage is caused in an accident with a motor vehicle, a railway or a suspension railway"],
@@ -150,7 +158,7 @@ RULES = [
       ["the person has not completed the eighteenth year", "responsibility not already excluded under Abs. 1 or 2", "lack of the insight required to recognise responsibility at the time of the act"],
       "No tortious responsibility.",
       "Wer das 18. Lebensjahr noch nicht vollendet hat, ist, sofern seine Verantwortlichkeit nicht nach Absatz 1 oder 2 ausgeschlossen ist, für den Schaden, den er einem anderen zufügt, nicht verantwortlich, wenn er bei der Begehung der schädigenden Handlung nicht die zur Erkenntnis der Verantwortlichkeit erforderliche Einsicht hat.",
-      [E("haftungsausschluss", t, "nicht verantwortlich", explicit=False) for t in FAULT]
+      [E("haftungsausschluss", t, "nicht verantwortlich", explicit=False) for t in FAULT_831]
       + [E("vorbehaltlich", "BGB-828-1", "sofern seine Verantwortlichkeit nicht nach Absatz 1 oder 2 ausgeschlossen ist"),
          E("vorbehaltlich", "BGB-828-2-1", "sofern seine Verantwortlichkeit nicht nach Absatz 1 oder 2 ausgeschlossen ist")]),
 
@@ -191,9 +199,16 @@ theorem exclusions_same_for_fault_liability :
     sourcesOf rules .haftungsausschluss "BGB-826" = sourcesOf rules .haftungsausschluss "BGB-823-1" := by
   decide +kernel
 
-/-- § 831 is not excluded by §§ 827, 828 in the encoding (the principal
-    does not himself inflict the damage). -/
-theorem no_exclusion_831 : sourcesOf rules .haftungsausschluss "BGB-831-1-1" = [] := by decide +kernel
+/-- §§ 827 S. 1, 828 Abs. 1 and 3 also exclude the principal's own
+    liability under § 831 (Abs. 1 and Abs. 2): it rests on his presumed
+    fault, so he must be verschuldensfähig. § 828 Abs. 2 (the child's own
+    conduct in traffic) is not extended to § 831. This replaces the first
+    encoding's `no_exclusion_831`, which the independent reader judged
+    wrong in law. -/
+theorem exclusions_831 :
+    sourcesOf rules .haftungsausschluss "BGB-831-1-1" = ["BGB-827-1", "BGB-828-1", "BGB-828-3"] ∧
+    sourcesOf rules .haftungsausschluss "BGB-831-2" = ["BGB-827-1", "BGB-828-1", "BGB-828-3"] := by
+  decide +kernel
 
 /-- Every exclusion of responsibility is encoded as an `exception`. -/
 theorem exclusions_are_exceptions :
@@ -204,14 +219,20 @@ theorem exclusions_are_exceptions :
 theorem minors_order :
     targetsOf rules "BGB-828-3" .vorbehaltlich = ["BGB-828-1", "BGB-828-2-1"] := by decide +kernel
 
-/-- § 827 S. 2 deems negligence. Of the fault-liability rules that § 827
-    S. 1 excludes, the deeming can restore only those that do not
-    require intent: § 823 Abs. 1 and Abs. 2, not § 826. -/
+/-- § 827 S. 2 deems negligence. Of the liability rules that § 827 S. 1
+    excludes, the deeming can restore only those whose stated mental
+    element is not intent: § 823 Abs. 1, § 823 Abs. 2, § 831 Abs. 1 and 2,
+    not § 826. Position on § 823 Abs. 2: the restoration holds only for
+    protective statutes that negligence can breach; a Schutzgesetz that
+    requires intent is not satisfied by deemed negligence. The encoding
+    does not distinguish Schutzgesetze, so this list states the negligence
+    case. -/
 def restorableBy827 : List String :=
-  ["BGB-823-1", "BGB-823-2-1", "BGB-826"].filter
+  ["BGB-823-1", "BGB-823-2-1", "BGB-826", "BGB-831-1-1", "BGB-831-2"].filter
     (fun t => edgeExists rules "BGB-827-1" t .haftungsausschluss && culpaOf rules t != .vorsatz)
 
-theorem restorable_by_827 : restorableBy827 = ["BGB-823-1", "BGB-823-2-1"] := by decide +kernel
+theorem restorable_by_827 :
+    restorableBy827 = ["BGB-823-1", "BGB-823-2-1", "BGB-831-1-1", "BGB-831-2"] := by decide +kernel
 
 /-- The deeming edges of § 827 S. 2 point at exactly the rules the
     culpa computation says it can restore. -/

@@ -154,6 +154,16 @@
   "consequence": "Conduct that violates the rights of others, the constitutional order or the moral law is not protected by Art. 2 Abs. 1; under the Federal Constitutional Court's reading, 'verfassungsmäßige Ordnung' covers every formally and materially constitutional statute.",
   "edges": [
    {
+    "rel": "gesetzesvorbehalt",
+    "target": [
+     "rule",
+     "GG-2-1"
+    ],
+    "explicit": true,
+    "words": "gegen die verfassungsmäßige Ordnung",
+    "note": "Position (fix cycle 3): the prevailing reading since BVerfGE 6, 32 (Elfes) takes 'verfassungsmäßige Ordnung' to mean every formally and materially constitutional statute, so this limb works as a general statutory reservation. The words do not say 'durch Gesetz'; the text-literal reading would make Art. 2 Abs. 1 vorbehaltlos."
+   },
+   {
     "rel": "verfassungsschranke",
     "target": [
      "rule",
@@ -161,7 +171,7 @@
     ],
     "explicit": true,
     "words": "soweit er nicht die Rechte anderer verletzt",
-    "note": "Carried as a limit stated by the constitution. In practice the 'verfassungsmäßige Ordnung' limb works like a general statutory reservation; the words do not say 'durch Gesetz', so it is not counted as one."
+    "note": "The rights of others and the moral law are limits stated by the constitution itself."
    }
   ],
   "goods": [],
@@ -738,14 +748,14 @@
     "note": ""
    },
    {
-    "rel": "qualifiziert",
+    "rel": "verweis",
     "target": [
      "rule",
      "GG-6-1"
     ],
     "explicit": false,
-    "words": "nur auf Grund eines Gesetzes",
-    "note": ""
+    "words": "von der Familie getrennt",
+    "note": "Position (fix cycle 3): Abs. 3 is the qualified reservation of the parental right (Abs. 2). Art. 6 Abs. 1 is classed as vorbehaltlos, as usual; the words 'von der Familie getrennt' would also support an edge to Abs. 1, so the relation is recorded as a plain reference."
    }
   ],
   "goods": [],
@@ -1644,16 +1654,47 @@
   },
   "kind": "right",
   "addressee": "all state authority (legislature, executive, judiciary)",
-  "statement": "Forced labour is permissible only in connection with a court-ordered deprivation of liberty; otherwise it is prohibited.",
-  "conditions": [
-   "exception: a court-ordered deprivation of liberty"
-  ],
+  "statement": "Forced labour is prohibited, except as stated in the same sentence (GG-12-3-X).",
+  "conditions": [],
   "consequence": "Forced labour outside a court-ordered deprivation of liberty is prohibited.",
   "edges": [],
   "goods": [],
   "culpa": "keine",
   "quote": "Zwangsarbeit ist nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig.",
-  "note": "The exception is part of the sentence's structure ('nur ... zulässig') and is carried as a condition, not split."
+  "note": "Fix cycle 3: the limit is split into GG-12-3-X (as at Art. 12 Abs. 2), so the classification theorems see it."
+ },
+ {
+  "id": "GG-12-3-X",
+  "src": {
+   "slug": "gg",
+   "kind": "art",
+   "label": "12",
+   "path": "abs:3",
+   "satz": ""
+  },
+  "kind": "limitation",
+  "addressee": "the state (courts ordering deprivation of liberty)",
+  "statement": "Forced labour is permissible in connection with a court-ordered deprivation of liberty.",
+  "conditions": [
+   "a deprivation of liberty ordered by a court"
+  ],
+  "consequence": "Forced labour is permitted in that case.",
+  "edges": [
+   {
+    "rel": "verfassungsschranke",
+    "target": [
+     "rule",
+     "GG-12-3"
+    ],
+    "explicit": true,
+    "words": "nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig",
+    "note": ""
+   }
+  ],
+  "goods": [],
+  "culpa": "keine",
+  "quote": "nur bei einer gerichtlich angeordneten Freiheitsentziehung zulässig",
+  "note": ""
  },
  {
   "id": "GG-12a-1",
@@ -1738,14 +1779,14 @@
   "consequence": "A statute providing a longer alternative service is unconstitutional.",
   "edges": [
    {
-    "rel": "beschraenkt",
+    "rel": "schrankenSchranke",
     "target": [
      "rule",
      "GG-12a-2-1"
     ],
     "explicit": true,
-    "words": "Die Dauer des Ersatzdienstes",
-    "note": ""
+    "words": "Die Dauer des Ersatzdienstes darf die Dauer des Wehrdienstes nicht übersteigen",
+    "note": "Fix cycle 3: a limit on the power to impose alternative service, commonly read as a Schranken-Schranke (first pass: beschraenkt)."
    }
   ],
   "goods": [],
@@ -1777,6 +1818,16 @@
     "explicit": true,
     "words": "Das Nähere regelt ein Gesetz",
     "note": ""
+   },
+   {
+    "rel": "schrankenSchranke",
+    "target": [
+     "rule",
+     "GG-12a-2-1"
+    ],
+    "explicit": true,
+    "words": "das die Freiheit der Gewissensentscheidung nicht beeinträchtigen darf",
+    "note": "Fix cycle 3: the statute may not impair freedom of conscience."
    }
   ],
   "goods": [],
@@ -2065,8 +2116,8 @@
      "GG-13-1"
     ],
     "explicit": false,
-    "words": "nur auf Grund richterlicher Anordnung",
-    "note": ""
+    "words": "Zur Abwehr dringender Gefahren für die öffentliche Sicherheit",
+    "note": "Position (fix cycle 3): Abs. 4 is counted among the qualified limits of Art. 13; the qualifying words are the purpose clause (first pass quoted the judicial-order safeguard). Abs. 4 names no statute: the statutory basis rests on the general Vorbehalt des Gesetzes (Abs. 4 S. 2 speaks of a 'gesetzlich bestimmte Stelle')."
    }
   ],
   "goods": [],
@@ -2402,27 +2453,27 @@
    "path": "abs:2",
    "satz": "1-2"
   },
-  "kind": "duty",
-  "addressee": "property owners",
+  "kind": "principle",
+  "addressee": "the legislature defining content and limits of property (Abs. 1 S. 2), and courts interpreting statutes",
   "statement": "Property entails obligations. Its use shall also serve the public good.",
   "conditions": [],
-  "consequence": "Social obligation of property; it shapes the limits the legislature may set.",
+  "consequence": "A directive for the legislature's definition of the content and limits of property under Abs. 1 S. 2; on the prevailing reading it does not limit property without a statute.",
   "edges": [
    {
-    "rel": "verfassungsschranke",
+    "rel": "verweis",
     "target": [
      "rule",
-     "GG-14-1-1"
+     "GG-14-1-2"
     ],
     "explicit": false,
-    "words": "Eigentum verpflichtet",
-    "note": ""
+    "words": "Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen",
+    "note": "Fix cycle 3: directs the Inhalts- und Schrankenbestimmung of Abs. 1 S. 2 (BVerfGE 37, 132; 52, 1). First pass carried it as a constitutional limit on Abs. 1 S. 1, which the independent reader judged wrong."
    }
   ],
   "goods": [],
   "culpa": "keine",
   "quote": "Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen.",
-  "note": ""
+  "note": "Kind and addressee (fix cycle 3): literally a duty of the owner; the encoding follows the prevailing reading, a principle directing the legislature."
  },
  {
   "id": "GG-14-3-1",
@@ -2452,6 +2503,16 @@
     "explicit": false,
     "words": "Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt",
     "note": ""
+   },
+   {
+    "rel": "schrankenSchranke",
+    "target": [
+     "other",
+     "the expropriating statute"
+    ],
+    "explicit": true,
+    "words": "das Art und Ausmaß der Entschädigung regelt",
+    "note": "Fix cycle 3: the Junktimklausel binds the statute that limits property."
    }
   ],
   "goods": [],
@@ -2640,12 +2701,12 @@
    {
     "rel": "qualifiziert",
     "target": [
-     "rule",
-     "GG-16-1-1"
+     "other",
+     "protection of German citizenship against loss (Verlust), Art. 16 Abs. 1"
     ],
     "explicit": false,
     "words": "nur auf Grund eines Gesetzes",
-    "note": ""
+    "note": "Position (fix cycle 3): the ban on deprivation (Entziehung) in Satz 1 is absolute (BVerfGE 116, 24); Satz 2 reserves only loss (Verlust). The edge therefore does not point at GG-16-1-1, which the classification theorems treat as vorbehaltlos."
    }
   ],
   "goods": [],
@@ -2713,6 +2774,16 @@
     "explicit": false,
     "words": "Durch Gesetz kann eine abweichende Regelung",
     "note": ""
+   },
+   {
+    "rel": "schrankenSchranke",
+    "target": [
+     "other",
+     "the extradition statute under Satz 2"
+    ],
+    "explicit": true,
+    "words": "soweit rechtsstaatliche Grundsätze gewahrt sind",
+    "note": "Fix cycle 3: binds the statute that limits the right."
    }
   ],
   "goods": [],
@@ -2943,6 +3014,26 @@
     "target": [
      "rule",
      "GG-16a-2-1"
+    ],
+    "explicit": true,
+    "words": "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen",
+    "note": ""
+   },
+   {
+    "rel": "ausnahme",
+    "target": [
+     "rule",
+     "GG-16a-2-2"
+    ],
+    "explicit": true,
+    "words": "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen",
+    "note": ""
+   },
+   {
+    "rel": "ausnahme",
+    "target": [
+     "rule",
+     "GG-16a-2-3"
     ],
     "explicit": true,
     "words": "Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen",
@@ -3355,7 +3446,18 @@
    "the right is by its nature applicable to it"
   ],
   "consequence": "Such legal persons are holders of the basic right.",
-  "edges": [],
+  "edges": [
+   {
+    "rel": "entsprechend",
+    "target": [
+     "other",
+     "the basic rights (Art. 1 to 19 GG)"
+    ],
+    "explicit": true,
+    "words": "Die Grundrechte gelten auch für inländische juristische Personen",
+    "note": "Fix cycle 3: extends the basic rights to domestic legal persons (missing in the first pass)."
+   }
+  ],
   "goods": [],
   "culpa": "keine",
   "quote": "Die Grundrechte gelten auch für inländische juristische Personen, soweit sie ihrem Wesen nach auf diese anwendbar sind.",
@@ -4037,8 +4139,8 @@
      "BGB-249-2-1"
     ],
     "explicit": true,
-    "words": "der nach Satz 1 erforderliche Geldbetrag",
-    "note": ""
+    "words": "schließt der nach Satz 1 erforderliche Geldbetrag die Umsatzsteuer nur mit ein, wenn und soweit sie tatsächlich angefallen ist",
+    "note": "Fix cycle 3: the quoted words now include the narrowing clause, not only the name of the target."
    }
   ],
   "goods": [],
@@ -4067,12 +4169,15 @@
    {
     "rel": "beschraenkt",
     "target": [
-     "rule",
-     "BGB-249-2-1"
+     "prov",
+     "bgb",
+     "para",
+     "251",
+     ""
     ],
     "explicit": false,
     "words": "Entschädigung in Geld nur in den durch das Gesetz bestimmten Fällen",
-    "note": "Limits money compensation (also under § 251, outside the slice) for non-pecuniary loss."
+    "note": "Fix cycle 3: 'Entschädigung in Geld' is compensation under § 251 (outside the slice). The sum needed for restoration under § 249 Abs. 2 S. 1 is a form of restitution and is not barred (prevailing view); the first pass targeted § 249 Abs. 2 S. 1, which the independent reader judged wrong."
    }
   ],
   "goods": [],
@@ -4340,6 +4445,26 @@
     "explicit": false,
     "words": "ist für den Schaden nicht verantwortlich",
     "note": ""
+   },
+   {
+    "rel": "haftungsausschluss",
+    "target": [
+     "rule",
+     "BGB-831-1-1"
+    ],
+    "explicit": false,
+    "words": "ist für den Schaden nicht verantwortlich",
+    "note": ""
+   },
+   {
+    "rel": "haftungsausschluss",
+    "target": [
+     "rule",
+     "BGB-831-2"
+    ],
+    "explicit": false,
+    "words": "ist für den Schaden nicht verantwortlich",
+    "note": ""
    }
   ],
   "goods": [],
@@ -4394,7 +4519,27 @@
     ],
     "explicit": false,
     "words": "wie wenn ihm Fahrlässigkeit zur Last fiele",
-    "note": "Where the protective statute requires fault (§ 823 Abs. 2 Satz 2), deemed negligence supplies it."
+    "note": "Position (fix cycle 3): only for protective statutes that negligence can breach. Where the Schutzgesetz requires intent (an intentional offence), deemed negligence does not restore liability; the encoding cannot distinguish Schutzgesetze, so this edge holds for the negligence case only."
+   },
+   {
+    "rel": "fiktion",
+    "target": [
+     "rule",
+     "BGB-831-1-1"
+    ],
+    "explicit": false,
+    "words": "wie wenn ihm Fahrlässigkeit zur Last fiele",
+    "note": "Fix cycle 3: § 831 rests on the principal's own presumed negligence, so the deeming reaches it as it reaches § 823 Abs. 1."
+   },
+   {
+    "rel": "fiktion",
+    "target": [
+     "rule",
+     "BGB-831-2"
+    ],
+    "explicit": false,
+    "words": "wie wenn ihm Fahrlässigkeit zur Last fiele",
+    "note": ""
    }
   ],
   "goods": [],
@@ -4477,6 +4622,26 @@
     "target": [
      "rule",
      "BGB-826"
+    ],
+    "explicit": false,
+    "words": "nicht verantwortlich",
+    "note": ""
+   },
+   {
+    "rel": "haftungsausschluss",
+    "target": [
+     "rule",
+     "BGB-831-1-1"
+    ],
+    "explicit": false,
+    "words": "nicht verantwortlich",
+    "note": ""
+   },
+   {
+    "rel": "haftungsausschluss",
+    "target": [
+     "rule",
+     "BGB-831-2"
     ],
     "explicit": false,
     "words": "nicht verantwortlich",
@@ -4619,6 +4784,26 @@
     "target": [
      "rule",
      "BGB-826"
+    ],
+    "explicit": false,
+    "words": "nicht verantwortlich",
+    "note": ""
+   },
+   {
+    "rel": "haftungsausschluss",
+    "target": [
+     "rule",
+     "BGB-831-1-1"
+    ],
+    "explicit": false,
+    "words": "nicht verantwortlich",
+    "note": ""
+   },
+   {
+    "rel": "haftungsausschluss",
+    "target": [
+     "rule",
+     "BGB-831-2"
     ],
     "explicit": false,
     "words": "nicht verantwortlich",
@@ -4878,7 +5063,7 @@
    "path": "abs:1",
    "satz": "1"
   },
-  "kind": "exception",
+  "kind": "definition",
   "addressee": "courts",
   "statement": "A person who, when committing the act, is unaware of a circumstance that belongs to the statutory definition of the offence does not act intentionally (mistake of fact).",
   "conditions": [
@@ -4901,7 +5086,7 @@
   "goods": [],
   "culpa": "keine",
   "quote": "Wer bei Begehung der Tat einen Umstand nicht kennt, der zum gesetzlichen Tatbestand gehört, handelt nicht vorsätzlich.",
-  "note": ""
+  "note": "Kind (fix cycle 3): negative delimitation of intent, the counterpart to the unwritten definition of Vorsatz; carried as `definition` (first pass: exception)."
  },
  {
   "id": "StGB-16-1-2",
