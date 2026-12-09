@@ -85,8 +85,13 @@ def main():
         if not r.get("tslug"):
             stat["skip_noLaw"] += 1
             continue
-        if r.get("version") not in ("current", "dateMismatch"):
+        if r.get("version") != "current":
             stat["skip_version_" + str(r.get("version"))] += 1
+            continue
+        if r["cls"] not in ("ok", "b", "c", "d", "satz"):
+            # unchecked (an Artikel of an omnibus act, a § in a law of
+            # Artikel only), unattributed
+            stat["skip_cls_" + r["cls"]] += 1
             continue
         if r.get("leanType") not in gl.KINDS or not r.get("leanLabel"):
             stat["skip_notDesignation"] += 1

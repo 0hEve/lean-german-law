@@ -9,6 +9,7 @@ import Gen.Enabling.Tables.U005
 import Gen.Tables.T000
 import Gen.Tables.T001
 import Gen.Tables.T002
+import Gen.Tables.T003
 import Gen.Tables.T004
 import Gen.Tables.T005
 import Gen.Tables.T008
@@ -23,7 +24,6 @@ import Gen.Tables.T022
 import Gen.Tables.T025
 import Gen.Tables.T026
 import Gen.Tables.T031
-import Gen.Tables.T033
 import Gen.Tables.T035
 import Gen.Tables.T036
 import Gen.Tables.T037
@@ -51,46 +51,6 @@ namespace DeLaw.GenE
 open DeLaw
 noncomputable section
 
--- preisv_30_53: PreisV 30/53 (1953-11-21)
-def l_preisv_30_53.tables : List Law := [DeLaw.GenE.l_preisg]
-def l_preisv_30_53.refs : List Ref := [⟨"ef@126", 0, ⟨"", .para, "2"⟩, "", 8, 0⟩]
-theorem l_preisv_30_53.basis : check l_preisv_30_53.tables l_preisv_30_53.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- prfgzfortbautv: PrfgZFortbAUTV (2007-11-13)
-def l_prfgzfortbautv.tables : List Law := [DeLaw.Gen.l_bbig_2005, DeLaw.Gen.l_hwo]
-def l_prfgzfortbautv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "57"⟩, "", 71, 0⟩, ⟨"ef@219", 1, ⟨"", .para, "42d"⟩, "", 91, 0⟩]
-theorem l_prfgzfortbautv.basis : check l_prfgzfortbautv.tables l_prfgzfortbautv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- prlagerhbeihv: PrLagerhBeihV (1979-02-20)
-def l_prlagerhbeihv.tables : List Law := [DeLaw.Gen.l_mog]
-def l_prlagerhbeihv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "6"⟩, "abs:1/nr:11", 47, 22⟩, ⟨"ef@14", 0, ⟨"", .para, "9"⟩, "", 52, 0⟩, ⟨"ef@266", 0, ⟨"", .para, "10"⟩, "abs:1", 1, 0⟩, ⟨"ef@266", 0, ⟨"", .para, "12"⟩, "", 3, 0⟩, ⟨"ef@266", 0, ⟨"", .para, "26"⟩, "abs:2/nr:2", 18, 0⟩]
-theorem l_prlagerhbeihv.basis : check l_prlagerhbeihv.tables l_prlagerhbeihv.refs = ⟨[], [("ef@14", "mog", ⟨"", .para, "6"⟩, "abs:1/nr:11"), ("ef@266", "mog", ⟨"", .para, "26"⟩, "abs:2/nr:2")], [], []⟩ := by decide +kernel
--- prodmechtextausbv: ProdMechTextAusbV (2005-05-09)
-def l_prodmechtextausbv.tables : List Law := [DeLaw.Gen.l_bbig_2005]
-def l_prodmechtextausbv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "4"⟩, "abs:1", 41, 0⟩, ⟨"ef@43", 0, ⟨"", .para, "5"⟩, "", 53, 0⟩]
-theorem l_prodmechtextausbv.basis : check l_prodmechtextausbv.tables l_prodmechtextausbv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- prodtechausbv: ProdTechAusbV (2008-06-16)
-def l_prodtechausbv.tables : List Law := [DeLaw.Gen.l_bbig_2005]
-def l_prodtechausbv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "4"⟩, "abs:1", 41, 0⟩, ⟨"ef@43", 0, ⟨"", .para, "5"⟩, "", 53, 0⟩]
-theorem l_prodtechausbv.basis : check l_prodtechausbv.tables l_prodtechausbv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- prostav: ProstAV (2017-06-13)
-def l_prostav.tables : List Law := [DeLaw.Gen.l_prostschg]
-def l_prostav.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "36"⟩, "abs:2", 30, 4⟩]
-theorem l_prostav.basis : check l_prostav.tables l_prostav.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- proststatv: ProstStatV (2017-06-13)
-def l_proststatv.tables : List Law := [DeLaw.Gen.l_prostschg]
-def l_proststatv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "36"⟩, "abs:3", 30, 9⟩, ⟨"ef@46", 0, ⟨"", .para, "35"⟩, "", 29, 0⟩]
-theorem l_proststatv.basis : check l_proststatv.tables l_proststatv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- protechprv: ProTechPrV (2008-06-17)
-def l_protechprv.tables : List Law := [DeLaw.Gen.l_bbig_2005]
-def l_protechprv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "53"⟩, "abs:1", 62, 0⟩, ⟨"ef@44", 0, ⟨"", .para, "53"⟩, "abs:2", 62, 1⟩]
-theorem l_protechprv.basis : check l_protechprv.tables l_protechprv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- pstv: PStV (2008-11-22)
-def l_pstv.tables : List Law := [DeLaw.Gen.l_ehefzeugn_bkg, DeLaw.Gen.l_persstdausz_bkg, DeLaw.Gen.l_pstg]
-def l_pstv.refs : List Ref := [⟨"ef@14", 2, ⟨"", .para, "73"⟩, "", 77, 0⟩, ⟨"ef@343", 1, ⟨"", .art, "2"⟩, "abs:1", 1, 0⟩, ⟨"ef@536", 0, ⟨"", .art, "2"⟩, "abs:1", 1, 0⟩]
-theorem l_pstv.basis : check l_pstv.tables l_pstv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- psychthappro: PsychThApprO (2020-03-04)
-def l_psychthappro.tables : List Law := [DeLaw.Gen.l_psychthg_2020]
-def l_psychthappro.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "20"⟩, "abs:1", 12, 0⟩, ⟨"ef@14", 0, ⟨"", .para, "20"⟩, "abs:2", 12, 1⟩]
-theorem l_psychthappro.basis : check l_psychthappro.tables l_psychthappro.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- ptbbgebv: PTBBGebV (2021-06-08)
 def l_ptbbgebv.tables : List Law := [DeLaw.Gen.l_bgebg]
 def l_ptbbgebv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "22"⟩, "abs:4", 14, 6⟩, ⟨"ef@53", 0, ⟨"", .para, "22"⟩, "abs:1", 14, 0⟩, ⟨"ef@53", 0, ⟨"", .para, "22"⟩, "abs:1", 14, 0⟩]
@@ -173,7 +133,7 @@ def l_rav_2001.refs : List Ref := [⟨"ef@124", 1, ⟨"", .para, "69"⟩, "abs:1
 theorem l_rav_2001.basis : check l_rav_2001.tables l_rav_2001.refs = ⟨[], [], [("ef@124", "sgb_6", ⟨"", .para, "255b"⟩, "abs:1"), ("ef@1012", "alg", ⟨"", .para, "105"⟩, ""), ("ef@1049", "alg", ⟨"", .para, "102"⟩, "abs:4"), ("ef@1094", "alg", ⟨"", .para, "102a"⟩, "")], []⟩ := by decide +kernel
 -- rav_2002: RAV 2002 (2002-06-07)
 def l_rav_2002.tables : List Law := [DeLaw.GenE.l_alg, DeLaw.GenE.l_rvo, DeLaw.Gen.l_sgb_6, DeLaw.GenE.l_sgb_7]
-def l_rav_2002.refs : List Ref := [⟨"ef@47", 2, ⟨"", .para, "69"⟩, "abs:1", 438, 0⟩, ⟨"ef@233", 3, ⟨"", .para, "44"⟩, "abs:6", 190, 5⟩, ⟨"ef@255", 3, ⟨"", .para, "95"⟩, "abs:1", 249, 0⟩, ⟨"ef@516", 2, ⟨"", .para, "95"⟩, "abs:1", 477, 0⟩, ⟨"ef@633", 2, ⟨"", .para, "255b"⟩, "abs:1", 236, 0⟩, ⟨"ef@922", 1, ⟨"", .para, "1153"⟩, "", 19, 0⟩, ⟨"ef@1088", 0, ⟨"", .para, "26"⟩, "", 62, 0⟩, ⟨"ef@1088", 0, ⟨"", .para, "105"⟩, "", 11, 0⟩]
+def l_rav_2002.refs : List Ref := [⟨"ef@47", 2, ⟨"", .para, "69"⟩, "abs:1", 438, 0⟩, ⟨"ef@233", 3, ⟨"", .para, "44"⟩, "abs:6", 190, 5⟩, ⟨"ef@255", 3, ⟨"", .para, "95"⟩, "abs:1", 249, 0⟩, ⟨"ef@516", 2, ⟨"", .para, "95"⟩, "abs:1", 477, 0⟩, ⟨"ef@633", 2, ⟨"", .para, "255b"⟩, "abs:1", 236, 0⟩, ⟨"ef@922", 1, ⟨"", .para, "1153"⟩, "", 19, 0⟩, ⟨"ef@1088", 3, ⟨"", .para, "215"⟩, "abs:5", 146, 4⟩, ⟨"ef@1088", 0, ⟨"", .para, "26"⟩, "", 62, 0⟩, ⟨"ef@1088", 0, ⟨"", .para, "105"⟩, "", 11, 0⟩]
 theorem l_rav_2002.basis : check l_rav_2002.tables l_rav_2002.refs = ⟨[("ef@922", "rvo", ⟨"", .para, "1153"⟩, "")], [], [("ef@516", "sgb_6", ⟨"", .para, "95"⟩, "abs:1"), ("ef@633", "sgb_6", ⟨"", .para, "255b"⟩, "abs:1"), ("ef@1088", "alg", ⟨"", .para, "105"⟩, "")], []⟩ := by decide +kernel
 -- rav_2003: RAV 2003 (2003-06-04)
 def l_rav_2003.tables : List Law := [DeLaw.GenE.l_alg, DeLaw.GenE.l_rvo, DeLaw.Gen.l_sgb_6, DeLaw.GenE.l_sgb_7]
@@ -188,8 +148,8 @@ def l_rav_5.tables : List Law := [DeLaw.Gen.l_sgb_6]
 def l_rav_5.refs : List Ref := [⟨"ef@57", 0, ⟨"", .para, "120"⟩, "nr:3", 27, 2⟩, ⟨"ef@339", 0, ⟨"", .para, "255b"⟩, "abs:1", 236, 0⟩]
 theorem l_rav_5.basis : check l_rav_5.tables l_rav_5.refs = ⟨[], [], [("ef@339", "sgb_6", ⟨"", .para, "255b"⟩, "abs:1")], []⟩ := by decide +kernel
 -- rav_9: RAV 9 (1994-12-12)
-def l_rav_9.tables : List Law := [DeLaw.GenE.l_alg, DeLaw.Gen.l_sgb_6]
-def l_rav_9.refs : List Ref := [⟨"ef@245", 1, ⟨"", .para, "255b"⟩, "", 236, 0⟩, ⟨"ef@579", 0, ⟨"", .para, "105"⟩, "", 11, 0⟩]
+def l_rav_9.tables : List Law := [DeLaw.Gen.l_aa_g, DeLaw.GenE.l_alg, DeLaw.Gen.l_sgb_6]
+def l_rav_9.refs : List Ref := [⟨"ef@245", 2, ⟨"", .para, "255b"⟩, "", 236, 0⟩, ⟨"ef@579", 1, ⟨"", .para, "105"⟩, "", 11, 0⟩, ⟨"ef@683", 0, ⟨"", .para, "2"⟩, "abs:2", 12, 1⟩]
 theorem l_rav_9.basis : check l_rav_9.tables l_rav_9.refs = ⟨[], [], [("ef@245", "sgb_6", ⟨"", .para, "255b"⟩, ""), ("ef@579", "alg", ⟨"", .para, "105"⟩, "")], []⟩ := by decide +kernel
 -- ravpv: RAVPV (2016-09-23)
 def l_ravpv.tables : List Law := [DeLaw.Gen.l_brao]
@@ -271,10 +231,6 @@ theorem l_revierjausbsteignv_2011.basis : check l_revierjausbsteignv_2011.tables
 def l_revjausbv_2010.tables : List Law := [DeLaw.Gen.l_bbig_2005]
 def l_revjausbv_2010.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "4"⟩, "abs:1", 41, 0⟩, ⟨"ef@45", 0, ⟨"", .para, "5"⟩, "", 53, 0⟩]
 theorem l_revjausbv_2010.basis : check l_revjausbv_2010.tables l_revjausbv_2010.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- rfbv: RfBV (2015-03-10)
-def l_rfbv.tables : List Law := [DeLaw.Gen.l_vag_2016]
-def l_rfbv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "56b"⟩, "abs:2", 353, 0⟩]
-theorem l_rfbv.basis : check l_rfbv.tables l_rfbv.refs = ⟨[("ef@14", "vag_2016", ⟨"", .para, "56b"⟩, "abs:2")], [], [], []⟩ := by decide +kernel
 -- rheinschpersev: RheinSchPersEV (2011-12-16)
 def l_rheinschpersev.tables : List Law := [DeLaw.Gen.l_binschg]
 def l_rheinschpersev.refs : List Ref := [⟨"ef@607", 0, ⟨"", .para, "3"⟩, "abs:1/nr:1", 8, 1⟩, ⟨"ef@607", 0, ⟨"", .para, "3"⟩, "abs:1/nr:2", 8, 11⟩, ⟨"ef@607", 0, ⟨"", .para, "3"⟩, "abs:1/nr:2a", 8, 14⟩, ⟨"ef@607", 0, ⟨"", .para, "3"⟩, "abs:1/nr:5", 8, 17⟩, ⟨"ef@607", 0, ⟨"", .para, "3"⟩, "abs:1/nr:8", 8, 22⟩, ⟨"ef@743", 0, ⟨"", .para, "3"⟩, "abs:2", 8, 24⟩, ⟨"ef@743", 0, ⟨"", .para, "3"⟩, "abs:5", 8, 31⟩, ⟨"ef@743", 0, ⟨"", .para, "3"⟩, "abs:5", 8, 31⟩, ⟨"ef@1369", 0, ⟨"", .para, "4"⟩, "abs:2", 14, 3⟩]
@@ -345,8 +301,8 @@ def l_rv_bzv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "178"⟩, "abs:2",
 theorem l_rv_bzv.basis : check l_rv_bzv.tables l_rv_bzv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- rvbedwohnv: RVBedWohnV (2005-04-15)
 def l_rvbedwohnv.tables : List Law := [DeLaw.Gen.l_sgb_6]
-def l_rvbedwohnv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "222"⟩, "abs:1", 176, 0⟩]
-theorem l_rvbedwohnv.basis : check l_rvbedwohnv.tables l_rvbedwohnv.refs = ⟨[], [("ef@14", "sgb_6", ⟨"", .para, "222"⟩, "abs:1")], [], []⟩ := by decide +kernel
+def l_rvbedwohnv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "222"⟩, "", 176, 0⟩]
+theorem l_rvbedwohnv.basis : check l_rvbedwohnv.tables l_rvbedwohnv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- rvermvg_6dv: RVermVG§6DV (1951-07-26)
 def l_rvermvg_6dv.tables : List Law := [DeLaw.Gen.l_rvermvg]
 def l_rvermvg_6dv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "6"⟩, "", 5, 0⟩]
@@ -487,10 +443,6 @@ theorem l_sbbfestv_2014.basis : check l_sbbfestv_2014.tables l_sbbfestv_2014.ref
 def l_schausnahmv.tables : List Law := [DeLaw.Gen.l_ifsg]
 def l_schausnahmv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "28c"⟩, "", 32, 0⟩]
 theorem l_schausnahmv.basis : check l_schausnahmv.tables l_schausnahmv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- schbesv_2013: SchBesV 2013 (2013-07-18)
-def l_schbesv_2013.tables : List Law := [DeLaw.Gen.l_seearbg]
-def l_schbesv_2013.refs : List Ref := [⟨"ef@682", 0, ⟨"", .para, "113"⟩, "abs:1/nr:2", 17, 0⟩, ⟨"ef@731", 0, ⟨"", .para, "113"⟩, "abs:1/nr:1", 17, 0⟩]
-theorem l_schbesv_2013.basis : check l_schbesv_2013.tables l_schbesv_2013.refs = ⟨[], [("ef@682", "seearbg", ⟨"", .para, "113"⟩, "abs:1/nr:2"), ("ef@731", "seearbg", ⟨"", .para, "113"⟩, "abs:1/nr:1")], [], []⟩ := by decide +kernel
 -- schfausbv_2025: SchfAusbV 2025 (2025-02-18)
 def l_schfausbv_2025.tables : List Law := [DeLaw.Gen.l_hwo]
 def l_schfausbv_2025.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "25"⟩, "abs:1", 53, 0⟩]
@@ -584,8 +536,8 @@ def l_see_bav.tables : List Law := [DeLaw.Gen.l_seearbg]
 def l_see_bav.refs : List Ref := [⟨"ef@86", 0, ⟨"", .para, "92"⟩, "", 149, 0⟩]
 theorem l_see_bav.basis : check l_see_bav.tables l_see_bav.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- see-bv: See-BV (2014-05-08)
-def l_see_bv.tables : List Law := [DeLaw.Gen.l_bgebg]
-def l_see_bv.refs : List Ref := [⟨"ef@921", 0, ⟨"", .para, "23"⟩, "abs:2", 15, 1⟩]
+def l_see_bv.tables : List Law := [DeLaw.Gen.l_bgebg, DeLaw.Gen.l_zustanpg_2002]
+def l_see_bv.refs : List Ref := [⟨"ef@98", 1, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩, ⟨"ef@921", 0, ⟨"", .para, "23"⟩, "abs:2", 15, 1⟩]
 theorem l_see_bv.basis : check l_see_bv.tables l_see_bv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- seearb_v: SeeArbÜV (2013-07-25)
 def l_seearb_v.tables : List Law := [DeLaw.Gen.l_seearbg]
@@ -807,6 +759,10 @@ theorem l_sozsichabkgbrdvbgv.basis : check l_sozsichabkgbrdvbgv.tables l_sozsich
 def l_sozsichvorv.tables : List Law := [DeLaw.Gen.l_unoimm_bkg, DeLaw.GenE.l_unsorgvorrabkg]
 def l_sozsichvorv.refs : List Ref := [⟨"ef@14", 1, ⟨"", .art, "3"⟩, "", 2, 0⟩, ⟨"ef@442", 0, ⟨"", .art, "3"⟩, "", 2, 0⟩]
 theorem l_sozsichvorv.basis : check l_sozsichvorv.tables l_sozsichvorv.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- sozversgdv: SozVersGDV (1990-08-15)
+def l_sozversgdv.tables : List Law := [DeLaw.Gen.l_awkzg]
+def l_sozversgdv.refs : List Ref := [⟨"ef@22", 0, ⟨"", .para, "52"⟩, "", 47, 0⟩]
+theorem l_sozversgdv.basis : check l_sozversgdv.tables l_sozversgdv.refs = ⟨[("ef@22", "awkzg", ⟨"", .para, "52"⟩, "")], [], [], []⟩ := by decide +kernel
 -- sparsichsaargdv: SparSichSaarGDV (1959-07-25)
 def l_sparsichsaargdv.tables : List Law := [DeLaw.Gen.l_sparsichsaarg]
 def l_sparsichsaargdv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "2"⟩, "abs:3", 11, 2⟩]
@@ -821,8 +777,8 @@ def l_sportfortbv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "53"⟩, "abs
 theorem l_sportfortbv.basis : check l_sportfortbv.tables l_sportfortbv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- sprengv_3: SprengV 3 (1978-06-23)
 def l_sprengv_3.tables : List Law := [DeLaw.Gen.l_sprengg_1976]
-def l_sprengv_3.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "25"⟩, "nr:1", 32, 0⟩, ⟨"ef@14", 0, ⟨"", .para, "25"⟩, "nr:5", 32, 4⟩, ⟨"ef@49", 0, ⟨"", .para, "39"⟩, "abs:2", 52, 1⟩, ⟨"ef@251", 0, ⟨"", .para, "29"⟩, "nr:2/bst:a", 36, 4⟩, ⟨"ef@251", 0, ⟨"", .para, "29"⟩, "nr:2/bst:c", 36, 6⟩, ⟨"ef@355", 0, ⟨"", .para, "4"⟩, "abs:1/nr:2", 55, 0⟩, ⟨"ef@390", 0, ⟨"", .para, "39"⟩, "abs:1", 52, 0⟩]
-theorem l_sprengv_3.basis : check l_sprengv_3.tables l_sprengv_3.refs = ⟨[], [("ef@355", "sprengg_1976", ⟨"", .para, "4"⟩, "abs:1/nr:2")], [], []⟩ := by decide +kernel
+def l_sprengv_3.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "25"⟩, "nr:1", 32, 0⟩, ⟨"ef@14", 0, ⟨"", .para, "25"⟩, "nr:5", 32, 4⟩, ⟨"ef@49", 0, ⟨"", .para, "39"⟩, "abs:2", 52, 1⟩, ⟨"ef@251", 0, ⟨"", .para, "29"⟩, "nr:2/bst:a", 36, 4⟩, ⟨"ef@251", 0, ⟨"", .para, "29"⟩, "nr:2/bst:c", 36, 6⟩, ⟨"ef@355", 0, ⟨"", .para, "4"⟩, "nr:2", 55, 3⟩, ⟨"ef@390", 0, ⟨"", .para, "39"⟩, "abs:1", 52, 0⟩]
+theorem l_sprengv_3.basis : check l_sprengv_3.tables l_sprengv_3.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- spv: SPV (1994-12-02)
 def l_spv.tables : List Law := [DeLaw.Gen.l_bosog, DeLaw.Gen.l_gbo]
 def l_spv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "8"⟩, "abs:6", 21, 5⟩, ⟨"ef@14", 0, ⟨"", .para, "18"⟩, "abs:1", 9, 0⟩, ⟨"ef@131", 1, ⟨"", .para, "1"⟩, "abs:4", 0, 3⟩]
@@ -831,10 +787,6 @@ theorem l_spv.basis : check l_spv.tables l_spv.refs = ⟨[], [], [], []⟩ := by
 def l_srv.tables : List Law := [DeLaw.Gen.l_arbgg, DeLaw.GenE.l_zpo, DeLaw.Gen.l_zustanpg_2002]
 def l_srv.refs : List Ref := [⟨"ef@14", 1, ⟨"", .para, "945b"⟩, "", 1224, 0⟩, ⟨"ef@168", 0, ⟨"", .para, "62"⟩, "abs:2", 98, 1⟩, ⟨"ef@168", 0, ⟨"", .para, "85"⟩, "abs:2", 128, 1⟩, ⟨"ef@377", 2, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩]
 theorem l_srv.basis : check l_srv.tables l_srv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- sstellv-vvg: SStellV-VVG (2005-02-16)
-def l_sstellv_vvg.tables : List Law := [DeLaw.Gen.l_vvg_2008]
-def l_sstellv_vvg.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "48e"⟩, "abs:2", 163, 0⟩]
-theorem l_sstellv_vvg.basis : check l_sstellv_vvg.tables l_sstellv_vvg.refs = ⟨[("ef@14", "vvg_2008", ⟨"", .para, "48e"⟩, "abs:2")], [], [], []⟩ := by decide +kernel
 -- staav: StaaV (2022-07-13)
 def l_staav.tables : List Law := [DeLaw.GenE.l_enwg_2005]
 def l_staav.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "50a"⟩, "abs:1", 233, 0⟩]
@@ -855,10 +807,6 @@ theorem l_standzv.basis : check l_standzv.tables l_standzv.refs = ⟨[], [], [],
 def l_stanz_umfmechausbv.tables : List Law := [DeLaw.Gen.l_bbig_2005]
 def l_stanz_umfmechausbv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "4"⟩, "abs:1", 41, 0⟩, ⟨"ef@45", 0, ⟨"", .para, "4"⟩, "abs:4", 41, 3⟩, ⟨"ef@45", 0, ⟨"", .para, "5"⟩, "", 53, 0⟩]
 theorem l_stanz_umfmechausbv.basis : check l_stanz_umfmechausbv.tables l_stanz_umfmechausbv.refs = ⟨[], [], [], []⟩ := by decide +kernel
--- stbapo_2022: StBAPO 2022 (2022-10-26)
-def l_stbapo_2022.tables : List Law := [DeLaw.Gen.l_stbag]
-def l_stbapo_2022.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "8"⟩, "", 8, 0⟩]
-theorem l_stbapo_2022.basis : check l_stbapo_2022.tables l_stbapo_2022.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- stbdv: StBDV (1979-11-12)
 def l_stbdv.tables : List Law := [DeLaw.GenE.l_stberg]
 def l_stbdv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "158"⟩, "", 77, 0⟩]
@@ -1051,5 +999,57 @@ theorem l_stvzoausnv_43.basis : check l_stvzoausnv_43.tables l_stvzoausnv_43.ref
 def l_stvzoausnv_47.tables : List Law := [DeLaw.Gen.l_stvg]
 def l_stvzoausnv_47.refs : List Ref := [⟨"ef@71", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3/bst:a", 99, 22⟩, ⟨"ef@118", 0, ⟨"", .para, "6"⟩, "abs:3", 99, 58⟩, ⟨"ef@276", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3", 99, 21⟩, ⟨"ef@614", 0, ⟨"", .para, "6"⟩, "abs:1", 99, 0⟩, ⟨"ef@614", 0, ⟨"", .para, "6"⟩, "abs:1/nr:5a", 99, 32⟩, ⟨"ef@614", 0, ⟨"", .para, "6"⟩, "abs:1/nr:7", 99, 35⟩, ⟨"ef@614", 0, ⟨"", .para, "6"⟩, "abs:2a", 99, 58⟩]
 theorem l_stvzoausnv_47.basis : check l_stvzoausnv_47.tables l_stvzoausnv_47.refs = ⟨[], [("ef@614", "stvg", ⟨"", .para, "6"⟩, "abs:1/nr:5a"), ("ef@614", "stvg", ⟨"", .para, "6"⟩, "abs:2a")], [], []⟩ := by decide +kernel
+-- stvzoausnv_52: StVZOAusnV 52 (1996-08-13)
+def l_stvzoausnv_52.tables : List Law := [DeLaw.Gen.l_stvg]
+def l_stvzoausnv_52.refs : List Ref := [⟨"ef@71", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3/bst:a", 99, 22⟩, ⟨"ef@118", 0, ⟨"", .para, "6"⟩, "abs:3", 99, 58⟩, ⟨"ef@276", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3", 99, 21⟩, ⟨"ef@614", 0, ⟨"", .para, "6"⟩, "abs:1", 99, 0⟩, ⟨"ef@614", 0, ⟨"", .para, "6"⟩, "abs:1/nr:5a", 99, 32⟩, ⟨"ef@614", 0, ⟨"", .para, "6"⟩, "abs:2a", 99, 58⟩]
+theorem l_stvzoausnv_52.basis : check l_stvzoausnv_52.tables l_stvzoausnv_52.refs = ⟨[], [("ef@614", "stvg", ⟨"", .para, "6"⟩, "abs:1/nr:5a"), ("ef@614", "stvg", ⟨"", .para, "6"⟩, "abs:2a")], [], []⟩ := by decide +kernel
+-- stvzoausnv_53: StVZOAusnV 53 (1997-07-02)
+def l_stvzoausnv_53.tables : List Law := [DeLaw.Gen.l_stvg]
+def l_stvzoausnv_53.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3/bst:a", 99, 22⟩, ⟨"ef@61", 0, ⟨"", .para, "6"⟩, "abs:3", 99, 58⟩, ⟨"ef@219", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3", 99, 21⟩]
+theorem l_stvzoausnv_53.basis : check l_stvzoausnv_53.tables l_stvzoausnv_53.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- stvzoausnv_54: StVZOAusnV 54 (1998-12-10)
+def l_stvzoausnv_54.tables : List Law := [DeLaw.Gen.l_stvg]
+def l_stvzoausnv_54.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3/bst:a", 99, 22⟩, ⟨"ef@62", 0, ⟨"", .para, "6"⟩, "abs:3", 99, 58⟩, ⟨"ef@222", 0, ⟨"", .para, "6"⟩, "abs:1/nr:3", 99, 21⟩]
+theorem l_stvzoausnv_54.basis : check l_stvzoausnv_54.tables l_stvzoausnv_54.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- stvzoausnv_6: StVZOAusnV 6 (1962-07-17)
+def l_stvzoausnv_6.tables : List Law := [DeLaw.Gen.l_stvg]
+def l_stvzoausnv_6.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "6"⟩, "abs:1", 99, 0⟩, ⟨"ef@14", 0, ⟨"", .para, "27"⟩, "abs:3", 41, 2⟩]
+theorem l_stvzoausnv_6.basis : check l_stvzoausnv_6.tables l_stvzoausnv_6.refs = ⟨[], [("ef@14", "stvg", ⟨"", .para, "27"⟩, "abs:3")], [], []⟩ := by decide +kernel
+-- stzv: STzV (2005-11-09)
+def l_stzv.tables : List Law := [DeLaw.Gen.l_sg]
+def l_stzv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "30a"⟩, "abs:5", 37, 6⟩, ⟨"ef@14", 0, ⟨"", .para, "93"⟩, "abs:2/nr:5", 130, 16⟩]
+theorem l_stzv.basis : check l_stzv.tables l_stzv.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- surlv_2016: SUrlV 2016 (2016-06-01)
+def l_surlv_2016.tables : List Law := [DeLaw.Gen.l_bbg_2009]
+def l_surlv_2016.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "90"⟩, "abs:1", 145, 0⟩]
+theorem l_surlv_2016.basis : check l_surlv_2016.tables l_surlv_2016.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- svbezgrv_2013: SVBezGrV 2013 (2012-11-26)
+def l_svbezgrv_2013.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
+def l_svbezgrv_2013.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "", 93, 0⟩, ⟨"ef@212", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@212", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@286", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@286", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1093", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1132", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
+theorem l_svbezgrv_2013.basis : check l_svbezgrv_2013.tables l_svbezgrv_2013.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@212", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@286", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@286", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
+-- svbezgrv_2014: SVBezGrV 2014 (2013-12-02)
+def l_svbezgrv_2014.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
+def l_svbezgrv_2014.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1110", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1149", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
+theorem l_svbezgrv_2014.basis : check l_svbezgrv_2014.tables l_svbezgrv_2014.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@221", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@295", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@295", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
+-- svbezgrv_2015: SVBezGrV 2015 (2014-12-01)
+def l_svbezgrv_2015.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
+def l_svbezgrv_2015.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1110", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1149", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
+theorem l_svbezgrv_2015.basis : check l_svbezgrv_2015.tables l_svbezgrv_2015.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@221", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@295", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@295", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
+-- svbezgrv_2016: SVBezGrV 2016 (2015-11-30)
+def l_svbezgrv_2016.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
+def l_svbezgrv_2016.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1110", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1149", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
+theorem l_svbezgrv_2016.basis : check l_svbezgrv_2016.tables l_svbezgrv_2016.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@221", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@295", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@295", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
+-- svbezgrv_2017: SVBezGrV 2017 (2016-11-28)
+def l_svbezgrv_2017.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
+def l_svbezgrv_2017.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1109", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1148", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
+theorem l_svbezgrv_2017.basis : check l_svbezgrv_2017.tables l_svbezgrv_2017.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@221", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@295", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@295", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
+-- svbezgrv_2018: SVBezGrV 2018 (2017-11-16)
+def l_svbezgrv_2018.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
+def l_svbezgrv_2018.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1109", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1148", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
+theorem l_svbezgrv_2018.basis : check l_svbezgrv_2018.tables l_svbezgrv_2018.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@221", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@295", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@295", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
+-- svbezgrv_2019: SVBezGrV 2019 (2018-11-27)
+def l_svbezgrv_2019.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
+def l_svbezgrv_2019.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1163", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1202", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
+theorem l_svbezgrv_2019.basis : check l_svbezgrv_2019.tables l_svbezgrv_2019.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@221", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@295", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@295", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
 end
 end DeLaw.GenE

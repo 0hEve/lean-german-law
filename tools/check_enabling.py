@@ -203,9 +203,11 @@ class Renumber:
         self.cache[slug] = (powers, df, max(len(units), 1))
         return self.cache[slug]
 
-    def candidate(self, slug, reg_title, cited_label, cited_path, cited_ok_units):
-        """Best {label, abs, score, stems} or None."""
+    def candidate(self, slug, reg_title, cited_label, cited_path, cited_ok_units, ctx=""):
+        """Best {label, abs, score, stems} or None. Only provisions in the
+        cited numbering context (the body, or the same Artikel / Anlage)."""
         powers, df, n = self.index(slug)
+        powers = [p for p in powers if (p[0].get("anlageCtx") or "") == (ctx or "")]
         ts = {w for w in stems(reg_title) if df.get(w)}
         if len(ts) < 2:
             return None
@@ -616,6 +618,10 @@ def main():
                 # verdict against the current text (unit C's check_target)
                 stt = structs[tslug]
                 ex_src = r["src"]
+                ma = re.match(r"Artikels?\s+([IVX]+|\d+[a-z]?)\s+§\s*(\d+[a-z]?)\b", r["text"])
+                if ma and row["type"] == "para" and row["label"] == ma.group(2):
+                    # "Artikel VIII § 1 Absatz 6": § 1 numbered inside Artikel VIII
+                    row["type"], row["label"] = "art", f"{ma.group(1)} § {ma.group(2)}"
                 status, ex = fc.check_target(stt, row["type"], row["label"], row["path"],
                                              row["satz"] or None, ex_src, tslug == slug, False)
                 t2 = {"anlageCtx": None, "label": row["label"], "unitType": row["type"],
@@ -736,11 +742,28 @@ def main():
                 continue
             if row["cls"] in ("b", "c") and row["type"] in ("para", "art"):
                 c = renum.candidate(row["tslug"], law["title"] + " " + (law.get("kurztitel") or ""),
-                                    row["label"], row["path"], ok_units[row["tslug"]])
+                                    row.get("leanLabel") or row["label"], row["path"],
+                                    ok_units[row["tslug"]], row.get("ctxKey", ""))
                 if c:
                     row["renumber"] = c
-                    row["clsBefore"] = row["cls"]
-                    row["cls"] = "d"
+        # a candidate speaks for one cited provision: when missing parts of
+        # several §§ of the regulation's basis point to the same candidate,
+        # only those in the candidate's own § keep it
+        by_cand = collections.defaultdict(list)
+        for row in reg_rows:
+            if row.get("renumber") and row["cls"] in ("b", "c"):
+                by_cand[(row["tslug"], row["renumber"]["label"])].append(row)
+        for (ts, lab), rs in by_cand.items():
+            keep = rs
+            if len({x.get("leanLabel") or x["label"] for x in rs}) > 1:
+                # several cited §§ point to it: keep the one in its own §
+                keep = [x for x in rs if (x.get("leanLabel") or x["label"]) == lab]
+            for x in rs:
+                if x in keep:
+                    x["clsBefore"] = x["cls"]
+                    x["cls"] = "d"
+                else:
+                    x["renumberDropped"] = x.pop("renumber")
         reg["citations"] = len(reg_rows)
         reg["basisRows"] = sum(1 for x in reg_rows if x["role"] == "basis")
         rows.extend(reg_rows)

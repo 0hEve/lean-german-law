@@ -30,7 +30,6 @@ theorem l_stberg.valid : Law.valid DeLaw.GenE.l_stberg = true := by decide +kern
 theorem l_strsaareg.valid : Law.valid DeLaw.GenE.l_strsaareg = true := by decide +kernel
 theorem l_stvollzg.valid : Law.valid DeLaw.GenE.l_stvollzg = true := by decide +kernel
 theorem l_stvunfstatg_1990.valid : Law.valid DeLaw.GenE.l_stvunfstatg_1990 = true := by decide +kernel
-theorem l_tierzdv.valid : Law.valid DeLaw.GenE.l_tierzdv = true := by decide +kernel
 theorem l_treuhg.valid : Law.valid DeLaw.GenE.l_treuhg = true := by decide +kernel
 theorem l_uergg.valid : Law.valid DeLaw.GenE.l_uergg = true := by decide +kernel
 theorem l_unsorgvorrabkg.valid : Law.valid DeLaw.GenE.l_unsorgvorrabkg = true := by decide +kernel
