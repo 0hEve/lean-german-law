@@ -432,8 +432,8 @@ theorem l_eurocontrol_bk_ndprotg.duplicates_eq : Law.duplicates l_eurocontrol_bk
 def l_eurocontrol_bk_ndprotg.relTables : List Law := [l_eurocontrol_bk_ndprotg]
 def l_eurocontrol_bk_ndprotg.relRefs : List Ref := [⟨"art:2/abs:2", 0, ⟨"", .art, "2"⟩, "abs:1", 1, 0⟩]
 theorem l_eurocontrol_bk_ndprotg.rel : check l_eurocontrol_bk_ndprotg.relTables l_eurocontrol_bk_ndprotg.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
-def l_eurocontrol_bk_ndprotg.extTables : List Law := [l_aoeg_1977, l_vwvg]
-def l_eurocontrol_bk_ndprotg.extRefs : List Ref := [⟨"art:3", 0, ⟨"", .art, "40"⟩, "", 37, 0⟩, ⟨"art:3", 1, ⟨"", .para, "3"⟩, "abs:2/bst:a", 16, 2⟩]
+def l_eurocontrol_bk_ndprotg.extTables : List Law := [l_vwvg]
+def l_eurocontrol_bk_ndprotg.extRefs : List Ref := [⟨"art:3", 0, ⟨"", .para, "3"⟩, "abs:2/bst:a", 16, 2⟩]
 theorem l_eurocontrol_bk_ndprotg.ext : check l_eurocontrol_bk_ndprotg.extTables l_eurocontrol_bk_ndprotg.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- eurocontrol_bkg: EUROCONTROLÜbkG Gesetz zu dem Internationalen Übereinkommen vom 13. Dezember 1960 über Zusammenarbeit zur Sicherung der Luftfahrt "EUROCONTROL"
@@ -660,7 +660,7 @@ def l_euzblg.relTables : List Law := [l_euzblg]
 def l_euzblg.relRefs : List Ref := [⟨"para:4/abs:2", 0, ⟨"", .para, "4"⟩, "abs:1", 10, 0⟩, ⟨"para:5/abs:2", 0, ⟨"", .para, "5"⟩, "abs:1", 11, 0⟩, ⟨"para:6/abs:3", 0, ⟨"", .para, "6"⟩, "abs:2", 12, 1⟩, ⟨"para:6/abs:3", 0, ⟨"", .para, "6"⟩, "abs:2", 12, 1⟩, ⟨"para:6/abs:4", 0, ⟨"", .para, "6"⟩, "abs:2", 12, 1⟩, ⟨"para:7/abs:2", 0, ⟨"", .para, "7"⟩, "abs:1", 13, 0⟩, ⟨"para:16", 0, ⟨"", .para, "16"⟩, "", 7, 0⟩]
 theorem l_euzblg.rel : check l_euzblg.relTables l_euzblg.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_euzblg.intTables : List Law := [l_euzblg]
-def l_euzblg.intRefs : List Ref := [⟨"para:4/abs:2", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "6"⟩, "", 12, 0⟩, ⟨"para:10/abs:2", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"para:10/abs:2", 0, ⟨"", .para, "5"⟩, "abs:2", 11, 1⟩, ⟨"para:13", 0, ⟨"", .para, "9"⟩, "", 15, 0⟩, ⟨"para:16", 0, ⟨"", .para, "5"⟩, "abs:3", 11, 2⟩, ⟨"anlage", 0, ⟨"", .para, "9"⟩, "", 15, 0⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "2"⟩, "", 8, 0⟩, ⟨"anlage/nr:1", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"anlage/nr:1", 0, ⟨"", .para, "6"⟩, "", 12, 0⟩, ⟨"anlage/nr:3", 0, ⟨"", .para, "5"⟩, "abs:2", 11, 1⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "7"⟩, "abs:1", 13, 0⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "7"⟩, "abs:4", 13, 3⟩, ⟨"anlage/nr:1", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩]
+def l_euzblg.intRefs : List Ref := [⟨"para:4/abs:2", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"para:4/abs:2", 0, ⟨"", .para, "6"⟩, "", 12, 0⟩, ⟨"para:10/abs:2", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"para:10/abs:2", 0, ⟨"", .para, "5"⟩, "abs:2", 11, 1⟩, ⟨"para:13", 0, ⟨"", .para, "9"⟩, "", 15, 0⟩, ⟨"anlage", 0, ⟨"", .para, "9"⟩, "", 15, 0⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "2"⟩, "", 8, 0⟩, ⟨"anlage/nr:1", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"anlage/nr:1", 0, ⟨"", .para, "6"⟩, "", 12, 0⟩, ⟨"anlage/nr:3", 0, ⟨"", .para, "5"⟩, "abs:2", 11, 1⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "7"⟩, "abs:1", 13, 0⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "7"⟩, "abs:4", 13, 3⟩, ⟨"anlage/nr:1", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩, ⟨"anlage/nr:2", 0, ⟨"", .para, "5"⟩, "", 11, 0⟩]
 theorem l_euzblg.int : check l_euzblg.intTables l_euzblg.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_euzblg.extTables : List Law := [l_euzbbg_2013, l_gg]
 def l_euzblg.extRefs : List Ref := [⟨"anlage/nr:3", 0, ⟨"", .para, "7"⟩, "", 9, 0⟩, ⟨"anlage/nr:2", 1, ⟨"", .art, "72"⟩, "abs:2", 160, 1⟩, ⟨"anlage/nr:2", 1, ⟨"", .art, "72"⟩, "abs:2", 160, 1⟩, ⟨"anlage/nr:2", 1, ⟨"", .art, "72"⟩, "abs:3", 160, 2⟩, ⟨"anlage/nr:3", 1, ⟨"", .art, "91b"⟩, "", 191, 0⟩, ⟨"anlage/nr:2", 1, ⟨"", .art, "104a"⟩, "abs:6", 7, 5⟩]

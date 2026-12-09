@@ -37,16 +37,18 @@ Counts: [results/counts.json](results/counts.json).
   per §): 108,172, of which 10,367 repealed
 - Subdivisions: 218,974 Absätze, 238,628 Nummern, 78,403 Buchstaben,
   6,366 Doppelbuchstaben; 497,276 addressable paths in all
-- Citations found in the text: 688,035, in 5,936 laws
-  - resolved to a target that exists: 537,998
-  - classified out of scope, not faults: 139,384 (EU law 37,769;
-    footnotes and notes 49,888; citations of a named former version
-    8,686; dated amending acts 6,879; treaties 6,252; repealed laws
-    2,564; Landesrecht 172; and smaller classes, see
+- Citations found in the text: 688,155, in 5,936 laws
+  - resolved to a target that exists: 538,425
+  - classified out of scope, not faults: 139,555 (EU law 37,750;
+    footnotes and notes 49,902; citations of a named former version
+    8,706; dated amending acts 6,875; treaties 6,244; repealed laws
+    2,588; amendment machinery 2,933; in-force and expiry clauses
+    522; legal-basis formulas in the body text 93; Landesrecht 176;
+    and smaller classes, see
     [results/citations-summary.json](results/citations-summary.json))
-  - law name not resolved: 4,192
-- References checked by the kernel: 452,305 (relative 127,751,
-  internal 213,302, external 111,252)
+  - law name not resolved: 4,191
+- References checked by the kernel: 452,289 (relative 127,730,
+  internal 213,391, external 111,168)
 
 ## How the checking works
 
@@ -77,7 +79,7 @@ Three layers.
    to be empty. `DeLaw/Sound.lean` proves, with no `sorry`, that on a
    valid table a proved "missing" fault means the law has no such
    designation at all, whatever positions the generator chose.
-   96 check shards, 24,038 theorems; the full check runs in about two
+   96 check shards, 24,033 theorems; the full check runs in about two
    and a half minutes on 18 cores, at most 2.5 GB per shard. A script
    re-reads every theorem and checks it against the CSV files: 0
    mismatches.
@@ -89,33 +91,51 @@ Three layers.
 
 ## Results: references (kernel-proved)
 
-| Fault list | Proved | Real loose ends in an independent sample | 95 % interval |
-|---|---:|---|---|
-| target § / Artikel / Anlage missing | 601 | 32 of 50 (64 %) | 51–75 % |
-| target Absatz / Nummer / Buchstabe missing | 1,595 | 31 of 50 (weighted 67 %) | 57–76 % |
-| target repealed ("weggefallen") | 2,624 | 35 of 40 (87 %) | 75–94 % |
-| same designation twice in one law | 8 | 7 of 8 | |
+| Fault list | Proved | Before parser fix 2 | Real loose ends, fresh sample (95 % interval) | Real, earlier sample rows still listed |
+|---|---:|---:|---|---|
+| target § / Artikel / Anlage missing | 495 | 601 | 13 of 19 (68 %, 46–85 %) | 32 of 34 |
+| target Absatz / Nummer / Buchstabe missing | 1,407 | 1,595 | 12 of 19 (63 %, 41–81 %) | 31 of 37 |
+| target repealed ("weggefallen") | 2,521 | 2,624 | not resampled | 35 of 36 |
+| same designation twice in one law | 8 | 8 | | 7 of 8 |
+
+Parser fix 2 (see [CORRECTIONS.md](CORRECTIONS.md), section 6) removed
+397 proved faults. An independent reader checked a seeded sample of
+50 removed rows against the official text: 46 were parser artefacts
+and 4 real; the rule behind the 4 was narrowed, and all 4 are listed
+again. The same reader's fresh sample of the remaining lists (38
+rows still listed, seed 20261216) is the fourth column; it is small,
+so its intervals are wide. The fifth column re-reads the earlier
+sample (seed 20261214) on the new lists. That sample was used to find
+the parser errors, so it overstates precision; quote the fourth
+column. Both samples with a verdict per row:
+[verify3-parser-check.json](results/verify3-parser-check.json).
 
 Files: [faults-unit-missing.csv](results/faults-unit-missing.csv),
 [faults-path-missing.csv](results/faults-path-missing.csv),
 [faults-repealed-target.csv](results/faults-repealed-target.csv),
 [faults-duplicate-designation.csv](results/faults-duplicate-designation.csv).
-The sample and a verdict with a reason for every row:
+The earlier sample and a verdict with a reason for every row:
 [verify2-faults-verdicts.json](results/verify2-faults-verdicts.json).
 
-Read the second column before quoting the first. The kernel proves
-that the parsed law has the fault. Whether the law itself has it
-depends on the parser, and the reader found the parser wrong in about
-a third of the missing-target rows. Citations of another law are
-mostly right (external rows: 29 of 42, 28 of 33 and 30 of 32 real in
-the three lists); a law's citations of itself are where the parser
-errs most (internal and relative rows: 11 of 33 real). The main
-remaining causes: a § with one Absatz cited as "Absatz 1", or an
-Absatz left out ("§ 8 Nr. 1" for § 8 Abs. 1 Nr. 1); a law name
-resolved to an unrelated law; in-force clauses that name the
-provision they repeal.
+Read the precision columns before quoting the counts. The kernel
+proves that the parsed law has the fault. Whether the law itself has
+it depends on the parser. Before fix 2 the reader found the parser
+wrong in about a third of the missing-target rows; the main causes
+were an Absatz left out ("§ 8 Nr. 1" for § 8 Abs. 1 Nr. 1), "Absatz 1"
+of a § printed without Absatz numbers, a law name resolved to an
+unrelated law, and in-force clauses and legal-basis formulas that
+name provisions which are gone on purpose. Fix 2 handles those. What
+the fresh sample still finds (13 artefacts in 38): Absätze the
+structure parser merged ("(2a)" printed after a list inside the same
+paragraph element; 2 rows), a bare "Absatz 1" of a § without Absatz
+numbers whose content is still there (kept as a fault on purpose:
+in other rows of this kind the content is gone), designation slips
+("§ 3 Nummer 5a" for Absatz 5a), a law name resolved to a law of the
+same name that is not the one meant, and single cases of amendment
+text, an Anhang heading, a not-printed range and legal-basis phrases
+the rules do not yet recognise.
 
-What the real ones are (105 rows of the sample of 148):
+What the real ones are (105 rows of the earlier sample of 148):
 
 - Stale references after a repeal or renumbering: 44. For example,
   § 10 LuftVG cites § 73 Abs. 6 VwVfG, which the 2026 reform of the
@@ -168,16 +188,17 @@ sample (all rows where a class has fewer than 25). Full table:
 A regulation must name its legal basis (Art. 80 Abs. 1 Satz 3 GG).
 `tools/check_enabling.py` reads the Eingangsformel of every
 regulation and checks each cited enabling provision against today's
-law. Of 2,931 regulations, 2,254 name 6,168 enabling provisions.
+law. Of 2,931 regulations, 2,254 name 6,171 enabling provisions.
 
-- Kernel-proved (one theorem per regulation, 1,774 regulations):
-  218 regulations cite an enabling provision that today is missing
-  (94 designations, 162 paths) or repealed (230 designations).
-- Executable classes, hand-checked: the enabling law is gone (252
+- Kernel-proved (one theorem per regulation, 1,773 regulations):
+  213 regulations cite an enabling provision that today is missing
+  (93 designations, 155 paths) or repealed (230 designations).
+- Executable classes, hand-checked: the enabling law is gone (253
   citations, 19 of 20 right), or replaced by a newer law of the same
   name (569; the Berufsbildungsgesetz 1969 by that of 2005, 20 of 20);
-  the § is gone (327, 20 of 20); the Absatz or Nummer is gone (184,
-  20 of 20); the power now stands at another number (19, 18 of 19).
+  the § is gone (326, 20 of 20); the Absatz or Nummer is gone (184,
+  20 of 20); the power now stands at another number (14; 18 of 19 right in the
+  earlier count of 19).
   570 citations name a dated former version and are not faults.
 
 This is a loose end, not invalidity: on settled case law a
@@ -194,7 +215,7 @@ German drafting has no definition tag, so `tools/find_definitions.py`
 finds Legaldefinitionen in the text: 20,640 in 2,614 laws. Then every
 "T im Sinne des § X" is looked up: does § X define T? The kernel
 proves, per law, the exact list of references whose target carries
-no extracted definition (16,329 rows), but that list is a lookup
+no extracted definition (16,364 rows), but that list is a lookup
 result, not a fault list: most rows cite a provision that describes
 the term without defining it. No finer class reached the 90 % bar,
 so none is called a fault. Hand-confirmed stale definition

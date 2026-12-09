@@ -51,10 +51,6 @@ namespace DeLaw.GenE
 open DeLaw
 noncomputable section
 
--- luftvstabsenkv_2020_2: LuftVStAbsenkV 2020/2 (2020-04-02)
-def l_luftvstabsenkv_2020_2.tables : List Law := [DeLaw.Gen.l_luftvstg, DeLaw.Gen.l_zustanpg_2002]
-def l_luftvstabsenkv_2020_2.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩, ⟨"ef@200", 1, ⟨"", .para, "1"⟩, "abs:2", 0, 1⟩]
-theorem l_luftvstabsenkv_2020_2.basis : check l_luftvstabsenkv_2020_2.tables l_luftvstabsenkv_2020_2.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- luftvstabsenkv_2021: LuftVStAbsenkV 2021 (2020-12-01)
 def l_luftvstabsenkv_2021.tables : List Law := [DeLaw.Gen.l_luftvstg]
 def l_luftvstabsenkv_2021.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "11"⟩, "abs:2", 2, 1⟩]
@@ -765,8 +761,8 @@ def l_pbazv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "3"⟩, "abs:3/nr:2
 theorem l_pbazv.basis : check l_pbazv.tables l_pbazv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- pbefausglv: PBefAusglV (1977-08-02)
 def l_pbefausglv.tables : List Law := [DeLaw.Gen.l_pbefg]
-def l_pbefausglv.refs : List Ref := [⟨"ef@81", 0, ⟨"", .para, "58"⟩, "abs:1/nr:5", 71, 0⟩]
-theorem l_pbefausglv.basis : check l_pbefausglv.tables l_pbefausglv.refs = ⟨[], [("ef@81", "pbefg", ⟨"", .para, "58"⟩, "abs:1/nr:5")], [], []⟩ := by decide +kernel
+def l_pbefausglv.refs : List Ref := [⟨"ef@81", 0, ⟨"", .para, "58"⟩, "nr:5", 71, 0⟩]
+theorem l_pbefausglv.basis : check l_pbefausglv.tables l_pbefausglv.refs = ⟨[], [("ef@81", "pbefg", ⟨"", .para, "58"⟩, "nr:5")], [], []⟩ := by decide +kernel
 -- pbefg_45av_5: PBefG§45aV 5 (1990-04-10)
 def l_pbefg_45av_5.tables : List Law := [DeLaw.Gen.l_pbefg]
 def l_pbefg_45av_5.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "45a"⟩, "abs:5", 53, 6⟩]
@@ -1051,5 +1047,9 @@ theorem l_proststatv.basis : check l_proststatv.tables l_proststatv.refs = ⟨[]
 def l_protechprv.tables : List Law := [DeLaw.Gen.l_bbig_2005]
 def l_protechprv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "53"⟩, "abs:1", 62, 0⟩, ⟨"ef@44", 0, ⟨"", .para, "53"⟩, "abs:2", 62, 1⟩]
 theorem l_protechprv.basis : check l_protechprv.tables l_protechprv.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- pstv: PStV (2008-11-22)
+def l_pstv.tables : List Law := [DeLaw.Gen.l_ehefzeugn_bkg, DeLaw.Gen.l_persstdausz_bkg, DeLaw.Gen.l_pstg]
+def l_pstv.refs : List Ref := [⟨"ef@14", 2, ⟨"", .para, "73"⟩, "", 77, 0⟩, ⟨"ef@343", 1, ⟨"", .art, "2"⟩, "abs:1", 1, 0⟩, ⟨"ef@536", 0, ⟨"", .art, "2"⟩, "abs:1", 1, 0⟩]
+theorem l_pstv.basis : check l_pstv.tables l_pstv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 end
 end DeLaw.GenE

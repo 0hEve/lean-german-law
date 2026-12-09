@@ -233,9 +233,9 @@ theorem l_riwg.ext : check l_riwg.extTables l_riwg.extRefs = ⟨[], [], [], []�
 -- rkizustano: RKIZustAnO Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen von Beschäftigten des Robert Koch-Instit
 theorem l_rkizustano.valid : Law.valid l_rkizustano = true := by decide +kernel
 theorem l_rkizustano.duplicates_eq : Law.duplicates l_rkizustano = [] := by decide +kernel
-def l_rkizustano.extTables : List Law := [l_bbg_2009, l_brrg]
-def l_rkizustano.extRefs : List Ref := [⟨"other", 1, ⟨"", .para, "126"⟩, "abs:3/nr:2", 23, 4⟩, ⟨"other", 0, ⟨"", .para, "172"⟩, "", 61, 0⟩, ⟨"other", 0, ⟨"", .para, "174"⟩, "abs:3", 61, 0⟩]
-theorem l_rkizustano.ext : check l_rkizustano.extTables l_rkizustano.extRefs = ⟨[("other", "bbg_2009", ⟨"", .para, "172"⟩, ""), ("other", "bbg_2009", ⟨"", .para, "174"⟩, "abs:3")], [], [], []⟩ := by decide +kernel
+def l_rkizustano.extTables : List Law := [l_brrg]
+def l_rkizustano.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "126"⟩, "abs:3/nr:2", 23, 4⟩]
+theorem l_rkizustano.ext : check l_rkizustano.extTables l_rkizustano.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- rkonkordatbek: RKonkordatBek Bekanntmachung über das Konkordat zwischen dem Deutschen Reich und dem Heiligen Stuhl
 theorem l_rkonkordatbek.valid : Law.valid l_rkonkordatbek = true := by decide +kernel
@@ -382,6 +382,9 @@ theorem l_rrg.duplicates_eq : Law.duplicates l_rrg = [] := by decide +kernel
 def l_rrg.relTables : List Law := [l_rrg]
 def l_rrg.relRefs : List Ref := [⟨"para:4/abs:3", 0, ⟨"", .para, "4"⟩, "abs:1", 3, 0⟩, ⟨"para:8/abs:1", 0, ⟨"", .para, "8"⟩, "abs:2", 7, 1⟩]
 theorem l_rrg.rel : check l_rrg.relTables l_rrg.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
+def l_rrg.intTables : List Law := [l_rrg]
+def l_rrg.intRefs : List Ref := [⟨"para:8/abs:2", 0, ⟨"", .para, "4"⟩, "", 3, 0⟩]
+theorem l_rrg.int : check l_rrg.intTables l_rrg.intRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_rrg.extTables : List Law := [l__blg_3]
 def l_rrg.extRefs : List Ref := [⟨"para:7", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"para:7", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
 theorem l_rrg.ext : check l_rrg.extTables l_rrg.extRefs = ⟨[], [], [("para:7", "_blg_3", ⟨"", .para, "13"⟩, "abs:1"), ("para:7", "_blg_3", ⟨"", .para, "14"⟩, "")], []⟩ := by decide +kernel
@@ -606,14 +609,14 @@ def l_rv_uvabkpolg.relTables : List Law := [l_rv_uvabkpolg]
 def l_rv_uvabkpolg.relRefs : List Ref := [⟨"art:2/abs:1", 0, ⟨"", .art, "2"⟩, "abs:1", 2, 0⟩, ⟨"art:2/abs:1", 0, ⟨"", .art, "2"⟩, "abs:1", 2, 0⟩, ⟨"art:2/abs:2", 0, ⟨"", .art, "2"⟩, "abs:1", 2, 0⟩, ⟨"art:2/abs:2", 0, ⟨"", .art, "2"⟩, "abs:1", 2, 0⟩, ⟨"art:2/abs:2", 0, ⟨"", .art, "2"⟩, "abs:1", 2, 0⟩, ⟨"art:3/abs:1", 0, ⟨"", .art, "3"⟩, "abs:1", 3, 0⟩]
 theorem l_rv_uvabkpolg.rel : check l_rv_uvabkpolg.relTables l_rv_uvabkpolg.relRefs = ⟨[], [], [], []⟩ := by decide +kernel
 def l_rv_uvabkpolg.extTables : List Law := [l__blg_3, l_einigvtr, l_frg, l_rvo]
-def l_rv_uvabkpolg.extRefs : List Ref := [⟨"art:2/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:2/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:3/abs:1", 2, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"art:3/abs:1", 2, ⟨"", .para, "5"⟩, "abs:1/nr:1", 32, 1⟩, ⟨"art:3/abs:1", 2, ⟨"", .para, "5"⟩, "abs:4", 32, 7⟩, ⟨"art:3/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:3/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:4/abs:2", 3, ⟨"", .para, "1321"⟩, "", 365, 0⟩, ⟨"art:4/abs:2", 2, ⟨"", .para, "13"⟩, "", 4, 0⟩, ⟨"art:5/abs:2", 3, ⟨"", .para, "1390"⟩, "abs:1", 441, 0⟩, ⟨"art:7", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
+def l_rv_uvabkpolg.extRefs : List Ref := [⟨"art:2/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:2/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:3/abs:1", 2, ⟨"", .para, "1"⟩, "", 0, 0⟩, ⟨"art:3/abs:1", 2, ⟨"", .para, "5"⟩, "abs:1/nr:1", 32, 1⟩, ⟨"art:3/abs:1", 2, ⟨"", .para, "5"⟩, "abs:4", 32, 7⟩, ⟨"art:3/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:3/abs:1", 1, ⟨"", .art, "3"⟩, "", 22, 0⟩, ⟨"art:4/abs:2", 3, ⟨"", .para, "1321"⟩, "", 364, 0⟩, ⟨"art:4/abs:2", 2, ⟨"", .para, "13"⟩, "", 4, 0⟩, ⟨"art:5/abs:2", 3, ⟨"", .para, "1390"⟩, "abs:1", 440, 0⟩, ⟨"art:7", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
 theorem l_rv_uvabkpolg.ext : check l_rv_uvabkpolg.extTables l_rv_uvabkpolg.extRefs = ⟨[], [], [("art:4/abs:2", "rvo", ⟨"", .para, "1321"⟩, ""), ("art:5/abs:2", "rvo", ⟨"", .para, "1390"⟩, "abs:1"), ("art:7", "_blg_3", ⟨"", .para, "14"⟩, "")], []⟩ := by decide +kernel
 
 -- rv_uvrag_1987: RV/UVRAG 1987 Gesetz über die Anpassung der Renten der gesetzlichen Rentenversicherung und der Geldleistungen der gesetzlichen Unfallversicherung im Jahre 1987
 theorem l_rv_uvrag_1987.valid : Law.valid l_rv_uvrag_1987 = true := by decide +kernel
 theorem l_rv_uvrag_1987.duplicates_eq : Law.duplicates l_rv_uvrag_1987 = [] := by decide +kernel
 def l_rv_uvrag_1987.extTables : List Law := [l__blg_3, l_rvo]
-def l_rv_uvrag_1987.extRefs : List Ref := [⟨"art:3", 1, ⟨"", .para, "1255"⟩, "abs:2", 288, 0⟩, ⟨"art:3", 1, ⟨"", .para, "1255"⟩, "abs:2", 288, 0⟩, ⟨"art:3", 1, ⟨"", .para, "579"⟩, "abs:1", 1390, 0⟩, ⟨"art:3", 1, ⟨"", .para, "579"⟩, "abs:2", 1390, 0⟩, ⟨"art:4", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"art:4", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
+def l_rv_uvrag_1987.extRefs : List Ref := [⟨"art:3", 1, ⟨"", .para, "1255"⟩, "abs:2", 288, 0⟩, ⟨"art:3", 1, ⟨"", .para, "1255"⟩, "abs:2", 288, 0⟩, ⟨"art:3", 1, ⟨"", .para, "579"⟩, "abs:1", 1388, 0⟩, ⟨"art:3", 1, ⟨"", .para, "579"⟩, "abs:2", 1388, 0⟩, ⟨"art:4", 0, ⟨"", .para, "13"⟩, "abs:1", 4, 0⟩, ⟨"art:4", 0, ⟨"", .para, "14"⟩, "", 5, 0⟩]
 theorem l_rv_uvrag_1987.ext : check l_rv_uvrag_1987.extTables l_rv_uvrag_1987.extRefs = ⟨[], [], [("art:3", "rvo", ⟨"", .para, "1255"⟩, "abs:2"), ("art:3", "rvo", ⟨"", .para, "1255"⟩, "abs:2"), ("art:3", "rvo", ⟨"", .para, "579"⟩, "abs:1"), ("art:3", "rvo", ⟨"", .para, "579"⟩, "abs:2"), ("art:4", "_blg_3", ⟨"", .para, "13"⟩, "abs:1"), ("art:4", "_blg_3", ⟨"", .para, "14"⟩, "")], []⟩ := by decide +kernel
 
 -- rvbedwohnv: RVBedWohnV Verordnung über die Zulässigkeit und den Umfang der Wohnungsfürsorge für Bedienstete der Träger der Rentenversicherung
@@ -717,8 +720,8 @@ theorem l_rvbund_knerg.ext : check l_rvbund_knerg.extTables l_rvbund_knerg.extRe
 theorem l_rvbunddiszrano.valid : Law.valid l_rvbunddiszrano = true := by decide +kernel
 theorem l_rvbunddiszrano.duplicates_eq : Law.duplicates l_rvbunddiszrano = [] := by decide +kernel
 def l_rvbunddiszrano.extTables : List Law := [l_bdg]
-def l_rvbunddiszrano.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "33"⟩, "abs:5", 27, 9⟩, ⟨"other", 0, ⟨"", .para, "34"⟩, "abs:2", 28, 1⟩, ⟨"other", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩, ⟨"other/nr:1", 0, ⟨"", .para, "33"⟩, "abs:3/nr:1", 27, 6⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:1", 28, 0⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:2", 28, 1⟩, ⟨"other/nr:3", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other/nr:4", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩]
-theorem l_rvbunddiszrano.ext : check l_rvbunddiszrano.extTables l_rvbunddiszrano.extRefs = ⟨[], [("other", "bdg", ⟨"", .para, "33"⟩, "abs:5")], [], []⟩ := by decide +kernel
+def l_rvbunddiszrano.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩, ⟨"other/nr:1", 0, ⟨"", .para, "33"⟩, "abs:3/nr:1", 27, 6⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:1", 28, 0⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:2", 28, 1⟩, ⟨"other/nr:3", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other/nr:4", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩]
+theorem l_rvbunddiszrano.ext : check l_rvbunddiszrano.extTables l_rvbunddiszrano.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- rvchilabkg: RVChilAbkG Gesetz zu dem Abkommen vom 5. März 1993 zwischen der Bundesrepublik Deutschland und der Republik Chile über Rentenversicherung
 theorem l_rvchilabkg.valid : Law.valid l_rvchilabkg = true := by decide +kernel

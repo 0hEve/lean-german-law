@@ -95,11 +95,16 @@ current model gives, and writes the others to Gen/Enabling/Tables (lake
 lib `GenEnabling`); rerun it whenever Gen/Tables or the model changes.
 `build-enabling.sh` kernel-checks the shards (about 40 s).
 
-## 3. Test on the hand-made fixture
+## 3. Tests
 
 ```sh
-sh tools/lean_test_fixtures.sh
+python3 -I tests/test_find_citations.py   # citation parser, small hand-made laws
+sh tools/lean_test_fixtures.sh            # Lean layer, hand-made fixture
 ```
+
+`test_find_citations.py` needs no data directory: it builds a few
+small laws in memory and checks each parser rule of CORRECTIONS.md
+section 6 on a case that must resolve and one that must stay a fault.
 
 Generates shards for BGB, HGB and GG from `tests/fixtures/refs/`
 (real citations plus deliberately broken ones: a § after the last §,

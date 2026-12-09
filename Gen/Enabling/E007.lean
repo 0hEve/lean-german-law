@@ -17,7 +17,6 @@ import Gen.Tables.T047
 import Gen.Tables.T049
 import Gen.Tables.T050
 import Gen.Tables.T052
-import Gen.Tables.T054
 import Gen.Tables.T055
 import Gen.Tables.T056
 
@@ -28,10 +27,6 @@ namespace DeLaw.GenE
 open DeLaw
 noncomputable section
 
--- zertverwv: ZertVerwV (2021-12-02)
-def l_zertverwv.tables : List Law := [DeLaw.Gen.l_woeigg]
-def l_zertverwv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "26a"⟩, "abs:2", 19, 1⟩]
-theorem l_zertverwv.basis : check l_zertverwv.tables l_zertverwv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 -- zesv: ZESV (2002-07-18)
 def l_zesv.tables : List Law := [DeLaw.Gen.l_stzg]
 def l_zesv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "8"⟩, "abs:4", 14, 3⟩, ⟨"ef@131", 0, ⟨"", .para, "7"⟩, "abs:1", 13, 0⟩]

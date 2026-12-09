@@ -704,8 +704,8 @@ theorem l_bdgbafindv.ext : check l_bdgbafindv.extTables l_bdgbafindv.extRefs = �
 theorem l_bdgbibbbminbfano.valid : Law.valid l_bdgbibbbminbfano = true := by decide +kernel
 theorem l_bdgbibbbminbfano.duplicates_eq : Law.duplicates l_bdgbibbbminbfano = [] := by decide +kernel
 def l_bdgbibbbminbfano.extTables : List Law := [l_bdg]
-def l_bdgbibbbminbfano.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "33"⟩, "abs:5", 27, 9⟩, ⟨"other", 0, ⟨"", .para, "34"⟩, "abs:2", 28, 1⟩, ⟨"other", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩, ⟨"other/nr:1", 0, ⟨"", .para, "33"⟩, "abs:3/nr:1", 27, 6⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:1", 28, 0⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:2", 28, 1⟩, ⟨"other/nr:3", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other/nr:4", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩]
-theorem l_bdgbibbbminbfano.ext : check l_bdgbibbbminbfano.extTables l_bdgbibbbminbfano.extRefs = ⟨[], [("other", "bdg", ⟨"", .para, "33"⟩, "abs:5")], [], []⟩ := by decide +kernel
+def l_bdgbibbbminbfano.extRefs : List Ref := [⟨"other", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩, ⟨"other/nr:1", 0, ⟨"", .para, "33"⟩, "abs:3/nr:1", 27, 6⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:1", 28, 0⟩, ⟨"other/nr:2", 0, ⟨"", .para, "34"⟩, "abs:2", 28, 1⟩, ⟨"other/nr:3", 0, ⟨"", .para, "42"⟩, "abs:1", 37, 0⟩, ⟨"other/nr:4", 0, ⟨"", .para, "84"⟩, "", 83, 0⟩]
+theorem l_bdgbibbbminbfano.ext : check l_bdgbibbbminbfano.extTables l_bdgbibbbminbfano.extRefs = ⟨[], [], [], []⟩ := by decide +kernel
 
 -- bdgbmingano: BDGBMinGAnO Anordnung zur Durchführung des Bundesdisziplinargesetzes für den Geschäftsbereich des Bundesministeriums für Gesundheit und Soziale Sicherung
 theorem l_bdgbmingano.valid : Law.valid l_bdgbmingano = true := by decide +kernel

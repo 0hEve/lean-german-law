@@ -56,10 +56,6 @@ namespace DeLaw.GenE
 open DeLaw
 noncomputable section
 
--- svbezgrv_2019: SVBezGrV 2019 (2018-11-27)
-def l_svbezgrv_2019.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
-def l_svbezgrv_2019.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1163", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1202", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
-theorem l_svbezgrv_2019.basis : check l_svbezgrv_2019.tables l_svbezgrv_2019.refs = ⟨[("ef@151", "sgb_6", ⟨"", .para, "228b"⟩, ""), ("ef@221", "sgb_6", ⟨"", .para, "275b"⟩, ""), ("ef@295", "sgb_6", ⟨"", .para, "275a"⟩, "")], [], [("ef@295", "sgb_6", ⟨"", .para, "255b"⟩, "abs:2")], []⟩ := by decide +kernel
 -- svbezgrv_2020: SVBezGrV 2020 (2019-12-17)
 def l_svbezgrv_2020.tables : List Law := [DeLaw.Gen.l_sgb_4, DeLaw.Gen.l_sgb_6]
 def l_svbezgrv_2020.refs : List Ref := [⟨"ef@119", 1, ⟨"", .para, "69"⟩, "abs:2", 438, 1⟩, ⟨"ef@151", 1, ⟨"", .para, "68"⟩, "abs:2", 436, 4⟩, ⟨"ef@151", 1, ⟨"", .para, "228b"⟩, "", 185, 0⟩, ⟨"ef@151", 1, ⟨"", .para, "160"⟩, "nr:2", 93, 1⟩, ⟨"ef@221", 1, ⟨"", .para, "159"⟩, "", 90, 0⟩, ⟨"ef@221", 1, ⟨"", .para, "275b"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "275a"⟩, "", 286, 0⟩, ⟨"ef@295", 1, ⟨"", .para, "255b"⟩, "abs:2", 236, 0⟩, ⟨"ef@1164", 0, ⟨"", .para, "17"⟩, "abs:2", 55, 5⟩, ⟨"ef@1203", 0, ⟨"", .para, "18"⟩, "", 57, 0⟩]
@@ -1056,5 +1052,9 @@ theorem l_zdvwahlv_2.basis : check l_zdvwahlv_2.tables l_zdvwahlv_2.refs = ⟨[]
 def l_zensg2021aussv.tables : List Law := [DeLaw.Gen.l_bstatg_1987]
 def l_zensg2021aussv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "5"⟩, "abs:4", 26, 7⟩]
 theorem l_zensg2021aussv.basis : check l_zensg2021aussv.tables l_zensg2021aussv.refs = ⟨[], [], [], []⟩ := by decide +kernel
+-- zertverwv: ZertVerwV (2021-12-02)
+def l_zertverwv.tables : List Law := [DeLaw.Gen.l_woeigg]
+def l_zertverwv.refs : List Ref := [⟨"ef@14", 0, ⟨"", .para, "26a"⟩, "abs:2", 19, 1⟩]
+theorem l_zertverwv.basis : check l_zertverwv.tables l_zertverwv.refs = ⟨[], [], [], []⟩ := by decide +kernel
 end
 end DeLaw.GenE
