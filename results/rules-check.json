@@ -112,15 +112,15 @@
  "problems": [],
  "kernel": {
   "GG": {
-   "seconds": 9.7,
+   "seconds": 21.0,
    "ok": true
   },
   "BGB": {
-   "seconds": 0.7,
+   "seconds": 1.2,
    "ok": true
   },
   "StGB": {
-   "seconds": 0.6,
+   "seconds": 0.8,
    "ok": true
   }
  }

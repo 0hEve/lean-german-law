@@ -33,6 +33,7 @@ def A(label, path="", satz=""):
 STATE = "all state authority (legislature, executive, judiciary)"
 LEG = "the federal legislature"
 LEGX = "the legislature (federal or Land, within its competence)"
+COMP = "the legislature, and the authorities and courts that fix compensation in the individual case"
 
 RULES = [
     # ---------------------------------------------------------------- Art 1
@@ -542,7 +543,7 @@ RULES = [
       "Expropriation without these conditions is unconstitutional.",
       "Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig. Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt.",
       [E("qualifiziert", "GG-14-1-1", "Sie darf nur durch Gesetz oder auf Grund eines Gesetzes erfolgen, das Art und Ausmaß der Entschädigung regelt", explicit=False)]),
-    R("GG-14-3-3", A("14", "abs:3", "3"), "duty", LEGX,
+    R("GG-14-3-3", A("14", "abs:3", "3"), "duty", COMP,
       "Compensation is determined by an equitable balance between the public interest and the interests of those affected.",
       [],
       "Compensation must be fixed by equitable balancing, not necessarily at market value.",
@@ -562,7 +563,7 @@ RULES = [
       "Socialisation is permitted.",
       "Grund und Boden, Naturschätze und Produktionsmittel können zum Zwecke der Vergesellschaftung durch ein Gesetz, das Art und Ausmaß der Entschädigung regelt, in Gemeineigentum oder in andere Formen der Gemeinwirtschaft überführt werden.",
       [E("qualifiziert", "GG-14-1-1", "durch ein Gesetz, das Art und Ausmaß der Entschädigung regelt", explicit=False)]),
-    R("GG-15-2", A("15", "", "2"), "duty", LEGX,
+    R("GG-15-2", A("15", "", "2"), "duty", COMP,
       "Art. 14 Abs. 3 Satz 3 and 4 apply accordingly to the compensation.",
       [],
       "Compensation is fixed by equitable balancing, with recourse to the ordinary courts on its amount.",
