@@ -123,7 +123,7 @@ def date_tail(text, pos):
     return out
 
 
-STOP_WORDS = set("""über und der die das des den dem für zur zum zu von vom mit bei
+STOP_WORDS = set("""absatz absätze nummer satzes buchstabe paragraph artikel über und der die das des den dem für zur zum zu von vom mit bei
 im in an auf aus durch gegen ohne um nach sowie oder auch eine einer eines einem einen
 ein bundes verordnung verordnungen gesetz gesetzes gesetzen anderer anderen andere
 durchführung regelung regelungen bestimmungen vorschriften änderung erlass erlaß
@@ -167,39 +167,53 @@ def abs_text(u, label):
 class Renumber:
     """(d) candidates: provisions of the cited law that grant a power to
     issue regulations and whose wording matches the regulation's title.
-    Executable heuristic; its precision is measured by a sample."""
+
+    Title words are weighted by how rare they are in the cited law
+    (inverse document frequency over its §§), so "Rentenversicherung" in
+    the Sechstes Buch counts for nothing. A candidate needs two rare
+    title words (in under 5 % of the law's §§), half the title's weight,
+    and a clear lead over the next §. Executable heuristic; its
+    precision is measured by a sample."""
 
     def __init__(self, structs):
         self.structs = structs
         self.cache = {}
 
-    def powers(self, slug):
+    def index(self, slug):
         if slug in self.cache:
             return self.cache[slug]
         law = self.structs.law(slug)
-        out = []
-        for u in law["units"]:
-            if u["type"] not in ("para", "art") or u["repealed"] or not u["label"]:
+        units = [u for u in law["units"] if u["type"] in ("para", "art") and u["label"]]
+        df = collections.Counter()
+        for u in units:
+            df.update(stems(unit_text(u)))
+        powers = []
+        for u in units:
+            if u["repealed"]:
                 continue
-            if u["absaetze"] and any(a["label"] for a in u["absaetze"]):
+            if any(a["label"] for a in u["absaetze"]):
                 for a in u["absaetze"]:
                     t = a.get("fulltext") or a["text"]
                     if a["label"] and POWER_RE.search(t):
-                        out.append((u, a["label"], stems(t + " " + (u.get("title") or ""))))
+                        powers.append((u, a["label"], stems(t + " " + (u.get("title") or ""))))
             else:
                 t = unit_text(u)
                 if POWER_RE.search(t):
-                    out.append((u, "", stems(t)))
-        self.cache[slug] = out
-        return out
+                    powers.append((u, "", stems(t)))
+        self.cache[slug] = (powers, df, max(len(units), 1))
+        return self.cache[slug]
 
     def candidate(self, slug, reg_title, cited_label, cited_path, cited_ok_units):
-        """Best (unit label, Absatz, score, matched stems) or None."""
-        ts = stems(reg_title)
+        """Best {label, abs, score, stems} or None."""
+        powers, df, n = self.index(slug)
+        ts = {w for w in stems(reg_title) if df.get(w)}
         if len(ts) < 2:
             return None
+        weight = {w: __import__("math").log(n / df[w]) for w in ts}
+        total = sum(weight.values()) or 1.0
+        rare = {w for w in ts if df[w] / n < 0.05}
         best = []
-        for u, ab, st in self.powers(slug):
+        for u, ab, st in powers:
             if u["label"] == cited_label and not cited_path:
                 continue
             if u["label"] in cited_ok_units:
@@ -207,20 +221,18 @@ class Renumber:
                 # another part of the basis, not the moved one
                 continue
             common = ts & st
-            score = len(common) / len(ts)
-            best.append((score, len(common), u["label"], ab, sorted(common)))
+            score = sum(weight[w] for w in common) / total
+            best.append((score, len(common & rare), u["label"], ab, sorted(common)))
         if not best:
             return None
         best.sort(key=lambda x: (-x[0], -x[1]))
         top = best[0]
         if top[0] < 0.5 or top[1] < 2:
             return None
-        # unique: the runner-up (another §) must score clearly lower
         rival = next((b for b in best[1:] if b[2] != top[2]), None)
-        if rival and rival[0] >= top[0] - 0.15:
+        if rival and rival[0] >= top[0] * 0.8:
             return None
-        return {"label": top[2], "abs": top[3], "score": round(top[0], 2),
-                "stems": top[4]}
+        return {"label": top[2], "abs": top[3], "score": round(top[0], 2), "stems": top[4]}
 
 
 # ---------------------------------------------------------------- regulations without a basis
@@ -249,11 +261,30 @@ def no_basis_class(law, segs, text):
     if not segs:
         if m:
             return "omnibusArticle", m.group(0)
+        mh = re.search(r"nur\s+(?:mit\s+(?:der\s+|d\.\s*)?)?Überschrift\s+aufgenommen|"
+                       r"nicht\s+in\s+die\s+Sammlung\s+des\s+Bundesrechts[^()]{0,60}aufgenommen|"
+                       r"von\s+der\s+Bereinigung\s+ausgenommen", fn, re.I)
+        if mh:
+            return "headingOnly", mh.group(0)
+        mt = re.search(r"Text\s+der\s+(?:Einführungsverordnung|Verordnung|VO)\s+siehe:\s*[^+]*", fn)
+        if mt:
+            # an Anlage published as a separate GII document; the
+            # regulation it belongs to carries the Eingangsformel
+            return "annexOfRegulation", mt.group(0).strip()
+        mc = re.search(r"durch\s+Beschluss\s+der\s+Zentralkommission[^.]*", fn)
+        if mc:
+            return "treatyBody", mc.group(0)
         if ee.FN_ERLASSEN_RE.search(fn):
             return "editorialNote", ee.FN_ERLASSEN_RE.search(fn).group(0)[:200]
+        neuf = next((x["text"] for x in law.get("stand") or [] if x.get("typ") == "Neuf"), None)
+        if neuf:
+            # the consolidated text is a re-promulgation (Neubekanntmachung),
+            # which carries no Eingangsformel of its own
+            return "repromulgated", neuf[:120]
         return "noEingangsformel", ""
-    if re.search(r"(?<![\wäöüß])(?:Gesetz(?:es)?|Verordnung|Anordnung|Erlass(?:es)?|"
-                 r"Vertrag(?:es)?)\b", text) and ee.AUFGRUND_RE.search(text):
+    if re.search(r"(?:gesetz(?:es)?|verordnung|ordnung|erlass(?:es)?|vertrag(?:es)?)\b", text,
+                 re.I) and (ee.AUFGRUND_RE.search(text) or re.search(r"zur\s+(?:Durchführung|"
+                                                                     r"Ausführung)", text)):
         return "lawWithoutProvision", ""
     return "noCitation", ""
 
@@ -410,6 +441,18 @@ def attribute(r, t, f, own_slug, c):
     limit = ms.start() if ms else len(t)
     for mm in fc.MENTION_RE.finditer(t, chain_end, limit):
         a, aend = f.read_attribution(t, mm.start())
+        adjacent = not t[chain_end:mm.start()].strip(" ,")
+        if not a and adjacent and re.match(r"(?:des|der)\s+[A-ZÄÖÜ][\wäöüß-]+(?:es|s|ung)\b",
+                                           t[mm.start():mm.start() + 80]):
+            # a name right after the chain that is in no table ("des
+            # Bundesgrenzschutzes vom 18. August 1972"): it is the attribution
+            mname = re.match(r"(?:des|der)\s+[^,;()]*?(?=\s+vom\s|\s+in\s+der\s|\s+in\s+Verbindung|"
+                             r"\s{3,}|,|;|$)", t[mm.start():mm.start() + 200])
+            lt = mname.group(0) if mname else t[mm.start():mm.start() + 40]
+            s, how = resolve_name(t, mm.start(), lt, c)
+            if s:
+                return s, None, "after:" + how, lt, mm.start() + len(lt)
+            return None, "notFound", "afterUnresolved", lt, mm.start() + len(lt)
         if not a:
             continue
         if a["kind"] == "law":
@@ -492,6 +535,16 @@ def main():
                 stat["oos_" + (attr or {}).get("cls", "")] += 1
                 continue
             tslug, gone, how, law_text, tail_pos = res
+            if how == "internal":
+                # "nach § 1 Absatz 1 dieser Verordnung": not a basis
+                stat["role_self"] += 1
+                continue
+            if law_text and not date_tail(t, tail_pos):
+                # the name stands after a later chain ("§ 25 Abs. 1 in
+                # Verbindung mit Abs. 2 des BBiG vom 14. August 1969")
+                p2 = t.find(law_text, chain_end)
+                if p2 >= 0:
+                    tail_pos = p2 + len(law_text)
             tail = date_tail(t, tail_pos)
             row = {
                 "reg": slug, "regJurabk": law["jurabk"], "regDate": law["date"],

@@ -40,18 +40,17 @@ VERORDNET_RE = re.compile(r"(?<![\wäöüß])(verordnet|verordnen|verordne|"
                           r"wird\s+(?:[^.:;]{0,300}?\s)?verordnet|Verordnung\s+erlassen)"
                           r"(?![\wäöüß])", re.I)
 GESETZ_EF_RE = re.compile(r"(Bundestag|Reichstag|Volkskammer|Parlamentarische\s+Rat)\s+hat\b|"
-                          r"Gesetz\s+(?:beschlossen|erlassen)|das\s+folgende\s+Gesetz", re.I)
+                          r"Gesetz\s+(?:beschlossen|erlassen)|das\s+folgende\s+Gesetz|"
+                          r"Zustimmung\s+des\s+Bundesrat\w*\s+und\s+des\s+Reichstag|"
+                          r"mit\s+Gesetzeskraft", re.I)
 AUFGRUND_RE = re.compile(r"(?<![\wäöüß])(auf\s*Grund|aufgrund)(?![\wäöüß])", re.I)
 # "Die V wurde als Artikel 1 der V v. ... vom Bundesministerium ... erlassen",
 # "Die Wahlordnung wurde ... von der Bundesregierung erlassen"
-FN_REG_RE = re.compile(r"(?:Die|Diese)\s+(?:V|VO|Verordnung|Rechtsverordnung|AO|"
-                       r"[A-ZÄÖÜ][a-zäöüß]*ordnung)\s+(?:wurde|ist)\b")
+FN_REG_RE = re.compile(r"(?:Die|Diese)\s+(?:V|VO|Verordnung|Rechtsverordnung|"
+                       r"(?!Anordnung)[A-ZÄÖÜ][a-zäöüß]*ordnung)\s+(?:wurde|ist)\b")
 FN_LAW_RE = re.compile(r"(?:Das|Dieses)\s+(?:G|Gesetz)\s+(?:wurde|ist)\b")
 TITLE_VO_RE = re.compile(r"verordnung(?!\s*\((?:EG|EU|EWG|Euratom)\))", re.I)
-FN_MANTEL_RE = re.compile(
-    r"wurde\s+als\s+(?:Artikel|Art\.)\s*(\S+)\s+(?:der|d\.|des)\s+"
-    r"(V|VO|Verordnung|G|Gesetzes|Bek\.?)\s+v(?:om|\.)\s*(\d{1,2}\.\s*\d{1,2}\.\s*\d{4})"
-    r"\s*(I+\s+(?:Nr\.\s*)?\d+)?")
+FN_MANTEL_RE = re.compile(r"(?:wurde|ist)\s+als\s+(?:Artikel|Art)\.?\s*\d+[a-z]?\b[^+]{0,80}")
 FN_ERLASSEN_RE = re.compile(r"(?:Die|Diese)\s+(?:V|VO|Verordnung|[A-ZÄÖÜ][a-zäöüß]*ordnung)\s+"
                             r"wurde\s+[^.]{0,400}?\berlassen")
 FN_AUFGRUND_RE = re.compile(r"(?:auf\s*Grund|aufgrund|gem\.|gemäß)\s+(?:des|der|d\.|von|v\.)?\s*"
@@ -108,9 +107,10 @@ def regulation_signal(law, segs):
     if FN_LAW_RE.search(fn):
         return False, "noteG"
     if re.match(r"^(Gesetz|Bekanntmachung|Allgemeine\s+Verwaltungsvorschrift|Vertrag|"
-                r"Abkommen|Erlass|Anordnung)", title):
+                r"Abkommen|Erlass|Anordnung|Vorschlag|Ausführungsanordnung)", title):
         return False, "titleOther"
-    if TITLE_VO_RE.search(title) or re.search(r"(?:V|VO)(?:\s*\d{4})?$", jurabk):
+    if TITLE_VO_RE.search(title) or (re.search(r"(?:V|VO)(?:\s*\d{4})?$", jurabk)
+                                     and re.search(r"ordnung", title, re.I)):
         return True, "titleV"
     if text and AUFGRUND_RE.search(text) and re.search(r"ordnung", title):
         return True, "ordnungAufGrund"
@@ -309,6 +309,10 @@ class LazyStructs(dict):
         return self.laws[slug]
 
 
+F_LABEL = re.compile(r"(?<![\d.])(\d{1,4})f(?=[\s,;:)]|$)")
+F_LABEL_BACK = re.compile(r"(?<![\d.])(\d{1,4})z(?=[\s,;:)]|$)")
+
+
 def find_rows(law, segs, names, structs, dates, masked=True):
     """Citation rows of the Eingangsformel segments (history masked when
     `masked`), resolved as unit C resolves them. Each row carries
@@ -340,6 +344,18 @@ def find_rows(law, segs, names, structs, dates, masked=True):
         if masked:
             seg["text"] = mask(seg["text"] or "", spans)
         texts.append(seg["text"])
+        # unit C's label pattern rejects a letter "f" not followed by a
+        # dot ("§ 32f", read as "§ 32 f." = "and the following"), so
+        # "§ 32f Absatz 6 der Strafprozessordnung" yields no citation at
+        # all. Scan with "z" in its place and restore the label.
+        fixed = set()
+
+        def _f(m):
+            if re.search(r"(?:§|Art\.|Artikel)", seg["text"][max(0, m.start() - 40):m.start()]):
+                fixed.add(m.group(1))
+                return m.group(1) + "z"
+            return m.group(0)
+        seg["text"] = F_LABEL.sub(_f, seg["text"])
         spans_all.append(spans)
         seg["unitHasDecimal"] = False
         for hit in f.scan(seg):
@@ -349,5 +365,13 @@ def find_rows(law, segs, names, structs, dates, masked=True):
             r["attrRaw"] = dict(attr) if attr else None
             r = fc.ordered(r)
             r["_seg"] = i
+            if fixed:
+                lab = r["target"].get("label") or ""
+                if lab.endswith("z") and lab[:-1] in fixed:
+                    r["target"]["label"] = lab[:-1] + "f"
+                    # the verdict was computed for "...z": recompute later
+                    r["fLabel"] = True
+                r["text"] = F_LABEL_BACK.sub(lambda m: m.group(1) + "f"
+                                             if m.group(1) in fixed else m.group(0), r["text"])
             rows.append(r)
     return rows, texts, spans_all, bounds
