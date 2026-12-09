@@ -40,6 +40,7 @@ DeLaw.GenE.l_abrstv.basis,abrstv,ef@14,scheckg,,art,31,abs:2,ok,ok,,Artikels 31 
 DeLaw.GenE.l_abrstv.basis,abrstv,ef@171,gg,,art,129,abs:1,ok,ok,,Artikel 129 Abs. 1 des Grundgesetzes für die Bundesrepublik Deutschland
 DeLaw.GenE.l_adldav.basis,adldav,ef@14,alg,,para,61a,abs:2,ok,ok,,§ 61a Abs. 2 des Gesetzes über die Alterssicherung der Landwirte
 DeLaw.GenE.l_adldav.basis,adldav,ef@196,zustanpg_2002,,para,1,,ok,ok,,§ 1 des Zuständigkeitsanpassungsgesetzes
+DeLaw.GenE.l_aeausglv.basis,aeausglv,ef@81,aeg,,para,6e,abs:1,ok,ok,,§ 6e Abs. 1 des Allgemeinen Eisenbahngesetzes
 DeLaw.GenE.l_aelv_2013.basis,aelv_2013,ef@14,alg,,para,35,,repealedTarget,b,unitRepealed,§ 35 des Gesetzes über die Alterssicherung der Landwirte
 DeLaw.GenE.l_aelv_2014.basis,aelv_2014,ef@14,alg,,para,35,,repealedTarget,b,unitRepealed,§ 35 des Gesetzes über die Alterssicherung der Landwirte
 DeLaw.GenE.l_aelv_2015.basis,aelv_2015,ef@14,alg,,para,35,,repealedTarget,b,unitRepealed,§ 35 des Gesetzes über die Alterssicherung der Landwirte
@@ -138,7 +139,7 @@ DeLaw.GenE.l_aivblehrv.basis,aivblehrv,ef@56,bbg_2009,,para,132a,abs:4,ok,ok,,§
 DeLaw.GenE.l_akkstellegbv.basis,akkstellegbv,ef@14,akkstelleg,,para,8,abs:1,ok,ok,,§ 8 Absatz 1 des Akkreditierungsstellengesetzes
 DeLaw.GenE.l_akkstellegebv.basis,akkstellegebv,ef@14,bgebg,,para,22,abs:1,ok,ok,,§ 22 Absatz 1 und 4 Satz 1 und § 23 Absatz 8 Satz 2 des Bundesgebührengesetzes
 DeLaw.GenE.l_akkstellegebv.basis,akkstellegebv,ef@14,bgebg,,para,22,abs:4,ok,ok,,§ 22 Absatz 1 und 4 Satz 1 und § 23 Absatz 8 Satz 2 des Bundesgebührengesetzes
-DeLaw.GenE.l_akkstellegebv.basis,akkstellegebv,ef@14,bgebg,,para,23,abs:8,pathMissing,c,pathRepealed,§ 22 Absatz 1 und 4 Satz 1 und § 23 Absatz 8 Satz 2 des Bundesgebührengesetzes
+DeLaw.GenE.l_akkstellegebv.basis,akkstellegebv,ef@14,bgebg,,para,23,abs:8,ok,c,pathRepealed,§ 22 Absatz 1 und 4 Satz 1 und § 23 Absatz 8 Satz 2 des Bundesgebührengesetzes
 DeLaw.GenE.l_aknv.basis,aknv,ef@14,asylvfg_1992,,para,88,abs:2,ok,ok,,§ 88 Absatz 2 des Asylgesetzes
 DeLaw.GenE.l_aktfov.basis,aktfov,ef@14,aktg,,para,127a,abs:5,ok,ok,,§ 127a Abs. 5 des Aktiengesetzes
 DeLaw.GenE.l_aktuarv_2016.basis,aktuarv_2016,ef@14,vag_2016,,para,145,abs:4,ok,ok,,§ 145 Absatz 4
@@ -1114,7 +1115,6 @@ DeLaw.GenE.l_druckerausbv_2011.basis,druckerausbv_2011,ef@14,bbig_2005,,para,4,a
 DeLaw.GenE.l_druckerausbv_2011.basis,druckerausbv_2011,ef@45,bbig_2005,,para,5,,ok,ok,,§ 5 des Berufsbildungsgesetzes
 DeLaw.GenE.l_druckerausbv_2011.basis,druckerausbv_2011,ef@222,hwo,,para,25,abs:1,ok,ok,,§ 25 Absatz 1 Satz 1 der Handwerksordnung
 DeLaw.GenE.l_drucklv.basis,drucklv,ef@30,gg,,art,129,abs:1,ok,ok,,Artikel 129 Abs. 1 des Grundgesetzes
-DeLaw.GenE.l_drucklv.basis,drucklv,ef@118,gewo,,para,120e,,unitMissing,b,unitMissing,"§ 120e der Gewerbeordnung, des § 9 Abs. 2 der Arbeitszeitordnung"
 DeLaw.GenE.l_druckverarbausbv.basis,druckverarbausbv,ef@14,bbig_2005,,para,4,abs:1,ok,ok,,§ 4 Absatz 1
 DeLaw.GenE.l_druckverarbausbv.basis,druckverarbausbv,ef@45,bbig_2005,,para,5,,ok,ok,,§ 5 des Berufsbildungsgesetzes
 DeLaw.GenE.l_dsczustv.basis,dsczustv,ef@14,ozg,,para,10,abs:5,ok,ok,,§ 10 Absatz 5 Satz 1 des Onlinezugangsgesetzes
@@ -1169,7 +1169,7 @@ DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@16,stvg,,para,6,abs:1/nr:2/bst:t,p
 DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@16,stvg,,para,6,abs:1/nr:2/bst:v,pathMissing,c,pathMissing,"§ 6 Absatz 1 Nummer 2 Buchstabe a bis c, e bis k, t bis v und Nummer 7 und Absatz 3a des Straßenverkehrsgesetzes"
 DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@16,stvg,,para,6,abs:1/nr:7,ok,ok,,"§ 6 Absatz 1 Nummer 2 Buchstabe a bis c, e bis k, t bis v und Nummer 7 und Absatz 3a des Straßenverkehrsgesetzes"
 DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@16,stvg,,para,6,abs:3a,pathMissing,c,pathMissing,"§ 6 Absatz 1 Nummer 2 Buchstabe a bis c, e bis k, t bis v und Nummer 7 und Absatz 3a des Straßenverkehrsgesetzes"
-DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@553,stvg,,para,6,abs:1/nr:5a,pathMissing,c,pathMissing,§ 6 Absatz 1 Nummer 5a und 7
+DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@553,stvg,,para,6,abs:1/nr:5/bst:a,ok,ok,,§ 6 Absatz 1 Nummer 5a und 7
 DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@600,stvg,,para,6,abs:2a,pathMissing,c,pathMissing,Absatz 2a des Straßenverkehrsgesetzes
 DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@858,stvg,,para,6,abs:1/nr:10,ok,ok,,§ 6 Absatz 1 Nummer 10
 DeLaw.GenE.l_eg_fgv_2011.basis,eg-fgv_2011,ef@899,stvg,,para,6,abs:2,ok,ok,,Absatz 2 des Straßenverkehrsgesetzes
@@ -1677,6 +1677,7 @@ DeLaw.GenE.l_gastatausv.basis,gastatausv,ef@14,bstatg_1987,,para,5,abs:4,ok,ok,,
 DeLaw.GenE.l_gaufzv_2017.basis,gaufzv_2017,ef@14,ao_1977,,para,90,abs:3,ok,satz,satzMissing,§ 90 Absatz 3 Satz 11 der Abgabenordnung
 DeLaw.GenE.l_gbausv.basis,gbausv,ef@14,hwo,,para,25,abs:1,ok,ok,,§ 25 Absatz 1 Satz 1 der Handwerksordnung
 DeLaw.GenE.l_gbausv.basis,gbausv,ef@172,zustanpg_2002,,para,1,abs:2,ok,ok,,§ 1 Absatz 2 des Zuständigkeitsanpassungsgesetzes
+DeLaw.GenE.l_gbbstat_ndv.basis,gbbstat_ndv,ef@14,einigvtr,,anlage,II,,ok,ok,,Anlage II Kapitel IV Abschnitt III Nr. 5 des Einigungsvertrages
 DeLaw.GenE.l_gbpolvdaufstv.basis,gbpolvdaufstv,ef@14,bpolbg,,para,3,abs:2,ok,satz,satzMissing,§ 3 Absatz 2 Satz 2 des Bundespolizeibeamtengesetzes
 DeLaw.GenE.l_gbwiederhv.basis,gbwiederhv,ef@14,gbo,,para,123,,ok,ok,,§ 123 der Grundbuchordnung
 DeLaw.GenE.l_gbzugv_2011.basis,gbzugv_2011,ef@14,g_kg_1998,,para,3,abs:6,ok,ok,,§ 3 Absatz 6 und des § 23 Absatz 3 des Güterkraftverkehrsgesetzes
@@ -2349,7 +2350,7 @@ DeLaw.GenE.l_lkw_berlstvausnv.basis,lkw_berlstvausnv,ef@14,stvg,,para,6,abs:1,ok
 DeLaw.GenE.l_lkw_berlstvausnv.basis,lkw_berlstvausnv,ef@14,stvg,,para,6,abs:1/nr:2/bst:k,pathMissing,c,pathMissing,"§ 6 Absatz 1 Nummer 1 Buchstabe c, Nummer 2 Buchstabe a, c, k und x, Nummer 3"
 DeLaw.GenE.l_lkw_berlstvausnv.basis,lkw_berlstvausnv,ef@14,stvg,,para,6,abs:1/nr:2/bst:x,pathMissing,c,pathMissing,"§ 6 Absatz 1 Nummer 1 Buchstabe c, Nummer 2 Buchstabe a, c, k und x, Nummer 3"
 DeLaw.GenE.l_lkw_berlstvausnv.basis,lkw_berlstvausnv,ef@14,stvg,,para,6,abs:1/nr:3,ok,ok,,"§ 6 Absatz 1 Nummer 1 Buchstabe c, Nummer 2 Buchstabe a, c, k und x, Nummer 3"
-DeLaw.GenE.l_lkw_berlstvausnv.basis,lkw_berlstvausnv,ef@118,stvg,,para,6,abs:1/nr:5a,pathMissing,c,pathMissing,Nummer 5a
+DeLaw.GenE.l_lkw_berlstvausnv.basis,lkw_berlstvausnv,ef@118,stvg,,para,6,abs:1/nr:5/bst:a,ok,ok,,Nummer 5a
 DeLaw.GenE.l_lkw_berlstvausnv.basis,lkw_berlstvausnv,ef@154,stvg,,para,6,abs:3,ok,ok,,Absatz 3 des Straßenverkehrsgesetzes
 DeLaw.GenE.l_lmhfortbpr_fv.basis,lmhfortbpr_fv,ef@14,hwo,,para,42,abs:1,ok,ok,,§ 42 Absatz 1
 DeLaw.GenE.l_lmhfortbpr_fv.basis,lmhfortbpr_fv,ef@46,hwo,,para,42,abs:2,ok,ok,,Absatz 2 der Handwerksordnung
@@ -2507,6 +2508,7 @@ DeLaw.GenE.l_medfangausbv.basis,medfangausbv,ef@131,zustanpg_2002,,para,1,,ok,ok
 DeLaw.GenE.l_medienkfmausbv.basis,medienkfmausbv,ef@14,bbig_2005,,para,4,abs:1,ok,ok,,§ 4 Abs. 1
 DeLaw.GenE.l_medienkfmausbv.basis,medienkfmausbv,ef@43,bbig_2005,,para,5,,ok,ok,,§ 5 des Berufsbildungsgesetzes
 DeLaw.GenE.l_medienkfmausbv.basis,medienkfmausbv,ef@117,zustanpg_2002,,para,1,,ok,ok,,§ 1 des Zuständigkeitsanpassungsgesetzes
+DeLaw.GenE.l_meistvoeiganerkv.basis,meistvoeiganerkv,ef@140,einigvtr,,anlage,I,,ok,ok,,Anlage I Kapitel V
 DeLaw.GenE.l_membv.basis,membv,ef@14,sgb_5,,para,137h,abs:2,ok,satz,satzMissing,§ 137h Absatz 2 Satz 3 des Fünften Buches Sozialgesetzbuch
 DeLaw.GenE.l_messegebv.basis,messegebv,ef@14,messeg,,para,59,abs:3,ok,ok,,§ 59 Absatz 3 des Mess- und Eichgesetzes
 DeLaw.GenE.l_messegebv.basis,messegebv,ef@115,zustanpg_2002,,para,1,abs:2,ok,ok,,§ 1 Absatz 2 des Zuständigkeitsanpassungsgesetzes
@@ -2784,7 +2786,7 @@ DeLaw.GenE.l_orthopschuhmausbv.basis,orthopschuhmausbv,ef@14,hwo,,para,25,abs:1,
 DeLaw.GenE.l_orthopschuhmausbv.basis,orthopschuhmausbv,ef@180,zustanpg_2002,,para,1,abs:1,ok,ok,,§ 1 Absatz 1 des Zuständigkeitsanpassungsgesetzes
 DeLaw.GenE.l_orthoptaprv.basis,orthoptaprv,ef@14,orthoptg,,para,8,,ok,ok,,§ 8 des Orthoptistengesetzes
 DeLaw.GenE.l_orthschmstrv.basis,orthschmstrv,ef@14,hwo,,para,45,abs:1,ok,ok,,§ 45 Abs. 1 der Handwerksordnung
-DeLaw.GenE.l_orthversorguvv.basis,orthversorguvv,ef@14,rvo,,para,564,,unitMissing,b,unitMissing,§ 564 der Reichsversicherungsordnung
+DeLaw.GenE.l_orthversorguvv.basis,orthversorguvv,ef@14,rvo,,para,564,,repealedTarget,b,unitRepealed,§ 564 der Reichsversicherungsordnung
 DeLaw.GenE.l_ostseeschutz_ndv_1.basis,ostseeschutz_ndv_1,ef@337,zustanpg_2002,,para,1,,ok,ok,,§ 1 des Zuständigkeitsanpassungsgesetzes
 DeLaw.GenE.l_ostseeschutz_ndv_1.basis,ostseeschutz_ndv_1,ef@864,owig_1968,,para,36,abs:3,ok,ok,,§ 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten
 DeLaw.GenE.l_ostseeshnsgbefv.basis,ostseeshnsgbefv,ef@14,wastrg,,para,5,,ok,ok,,§ 5 Satz 3 des Bundeswasserstraßengesetzes
@@ -2939,7 +2941,7 @@ DeLaw.GenE.l_postbanklentgv.basis,postbanklentgv,ef@14,postpersrg,,para,10,abs:2
 DeLaw.GenE.l_postbankszv.basis,postbankszv,ef@14,postpersrg,,para,10,abs:2,ok,ok,,§ 10 Abs. 2 des Postpersonalrechtsgesetzes
 DeLaw.GenE.l_postlentgv.basis,postlentgv,ef@14,postpersrg,,para,10,abs:2,ok,ok,,§ 10 Abs. 2 des Postpersonalrechtsgesetzes
 DeLaw.GenE.l_postlv_2012.basis,postlv_2012,ef@14,postpersrg,,para,3,abs:3/nr:1,ok,ok,,§ 3 Absatz 3 Satz 1 Nummer 1 des Postpersonalrechtsgesetzes
-DeLaw.GenE.l_postrdv.basis,postrdv,ef@310,rvo,,para,620,abs:3,unitMissing,b,unitMissing,§ 620 Abs. 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_postrdv.basis,postrdv,ef@310,rvo,,para,620,abs:3,repealedTarget,b,unitRepealed,§ 620 Abs. 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_postrdv.basis,postrdv,ef@458,sgb_6,,para,120,,ok,ok,,§ 120 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_postrdv.basis,postrdv,ef@604,sgb_6,,para,152,nr:6,ok,ok,,§ 152 Nr. 6 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_postschliv.basis,postschliv,ef@117,postg-_bertrv,,para,1,,ok,ok,,§ 1 der PostG-Übertragungsverordnung
@@ -2993,19 +2995,20 @@ DeLaw.GenE.l_r_ckbrtransparenzv.basis,r_ckbrtransparenzv,ef@108,zustanpg_2002,,p
 DeLaw.GenE.l_raumaausbv_2004.basis,raumaausbv_2004,ef@14,hwo,,para,25,abs:1,ok,ok,,§ 25 Abs. 1
 DeLaw.GenE.l_raumaausbv_2004.basis,raumaausbv_2004,ef@44,hwo,,para,25,abs:2,ok,ok,,Abs. 2 Satz 1 der Handwerksordnung
 DeLaw.GenE.l_raumausmstrv_2024.basis,raumausmstrv_2024,ef@14,hwo,,para,45,abs:1,ok,ok,,§ 45 Absatz 1 der Handwerksordnung
+DeLaw.GenE.l_rav_1.basis,rav_1,ef@47,einigvtr,,anlage,II,,ok,ok,,Anlage II Kapitel VIII
 DeLaw.GenE.l_rav_11.basis,rav_11,ef@124,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,sgb_6,,para,69,abs:1,ok,ok,,"§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,rvo,,para,558,abs:3,unitMissing,b,unitMissing,"§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,rvo,,para,579,abs:2,unitMissing,b,unitMissing,"§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@695,rvo,,para,1151,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
-DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@695,rvo,,para,1153,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
+DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,rvo,,para,558,abs:3,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@292,rvo,,para,579,abs:2,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@695,rvo,,para,1151,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
+DeLaw.GenE.l_rav_1992.basis,rav_1992,ef@695,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
 DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,sgb_6,,para,69,abs:1,ok,satz,satzMissing,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,rvo,,para,558,abs:3,unitMissing,b,unitMissing,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,rvo,,para,579,abs:2,unitMissing,b,unitMissing,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@538,rvo,,para,1151,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
-DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@538,rvo,,para,1153,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
+DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,rvo,,para,558,abs:3,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@128,rvo,,para,579,abs:2,repealedTarget,b,unitRepealed,"§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch                                                                , des § 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch                                                            , des § 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@538,rvo,,para,1151,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
+DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@538,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung                                                                                                   , des § 4 Abs. 11 des Gesetzes über eine Altershilfe für Landwirte"
 DeLaw.GenE.l_rav_1993.basis,rav_1993,ef@846,sgb_6,,para,281b,nr:2,pathMissing,c,pathMissing,§ 281b Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1994.basis,rav_1994,ef@128,sgb_6,,para,69,abs:1,ok,satz,satzMissing,§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1994.basis,rav_1994,ef@288,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
@@ -3013,26 +3016,26 @@ DeLaw.GenE.l_rav_1995.basis,rav_1995,ef@124,sgb_6,,para,69,abs:1,ok,satz,satzMis
 DeLaw.GenE.l_rav_1995.basis,rav_1995,ef@284,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@128,sgb_6,,para,69,abs:1,ok,satz,satzMissing,§ 69 Abs. 1 Satz 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@288,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@430,rvo,,para,558,abs:3,unitMissing,b,unitMissing,§ 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung
-DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@430,rvo,,para,579,abs:2,unitMissing,b,unitMissing,§ 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung
-DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@699,rvo,,para,1151,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@699,rvo,,para,1153,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@430,rvo,,para,558,abs:3,repealedTarget,b,unitRepealed,§ 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung
+DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@430,rvo,,para,579,abs:2,repealedTarget,b,unitRepealed,§ 558 Abs. 3 und des § 579 Abs. 2 der Reichsversicherungsordnung
+DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@699,rvo,,para,1151,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1996.basis,rav_1996,ef@699,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@124,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@277,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@419,sgb_7,,para,44,abs:2,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@419,sgb_7,,para,44,abs:4,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@419,sgb_7,,para,95,abs:1,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@419,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
-DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@643,rvo,,para,1151,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@643,rvo,,para,1153,,unitMissing,b,unitMissing,"§§ 1151, 1153 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@643,rvo,,para,1151,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rav_1997.basis,rav_1997,ef@643,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§§ 1151, 1153 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@124,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@277,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@419,sgb_7,,para,44,abs:2,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@419,sgb_7,,para,44,abs:4,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@419,sgb_7,,para,95,abs:1,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@419,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
-DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,rvo,,para,1151,abs:1,unitMissing,b,unitMissing,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
-DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,rvo,,para,1153,,unitMissing,b,unitMissing,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
+DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,rvo,,para,1151,abs:1,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
+DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,alg,,para,26,,ok,ok,,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@639,alg,,para,105,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1998.basis,rav_1998,ef@831,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,§ 102 Abs. 4 des Gesetzes über die Alterssicherung der Landwirte
@@ -3043,13 +3046,15 @@ DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@419,sgb_7,,para,44,abs:2,ok,ok,,"§ 44 A
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@419,sgb_7,,para,44,abs:4,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@419,sgb_7,,para,95,abs:1,ok,ok,,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@419,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 44 Abs. 2 Satz 2 und Abs. 4, des § 95 Abs. 1 sowie des § 215 Abs. 5 des Siebten Buches Sozialgesetzbuch"
-DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,rvo,,para,1151,abs:1,unitMissing,b,unitMissing,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
-DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,rvo,,para,1153,,unitMissing,b,unitMissing,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
+DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,rvo,,para,1151,abs:1,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
+DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,alg,,para,26,,ok,ok,,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@639,alg,,para,105,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@831,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,§ 102 Abs. 4 des Gesetzes über die Alterssicherung der Landwirte
 DeLaw.GenE.l_rav_1999.basis,rav_1999,ef@942,sgb_6,,para,281b,abs:1/nr:2,pathMissing,c,pathMissing,§ 281b Abs. 1 Satz 1 Nr. 2 des Sechsten Buches Sozialgesetzbuch
+DeLaw.GenE.l_rav_2.basis,rav_2,ef@125,einigvtr,,anlage,I,,ok,ok,,Anlage I Kapitel VIII
 DeLaw.GenE.l_rav_2.basis,rav_2,ef@260,einigvtrg,,art,1,,ok,ok,,Artikel 1 des Gesetzes vom 23. September 1990                              und der Anlage II Kapitel VIII
+DeLaw.GenE.l_rav_2.basis,rav_2,ef@260,einigvtr,,anlage,II,,ok,ok,,Artikel 1 des Gesetzes vom 23. September 1990                              und der Anlage II Kapitel VIII
 DeLaw.GenE.l_rav_2.basis,rav_2,ef@460,ksvg,,para,42,abs:2,pathMissing,c,pathMissing,Artikel 1 des Gesetzes vom 23. September 1990                              und § 42 Abs. 2 des Gesetzes über die Sozialversicherung vom 28. Juni 1990
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@124,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@277,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
@@ -3057,8 +3062,8 @@ DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@419,sgb_7,,para,44,abs:2,ok,ok,,§ 44 Ab
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@419,sgb_7,,para,44,abs:4,ok,ok,,§ 44 Abs. 2 Satz 2 und Abs. 4 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@591,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Abs. 1 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@732,sgb_7,,para,215,abs:5,ok,c,pathRepealed,§ 215 Abs. 5 des Siebten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,rvo,,para,1151,abs:1,unitMissing,b,unitMissing,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
-DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,rvo,,para,1153,,unitMissing,b,unitMissing,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
+DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,rvo,,para,1151,abs:1,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
+DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,alg,,para,26,,ok,ok,,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@887,alg,,para,105,,repealedTarget,b,unitRepealed,"§ 1151 Abs. 1 und § 1153 der Reichsversicherungsordnung                                                                                                   , der §§ 26 und 105"
 DeLaw.GenE.l_rav_2000.basis,rav_2000,ef@1079,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,§ 102 Abs. 4 des Gesetzes über die Alterssicherung der Landwirte
@@ -3075,7 +3080,7 @@ DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@233,sgb_7,,para,44,abs:6,ok,ok,,§ 44 Ab
 DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@255,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Abs. 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@516,sgb_6,,para,95,abs:1,repealedTarget,b,unitRepealed,§ 95 Abs. 1
 DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@633,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@922,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@922,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@1088,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Abs. 5 des Siebten Buches Sozialgesetzbuch                                                                                                       , sowie der §§ 26 und 105 des Gesetzes über die Alterssicherung der Landwirte"
 DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@1088,alg,,para,26,,ok,ok,,"§ 215 Abs. 5 des Siebten Buches Sozialgesetzbuch                                                                                                       , sowie der §§ 26 und 105 des Gesetzes über die Alterssicherung der Landwirte"
 DeLaw.GenE.l_rav_2002.basis,rav_2002,ef@1088,alg,,para,105,,repealedTarget,b,unitRepealed,"§ 215 Abs. 5 des Siebten Buches Sozialgesetzbuch                                                                                                       , sowie der §§ 26 und 105 des Gesetzes über die Alterssicherung der Landwirte"
@@ -3086,7 +3091,7 @@ DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@276,sgb_7,,para,44,abs:6,ok,ok,,§ 44 Ab
 DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@298,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Abs. 1 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@668,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1
 DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@700,sgb_6,,para,255a,abs:2,repealedTarget,b,unitRepealed,§ 255a Abs. 2 des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@988,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@988,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@1154,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Abs. 5 des Siebten Buches Sozialgesetzbuch                                                                                                       , sowie des § 26"
 DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@1154,alg,,para,26,,ok,ok,,"§ 215 Abs. 5 des Siebten Buches Sozialgesetzbuch                                                                                                       , sowie des § 26"
 DeLaw.GenE.l_rav_2003.basis,rav_2003,ef@1340,alg,,para,23,abs:4,ok,ok,,§ 23 Abs. 4 und des § 105 des Gesetzes über die Alterssicherung der Landwirte
@@ -3096,7 +3101,7 @@ DeLaw.GenE.l_rav_3.basis,rav_3,ef@121,aa_g,,para,16,abs:1,ok,c,pathRepealed,"§ 
 DeLaw.GenE.l_rav_3.basis,rav_3,ef@121,sgb_6,,para,281b,nr:2,pathMissing,c,pathMissing,"§ 17 Abs. 2 Satz 1 des Vierten Buches Sozialgesetzbuch                                                                                                                                                                                          , des § 16 Abs. 1 des Gesetzes zur Überführung der Ansprüche und Anwartschaften aus Zusatz- und Sonderversorgungssystemen des Beitrittsgebiets                                                             und des § 281b Nr. 2 des Sechsten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rav_3.basis,rav_3,ef@686,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 und des § 275b des Sechsten Buches Sozialgesetzbuch                                                             und des § 1153 der Reichsversicherungsordnung
 DeLaw.GenE.l_rav_3.basis,rav_3,ef@686,sgb_6,,para,275b,,unitMissing,b,unitMissing,§ 255b Abs. 1 und des § 275b des Sechsten Buches Sozialgesetzbuch                                                             und des § 1153 der Reichsversicherungsordnung
-DeLaw.GenE.l_rav_3.basis,rav_3,ef@686,rvo,,para,1153,,unitMissing,b,unitMissing,§ 255b Abs. 1 und des § 275b des Sechsten Buches Sozialgesetzbuch                                                             und des § 1153 der Reichsversicherungsordnung
+DeLaw.GenE.l_rav_3.basis,rav_3,ef@686,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 255b Abs. 1 und des § 275b des Sechsten Buches Sozialgesetzbuch                                                             und des § 1153 der Reichsversicherungsordnung
 DeLaw.GenE.l_rav_5.basis,rav_5,ef@57,sgb_6,,para,120,nr:3,ok,ok,,§ 120 Nr. 3 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_5.basis,rav_5,ef@339,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rav_9.basis,rav_9,ef@245,sgb_6,,para,255b,,repealedTarget,b,unitRepealed,§ 255b des Sechsten Buches Sozialgesetzbuch
@@ -3203,7 +3208,6 @@ DeLaw.GenE.l_rtrabwg_11abs3dv.basis,rtrabwg_11abs3dv,ef@14,rtrabwg,,para,11,abs:
 DeLaw.GenE.l_rv_bzv.basis,rv-bzv,ef@14,sgb_6,,para,178,abs:2,ok,ok,,§ 178 Abs. 2 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rvbedwohnv.basis,rvbedwohnv,ef@14,sgb_6,,para,222,,ok,ok,,§ 222 Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rvermvg_6dv.basis,rvermvg_6dv,ef@14,rvermvg,,para,6,,ok,ok,,§ 6 des Gesetzes zur vorläufigen Regelung der Rechtsverhältnisse des Reichsvermögens und der preußischen Beteiligungen
-DeLaw.GenE.l_rvo_368oabs4v.basis,rvo_368oabs4v,ef@14,rvo,,para,368o,abs:4,unitMissing,b,unitMissing,§ 368 o Abs. 4 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rvwzpauschbeitrv.basis,rvwzpauschbeitrv,ef@14,sgb_6,,para,178,abs:1,ok,ok,,§ 178 Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2005.basis,rwbestv_2005,ef@47,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Abs. 1
 DeLaw.GenE.l_rwbestv_2005.basis,rwbestv_2005,ef@81,sgb_6,,para,68,,ok,ok,,"§§ 68, 255e und 255f des Sechsten Buches Sozialgesetzbuch"
@@ -3240,7 +3244,7 @@ DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@883,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@907,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@1304,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@1338,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@1777,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@1777,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@1945,sgb_7,,para,215,abs:5,ok,c,pathRepealed,§ 215 Absatz 5 des Siebten Buches
 DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@2107,alg,,para,26,,ok,ok,,§ 26
 DeLaw.GenE.l_rwbestv_2009.basis,rwbestv_2009,ef@2130,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3256,7 +3260,7 @@ DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@848,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@872,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@1208,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@1242,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@1597,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@1597,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@1765,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@1765,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2010.basis,rwbestv_2010,ef@1956,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3271,7 +3275,7 @@ DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@715,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@739,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@1075,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@1109,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@1464,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@1464,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@1632,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@1632,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2011.basis,rwbestv_2011,ef@1823,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3286,7 +3290,7 @@ DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@738,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@762,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@1090,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@1124,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@1559,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@1559,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@1727,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@1727,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2012.basis,rwbestv_2012,ef@1918,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3301,7 +3305,7 @@ DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@738,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@762,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@1090,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@1124,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@1559,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@1559,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@1727,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@1727,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2013.basis,rwbestv_2013,ef@1918,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3315,7 +3319,7 @@ DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@634,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@658,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@986,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@1020,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@1455,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@1455,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@1623,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@1623,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2014.basis,rwbestv_2014,ef@1814,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3329,7 +3333,7 @@ DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@634,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@658,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@986,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@1020,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@1455,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@1455,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@1623,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@1623,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2015.basis,rwbestv_2015,ef@1814,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3343,7 +3347,7 @@ DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@634,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@658,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@986,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@1020,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@1455,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@1455,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@1623,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@1623,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2016.basis,rwbestv_2016,ef@1814,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3357,7 +3361,7 @@ DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@634,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@658,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@986,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@1020,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@1455,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@1455,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@1623,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@1623,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2017.basis,rwbestv_2017,ef@1814,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3372,7 +3376,7 @@ DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@718,sgb_7,,para,44,abs:6,ok,ok,,
 DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@742,sgb_7,,para,95,abs:1,ok,ok,,§ 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@1092,sgb_6,,para,255b,abs:1,repealedTarget,b,unitRepealed,§ 255b Absatz 1
 DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@1126,sgb_6,,para,255a,,repealedTarget,b,unitRepealed,§ 255a des Sechsten Buches Sozialgesetzbuch
-DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@1581,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@1581,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@1749,sgb_7,,para,215,abs:5,ok,c,pathRepealed,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@1749,alg,,para,26,,ok,ok,,"§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch                                                                                                          , sowie des § 26"
 DeLaw.GenE.l_rwbestv_2018.basis,rwbestv_2018,ef@1940,alg,,para,23,abs:4,ok,ok,,§ 23 Absatz 4 und des § 105
@@ -3396,7 +3400,7 @@ DeLaw.GenE.l_rwbestv_2019.basis,rwbestv_2019,ef@1707,alg,,para,23,abs:4,ok,ok,,�
 DeLaw.GenE.l_rwbestv_2019.basis,rwbestv_2019,ef@1707,alg,,para,105,,repealedTarget,b,unitRepealed,§ 23 Absatz 4 und des § 105
 DeLaw.GenE.l_rwbestv_2019.basis,rwbestv_2019,ef@1753,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rwbestv_2019.basis,rwbestv_2019,ef@1753,sgb_7,,para,95,abs:1,ok,ok,,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch"
-DeLaw.GenE.l_rwbestv_2019.basis,rwbestv_2019,ef@2434,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2019.basis,rwbestv_2019,ef@2434,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2019.basis,rwbestv_2019,ef@2602,sgb_7,,para,215,abs:5,ok,c,pathRepealed,§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@47,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Absatz 1 und des § 255f
 DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@47,sgb_6,,para,255f,,repealedTarget,b,unitRepealed,§ 69 Absatz 1 und des § 255f
@@ -3416,7 +3420,7 @@ DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@1694,alg,,para,23,abs:4,ok,ok,,�
 DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@1694,alg,,para,105,,repealedTarget,b,unitRepealed,§ 23 Absatz 4 und des § 105
 DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@1740,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@1740,sgb_7,,para,95,abs:1,ok,ok,,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch"
-DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@2421,rvo,,para,1153,,unitMissing,b,unitMissing,§ 1153 Satz 3 der Reichsversicherungsordnung
+DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@2421,rvo,,para,1153,,repealedTarget,b,unitRepealed,§ 1153 Satz 3 der Reichsversicherungsordnung
 DeLaw.GenE.l_rwbestv_2020.basis,rwbestv_2020,ef@2589,sgb_7,,para,215,abs:5,ok,c,pathRepealed,§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@47,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Absatz 1 und des § 255f
 DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@47,sgb_6,,para,255f,,repealedTarget,b,unitRepealed,§ 69 Absatz 1 und des § 255f
@@ -3435,7 +3439,7 @@ DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@1653,alg,,para,23,abs:4,ok,ok,,�
 DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@1653,alg,,para,105,,repealedTarget,b,unitRepealed,§ 23 Absatz 4 und des § 105
 DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@1699,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@1699,sgb_7,,para,95,abs:1,ok,ok,,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@1699,rvo,,para,1153,,unitMissing,b,unitMissing,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@1699,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rwbestv_2021.basis,rwbestv_2021,ef@2510,sgb_7,,para,215,abs:5,ok,c,pathRepealed,§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@47,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Absatz 1 und des § 255f
 DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@47,sgb_6,,para,255f,,repealedTarget,b,unitRepealed,§ 69 Absatz 1 und des § 255f
@@ -3455,7 +3459,7 @@ DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@1669,alg,,para,23,abs:4,ok,ok,,�
 DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@1669,alg,,para,105,,repealedTarget,b,unitRepealed,§ 23 Absatz 4 und des § 105
 DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@1715,alg,,para,102,abs:4,repealedTarget,b,unitRepealed,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                               , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@1715,sgb_7,,para,95,abs:1,ok,ok,,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                               , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
-DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@1715,rvo,,para,1153,,unitMissing,b,unitMissing,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                               , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
+DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@1715,rvo,,para,1153,,repealedTarget,b,unitRepealed,"§ 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte                                                                                                                                                                                                                                                                                                                                                                                                                                                                               , sowie des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung"
 DeLaw.GenE.l_rwbestv_2023.basis,rwbestv_2023,ef@2491,sgb_7,,para,215,abs:5,ok,c,pathRepealed,§ 215 Absatz 5 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_rwbestv_2024.basis,rwbestv_2024,ef@47,sgb_6,,para,69,abs:1,ok,ok,,§ 69 Absatz 1 und des § 255f
 DeLaw.GenE.l_rwbestv_2024.basis,rwbestv_2024,ef@47,sgb_6,,para,255f,,repealedTarget,b,unitRepealed,§ 69 Absatz 1 und des § 255f
@@ -3496,6 +3500,7 @@ DeLaw.GenE.l_saarglv.basis,saarglv,ef@14,bvfg,,para,14,,ok,ok,,§ 14 des Gesetze
 DeLaw.GenE.l_saataufzv.basis,saataufzv,ef@14,saatverkg_1985,,para,27,,ok,ok,,§ 27 Satz 2 des Saatgutverkehrsgesetzes
 DeLaw.GenE.l_saausbv_2005.basis,saausbv_2005,ef@14,hwo,,para,25,abs:1,ok,ok,,§ 25 Abs. 1
 DeLaw.GenE.l_saausbv_2005.basis,saausbv_2005,ef@44,hwo,,para,25,abs:2,ok,ok,,Abs. 2 Satz 1 der Handwerksordnung
+DeLaw.GenE.l_sachbezv_bg.basis,sachbezv_bg,ef@14,einigvtr,,anlage,I,,ok,ok,,Anlage I Kapitel VIII
 DeLaw.GenE.l_sachbezv_bg.basis,sachbezv_bg,ef@241,sgb_4,,para,17,abs:1/nr:3,ok,ok,,§ 17 Abs. 1 Satz 1 Nr. 3 des Vierten Buches Sozialgesetzbuch
 DeLaw.GenE.l_sachenr_dv.basis,sachenr-dv,ef@14,gbberg_1993,,para,3,abs:1,ok,ok,,"§ 3 Abs. 1 Satz 2, des § 8 Abs. 1 Satz 2 und des § 9 Abs. 8 des Grundbuchbereinigungsgesetzes"
 DeLaw.GenE.l_sachenr_dv.basis,sachenr-dv,ef@14,gbberg_1993,,para,8,abs:1,ok,ok,,"§ 3 Abs. 1 Satz 2, des § 8 Abs. 1 Satz 2 und des § 9 Abs. 8 des Grundbuchbereinigungsgesetzes"
@@ -3518,7 +3523,6 @@ DeLaw.GenE.l_sazv.basis,sazv,ef@47,sg,,para,93,abs:2/nr:5,ok,ok,,§ 93 Absatz 2 
 DeLaw.GenE.l_sbbfestv_2014.basis,sbbfestv_2014,ef@14,sgb_2,,para,46,abs:7a,pathMissing,c,pathMissing,§ 46 Absatz 7a Satz 2 des Zweiten Buches Sozialgesetzbuch
 DeLaw.GenE.l_schausnahmv.basis,schausnahmv,ef@14,ifsg,,para,28c,,ok,ok,,§ 28c des Infektionsschutzgesetzes
 DeLaw.GenE.l_schfausbv_2025.basis,schfausbv_2025,ef@14,hwo,,para,25,abs:1,ok,ok,,§ 25 Absatz 1 Satz 1 der Handwerksordnung
-DeLaw.GenE.l_schiedsamtso.basis,schiedsamtso,ef@14,rvo,,para,368i,abs:7,unitMissing,b,unitMissing,§ 368i Abs. 7 der Reichsversicherungsordnung
 DeLaw.GenE.l_schiffsbelwertv.basis,schiffsbelwertv,ef@14,pfandbg,,para,24,abs:5,ok,ok,,§ 24 Abs. 5 Satz 1 und 2 des Pfandbriefgesetzes
 DeLaw.GenE.l_schiffsbelwertv.basis,schiffsbelwertv,ef@14,pfandbg,,para,24,abs:5,ok,ok,,§ 24 Abs. 5 Satz 1 und 2 des Pfandbriefgesetzes
 DeLaw.GenE.l_schiffsbelwertv.basis,schiffsbelwertv,ef@115,bafinbefugv,,para,1,nr:4,ok,ok,,§ 1 Nr. 4 der Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht
@@ -3793,7 +3797,7 @@ DeLaw.GenE.l_stvrausnv.basis,stvrausnv,ef@16,stvg,,para,6,abs:1/nr:1a/bst:a,path
 DeLaw.GenE.l_stvrausnv.basis,stvrausnv,ef@16,stvg,,para,6,abs:1/nr:3/bst:a,ok,ok,,"§ 6 Abs. 1 Nr. 1, 1a Buchstabe a und Nr. 3 Buchstabe a"
 DeLaw.GenE.l_stvrausnv.basis,stvrausnv,ef@89,stvg,,para,6,abs:3,ok,ok,,Abs. 3 des Straßenverkehrsgesetzes
 DeLaw.GenE.l_stvrausnv.basis,stvrausnv,ef@488,stvg,,para,6,abs:1,ok,ok,,§ 6 Abs. 1 Nr. 3 Buchstabe d und Nr. 5a
-DeLaw.GenE.l_stvrausnv.basis,stvrausnv,ef@488,stvg,,para,6,abs:1/nr:5a,pathMissing,c,pathMissing,§ 6 Abs. 1 Nr. 3 Buchstabe d und Nr. 5a
+DeLaw.GenE.l_stvrausnv.basis,stvrausnv,ef@488,stvg,,para,6,abs:1/nr:5/bst:a,ok,ok,,§ 6 Abs. 1 Nr. 3 Buchstabe d und Nr. 5a
 DeLaw.GenE.l_stvrausnv.basis,stvrausnv,ef@554,stvg,,para,6,abs:2a,pathMissing,c,pathMissing,Abs. 2a und 3 des Straßenverkehrsgesetzes
 DeLaw.GenE.l_stvunfstatg1990v.basis,stvunfstatg1990v,ef@14,stvunfstatg_1990,,para,6,,ok,ok,,§ 6 des Straßenverkehrsunfallstatistikgesetzes
 DeLaw.GenE.l_stvzoausnv_15.basis,stvzoausnv_15,ef@14,stvg,,para,6,abs:1,ok,ok,,§ 6 Abs. 1 und des § 27 Abs. 3 des Straßenverkehrsgesetzes
@@ -3817,14 +3821,14 @@ DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@71,stvg,,para,6,abs:1/nr:3/bst
 DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@118,stvg,,para,6,abs:3,ok,ok,,Abs. 3 des Straßenverkehrsgesetzes
 DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@276,stvg,,para,6,abs:1/nr:3,ok,ok,,Absatz 1 Nr. 3
 DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@614,stvg,,para,6,abs:1,ok,ok,,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes"
-DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@614,stvg,,para,6,abs:1/nr:5a,pathMissing,c,pathMissing,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes"
+DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@614,stvg,,para,6,abs:1/nr:5/bst:a,ok,ok,,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes"
 DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@614,stvg,,para,6,abs:1/nr:7,ok,ok,,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes"
 DeLaw.GenE.l_stvzoausnv_47.basis,stvzoausnv_47,ef@614,stvg,,para,6,abs:2a,pathMissing,c,pathMissing,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und 7 und Abs. 2a des Straßenverkehrsgesetzes"
 DeLaw.GenE.l_stvzoausnv_52.basis,stvzoausnv_52,ef@71,stvg,,para,6,abs:1/nr:3/bst:a,ok,ok,,§ 6 Abs. 1 Nr. 3 Buchstabe a
 DeLaw.GenE.l_stvzoausnv_52.basis,stvzoausnv_52,ef@118,stvg,,para,6,abs:3,ok,ok,,Abs. 3 des Straßenverkehrsgesetzes
 DeLaw.GenE.l_stvzoausnv_52.basis,stvzoausnv_52,ef@276,stvg,,para,6,abs:1/nr:3,ok,ok,,Absatz 1 Nr. 3
 DeLaw.GenE.l_stvzoausnv_52.basis,stvzoausnv_52,ef@614,stvg,,para,6,abs:1,ok,ok,,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und Abs. 2a"
-DeLaw.GenE.l_stvzoausnv_52.basis,stvzoausnv_52,ef@614,stvg,,para,6,abs:1/nr:5a,pathMissing,c,pathMissing,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und Abs. 2a"
+DeLaw.GenE.l_stvzoausnv_52.basis,stvzoausnv_52,ef@614,stvg,,para,6,abs:1/nr:5/bst:a,ok,ok,,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und Abs. 2a"
 DeLaw.GenE.l_stvzoausnv_52.basis,stvzoausnv_52,ef@614,stvg,,para,6,abs:2a,pathMissing,c,pathMissing,"§ 6 Abs. 1 Nr. 3 Buchstabe d, Nr. 5a und Abs. 2a"
 DeLaw.GenE.l_stvzoausnv_53.basis,stvzoausnv_53,ef@14,stvg,,para,6,abs:1/nr:3/bst:a,ok,ok,,§ 6 Abs. 1 Nr. 3 Buchstabe a
 DeLaw.GenE.l_stvzoausnv_53.basis,stvzoausnv_53,ef@61,stvg,,para,6,abs:3,ok,ok,,Abs. 3 des Straßenverkehrsgesetzes
@@ -3969,7 +3973,6 @@ DeLaw.GenE.l_svbezgrv_2026.basis,svbezgrv_2026,ef@445,sgb_6,,para,159,,ok,ok,,"�
 DeLaw.GenE.l_svbezgrv_2026.basis,svbezgrv_2026,ef@445,sgb_6,,para,160,nr:2,ok,ok,,"§ 68 Absatz 2 Satz 1, des § 69 Absatz 2, der §§ 159 und 160 Nummer 2 sowie des § 228b des Sechsten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_svbezgrv_2026.basis,svbezgrv_2026,ef@445,sgb_6,,para,228b,,unitMissing,b,unitMissing,"§ 68 Absatz 2 Satz 1, des § 69 Absatz 2, der §§ 159 und 160 Nummer 2 sowie des § 228b des Sechsten Buches Sozialgesetzbuch"
 DeLaw.GenE.l_svhv.basis,svhv,ef@14,sgb_4,,para,78,,ok,ok,,§ 78 des Vierten Buches Sozialgesetzbuch
-DeLaw.GenE.l_svhv.basis,svhv,ef@259,rvo,,para,368k,abs:3,unitMissing,b,unitMissing,§ 368k Abs. 3 Satz 5 und des § 414 Abs. 4 Satz 4 der Reichsversicherungsordnung
 DeLaw.GenE.l_svhv.basis,svhv,ef@259,rvo,,para,414,abs:4,repealedTarget,b,unitRepealed,§ 368k Abs. 3 Satz 5 und des § 414 Abs. 4 Satz 4 der Reichsversicherungsordnung
 DeLaw.GenE.l_svlfg_altr_ckv.basis,svlfg-altr_ckv,ef@14,svlfgg,,para,7,abs:2,ok,ok,,"§ 7 Absatz 2 des Gesetzes zur Errichtung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau"
 DeLaw.GenE.l_svlfg_altr_ckv.basis,svlfg-altr_ckv,ef@235,svlfgg_bv,,para,1,,ok,ok,,§ 1 der SVLFGG-Übertragungsverordnung
@@ -4217,12 +4220,13 @@ DeLaw.GenE.l_ustschlfestv_2024.basis,ustschlfestv_2024,ef@14,gemfinrefg,,para,5c
 DeLaw.GenE.l_ustschlfestv_2024.basis,ustschlfestv_2024,ef@14,finausglg_2005,,para,17,abs:2,ok,ok,,"§ 5a Absatz 3 Satz 1 und des § 5c des Gemeindefinanzreformgesetzes                                                                                                                                                                                                                                                                 , und des § 17 Absatz 2 des Finanzausgleichsgesetzes"
 DeLaw.GenE.l_uv_altr_ckv.basis,uv-altr_ckv,ef@14,sgb_7,,para,172c,abs:3,ok,ok,,§ 172c Absatz 3 Satz 1 des Siebten Buches Sozialgesetzbuch
 DeLaw.GenE.l_uvbkosterstv.basis,uvbkosterstv,ef@14,uvbberg,,para,4,abs:2,ok,ok,,§ 4 Absatz 2 Satz 2 des Gesetzes zur Errichtung der Unfallversicherung Bund und Bahn
-DeLaw.GenE.l_uvkapwertv.basis,uvkapwertv,ef@14,rvo,,para,604,,unitMissing,b,unitMissing,§ 604 Satz 3 und des § 616 Abs. 1 Satz 2 der Reichsversicherungsordnung
-DeLaw.GenE.l_uvkapwertv.basis,uvkapwertv,ef@14,rvo,,para,616,abs:1,unitMissing,b,unitMissing,§ 604 Satz 3 und des § 616 Abs. 1 Satz 2 der Reichsversicherungsordnung
+DeLaw.GenE.l_uvkapwertv.basis,uvkapwertv,ef@14,rvo,,para,604,,repealedTarget,b,unitRepealed,§ 604 Satz 3 und des § 616 Abs. 1 Satz 2 der Reichsversicherungsordnung
+DeLaw.GenE.l_uvkapwertv.basis,uvkapwertv,ef@14,rvo,,para,616,abs:1,repealedTarget,b,unitRepealed,§ 604 Satz 3 und des § 616 Abs. 1 Satz 2 der Reichsversicherungsordnung
 DeLaw.GenE.l_uvogrv.basis,uvogrv,ef@14,besvng_2,Art VIII,para,1,abs:6,ok,ok,,Artikels VIII § 1 Absatz 6 Satz 1 des Zweiten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern
 DeLaw.GenE.l_uvpbergbv.basis,uvpbergbv,ef@14,bbergg,,para,57c,,ok,ok,,§ 57c des Bundesberggesetzes
 DeLaw.GenE.l_uvsv.basis,uvsv,ef@14,nisg,,para,3,,ok,ok,,§§ 3 und 5 Absatz 2 des Gesetzes zum Schutz vor nichtionisierender Strahlung bei der Anwendung am Menschen
 DeLaw.GenE.l_uvsv.basis,uvsv,ef@14,nisg,,para,5,abs:2,ok,ok,,§§ 3 und 5 Absatz 2 des Gesetzes zum Schutz vor nichtionisierender Strahlung bei der Anwendung am Menschen
+DeLaw.GenE.l_uwg_einigvtre_bv.basis,uwg_einigvtre_bv,ef@146,einigvtr,,anlage,I,,ok,ok,,Anlage I Kapitel III
 DeLaw.GenE.l_vaerstv.basis,vaerstv,ef@14,sgb_6,,para,226,abs:1,ok,ok,,§ 226 Abs. 1 des Sechsten Buches Sozialgesetzbuch
 DeLaw.GenE.l_vag_infov.basis,vag-infov,ef@14,vag_2016,,para,235a,nr:1,ok,ok,,§ 235a Satz 1 Nummer 1 bis 3 und 5 bis 8
 DeLaw.GenE.l_vag_infov.basis,vag-infov,ef@14,vag_2016,,para,235a,nr:3,ok,ok,,§ 235a Satz 1 Nummer 1 bis 3 und 5 bis 8
@@ -4426,7 +4430,6 @@ DeLaw.GenE.l_wissbdvv.basis,wissbdvv,ef@14,wisszeitvg,,para,7,abs:3,ok,ok,,§ 7 
 DeLaw.GenE.l_wivwauflv.basis,wivwauflv,ef@14,gg,,art,130,,ok,ok,,Artikels 130 des Grundgesetzes für die Bundesrepublik Deutschland
 DeLaw.GenE.l_woimmodarlrv.basis,woimmodarlrv,ef@61,kredwg,,para,48u,abs:5,ok,ok,,§ 48u Absatz 5 des Kreditwesengesetzes
 DeLaw.GenE.l_woimmodarlrv.basis,woimmodarlrv,ef@213,zustanpg_2002,,para,1,abs:1,ok,ok,,§ 1 Absatz 1 des Zuständigkeitsanpassungsgesetzes
-DeLaw.GenE.l_woimmodarlrv.basis,woimmodarlrv,ef@316,zustanpg_2002,,para,1,abs:1/nr:1,pathMissing,c,pathMissing,Nummer 1
 DeLaw.GenE.l_woimmodarlrv.basis,woimmodarlrv,ef@657,kagb,,para,5,abs:8a,ok,ok,,§ 5 Absatz 8a Satz 3 des Kapitalanlagegesetzbuches
 DeLaw.GenE.l_woimmodarlrv.basis,woimmodarlrv,ef@838,vag_2016,,para,308b,,ok,ok,,§ 308b Satz 3 des Versicherungsaufsichtsgesetzes
 DeLaw.GenE.l_wos_2002.basis,wos_2002,ef@14,betrvg,,para,126,,ok,ok,,§ 126 des Betriebsverfassungsgesetzes
@@ -4532,10 +4535,6 @@ DeLaw.GenE.l_zlbblehrv.basis,zlbblehrv,ef@56,bbg_2009,,para,132a,abs:4,ok,ok,,§
 DeLaw.GenE.l_zmediatausbv.basis,zmediatausbv,ef@14,mediationsg,,para,6,,ok,ok,,§ 6 des Mediationsgesetzes
 DeLaw.GenE.l_zmv.basis,zmv,ef@14,gvg,,para,191a,abs:2,ok,ok,,§ 191a Abs. 2 des Gerichtsverfassungsgesetzes
 DeLaw.GenE.l_zmv.basis,zmv,ef@335,owig_1968,,para,46,abs:8,ok,ok,,§ 46 Abs. 8 des Gesetzes über Ordnungswidrigkeiten
-DeLaw.GenE.l_zo__rzte.basis,zo-_rzte,ef@14,rvo,,para,368c,abs:1,unitMissing,b,unitMissing,§ 368c Abs. 1 der Reichsversicherungsordnung
-DeLaw.GenE.l_zo__rzte_ndv_1.basis,zo-_rzte_ndv_1,ef@14,rvo,,para,368c,abs:1,unitMissing,b,unitMissing,§ 368c Abs. 1 der Reichsversicherungsordnung
-DeLaw.GenE.l_zo_zahn_rzte.basis,zo-zahn_rzte,ef@14,rvo,,para,368c,abs:1,unitMissing,b,unitMissing,§ 368c Abs. 1 der Reichsversicherungsordnung
-DeLaw.GenE.l_zo_zahn_rzte_ndv_2.basis,zo-zahn_rzte_ndv_2,ef@14,rvo,,para,368c,abs:1,unitMissing,b,unitMissing,§ 368c Abs. 1 der Reichsversicherungsordnung
 DeLaw.GenE.l_zollv.basis,zollv,ef@132,zollvg,,para,25,,ok,ok,,§ 25 des Zollverwaltungsgesetzes
 DeLaw.GenE.l_zollv.basis,zollv,ef@215,ao_1977,,para,156,,ok,ok,,§§ 156 und 382 Abs. 4 der Abgabenordnung
 DeLaw.GenE.l_zollv.basis,zollv,ef@215,ao_1977,,para,382,abs:4,ok,ok,,§§ 156 und 382 Abs. 4 der Abgabenordnung

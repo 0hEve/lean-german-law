@@ -1,0 +1,782 @@
+{
+ "seed": "20261212",
+ "drawnBy": "python3 -I tools/enabling_sample.py 20261212",
+ "dataDir": "/Users/kevin/Documents/coding/lean-german-law-data-v2",
+ "readBy": "unit E (hand-read, 2026-12-09/10)",
+ "criteria": {
+  "law-gone-listed": "correct if the row is an enabling citation (basis or 'in Verbindung mit') of a law that is no longer in force and not in the federal index",
+  "law-gone-earlier": "correct if the cited law (dated by its Ausfertigung or Bekanntmachung, or older than the index law of that name) is an earlier law that the index law of the same name replaced",
+  "law-gone-notfound": "correct if the named law really is not in the federal index (repealed, expired); incorrect if it exists under another name, is Landesrecht, or the row is not an enabling citation",
+  "unit-gone": "correct if the row is an enabling citation read right (law, designation) and the designation is absent from or '(weggefallen)' in the current text",
+  "path-gone": "correct if the cited Absatz/Nummer/Buchstabe is absent or '(weggefallen)' in the current text of a § that exists",
+  "renumbered": "correct if the candidate provision is where the cited power now stands (same subject matter, power to make the regulation)",
+  "former-version": "correct if the citation names a text of the law (Bekanntmachung) earlier than the law's current Neufassung (classification, not a fault)",
+  "no-basis": "correct if the class (omnibus article, re-promulgation, heading only, ...) matches the editorial note and stand of the consolidated text",
+  "unused-powers": "correct if the row is a federal power to make a regulation and no regulation in the index cites it in a visible Eingangsformel"
+ },
+ "precision": {
+  "former-version": {
+   "n": 20,
+   "correct": 20,
+   "precision": 1.0
+  },
+  "law-gone-earlier": {
+   "n": 20,
+   "correct": 20,
+   "precision": 1.0
+  },
+  "law-gone-listed": {
+   "n": 20,
+   "correct": 19,
+   "precision": 0.95
+  },
+  "law-gone-notfound": {
+   "n": 20,
+   "correct": 14,
+   "precision": 0.7
+  },
+  "no-basis": {
+   "n": 20,
+   "correct": 20,
+   "precision": 1.0
+  },
+  "path-gone": {
+   "n": 20,
+   "correct": 20,
+   "precision": 1.0
+  },
+  "renumbered": {
+   "n": 19,
+   "correct": 18,
+   "precision": 0.947
+  },
+  "unit-gone": {
+   "n": 20,
+   "correct": 20,
+   "precision": 1.0
+  },
+  "unused-powers": {
+   "n": 20,
+   "correct": 16,
+   "precision": 0.8
+  }
+ },
+ "verdicts": {
+  "former-version:01": {
+   "verdict": "correct",
+   "note": "Fassung der Bekanntmachung cited precedes the law's current Neufassung (stand 'Neugefasst durch Bek.')"
+  },
+  "former-version:02": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1986-08-04; the law was re-promulgated on 2023-03-20"
+  },
+  "former-version:03": {
+   "verdict": "correct",
+   "note": "Fassung der Bekanntmachung cited precedes the law's current Neufassung (stand 'Neugefasst durch Bek.')"
+  },
+  "former-version:04": {
+   "verdict": "correct",
+   "note": "Fassung der Bekanntmachung cited precedes the law's current Neufassung (stand 'Neugefasst durch Bek.')"
+  },
+  "former-version:05": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 2020-05-04; the law was re-promulgated on 2025-04-16"
+  },
+  "former-version:06": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1993-06-02; the law was re-promulgated on 2007-08-10"
+  },
+  "former-version:07": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1995-12-15; the law was re-promulgated on 2011-08-15"
+  },
+  "former-version:08": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 2005-05-30; the law was re-promulgated on 2011-08-15"
+  },
+  "former-version:09": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1995-09-20; the law was re-promulgated on 2017-11-07"
+  },
+  "former-version:10": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1965-12-28; the law was re-promulgated on 1998-09-24"
+  },
+  "former-version:11": {
+   "verdict": "correct",
+   "note": "Fassung der Bekanntmachung cited precedes the law's current Neufassung (stand 'Neugefasst durch Bek.')"
+  },
+  "former-version:12": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1998-11-04; the law was re-promulgated on 2007-05-23"
+  },
+  "former-version:13": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 2020-05-04; the law was re-promulgated on 2025-04-16"
+  },
+  "former-version:14": {
+   "verdict": "correct",
+   "note": "Fassung der Bekanntmachung cited precedes the law's current Neufassung (stand 'Neugefasst durch Bek.')"
+  },
+  "former-version:15": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 2011-08-22; the law was re-promulgated on 2021-09-15"
+  },
+  "former-version:16": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1971-08-30; the law was re-promulgated on 2006-04-04"
+  },
+  "former-version:17": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1987-01-21; the law was re-promulgated on 2016-06-17"
+  },
+  "former-version:18": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 2001-05-16; the law was re-promulgated on 2011-01-18"
+  },
+  "former-version:19": {
+   "verdict": "correct",
+   "note": "Fassung der Bekanntmachung cited precedes the law's current Neufassung (stand 'Neugefasst durch Bek.')"
+  },
+  "former-version:20": {
+   "verdict": "correct",
+   "note": "cites the text 'in der Fassung der Bekanntmachung vom' 1995-09-20; the law was re-promulgated on 2017-11-07"
+  },
+  "law-gone-earlier:01": {
+   "verdict": "correct",
+   "note": "EEG of 25.10.2008 (EEG 2009) replaced; index law is EEG 2014"
+  },
+  "law-gone-earlier:02": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25 Abs. 1, replaced 2005"
+  },
+  "law-gone-earlier:03": {
+   "verdict": "correct",
+   "note": "Art. 56 Abs. 1 ZustAnpG 1975 (ivm), superseded by ZustAnpG 2002"
+  },
+  "law-gone-earlier:04": {
+   "verdict": "correct",
+   "note": "KAV of 1992 cites the EnWG then in force (1935/1998); the index EnWG is the new law of 7.7.2005, made after the regulation"
+  },
+  "law-gone-earlier:05": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25"
+  },
+  "law-gone-earlier:06": {
+   "verdict": "correct",
+   "note": "FFG of 25.6.1979 replaced (now FFG of 23.12.2024)"
+  },
+  "law-gone-earlier:07": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25 Abs. 2 (ivm)"
+  },
+  "law-gone-earlier:08": {
+   "verdict": "correct",
+   "note": "PflSchG idF 1975 replaced (1986, 2012)"
+  },
+  "law-gone-earlier:09": {
+   "verdict": "correct",
+   "note": "WDO of 16.8.2001 replaced by WDO 2025"
+  },
+  "law-gone-earlier:10": {
+   "verdict": "correct",
+   "note": "BBG idF 1985 replaced by BBG 2009"
+  },
+  "law-gone-earlier:11": {
+   "verdict": "correct",
+   "note": "BStatG of 14.3.1980 replaced by BStatG of 22.1.1987"
+  },
+  "law-gone-earlier:12": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25"
+  },
+  "law-gone-earlier:13": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25"
+  },
+  "law-gone-earlier:14": {
+   "verdict": "correct",
+   "note": "Art. 56 Abs. 1 ZustAnpG 1975 (ivm)"
+  },
+  "law-gone-earlier:15": {
+   "verdict": "correct",
+   "note": "PflSchG idF 1998 replaced 2012"
+  },
+  "law-gone-earlier:16": {
+   "verdict": "correct",
+   "note": "RennwLottG 1922 replaced 2021"
+  },
+  "law-gone-earlier:17": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25"
+  },
+  "law-gone-earlier:18": {
+   "verdict": "correct",
+   "note": "TKG of 22.6.2004 replaced by TKG 2021"
+  },
+  "law-gone-earlier:19": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25 Abs. 1"
+  },
+  "law-gone-earlier:20": {
+   "verdict": "correct",
+   "note": "BBiG 1969 § 25"
+  },
+  "law-gone-listed:01": {
+   "verdict": "correct",
+   "note": "LMBG § 19 (KakaoV basis): LMBG repealed 2005 (LFGB)"
+  },
+  "law-gone-listed:02": {
+   "verdict": "correct",
+   "note": "Zollgesetz § 79 (1970): repealed with the 1993/96 customs reform"
+  },
+  "law-gone-listed:03": {
+   "verdict": "correct",
+   "note": "TierSG § 20 Abs. 2 (ivm): Tierseuchengesetz repealed 2014"
+  },
+  "law-gone-listed:04": {
+   "verdict": "correct",
+   "note": "Schwerbehindertengesetz § 11 Abs. 3: SchwbG repealed 2001 (SGB IX)"
+  },
+  "law-gone-listed:05": {
+   "verdict": "correct",
+   "note": "LMBG § 12 Abs. 2 Nr. 3 repealed 2005"
+  },
+  "law-gone-listed:06": {
+   "verdict": "correct",
+   "note": "Zollgesetz § 79 Abs. 1 repealed"
+  },
+  "law-gone-listed:07": {
+   "verdict": "correct",
+   "note": "TierSG § 17 Abs. 1 Nr. 7 (ivm) gone"
+  },
+  "law-gone-listed:08": {
+   "verdict": "correct",
+   "note": "LMBG 1974 § 19 Abs. 1 Nr. 2 b gone"
+  },
+  "law-gone-listed:09": {
+   "verdict": "correct",
+   "note": "AGB-Gesetz § 27a: AGBG repealed 2002"
+  },
+  "law-gone-listed:10": {
+   "verdict": "correct",
+   "note": "LMBG § 19 Nr. 4 b gone"
+  },
+  "law-gone-listed:11": {
+   "verdict": "correct",
+   "note": "LMBG § 19 Abs. 1 Nr. 2 a gone"
+  },
+  "law-gone-listed:12": {
+   "verdict": "correct",
+   "note": "SchwbG § 11 Abs. 3 gone (2001)"
+  },
+  "law-gone-listed:13": {
+   "verdict": "correct",
+   "note": "LMBG § 44 Nr. 2 gone"
+  },
+  "law-gone-listed:14": {
+   "verdict": "incorrect",
+   "note": "stgebo_2011: '§ 18 Absatz 2' is the subject of an amendment note ('von § 6a Absatz 2 durch ...') attached by the finder to the Verwaltungskostengesetz named later; not an enabling citation of the VwKostG"
+  },
+  "law-gone-listed:15": {
+   "verdict": "correct",
+   "note": "TierSG § 78 Nr. 1 a (ivm) gone"
+  },
+  "law-gone-listed:16": {
+   "verdict": "correct",
+   "note": "BVG § 30 Abs. 17: Bundesversorgungsgesetz repealed end of 2023 (SGB XIV)"
+  },
+  "law-gone-listed:17": {
+   "verdict": "correct",
+   "note": "BSHG § 72 Abs. 5: BSHG repealed 2005 (SGB XII)"
+  },
+  "law-gone-listed:18": {
+   "verdict": "correct",
+   "note": "TierSG § 18 (ivm) gone"
+  },
+  "law-gone-listed:19": {
+   "verdict": "correct",
+   "note": "TierSG § 17 Abs. 1 Nr. 19 (ivm) gone"
+  },
+  "law-gone-listed:20": {
+   "verdict": "correct",
+   "note": "Verkaufsprospektgesetz § 8g Abs. 3: VerkProspG repealed 2012 (Vermögensanlagengesetz)"
+  },
+  "law-gone-notfound:01": {
+   "verdict": "correct",
+   "note": "Zuteilungsgesetz 2007: not in the index (ended with the 2005-2007 trading period)"
+  },
+  "law-gone-notfound:02": {
+   "verdict": "correct",
+   "note": "Statistics act of 1963 (Sozialhilfe, Kriegsopferfürsorge, Jugendhilfe): not in the index, repealed"
+  },
+  "law-gone-notfound:03": {
+   "verdict": "correct",
+   "note": "Zuteilungsgesetz 2012: not in the index"
+  },
+  "law-gone-notfound:04": {
+   "verdict": "correct",
+   "note": "Gesetz über den gewerblichen Binnenschiffsverkehr: not in the index"
+  },
+  "law-gone-notfound:05": {
+   "verdict": "correct",
+   "note": "Lebensmittelspezialitätengesetz 1993: not in the index (repealed)"
+  },
+  "law-gone-notfound:06": {
+   "verdict": "correct",
+   "note": "Verfütterungsverbotsgesetz: repealed 2005 (LFGB)"
+  },
+  "law-gone-notfound:07": {
+   "verdict": "correct",
+   "note": "Gesetz über forstliches Saat- und Pflanzgut (1979): replaced by FoVG 2002"
+  },
+  "law-gone-notfound:08": {
+   "verdict": "incorrect",
+   "note": "'Einkommensteuergesetz 1975' is the EStG (1975 text); the law exists"
+  },
+  "law-gone-notfound:09": {
+   "verdict": "incorrect",
+   "note": "the citation follows 'nach Anordnung [sic] des Hauptausschusses ... gemäß': procedure, not the basis"
+  },
+  "law-gone-notfound:10": {
+   "verdict": "correct",
+   "note": "AVAVG: repealed 1969 (AFG)"
+  },
+  "law-gone-notfound:11": {
+   "verdict": "correct",
+   "note": "EMVG of 18.9.1998: replaced (EMVG 2008, 2016); title differs, so not matched by name"
+  },
+  "law-gone-notfound:12": {
+   "verdict": "incorrect",
+   "note": "'Fluglärmgesetz' is the Gesetz zum Schutz gegen Fluglärm, in the index"
+  },
+  "law-gone-notfound:13": {
+   "verdict": "incorrect",
+   "note": "Finanzmarktstabilisierungsfondsgesetz was renamed Stabilisierungsfondsgesetz (fmstfg); not gone"
+  },
+  "law-gone-notfound:14": {
+   "verdict": "correct",
+   "note": "Zuteilungsgesetz 2007"
+  },
+  "law-gone-notfound:15": {
+   "verdict": "correct",
+   "note": "'Berufsausbildungsgesetz vom 14. August 1969' (misnamed BBiG 1969): the cited law was replaced 2005"
+  },
+  "law-gone-notfound:16": {
+   "verdict": "incorrect",
+   "note": "as 13"
+  },
+  "law-gone-notfound:17": {
+   "verdict": "incorrect",
+   "note": "MOG, in the index; law name read with trailing text ('... das Bundesministerium für Ernährung')"
+  },
+  "law-gone-notfound:18": {
+   "verdict": "correct",
+   "note": "Investitionshilfegesetz 1952: not in the index"
+  },
+  "law-gone-notfound:19": {
+   "verdict": "correct",
+   "note": "TK-EMV-Übertragungsverordnung 2013: not in the index"
+  },
+  "law-gone-notfound:20": {
+   "verdict": "correct",
+   "note": "Eignungsprüfungsgesetz Rechtsanwaltschaft 1990: replaced by EuRAG 2000"
+  },
+  "no-basis:01": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:02": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:03": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:04": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:05": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:06": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:07": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:08": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:09": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:10": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:11": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:12": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:13": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:14": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:15": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:16": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:17": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:18": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:19": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "no-basis:20": {
+   "verdict": "correct",
+   "note": "classification matches the editorial note / stand of the consolidated text"
+  },
+  "path-gone:01": {
+   "verdict": "correct",
+   "note": "AtG § 12 now one Absatz with Nr. 1-11; Nr. 13 absent"
+  },
+  "path-gone:02": {
+   "verdict": "correct",
+   "note": "PBefG § 58 now one sentence on Verwaltungsvorschriften; Abs. 1 Nr. 3 absent"
+  },
+  "path-gone:03": {
+   "verdict": "correct",
+   "note": "BGebG § 23 Abs. 2 (weggefallen)"
+  },
+  "path-gone:04": {
+   "verdict": "correct",
+   "note": "MARPOL-Gesetz Art. 2 Abs. 1 has no Nummern now"
+  },
+  "path-gone:05": {
+   "verdict": "correct",
+   "note": "EnWG § 24 rewritten; no Nummern"
+  },
+  "path-gone:06": {
+   "verdict": "correct",
+   "note": "MOG § 26 now one sentence; Abs. 2 Nr. 1 absent"
+  },
+  "path-gone:07": {
+   "verdict": "correct",
+   "note": "SGB VI § 281b without Nummern"
+  },
+  "path-gone:08": {
+   "verdict": "correct",
+   "note": "WpHG § 22 (now Meldepflichten, Abs. 1-3): Abs. 5 absent after the 2018 renumbering"
+  },
+  "path-gone:09": {
+   "verdict": "correct",
+   "note": "MiLoG § 16 has Abs. 1-5; Abs. 6 absent"
+  },
+  "path-gone:10": {
+   "verdict": "correct",
+   "note": "SGB VII § 215 Abs. 5 (weggefallen)"
+  },
+  "path-gone:11": {
+   "verdict": "correct",
+   "note": "LAG § 351 now one sentence; Abs. 3 absent"
+  },
+  "path-gone:12": {
+   "verdict": "correct",
+   "note": "StVG § 6 Abs. 1 Nr. 2 has no Buchstaben"
+  },
+  "path-gone:13": {
+   "verdict": "correct",
+   "note": "WindSeeG § 11 now one sentence; Abs. 2 absent"
+  },
+  "path-gone:14": {
+   "verdict": "correct",
+   "note": "SGB VII § 215 Abs. 5 (weggefallen)"
+  },
+  "path-gone:15": {
+   "verdict": "correct",
+   "note": "SeeAufgG § 13 has Abs. 1-2; Abs. 3 absent"
+  },
+  "path-gone:16": {
+   "verdict": "correct",
+   "note": "SGB VII § 215 Abs. 5 (weggefallen)"
+  },
+  "path-gone:17": {
+   "verdict": "correct",
+   "note": "HwO § 27 now one paragraph; Abs. 2 absent"
+  },
+  "path-gone:18": {
+   "verdict": "correct",
+   "note": "SGB VII § 215 Abs. 5 (weggefallen)"
+  },
+  "path-gone:19": {
+   "verdict": "correct",
+   "note": "KHG § 17b Abs. 7 (now Schiedsstelle) has no Nr. 1"
+  },
+  "path-gone:20": {
+   "verdict": "correct",
+   "note": "EnWG § 24 rewritten; no Nummern"
+  },
+  "renumbered:01": {
+   "verdict": "correct",
+   "note": "SGB II § 16 Abs. 4 Satz 2 now holds the power on Erstattung pauschalierter Aufwendungen bei Ausführung der Ausbildungsvermittlung"
+  },
+  "renumbered:02": {
+   "verdict": "correct",
+   "note": "Art. 2 now Abs. 1 with Buchstabe a (Absatz numbering introduced)"
+  },
+  "renumbered:03": {
+   "verdict": "correct",
+   "note": "GWB § 187 Abs. 10 (weggefallen); the power on the Swiss competition agreement is now Abs. 11"
+  },
+  "renumbered:04": {
+   "verdict": "correct",
+   "note": "SGB III § 163: power on ehrenamtliche Betätigung von Arbeitslosen"
+  },
+  "renumbered:05": {
+   "verdict": "correct",
+   "note": "MOG § 6 Abs. 1 Nr. 1 Buchst. l 'Beihilfen für private Lagerhaltung' (old Nr. 11)"
+  },
+  "renumbered:06": {
+   "verdict": "correct",
+   "note": "same as 05"
+  },
+  "renumbered:07": {
+   "verdict": "correct",
+   "note": "SGB V § 385 Abs. 1: interoperability regulation power (old § 375)"
+  },
+  "renumbered:08": {
+   "verdict": "correct",
+   "note": "WpHG § 30h Abs. 4 -> § 53 Abs. 4 (2018 renumbering)"
+  },
+  "renumbered:09": {
+   "verdict": "correct",
+   "note": "MOG § 6 Abs. 1 Nr. 1 Buchst. d Denaturierungsbeihilfen (old Nr. 16)"
+  },
+  "renumbered:10": {
+   "verdict": "correct",
+   "note": "WpHG § 53 Abs. 4 Nr. 1"
+  },
+  "renumbered:11": {
+   "verdict": "correct",
+   "note": "WpHG § 53 Abs. 4"
+  },
+  "renumbered:12": {
+   "verdict": "correct",
+   "note": "as 05"
+  },
+  "renumbered:13": {
+   "verdict": "correct",
+   "note": "EnWG § 50a repealed; § 50d Abs. 2 grants the corresponding power on market return of reserve plants"
+  },
+  "renumbered:14": {
+   "verdict": "correct",
+   "note": "StipG § 14 now Abs. 1 with the Nummern"
+  },
+  "renumbered:15": {
+   "verdict": "correct",
+   "note": "as 14"
+  },
+  "renumbered:16": {
+   "verdict": "correct",
+   "note": "as 14"
+  },
+  "renumbered:17": {
+   "verdict": "correct",
+   "note": "as 14"
+  },
+  "renumbered:18": {
+   "verdict": "incorrect",
+   "note": "SGB V § 385 Abs. 1 concerns the interoperability centre, not the gematik fee power for Zulassungen that § 291b Abs. 1d held"
+  },
+  "renumbered:19": {
+   "verdict": "correct",
+   "note": "SGB V § 106c Abs. 2: Geschäftsführung of Prüfungsstellen (regulation title names § 106c)"
+  },
+  "unit-gone:01": {
+   "verdict": "correct",
+   "note": "WpHG § 30f (2007 numbering) absent since the 2018 renumbering"
+  },
+  "unit-gone:02": {
+   "verdict": "correct",
+   "note": "FVG § 8 (weggefallen)"
+  },
+  "unit-gone:03": {
+   "verdict": "correct",
+   "note": "ALG § 35 (weggefallen)"
+  },
+  "unit-gone:04": {
+   "verdict": "correct",
+   "note": "ALG § 102 (weggefallen), ivm"
+  },
+  "unit-gone:05": {
+   "verdict": "correct",
+   "note": "SGB VI § 275a absent"
+  },
+  "unit-gone:06": {
+   "verdict": "correct",
+   "note": "RVO § 1153: in the repealed range '§§ 537 bis 1160 (weggefallen)'"
+  },
+  "unit-gone:07": {
+   "verdict": "correct",
+   "note": "ALG § 105 (weggefallen)"
+  },
+  "unit-gone:08": {
+   "verdict": "correct",
+   "note": "SGB VI § 228b absent"
+  },
+  "unit-gone:09": {
+   "verdict": "correct",
+   "note": "SGB VI § 255f (weggefallen); cited by a 2025 regulation"
+  },
+  "unit-gone:10": {
+   "verdict": "correct",
+   "note": "TreuhG § 23b absent (23a, 23c(w) present)"
+  },
+  "unit-gone:11": {
+   "verdict": "correct",
+   "note": "RVO § 1153 (ivm): repealed range §§ 537-1160"
+  },
+  "unit-gone:12": {
+   "verdict": "correct",
+   "note": "URaG (DDR) Art. 6 § 6: consolidated text has Art 1-4 only"
+  },
+  "unit-gone:13": {
+   "verdict": "correct",
+   "note": "ALG § 105 (weggefallen)"
+  },
+  "unit-gone:14": {
+   "verdict": "correct",
+   "note": "AEntG § 23b absent"
+  },
+  "unit-gone:15": {
+   "verdict": "correct",
+   "note": "SGB VI § 255a (weggefallen)"
+  },
+  "unit-gone:16": {
+   "verdict": "correct",
+   "note": "RVO § 368c inside '§§ 368 bis 376d (weggefallen)'"
+  },
+  "unit-gone:17": {
+   "verdict": "correct",
+   "note": "SGB VI § 228b absent"
+  },
+  "unit-gone:18": {
+   "verdict": "correct",
+   "note": "SGB VI § 255b (weggefallen)"
+  },
+  "unit-gone:19": {
+   "verdict": "correct",
+   "note": "SGB VI § 275b absent"
+  },
+  "unit-gone:20": {
+   "verdict": "correct",
+   "note": "RVO § 1153: repealed range §§ 537-1160"
+  },
+  "unused-powers:01": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:02": {
+   "verdict": "incorrect",
+   "note": "TAMG § 30 only refers to a power in § 52; it grants none"
+  },
+  "unused-powers:03": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:04": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:05": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:06": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:07": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:08": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:09": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:10": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it); MessEG § 41 is likely used by the Mess- und Eichverordnung, an article of an omnibus regulation without a visible Eingangsformel"
+  },
+  "unused-powers:11": {
+   "verdict": "incorrect",
+   "note": "cited by bergarbwof_gdv ('§ 4 Abs. 1 Buchstabe d ... des Gesetzes zur Förderung des Bergarbeiterwohnungsbaus'), whose law name the checker did not resolve"
+  },
+  "unused-powers:12": {
+   "verdict": "incorrect",
+   "note": "AO § 88b Abs. 3: 'Die Landesregierung kann ...': a Land power, not federal"
+  },
+  "unused-powers:13": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:14": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:15": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:16": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:17": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:18": {
+   "verdict": "incorrect",
+   "note": "FStrG § 23a Abs. 2: 'Landesregierung wird ermächtigt': a Land power"
+  },
+  "unused-powers:19": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  },
+  "unused-powers:20": {
+   "verdict": "correct",
+   "note": "a federal regulation power; no Eingangsformel of a regulation in the index cites it (regulations without a visible Eingangsformel may still use it)"
+  }
+ }
+}

@@ -247,6 +247,7 @@ def main():
     lean_counts = collections.Counter(r["lean"] for r in out_rows)
     summ = {
         "generatedBy": "tools/generate_enabling_lean.py",
+        "dataDir": gl.data_dir(),
         "proved": "per regulation: check tables refs = <unitMissing, pathMissing, repealed, []> "
                   "by decide +kernel (Gen/Enabling/E*.lean); Law.valid for tables not reused "
                   "from Gen/Tables (Gen/Enabling/V*.lean)",

@@ -138,16 +138,35 @@ def show(name, samples):
                 print(unit_view(law, c["label"], r["type"], f"abs:{c['abs']}" if c["abs"] else ""))
 
 
+REPORT = {"law-gone-listed": "a/repealedListed", "law-gone-earlier": "a/earlierLaw",
+          "law-gone-notfound": "a/notFound", "unit-gone": "b", "path-gone": "c",
+          "renumbered": "d", "former-version": "e (classification)",
+          "no-basis": "class 2 (classification)", "unused-powers": "class 3 (observation)"}
+FAULT_SAMPLES = ("law-gone-listed", "law-gone-earlier", "law-gone-notfound", "unit-gone",
+                 "path-gone", "renumbered")
+
+
 def score():
+    """Precision per sample from results/enabling-verdicts.json; written
+    into results/enabling-summary.json with the reporting decision (a
+    class is reported as a fault only at 90 % or more)."""
     v = json.load(open(os.path.join(ROOT, "results", "enabling-verdicts.json"), encoding="utf-8"))
     by = {}
     for k, x in v["verdicts"].items():
-        cls = k.split(":")[0]
-        by.setdefault(cls, []).append(x["verdict"])
+        by.setdefault(k.split(":")[0], []).append(x["verdict"])
     out = {}
     for cls, vs in sorted(by.items()):
         ok = sum(1 for x in vs if x == "correct")
-        out[cls] = {"n": len(vs), "correct": ok, "precision": round(ok / len(vs), 3)}
+        p = round(ok / len(vs), 3)
+        out[cls] = {"class": REPORT.get(cls, cls), "n": len(vs), "correct": ok, "precision": p,
+                    "reportedAs": ("fault" if p >= 0.9 else "observation")
+                    if cls in FAULT_SAMPLES else "observation/classification"}
+    path = os.path.join(ROOT, "results", "enabling-summary.json")
+    summ = json.load(open(path, encoding="utf-8"))
+    summ["precision"] = {"seed": v.get("seed"), "samples": out}
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(summ, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
     print(json.dumps(out, indent=1))
     return out
 

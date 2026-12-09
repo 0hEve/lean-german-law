@@ -2,8 +2,6 @@
 import DeLaw.Basic
 import Gen.Enabling.Tables.U000
 import Gen.Enabling.Tables.U001
-import Gen.Enabling.Tables.U002
-import Gen.Enabling.Tables.U003
 
 set_option maxRecDepth 100000
 set_option maxHeartbeats 0
@@ -12,28 +10,11 @@ namespace DeLaw.GenE
 open DeLaw
 noncomputable section
 
-theorem l__blg_1.valid : Law.valid DeLaw.GenE.l__blg_1 = true := by decide +kernel
-theorem l_agrstatg.valid : Law.valid DeLaw.GenE.l_agrstatg = true := by decide +kernel
-theorem l_alg.valid : Law.valid DeLaw.GenE.l_alg = true := by decide +kernel
-theorem l_aoeg_1977.valid : Law.valid DeLaw.GenE.l_aoeg_1977 = true := by decide +kernel
-theorem l_asg.valid : Law.valid DeLaw.GenE.l_asg = true := by decide +kernel
-theorem l_bdg.valid : Law.valid DeLaw.GenE.l_bdg = true := by decide +kernel
-theorem l_beg.valid : Law.valid DeLaw.GenE.l_beg = true := by decide +kernel
-theorem l_beschg.valid : Law.valid DeLaw.GenE.l_beschg = true := by decide +kernel
-theorem l_besvng_2.valid : Law.valid DeLaw.GenE.l_besvng_2 = true := by decide +kernel
-theorem l_betrvg.valid : Law.valid DeLaw.GenE.l_betrvg = true := by decide +kernel
 theorem l_bewg.valid : Law.valid DeLaw.GenE.l_bewg = true := by decide +kernel
 theorem l_bgb.valid : Law.valid DeLaw.GenE.l_bgb = true := by decide +kernel
-theorem l_bgbeg.valid : Law.valid DeLaw.GenE.l_bgbeg = true := by decide +kernel
-theorem l_binschpersv.valid : Law.valid DeLaw.GenE.l_binschpersv = true := by decide +kernel
-theorem l_blg.valid : Law.valid DeLaw.GenE.l_blg = true := by decide +kernel
-theorem l_eeg_2014.valid : Law.valid DeLaw.GenE.l_eeg_2014 = true := by decide +kernel
-theorem l_enwg_2005.valid : Law.valid DeLaw.GenE.l_enwg_2005 = true := by decide +kernel
-theorem l_erd_lbevg_2012.valid : Law.valid DeLaw.GenE.l_erd_lbevg_2012 = true := by decide +kernel
-theorem l_fang.valid : Law.valid DeLaw.GenE.l_fang = true := by decide +kernel
-theorem l_frg.valid : Law.valid DeLaw.GenE.l_frg = true := by decide +kernel
-theorem l_fstrg.valid : Law.valid DeLaw.GenE.l_fstrg = true := by decide +kernel
 theorem l_gewo.valid : Law.valid DeLaw.GenE.l_gewo = true := by decide +kernel
-theorem l_hgb.valid : Law.valid DeLaw.GenE.l_hgb = true := by decide +kernel
+theorem l_luftpersv.valid : Law.valid DeLaw.GenE.l_luftpersv = true := by decide +kernel
+theorem l_rvo.valid : Law.valid DeLaw.GenE.l_rvo = true := by decide +kernel
+theorem l_zpo.valid : Law.valid DeLaw.GenE.l_zpo = true := by decide +kernel
 end
 end DeLaw.GenE

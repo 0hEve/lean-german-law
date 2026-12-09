@@ -165,6 +165,7 @@ def main():
             w.writerow([r[c] for c in cols])
     summ = {
         "generatedBy": "tools/enabling_powers.py",
+        "dataDir": parse_gii.data_dir(),
         "kind": "observation (executable heuristic), not a fault list",
         "powers": stat["powers"],
         "federalPowers": stat["federal"],

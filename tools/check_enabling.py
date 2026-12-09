@@ -839,6 +839,7 @@ def write_results(regs, rows, stat, structs, by_slug, t0):
     by_cls = collections.Counter(r["cls"] for r in rows)
     summ = {
         "generatedBy": "tools/check_enabling.py",
+        "dataDir": fc.data_dir(),
         "note": "executable counts (heuristic); the kernel-proved lists are in Gen/Enabling, "
                 "see results/enabling-lean.json",
         "laws": len(by_slug),
