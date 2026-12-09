@@ -118,10 +118,10 @@ def main():
                     w.writerow([r["id"], r["slug"], r["term"], ";".join(r["cands"]), " ; ".join(tg),
                                 r["ctx"], " || ".join(tt)[:1500]])
             else:
-                w.writerow(["law", "kind", "site", "term", "cands", "definedIn", "context"])
+                w.writerow(["id", "law", "kind", "site", "term", "cands", "definedIn", "context"])
                 for r in pick(ucls[cls], n, rnd):
-                    w.writerow([r["law"], r["kind"], r["site"], r["term"], r["cands"],
-                                r["definedIn"], r["context"]])
+                    w.writerow([f"{r['law']}#{r['site']}#{r['term']}", r["law"], r["kind"],
+                                r["site"], r["term"], r["cands"], r["definedIn"], r["context"]])
         print(path)
 
 

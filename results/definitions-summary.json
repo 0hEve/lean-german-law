@@ -81,5 +81,94 @@
   },
   "lawsWithRegulations": 536
  },
- "seconds": 3.3
+ "seconds": 3.6,
+ "precision": {
+  "extraction": {
+   "read": 40,
+   "claim": "correct",
+   "supporting": 34,
+   "precision": 0.85,
+   "verdicts": {
+    "correct": 34,
+    "wrong": 6
+   },
+   "meetsFaultBar": false
+  },
+  "wrongPath": {
+   "read": 34,
+   "claim": "staleReference",
+   "supporting": 24,
+   "precision": 0.706,
+   "verdicts": {
+    "descriptive": 4,
+    "staleReference": 24,
+    "termError": 2,
+    "termVariant": 4
+   },
+   "meetsFaultBar": false
+  },
+  "absentDefTarget": {
+   "read": 20,
+   "claim": "staleReference",
+   "supporting": 3,
+   "precision": 0.15,
+   "verdicts": {
+    "definitionMissed": 1,
+    "descriptive": 12,
+    "staleReference": 3,
+    "termError": 2,
+    "termVariant": 2
+   },
+   "meetsFaultBar": false
+  },
+  "absent": {
+   "read": 20,
+   "claim": "staleReference",
+   "supporting": 0,
+   "precision": 0.0,
+   "verdicts": {
+    "citationError": 2,
+    "descriptive": 17,
+    "termVariant": 1
+   },
+   "meetsFaultBar": false
+  },
+  "chainCycle": {
+   "read": 13,
+   "claim": "genuineCycle",
+   "supporting": 0,
+   "precision": 0.0,
+   "verdicts": {
+    "notACycle": 13
+   },
+   "meetsFaultBar": false
+  },
+  "usageElsewhere": {
+   "read": 20,
+   "claim": "undefined",
+   "supporting": 2,
+   "precision": 0.1,
+   "verdicts": {
+    "definitionMissed": 15,
+    "delegated": 2,
+    "scopeError": 1,
+    "undefined": 2
+   },
+   "meetsFaultBar": false
+  },
+  "usageNowhere": {
+   "read": 20,
+   "claim": "undefined",
+   "supporting": 2,
+   "precision": 0.1,
+   "verdicts": {
+    "definitionMissed": 11,
+    "scopeError": 4,
+    "termError": 2,
+    "termVariant": 1,
+    "undefined": 2
+   },
+   "meetsFaultBar": false
+  }
+ }
 }

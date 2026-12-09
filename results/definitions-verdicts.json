@@ -1,0 +1,793 @@
+{
+ "_about": "Hand-read verdicts for the unit D samples (tools/def_sample.py, seed 20261209). Each row was read in context (citing text and cited target). The claim tested per class: extraction = the text defines the extracted term at that location; reference classes = the reference is a loose end (staleReference: the cited provision does not define or describe the term, typically after renumbering); usage classes = the instrument really defines the term nowhere.",
+ "extraction": {
+  "claim": "correct",
+  "rows": {
+   "schuvabdrv#5#abs:1#0#Bewilligung": {
+    "verdict": "wrong",
+    "note": "'Die Bewilligung ist nur gegenüber dem Antragsteller wirksam': a rule, not a definition"
+   },
+   "zag_2018#1#abs:1#29#Zahlungsdienste": {
+    "verdict": "correct",
+    "note": "'Zahlungsdienste sind …' with the list of services"
+   },
+   "btmvv_1998#6#abs:1#195#Substitutionsregister": {
+    "verdict": "correct",
+    "note": "Klammerdefinition of the register"
+   },
+   "bsi-kritisv#19#nr:1/nr:1.24#0#Leitzentrale des ÖSPV": {
+    "verdict": "correct",
+    "note": "term-first item of the Anhang's definition list"
+   },
+   "slv_2021#43#abs:2#178#Geoinformationsoffizieranwärterin": {
+    "verdict": "wrong",
+    "note": "bracketed rank suffix, not a defined term"
+   },
+   "pkw-envkv#2#abs:1/nr:21#0#Personenkraftwagen mit Verbrennungsmotor": {
+    "verdict": "correct",
+    "note": "quoted term in definition list"
+   },
+   "kmag#2#abs:9#0#Antragsteller": {
+    "verdict": "correct",
+    "note": "'Antragsteller ist eine juristische Person ...' in Begriffsbestimmungen"
+   },
+   "binschsprfunkv_2003#2#nr:8#0#Schiffsfunkstelle": {
+    "verdict": "correct",
+    "note": "'Schiffsfunkstelle: ...' list item"
+   },
+   "barchg_2017#0#nr:2#0#Archivgut des Bundes": {
+    "verdict": "correct",
+    "note": "list item"
+   },
+   "atg#1#abs:8#0#Wiener Übereinkommen": {
+    "verdict": "correct",
+    "note": "'Wiener Übereinkommen bedeutet ...'"
+   },
+   "agrargeoschdg#2#abs:1/nr:23#0#Zollbehörden": {
+    "verdict": "correct",
+    "note": "list item"
+   },
+   "awg_2013#2#abs:12#0#Einkaufsland": {
+    "verdict": "correct",
+    "note": "'Einkaufsland ist das Land ...'"
+   },
+   "bgb#1121#abs:2#0#Leistung": {
+    "verdict": "correct",
+    "note": "§ 812 Abs. 2 BGB fiction 'Als Leistung gilt auch ...'"
+   },
+   "rindhklv#0#abs:2#0#Rinder": {
+    "verdict": "correct",
+    "note": "'Rinder im Sinne des Absatzes 1 sind ...'"
+   },
+   "seearb_v#5#abs:2#229#Erneuerungsüberprüfung": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "atz_v#1#abs:7/nr:2#0#äußerer Sicherungsbereich": {
+    "verdict": "correct",
+    "note": "list item"
+   },
+   "hgrg#14#abs:2#752#Produktrahmen": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "spiritv#4#abs:3/nr:1#48#Betriebsnummer": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "aeg_1994#1#abs:21#0#gefährliche Ereignisse": {
+    "verdict": "correct",
+    "note": "'Gefährliche Ereignisse sind Unfälle und Störungen ...'"
+   },
+   "pr_fv_2017#6#abs:5#282#Bundesanstalt": {
+    "verdict": "correct",
+    "note": "short name '(Bundesanstalt)'"
+   },
+   "unsorgvorrv_2#1##119#IFAD - Anlage XVI": {
+    "verdict": "wrong",
+    "note": "abbreviation plus annex pointer read as one term"
+   },
+   "wospraug#4#abs:2/nr:11#110#Betriebsadresse des Wahlvorstands": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "mgvg#2#abs:9#0#innerstaatliche Umwandlung": {
+    "verdict": "correct",
+    "note": "'Eine innerstaatliche Umwandlung ist ...'"
+   },
+   "pr_fv_2017#26#abs:1#130#Berichtsjahr": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "f_v#1#nr:3#0#Fährinhaber": {
+    "verdict": "correct",
+    "note": "list item"
+   },
+   "betrvg#128#abs:1#221#Entlassung": {
+    "verdict": "correct",
+    "note": "§ 112a BetrVG fiction 'Als Entlassung gilt auch ...'"
+   },
+   "heilmwerbg#0#abs:2#374#Gegenstände": {
+    "verdict": "correct",
+    "note": "extension 'Gegenstände im Sinne des Absatzes 1 Nr. 2 sind auch ...'"
+   },
+   "rsg#0#nr:3#0#Insolvenz": {
+    "verdict": "correct",
+    "note": "'Insolvenz ist die Zahlungsunfähigkeit ...'"
+   },
+   "stvg#119#abs:2/nr:1/bst:e#68#Reisezeit": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "alg#139#abs:2#585#Erhöhungsbetrag": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "minstg#64#abs:6#0#Teilung": {
+    "verdict": "correct",
+    "note": "'Teilung im Sinne des Absatzes 3 ist ...'"
+   },
+   "pfandbg#31#abs:2#146#Flugzeugbeleihungswert": {
+    "verdict": "correct",
+    "note": "Klammerdefinition"
+   },
+   "bgb#1835#abs:3#0#Empfängniszeit": {
+    "verdict": "correct",
+    "note": "§ 1600d Abs. 3 BGB 'Als Empfängniszeit gilt ...'"
+   },
+   "moselschpv_1997#76#nr:4/bst:d#39#ENI": {
+    "verdict": "correct",
+    "note": "abbreviation '(ENI)'"
+   },
+   "vwgo#194##722#Gericht": {
+    "verdict": "correct",
+    "note": "§ 173 VwGO 'Gericht im Sinne des § 1062 ZPO ist ...'"
+   },
+   "sag#2#abs:3/nr:26a#0#Global systemrelevantes Institut": {
+    "verdict": "correct",
+    "note": "definition by reference to the CRR"
+   },
+   "contstifg#6#abs:5#104#diesen Geschäften": {
+    "verdict": "wrong",
+    "note": "'Zu diesen Geschäften gehören': anaphoric, no term"
+   },
+   "stpo#10##0#Gerichtsstand": {
+    "verdict": "wrong",
+    "note": "§ 9 StPO 'Der Gerichtsstand ist auch ... begründet': a rule"
+   },
+   "sgb_3#276#abs:1#22#beitragspflichtige Einnahme der Betrag": {
+    "verdict": "wrong",
+    "note": "fiction is about 'beitragspflichtige Einnahme'; term boundary wrong"
+   },
+   "bbaug#176#abs:3#0#Treuhandvermögen": {
+    "verdict": "correct",
+    "note": "'Zum Treuhandvermögen gehören ...'"
+   }
+  },
+  "summary": {
+   "read": 40,
+   "claim": "correct",
+   "supporting": 34,
+   "precision": 0.85,
+   "verdicts": {
+    "correct": 34,
+    "wrong": 6
+   },
+   "meetsFaultBar": false
+  }
+ },
+ "wrongPath": {
+  "claim": "staleReference",
+  "rows": {
+   "anzv_2006#23#abs:2/nr:2/bst:c#29": {
+    "verdict": "staleReference",
+    "note": "ZAG § 1 Abs. 2 defines E-Geld; Zahlungsdienste are defined in § 1 Abs. 1 Satz 2 (old ZAG numbering)"
+   },
+   "ao_1977#195#abs:2/nr:2/bst:a#110": {
+    "verdict": "staleReference",
+    "note": "FKAustG § 19 Nr. 18 is 'Zentralbank'; 'Finanzkonto' is Nr. 24"
+   },
+   "ao_1977#195#abs:2/nr:2/bst:e#270": {
+    "verdict": "staleReference",
+    "note": "FKAustG § 19 Nr. 39 is 'Neukonto von Rechtsträgern'; 'beherrschende Personen' is Nr. 45"
+   },
+   "b_rsg_2007#16#abs:1/nr:2a#183": {
+    "verdict": "staleReference",
+    "note": "EnWG § 3 Nr. 14/15 are Betreiber von Gasverteilernetzen / LNG-Anlagen; Energieanlagen is Nr. 32 after renumbering"
+   },
+   "b_rsg_2007#25#abs:4#242": {
+    "verdict": "staleReference",
+    "note": "WpHG § 2 Abs. 5 defines Waren; organisierter Markt is § 2 Abs. 11 (2018 renumbering)"
+   },
+   "bausparkg#20#abs:4#25": {
+    "verdict": "staleReference",
+    "note": "§ 6 Abs. 1 BausparkG no longer speaks of Mehrerträge; they are in § 6 Abs. 2"
+   },
+   "bausparkg#20#abs:4#219": {
+    "verdict": "staleReference",
+    "note": "same provision, second reference"
+   },
+   "bbodschv_2023#2#p:0/nr:14#176": {
+    "verdict": "termVariant",
+    "note": "BBodSchG § 2 Abs. 3 defines 'schädliche Bodenveränderungen'; the reference paraphrases it"
+   },
+   "bedggstv#1#p:0#149": {
+    "verdict": "descriptive",
+    "note": "'Erzeugnisse im Sinne des § 2 Abs. 6 Nr. 8 LFGB': the products listed there; correct target"
+   },
+   "betravg#24#abs:2/nr:5#279": {
+    "verdict": "termError",
+    "note": "term misread; the reference is to the Leistung described in Nr. 4"
+   },
+   "betrsichv_2015#1#abs:4#287": {
+    "verdict": "staleReference",
+    "note": "EnWG § 3 Nr. 15 is 'Betreiber von LNG-Anlagen'; Energieanlagen is Nr. 32"
+   },
+   "bkompv#15#abs:1/nr:2#42": {
+    "verdict": "staleReference",
+    "note": "WindSeeG § 3 Nr. 1 is 'Beschleunigungsflächen'; Cluster is Nr. 2"
+   },
+   "bkompv#15#abs:1/nr:2#88": {
+    "verdict": "staleReference",
+    "note": "WindSeeG § 3 Nr. 3 is 'clusterinterne Kapazitätsknappheit'; Gebiet is Nr. 4"
+   },
+   "dbgrg#15#abs:3#244": {
+    "verdict": "staleReference",
+    "note": "AEG § 2 Abs. 6 is Eisenbahninfrastruktur; 'Unternehmen des Bundes' is § 2 Abs. 15"
+   },
+   "enwg_2005#19#abs:2#1027": {
+    "verdict": "staleReference",
+    "note": "§ 3 Nr. 98 EnWG is 'Transportnetz'; Transportnetzbetreiber is Nr. 99"
+   },
+   "enwg_2005#42#abs:1/nr:6#644": {
+    "verdict": "staleReference",
+    "note": "WindSeeG § 3 Nr. 9 is 'sonstige Energiegewinnungsbereiche'; Testfeld is Nr. 10"
+   },
+   "erganzv#1#p:0/nr:5#73": {
+    "verdict": "staleReference",
+    "note": "KWG § 24 Abs. 1 Nr. 3 is 'Änderung der Rechtsform'; unmittelbare Beteiligungen are elsewhere"
+   },
+   "estg#71#abs:2/nr:4#79": {
+    "verdict": "descriptive",
+    "note": "Erträge from § 20 Abs. 1 Nr. 4 (stille Beteiligung): generic use, correct target"
+   },
+   "estg#71#abs:4a#1702": {
+    "verdict": "descriptive",
+    "note": "Ertrag im Sinne des Absatzes 1 Nummer 1: Dividenden, correct target"
+   },
+   "estg#139#abs:1a#196": {
+    "verdict": "descriptive",
+    "note": "same, § 20 Abs. 1 Nr. 1 Satz 4"
+   },
+   "finvermv#1#abs:1/nr:1/bst:d#45": {
+    "verdict": "termVariant",
+    "note": "KAGB § 1 Abs. 5 defines 'geschlossene AIF'; the reference says Investmentvermögen"
+   },
+   "finvermv#3#abs:2/nr:2#61": {
+    "verdict": "termVariant",
+    "note": "same"
+   },
+   "finvermv#32#p:7/nr:4#71": {
+    "verdict": "termVariant",
+    "note": "same"
+   },
+   "hgbeg#49#abs:3#1391": {
+    "verdict": "staleReference",
+    "note": "WpHG § 2 Abs. 5 defines Waren; organisierter Markt is § 2 Abs. 11"
+   },
+   "kagb#2#abs:2#185": {
+    "verdict": "staleReference",
+    "note": "WpHG § 2 Abs. 3 defines derivative Geschäfte; Wertpapierdienstleistungen is § 2 Abs. 8"
+   },
+   "kredwg#4#abs:9f#405": {
+    "verdict": "staleReference",
+    "note": "WpHG § 2 Abs. 3 -> Abs. 8"
+   },
+   "kredwg#17#abs:1d#583": {
+    "verdict": "staleReference",
+    "note": "WpHG § 2 Abs. 15 defines MTF-Emittenten; strukturierte Einlagen is § 2 Abs. 19"
+   },
+   "kredwg#24#abs:4/nr:4#308": {
+    "verdict": "staleReference",
+    "note": "WpHG § 2 Abs. 6 defines Waren-Spot-Kontrakt; Wertpapierdienstleistungen is § 2 Abs. 8"
+   },
+   "kredwg#194#abs:1#453": {
+    "verdict": "staleReference",
+    "note": "WpHG § 2 Abs. 3 -> Abs. 8"
+   },
+   "sag#113#abs:4#266": {
+    "verdict": "termError",
+    "note": "the term is 'qualifizierte Beteiligung', which KWG § 1 Abs. 9 does use; correct target"
+   },
+   "tkg_2021#216#abs:3#288": {
+    "verdict": "staleReference",
+    "note": "KRITIS-DachG § 2 Nr. 4 is 'kritische Dienstleistung'; 'kritische Anlage' is Nr. 3"
+   },
+   "verkflberg#1#abs:2/nr:3#48": {
+    "verdict": "staleReference",
+    "note": "AEG § 2 Abs. 3 defines Eisenbahnverkehrsunternehmen; Eisenbahninfrastruktur is § 2 Abs. 6"
+   },
+   "windbg#1#p:0/nr:3#130": {
+    "verdict": "staleReference",
+    "note": "WindSeeG § 3 Nr. 11 is 'Testfeld-Anbindungsleitungen'; Windenergieanlage auf See is Nr. 12"
+   },
+   "wpg#11#abs:1/nr:2/bst:b#30": {
+    "verdict": "staleReference",
+    "note": "EnWG § 3 Nr. 73 and MsbG § 2 Nr. 12 both define Messstellenbetreiber; Messstelle is MsbG § 2 Nr. 11"
+   }
+  },
+  "summary": {
+   "read": 34,
+   "claim": "staleReference",
+   "supporting": 24,
+   "precision": 0.706,
+   "verdicts": {
+    "descriptive": 4,
+    "staleReference": 24,
+    "termError": 2,
+    "termVariant": 4
+   },
+   "meetsFaultBar": false
+  }
+ },
+ "absentDefTarget": {
+  "claim": "staleReference",
+  "rows": {
+   "seespbootv#15#abs:1#360": {
+    "verdict": "descriptive",
+    "note": "SportSeeSchV § 1 Abs. 1 Nr. 1 names the Sportküstenschifferschein; correct target"
+   },
+   "opfbg#4#abs:2#366": {
+    "verdict": "termError",
+    "note": "term is 'Mitarbeiter des Staatssicherheitsdienstes', defined in StUG § 6 Abs. 4"
+   },
+   "zfdg_2021#101#abs:4#156": {
+    "verdict": "staleReference",
+    "note": "BArchG § 1 Nr. 10 is 'Unterlagen'; 'Unterlagen von bleibendem Wert' is Nr. 11"
+   },
+   "kredwg#85#abs:2#672": {
+    "verdict": "staleReference",
+    "note": "§ 23a Abs. 1 KWG no longer mentions a 'gleichwertiger Schutz' (only Sicherungseinrichtung)"
+   },
+   "wphg#133#abs:1/nr:1#66": {
+    "verdict": "termError",
+    "note": "'im Sinne' belongs to 'Tätigkeiten in der mineralgewinnenden Industrie', defined in HGB § 341r Nr. 1"
+   },
+   "kstg_1977#12#abs:3#39": {
+    "verdict": "descriptive",
+    "note": "Gewinne im Sinne des Absatzes 2: described there"
+   },
+   "estg#67#abs:2/bst:b#328": {
+    "verdict": "descriptive",
+    "note": "Beteiligung described in § 17 Abs. 1 Satz 1"
+   },
+   "estg#87#abs:4#448": {
+    "verdict": "termVariant",
+    "note": "SGB IV §§ 8, 8a define 'geringfügige Beschäftigung'"
+   },
+   "uagzvv#0#abs:2/nr:8#153": {
+    "verdict": "descriptive",
+    "note": "Fachkenntnisnachweise described in UAG §§ 8, 38"
+   },
+   "veppgewg#0#abs:1/nr:1#105": {
+    "verdict": "descriptive",
+    "note": "income described in BeamtVG §§ 54, 55"
+   },
+   "tierschg#6#p:0/nr:1/bst:c#76": {
+    "verdict": "descriptive",
+    "note": "§ 4a Abs. 2 Nr. 2: Schlachten ohne Betäubung (Schächten)"
+   },
+   "ao_1977#221#abs:6#192": {
+    "verdict": "descriptive",
+    "note": "persons and bodies listed in StBerG §§ 3, 4"
+   },
+   "anzv_2006#29#p:14#321": {
+    "verdict": "termVariant",
+    "note": "StGB § 11 Abs. 1 Nr. 1 defines 'Angehöriger'"
+   },
+   "kagb#327#abs:1/nr:3#207": {
+    "verdict": "descriptive",
+    "note": "Anlegergruppen: the three investor types of § 1 Abs. 19 Nr. 31-33"
+   },
+   "sgb_5#498#abs:4b#357": {
+    "verdict": "definitionMissed",
+    "note": "§ 108 SGB V defines '(zugelassene Krankenhäuser)'; lower-case bracket not extracted"
+   },
+   "kagb#223#abs:7#98": {
+    "verdict": "descriptive",
+    "note": "the parent-subsidiary relation of HGB § 290 Abs. 1"
+   },
+   "awv_2013#66#abs:1#518": {
+    "verdict": "descriptive",
+    "note": "acquisitions described in § 55a Abs. 1 Nr. 1-27"
+   },
+   "entschfinv#37#p:1/item:2/nr:2#552": {
+    "verdict": "staleReference",
+    "note": "KWG § 53c Abs. 1 Nr. 2 (CRD-Drittstaatenzweigstellen, new version) no longer speaks of Gegenseitigkeit"
+   },
+   "bvfg#30#abs:1#26": {
+    "verdict": "descriptive",
+    "note": "persons of §§ 1 to 3 BVFG (Vertriebene, Spätaussiedler)"
+   },
+   "honigv_2004#4#p:0/nr:3#25": {
+    "verdict": "descriptive",
+    "note": "products defined in Anlage 1 (Honig types)"
+   }
+  },
+  "summary": {
+   "read": 20,
+   "claim": "staleReference",
+   "supporting": 3,
+   "precision": 0.15,
+   "verdicts": {
+    "definitionMissed": 1,
+    "descriptive": 12,
+    "staleReference": 3,
+    "termError": 2,
+    "termVariant": 2
+   },
+   "meetsFaultBar": false
+  }
+ },
+ "absent": {
+  "claim": "staleReference",
+  "rows": {
+   "bmvgvfaprv#9#abs:4#180": {
+    "verdict": "descriptive",
+    "note": "the grounds listed in VwVfG § 48 Abs. 2 Satz 3"
+   },
+   "ausberstv#3#p:0#33": {
+    "verdict": "termVariant",
+    "note": "§ 2 Abs. 3 fixes the monthly average costs that are the Pauschale"
+   },
+   "enwg_2005#144#abs:5#137": {
+    "verdict": "descriptive",
+    "note": "infringement ('verstößt') of § 32 Abs. 1"
+   },
+   "bgb#735#abs:2a#56": {
+    "verdict": "descriptive",
+    "note": "sale or encumbrance described in § 577a Abs. 1a"
+   },
+   "fkag#4#abs:3#82": {
+    "verdict": "descriptive",
+    "note": "college of supervisors described in § 4 Abs. 5"
+   },
+   "absfinag#5#abs:2#222": {
+    "verdict": "descriptive",
+    "note": "contractual relation described in § 2 Abs. 2"
+   },
+   "aktg#159#abs:1/nr:1/bst:a#78": {
+    "verdict": "citationError",
+    "note": "'§ 8 Absatz 1 in Verbindung mit Anlage 1 ... des Versicherungsaufsichtsgesetzes' resolved to AktG § 8"
+   },
+   "bseeschg#2#abs:1a/nr:2#129": {
+    "verdict": "descriptive",
+    "note": "measures described in § 1 Nr. 3 Buchstabe b"
+   },
+   "postagsa#2#p:0#51": {
+    "verdict": "citationError",
+    "note": "'§ 3 Abs. 2 des Bundesanstalt Post-Gesetzes' resolved to PostUmwG § 3"
+   },
+   "wgsvg#23#abs:1#37": {
+    "verdict": "descriptive",
+    "note": "persecuted expellees described in BVFG § 1 Abs. 2 Nr. 1"
+   },
+   "estg#76#p:0/nr:2#54": {
+    "verdict": "descriptive",
+    "note": "activities of § 2 Abs. 1 Satz 1 Nr. 1 to 4"
+   },
+   "strabeg#0#abs:7#28": {
+    "verdict": "descriptive",
+    "note": "the act described in § 1 Abs. 1 Satz 1"
+   },
+   "itzbundg#9#abs:3#43": {
+    "verdict": "descriptive",
+    "note": "services described in § 10 Abs. 1"
+   },
+   "vermg#25#abs:4#105": {
+    "verdict": "descriptive",
+    "note": "'angemeldet' in § 15 Abs. 3"
+   },
+   "estg#144#abs:8/nr:1#231": {
+    "verdict": "descriptive",
+    "note": "'stellt ... fest' in AO § 93c Abs. 3"
+   },
+   "hstruktg_2#6#abs:5#451": {
+    "verdict": "descriptive",
+    "note": "employment described in SGB VI §§ 5, 6"
+   },
+   "bndg#39#abs:2/nr:2#34": {
+    "verdict": "descriptive",
+    "note": "Aufklärung described in § 19 Abs. 3, 4"
+   },
+   "estg#169#abs:4/nr:2#21": {
+    "verdict": "descriptive",
+    "note": "income of § 3 Nr. 40"
+   },
+   "eggmbhg#2#abs:1#1510": {
+    "verdict": "descriptive",
+    "note": "notice ('mitzuteilen') in HRV § 24 Abs. 2"
+   },
+   "kagb#290#abs:3#73": {
+    "verdict": "descriptive",
+    "note": "Sachwerte of § 261 Abs. 1 Nr. 1"
+   }
+  },
+  "summary": {
+   "read": 20,
+   "claim": "staleReference",
+   "supporting": 0,
+   "precision": 0.0,
+   "verdicts": {
+    "citationError": 2,
+    "descriptive": 17,
+    "termVariant": 1
+   },
+   "meetsFaultBar": false
+  }
+ },
+ "chainCycle": {
+  "claim": "genuineCycle",
+  "rows": {
+   "bimschv_13_2021#13#abs:1#290": {
+    "verdict": "notACycle",
+    "note": "§ 66 Abs. 3 determines the anerkannte Regeln der Technik for §§ 13, 14, 16, 18 ('werden durch CEN-Normen bestimmt'): a definition the extraction does not read"
+   },
+   "bimschv_13_2021#14#abs:2#427": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "bimschv_13_2021#16#abs:2#277": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "bimschv_13_2021#18#abs:9#132": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "bimschv_13_2021#66#abs:3#58": {
+    "verdict": "notACycle",
+    "note": "same (the defining provision itself)"
+   },
+   "invzulg_1991#2#p:0/nr:4#184": {
+    "verdict": "notACycle",
+    "note": "§ 3 Nr. 4 and § 5 Abs. 2 refer to each other, but each adds its own conditions; resolvable"
+   },
+   "invzulg_1991#2#p:0/nr:5#127": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "invzulg_1991#4#abs:1#190": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "invzulg_1991#4#abs:2#66": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "invzulg_1991#4#abs:3#66": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "invzulg_1991#4#abs:4#66": {
+    "verdict": "notACycle",
+    "note": "same"
+   },
+   "uvpg#71#abs:6#1370": {
+    "verdict": "notACycle",
+    "note": "§ 66 Abs. 6 Satz 7 defines wassergefährdende Stoffe in a bracket for Anlage 1 Nr. 19.3; bracket not read (it contains a citation)"
+   },
+   "uvpg#81#p:3#49537": {
+    "verdict": "notACycle",
+    "note": "same, the Anlage side"
+   }
+  },
+  "summary": {
+   "read": 13,
+   "claim": "genuineCycle",
+   "supporting": 0,
+   "precision": 0.0,
+   "verdicts": {
+    "notACycle": 13
+   },
+   "meetsFaultBar": false
+  }
+ },
+ "usageElsewhere": {
+  "claim": "undefined",
+  "rows": {
+   "gassv#para:3/abs:1#Gas": {
+    "verdict": "definitionMissed",
+    "note": "the sentence is the definition ('Gas im Sinne dieser Verordnung sind brennbare ... Gase')"
+   },
+   "rechpensv#para:12#pensionsfondstechnischen Rückstellungen": {
+    "verdict": "definitionMissed",
+    "note": "definition by equivalence ('entsprechen den versicherungstechnischen Rückstellungen')"
+   },
+   "seerverto_1986#para:30/abs:5#Antragsteller": {
+    "verdict": "definitionMissed",
+    "note": "fiction 'gilt derjenige ... als Antragsteller'"
+   },
+   "vermbg_2#para:11/abs:2#vermögenswirksame Leistungen": {
+    "verdict": "definitionMissed",
+    "note": "VermBG § 2 Abs. 1 defines vermögenswirksame Leistungen"
+   },
+   "nok-gefabwv#para:6#Anordnungen zur Abwehr von Gefahren": {
+    "verdict": "undefined",
+    "note": "the regulation defines no 'Gefahr'"
+   },
+   "sgb_14#para:125/abs:2/nr:3#schädigender Ereignisse": {
+    "verdict": "definitionMissed",
+    "note": "SGB XIV § 1 'Schädigende Ereignisse sind: ...'"
+   },
+   "antarktumwschprotag#para:3/abs:1#Antragsteller": {
+    "verdict": "definitionMissed",
+    "note": "fiction 'die als Antragsteller im Sinne dieses Gesetzes gilt'"
+   },
+   "einigvtr#anlage:I Kap II B II/nr:2/bst:a#Unterlagen": {
+    "verdict": "scopeError",
+    "note": "quoted amending text: 'dieses Gesetzes' is the amended law, and the quote is its definition"
+   },
+   "entgtranspg#para:17/abs:1#Einhaltung des Entgeltgleichheitsgebots": {
+    "verdict": "definitionMissed",
+    "note": "§ 7 EntgTranspG states the Entgeltgleichheitsgebot (as a rule with that title)"
+   },
+   "hkstg#para:2/abs:1/nr:3#ehemalige Kriegsgefangene": {
+    "verdict": "definitionMissed",
+    "note": "fiction with bracket '(Geltungskriegsgefangene)'"
+   },
+   "aeg#para:6e/abs:1#Ausbildungsverkehr": {
+    "verdict": "delegated",
+    "note": "the law delegates the definition to a regulation (AEAusglV), outside the family map"
+   },
+   "coronatestv_2021-10#para:13/abs:2#Betriebs": {
+    "verdict": "undefined",
+    "note": "the regulation defines no 'Betrieb'"
+   },
+   "aeg_1994#para:2a/nr:1#Eisenbahn": {
+    "verdict": "definitionMissed",
+    "note": "AEG § 2 Abs. 1 'Eisenbahnen sind öffentliche Einrichtungen ...'"
+   },
+   "beg#para:4/abs:6#oder dauernder Aufenthalt": {
+    "verdict": "definitionMissed",
+    "note": "negative fiction at the site itself; term misread"
+   },
+   "aa_g#para:7/abs:2#Sicherheit": {
+    "verdict": "definitionMissed",
+    "note": "the sentence defines 'Hauptberufliche Mitarbeiter des MfS/AfNS'; term misread"
+   },
+   "bzblg#para:2/abs:1#Herstellen": {
+    "verdict": "definitionMissed",
+    "note": "extension 'Dem Herstellen ... steht ... gleich'"
+   },
+   "mitbestg#para:2#Anteilseigner": {
+    "verdict": "definitionMissed",
+    "note": "§ 2 MitbestG 'Anteilseigner im Sinne dieses Gesetzes sind ...'"
+   },
+   "wpapg#para:43#Wertpapiersammelbank": {
+    "verdict": "definitionMissed",
+    "note": "transitional fiction ('gilt ... weiterhin als Wertpapiersammelbank')"
+   },
+   "bbig_2005#para:71/abs:6#zuständige Stelle": {
+    "verdict": "definitionMissed",
+    "note": "§§ 71 ff. BBiG designate the zuständige Stelle ('X ist zuständige Stelle')"
+   },
+   "flaggrg#para:15/abs:1/nr:1#Grenzen der Seefahrt": {
+    "verdict": "delegated",
+    "note": "delegated to a regulation; not found through the family map"
+   }
+  },
+  "summary": {
+   "read": 20,
+   "claim": "undefined",
+   "supporting": 2,
+   "precision": 0.1,
+   "verdicts": {
+    "definitionMissed": 15,
+    "delegated": 2,
+    "scopeError": 1,
+    "undefined": 2
+   },
+   "meetsFaultBar": false
+  }
+ },
+ "usageNowhere": {
+  "claim": "undefined",
+  "rows": {
+   "euahig#para:2/abs:11#Amtshilferichtlinie": {
+    "verdict": "definitionMissed",
+    "note": "the sentence is the definition"
+   },
+   "aug_1abs2bek_07-1987#other:#Gegenseitigkeit": {
+    "verdict": "scopeError",
+    "note": "a Bekanntmachung: 'dieses Gesetzes' is the AUG it is made under"
+   },
+   "gnotkg#para:87#Amtssitz": {
+    "verdict": "definitionMissed",
+    "note": "fiction 'gilt dieser Ort als Amtssitz'"
+   },
+   "schberg#para:28/abs:1#Schutzbereiche": {
+    "verdict": "definitionMissed",
+    "note": "transitional fiction ('gelten ... als Schutzbereiche')"
+   },
+   "aug_1abs2bek_7#other:#Gegenseitigkeit": {
+    "verdict": "scopeError",
+    "note": "Bekanntmachung under the AUG"
+   },
+   "b_o#para:14/abs:3#Arzt": {
+    "verdict": "undefined",
+    "note": "the BÄO defines neither 'Arzt' nor 'Approbation als Arzt'"
+   },
+   "aug_1abs2bek_02-1989#other:#Gegenseitigkeit": {
+    "verdict": "scopeError",
+    "note": "Bekanntmachung under the AUG"
+   },
+   "fstrg#para:24/abs:4#Bundesstraßen": {
+    "verdict": "definitionMissed",
+    "note": "FStrG § 1 defines Bundesfernstraßen and their classes"
+   },
+   "uvpg#para:2/abs:5#Windfarm": {
+    "verdict": "definitionMissed",
+    "note": "'Windfarm im Sinne dieses Gesetzes sind drei oder mehr ...' is the definition"
+   },
+   "kagb#para:152/abs:1#Interessierter": {
+    "verdict": "definitionMissed",
+    "note": "fiction at the site"
+   },
+   "euahig#para:2/abs:4#Verrechnungspreisgestaltung": {
+    "verdict": "definitionMissed",
+    "note": "the sentence defines 'Vorabverständigung über die Verrechnungspreisgestaltung'"
+   },
+   "packungsv#para:1/abs:2#Kombinationspackungen": {
+    "verdict": "definitionMissed",
+    "note": "fiction 'gelten diese Packungen als Kombinationspackungen'"
+   },
+   "abbv#para:1/abs:2#Erhaltungskosten": {
+    "verdict": "definitionMissed",
+    "note": "definition by equivalence ('entsprechen ...')"
+   },
+   "ausladmv#para:2/abs:2#Vermittlungsverfahren": {
+    "verdict": "termError",
+    "note": "'für die Zwecke dieser Verordnung' scopes the fiction 'gilt als abgeschlossen', not a term"
+   },
+   "aug_1abs2bek_19#other:#Gegenseitigkeit": {
+    "verdict": "scopeError",
+    "note": "Bekanntmachung under the AUG"
+   },
+   "abfkl_rv_2017#para:37/abs:1#Qualitätszeichennehmer": {
+    "verdict": "definitionMissed",
+    "note": "transitional fiction at the site"
+   },
+   "dipav#anlage:1#Zweckbestimmung": {
+    "verdict": "undefined",
+    "note": "the regulation defines no 'Zweckbestimmung'"
+   },
+   "ersdig#para:41a/abs:4#Zivildienst": {
+    "verdict": "definitionMissed",
+    "note": "'Der Dienst nach Absatz 1 ist Zivildienst im Sinne dieses Gesetzes'"
+   },
+   "eu-dba-sbg#para:2/abs:2#Jeder": {
+    "verdict": "termError",
+    "note": "'Jeder ... nicht definierte Begriff': no term"
+   },
+   "zag_2018#para:68/abs:1#Zahlungsauslösedienste": {
+    "verdict": "termVariant",
+    "note": "the ZAG defines 'Zahlungsauslösungsdienst' (§ 1 Abs. 33); this provision spells it 'Zahlungsauslösedienst'"
+   }
+  },
+  "summary": {
+   "read": 20,
+   "claim": "undefined",
+   "supporting": 2,
+   "precision": 0.1,
+   "verdicts": {
+    "definitionMissed": 11,
+    "scopeError": 4,
+    "termError": 2,
+    "termVariant": 1,
+    "undefined": 2
+   },
+   "meetsFaultBar": false
+  }
+ }
+}

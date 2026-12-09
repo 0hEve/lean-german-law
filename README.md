@@ -26,9 +26,38 @@ measured by hand-read samples and stated next to every count.
 python3 tools/fetch_gii.py      # ~6,150 laws, free, into $DELAW_DATA
 python3 tools/parse_gii.py      # structural model
 python3 -I tools/find_citations.py   # citations: refs/, results/citations-*
+python3 -I tools/find_definitions.py   # definitions: $DELAW_DATA/defs/
+python3 -I tools/check_definitions.py  # definition references: results/definitions-*
+python3 tools/generate_definitions_lean.py && sh tools/build-definitions.sh
 ```
 
 Further steps are added as the units land.
+
+## Definitions (unit D)
+
+German drafting has no Definition tag, so Legaldefinitionen are found
+in the text: Begriffsbestimmungen lists, "T im Sinne dieses Gesetzes
+ist ...", "T ist, wer ...", "Als T gilt ...", "Zu den T gehören ...",
+bracketed terms "(Kaufpreis)". Each definition is stored with its
+location (unit and path) and its scope ("dieses Gesetzes", "dieses
+Abschnitts", "des Absatzes 1"). Then every "T im Sinne des § X" is
+looked up: does § X carry a definition of T?
+
+What is proved and what is not. The kernel proves, per law, the exact
+list of "im Sinne des § X" references whose target unit or path
+carries no extracted definition of the term
+(`DeLaw/Definitions.lean`, `Gen/Definitions/`; `dverdict_undefined`
+states what the list means). The facts it checks are executable
+output: which sentences are definitions, which term a reference uses,
+where unit C resolved the target. That list is a lookup result, not a
+list of faults: most entries cite a provision that describes the term
+without defining it. Every finer class (stale reference, chains,
+undefined "im Sinne dieses Gesetzes" usages, family scope) is an
+executable check, labelled as such in `results/definitions-summary.json`,
+with hand-read samples and their verdicts in
+`results/definitions-verdicts.json`. No class met the 90 % bar for
+being called a fault; the hand-confirmed stale references are listed
+row by row in the verdicts.
 
 ## Credit
 

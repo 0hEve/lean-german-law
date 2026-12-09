@@ -17,6 +17,9 @@ $DELAW_DATA/
   model/index.json
   refs/<slug>.jsonl           tools/find_citations.py (unit C)
   refs/laws-names.json        law-name resolver table (unit C)
+  defs/<slug>.jsonl           tools/find_definitions.py (unit D)
+  defs/defrefs.jsonl, usages.jsonl, derived.jsonl, families.json
+                              tools/check_definitions.py (unit D)
 ```
 
 ## Model (layer 1)
@@ -118,6 +121,20 @@ Optional fields (present only when they apply):
 
 `refs/laws-names.json` is the law-name table (tools/lawnames.py) with
 its coverage block.
+
+## Definitions (unit D), `defs/<slug>.jsonl`
+
+One row per extracted definition: `slug`, `unit` (id), `type`,
+`label`, `anlageCtx`, `path` (as `unit_paths()`), `fieldPath`,
+`offset`, `term`, `keys` (canonical term keys, tools/def_text.py),
+`kind` (scoped, scopeFirst, listItem, determiner, titled, fiction,
+fictionNeg, gehoeren, begriff, bracket, abbrev, folgend), `scope`
+(law, section, unit, provisions, implicit, other), `scopeText`,
+`sentence`. `defs/defrefs.jsonl` holds every "im Sinne des § X"
+reference with its term, candidate keys, C's target rows and the
+verdict per target; `defs/derived.jsonl` the definitions stated for
+named provisions of the same law ("T im Sinne des Absatzes 1 ist
+..."), entered at those provisions as well. All executable.
 
 ## Lean (layer 2)
 
