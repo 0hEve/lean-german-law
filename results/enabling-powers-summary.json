@@ -1,0 +1,21 @@
+{
+ "generatedBy": "tools/enabling_powers.py",
+ "kind": "observation (executable heuristic), not a fault list",
+ "powers": 3662,
+ "federalPowers": 3268,
+ "landPowers": 394,
+ "federalCited": 930,
+ "federalNotCited": 2338,
+ "landCited": 8,
+ "lawsWithUncitedFederalPower": 618,
+ "federalNotCitedByKind": {
+  "noVisibleUser": 1619,
+  "regulationWithoutEingangsformelNamesLaw": 492,
+  "otherAbsatzCited": 227
+ },
+ "kinds": {
+  "otherAbsatzCited": "a regulation cites another Absatz of the same §",
+  "regulationWithoutEingangsformelNamesLaw": "a regulation whose text shows no Eingangsformel names the law in its title: it may be the user",
+  "noVisibleUser": "neither: no regulation in the index is seen to use it"
+ }
+}

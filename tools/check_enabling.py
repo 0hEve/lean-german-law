@@ -558,7 +558,10 @@ def main():
                 "fassAct": tail.get("fassAct") or "",
                 "ctx": t[max(0, r["offset"] - 60):chain_end + 120],
             }
-            if gone:
+            if gone == "noLawNamed":
+                # no law named after the chain and none before it: not read
+                row["cls"], row["sub"] = "unattributed", gone
+            elif gone:
                 row["cls"] = "a"
                 row["sub"] = gone
             else:

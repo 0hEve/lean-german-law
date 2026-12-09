@@ -42,6 +42,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import parse_gii  # noqa: E402
+import lawnames  # noqa: E402
 
 POWER = re.compile(
     r"(?:wird|werden|ist|sind)\s+(?:[^.;:]{0,120}?\s)?ermächtigt\b[^.;]{0,400}?"
@@ -77,6 +78,33 @@ def main():
         cited[(r["tslug"], lab)].add(a)
         citers[(r["tslug"], lab, a)].add(r["reg"])
         citers[(r["tslug"], lab, "")].add(r["reg"])
+    # regulations whose consolidated text shows no Eingangsformel: their
+    # basis is unknown; a law named in such a regulation's title may be
+    # its basis ("Verordnung zur Durchführung des Biersteuergesetzes",
+    # an article of an omnibus regulation)
+    blind = [json.loads(l) for l in open(os.path.join(d, "enabling", "regs.jsonl"),
+                                         encoding="utf-8")]
+    blind_titles = [(g["slug"], lawnames.fold((g["title"] or "") + " " + (g.get("jurabk") or "")))
+                    for g in blind if not g.get("efSource")]
+    by_slug = {l["slug"]: l for l in index}
+
+    def blind_users(slug):
+        l = by_slug[slug]
+        keys = set()
+        for t in (l.get("title"), l.get("kurztitel")):
+            if t:
+                keys.add(lawnames.fold(t))
+                forms, _ = lawnames.genitive_phrase(lawnames.strip_tail(t))
+                keys |= {lawnames.fold(x) for x in forms}
+        ab = re.sub(r"\s*\d{4}$", "", l.get("jurabk") or "")
+        out = set()
+        for rs, t in blind_titles:
+            if any(k and len(k) > 6 and k in t for k in keys) or (
+                    len(ab) > 2 and re.search(r"(?<![\w])" + re.escape(lawnames.fold(ab)) + r"(?![\w])", t)):
+                out.add(rs)
+        return sorted(out)
+
+    blind_cache = {}
     out = []
     stat = collections.Counter()
     for l in index:
@@ -109,13 +137,26 @@ def main():
                        "cited": used,
                        "citedBy": ";".join(sorted(citers.get((s, u["label"], ab), set())
                                                   | citers.get((s, u["label"], ""), set()))[:5]),
+                       "sameUnitCited": bool(use) and not used,
                        "title": (u.get("title") or "")[:100],
                        "text": re.sub(r"\s+", " ", txt[max(0, m.start() - 120):m.end() + 200])}
                 stat["land" if land else "federal"] += 1
                 stat[("cited_" if used else "unused_") + ("land" if land else "federal")] += 1
                 out.append(rec)
     unused = [r for r in out if not r["cited"] and r["addressee"] != "Land"]
-    cols = ["law", "jurabk", "lawDate", "type", "label", "abs", "addressee", "title", "text"]
+    for r in unused:
+        if r["law"] not in blind_cache:
+            blind_cache[r["law"]] = blind_users(r["law"])
+        b = blind_cache[r["law"]]
+        r["blindRegs"] = ";".join(b[:5])
+        if r["sameUnitCited"]:
+            r["kind"] = "otherAbsatzCited"
+        elif b:
+            r["kind"] = "regulationWithoutEingangsformelNamesLaw"
+        else:
+            r["kind"] = "noVisibleUser"
+    cols = ["law", "jurabk", "lawDate", "type", "label", "abs", "addressee", "kind",
+            "blindRegs", "title", "text"]
     with open(os.path.join(ROOT, "results", "enabling-unused-powers.csv"), "w", newline="",
               encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -132,6 +173,11 @@ def main():
         "federalNotCited": stat["unused_federal"],
         "landCited": stat["cited_land"],
         "lawsWithUncitedFederalPower": len({r["law"] for r in unused}),
+        "federalNotCitedByKind": dict(collections.Counter(r["kind"] for r in unused)),
+        "kinds": {"otherAbsatzCited": "a regulation cites another Absatz of the same §",
+                  "regulationWithoutEingangsformelNamesLaw": "a regulation whose text shows no "
+                  "Eingangsformel names the law in its title: it may be the user",
+                  "noVisibleUser": "neither: no regulation in the index is seen to use it"},
     }
     with open(os.path.join(ROOT, "results", "enabling-powers-summary.json"), "w",
               encoding="utf-8") as fh:

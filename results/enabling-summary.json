@@ -21,17 +21,17 @@
   "ivm": 2149
  },
  "citationsByClass": {
-  "a": 956,
+  "a": 929,
   "b": 347,
   "c": 210,
   "d": 30,
   "e": 578,
   "ok": 4039,
-  "satz": 35
+  "satz": 35,
+  "unattributed": 27
  },
  "citationsByClassSub": {
   "a/earlierLaw": 469,
-  "a/noLawNamed": 27,
   "a/notFound": 205,
   "a/repealedListed": 255,
   "b/unitMissing": 160,
@@ -48,11 +48,12 @@
   "e/satzMissing": 3,
   "e/unitMissing": 4,
   "ok/": 4039,
-  "satz/satzMissing": 35
+  "satz/satzMissing": 35,
+  "unattributed/noLawNamed": 27
  },
  "citationsByClassRole": {
-  "a/basis": 597,
-  "a/ivm": 359,
+  "a/basis": 580,
+  "a/ivm": 349,
   "b/basis": 178,
   "b/ivm": 169,
   "c/basis": 147,
@@ -64,16 +65,19 @@
   "ok/basis": 2645,
   "ok/ivm": 1394,
   "satz/basis": 32,
-  "satz/ivm": 3
+  "satz/ivm": 3,
+  "unattributed/basis": 17,
+  "unattributed/ivm": 10
  },
  "regulationsByClass": {
-  "a": 456,
+  "a": 450,
   "b": 151,
   "c": 130,
   "d": 20,
   "e": 250,
   "ok": 1678,
-  "satz": 30
+  "satz": 30,
+  "unattributed": 10
  },
  "citationsByHow": {
   "explicit": 4903,
@@ -136,5 +140,5 @@
   "signal_titleOther": 1724,
   "signal_titleV": 261
  },
- "seconds": 19.2
+ "seconds": 18.5
 }
