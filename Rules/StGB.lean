@@ -76,7 +76,7 @@ def r_StGB_16_1_1 : Rule :=
     conditions := ["at the time of the act", "unaware of a circumstance belonging to the statutory definition"],
     consequence := "No intent; liability for the intentional offence is excluded.",
     edges := [
-      ⟨.ausnahme, .rule "StGB-15", false, "handelt nicht vorsätzlich", ""⟩],
+      ⟨.verweis, .rule "StGB-15", false, "handelt nicht vorsätzlich", "Negates the intent that § 15 requires; not an exception to § 15."⟩],
     goods := [],
     culpa := .keine,
     quote := "Wer bei Begehung der Tat einen Umstand nicht kennt, der zum gesetzlichen Tatbestand gehört, handelt nicht vorsätzlich." }
@@ -133,7 +133,7 @@ def r_StGB_17_2 : Rule :=
     consequence := "Optional mitigation; guilt remains.",
     edges := [
       ⟨.strafmilderung, .prov "stgb" .para "49" "abs:1", true, "nach § 49 Abs. 1 gemildert", ""⟩,
-      ⟨.ausnahme, .rule "StGB-17-1", true, "Konnte der Täter den Irrtum vermeiden", ""⟩],
+      ⟨.verweis, .rule "StGB-17-1", true, "Konnte der Täter den Irrtum vermeiden", "The avoidable-mistake counterpart of Satz 1, not an exception to it."⟩],
     goods := [],
     culpa := .keine,
     quote := "Konnte der Täter den Irrtum vermeiden, so kann die Strafe nach § 49 Abs. 1 gemildert werden." }

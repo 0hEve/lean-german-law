@@ -67,7 +67,8 @@ RULES = [
        E("rechtsfolge", "BGB-823-1", "Schadensersatz zu leisten", explicit=False),
        E("rechtsfolge", "BGB-823-2-1", "Schadensersatz zu leisten", explicit=False),
        E("rechtsfolge", "BGB-826", "Schadensersatz zu leisten", explicit=False),
-       E("rechtsfolge", "BGB-831-1-1", "Schadensersatz zu leisten", explicit=False)],
+       E("rechtsfolge", "BGB-831-1-1", "Schadensersatz zu leisten", explicit=False),
+       E("rechtsfolge", "BGB-831-2", "Schadensersatz zu leisten", explicit=False)],
       goods=["koerper", "gesundheit", "freiheit", "sexuelleSelbstbestimmung"]),
 
     # ---------------------------------------------------------------- § 823
@@ -114,7 +115,9 @@ RULES = [
       "Hat er sich durch geistige Getränke oder ähnliche Mittel in einen vorübergehenden Zustand dieser Art versetzt, so ist er für einen Schaden, den er in diesem Zustand widerrechtlich verursacht, in gleicher Weise verantwortlich, wie wenn ihm Fahrlässigkeit zur Last fiele",
       [E("ausnahme", "BGB-827-1", "in einen vorübergehenden Zustand dieser Art versetzt"),
        E("fiktion", "BGB-823-1", "wie wenn ihm Fahrlässigkeit zur Last fiele", explicit=False,
-         note="The deemed negligence suffices for liability rules that require only negligence; it does not supply intent (§ 826).")],
+         note="The deemed negligence suffices for liability rules that require only negligence; it does not supply intent (§ 826)."),
+       E("fiktion", "BGB-823-2-1", "wie wenn ihm Fahrlässigkeit zur Last fiele", explicit=False,
+         note="Where the protective statute requires fault (§ 823 Abs. 2 Satz 2), deemed negligence supplies it.")],
       culpa="fahrlaessigkeit"),
     R("BGB-827-2-2", PA("827", "", "2"), "exception", "a person who made himself temporarily incapable",
       "Responsibility does not arise if the person got into that state without fault.",
@@ -209,6 +212,11 @@ def restorableBy827 : List String :=
     (fun t => edgeExists rules "BGB-827-1" t .haftungsausschluss && culpaOf rules t != .vorsatz)
 
 theorem restorable_by_827 : restorableBy827 = ["BGB-823-1", "BGB-823-2-1"] := by decide +kernel
+
+/-- The deeming edges of § 827 S. 2 point at exactly the rules the
+    culpa computation says it can restore. -/
+theorem fiction_edges_match : targetsOf rules "BGB-827-2-1" .fiktion = restorableBy827 := by
+  decide +kernel
 
 /-- § 249 Abs. 1 supplies the consequence of every encoded liability
     rule. -/

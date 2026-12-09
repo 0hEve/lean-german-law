@@ -151,7 +151,7 @@
    "offends against the constitutional order, or",
    "offends against the moral law"
   ],
-  "consequence": "Conduct within these limits is not protected by Art. 2 Abs. 1; under the Federal Constitutional Court's reading, 'verfassungsmäßige Ordnung' covers every formally and materially constitutional statute.",
+  "consequence": "Conduct that violates the rights of others, the constitutional order or the moral law is not protected by Art. 2 Abs. 1; under the Federal Constitutional Court's reading, 'verfassungsmäßige Ordnung' covers every formally and materially constitutional statute.",
   "edges": [
    {
     "rel": "verfassungsschranke",
@@ -226,7 +226,7 @@
    "satz": "3"
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "The rights to life, physical integrity and freedom of the person may be encroached upon only on the basis of a statute.",
   "conditions": [
    "there is a statutory basis for the encroachment"
@@ -549,7 +549,7 @@
    "satz": ""
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "The rights of Abs. 1 are limited by the provisions of general laws, statutory provisions for the protection of young persons, and the right to personal honour.",
   "conditions": [
    "the limiting provision is a general law, a youth-protection statute, or the right to personal honour"
@@ -719,7 +719,7 @@
   },
   "kind": "limitation",
   "addressee": "the state",
-  "statement": "Children may be separated from their families against the will of those entitled to bring them up only on the basis of a statute, and only if those persons fail or the children are otherwise in danger of serious neglect.",
+  "statement": "Children may be separated from their families against the will of those entitled to bring them up only on the basis of a statute, and only if those persons fail or the children are in danger of neglect for other reasons.",
   "conditions": [
    "against the will of the persons entitled to bring up the child",
    "on the basis of a statute",
@@ -785,7 +785,7 @@
    "satz": ""
   },
   "kind": "duty",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "Legislation must give children born outside marriage the same conditions for their physical and mental development and their position in society as children born within marriage.",
   "conditions": [],
   "consequence": "A mandate to the legislature to equalise the position of children born outside marriage.",
@@ -1029,14 +1029,14 @@
   "consequence": "Approval must be refused.",
   "edges": [
    {
-    "rel": "ausnahme",
+    "rel": "beschraenkt",
     "target": [
      "rule",
      "GG-7-4-3"
     ],
     "explicit": true,
     "words": "Die Genehmigung ist zu versagen",
-    "note": ""
+    "note": "A further, mandatory ground for refusal that narrows the claim of Satz 3."
    }
   ],
   "goods": [],
@@ -1055,7 +1055,7 @@
   },
   "kind": "limitation",
   "addressee": "the state (school administration)",
-  "statement": "A private elementary school may be admitted only if the education authority finds that it serves a special pedagogical interest, or, on application of parents or guardians, if it is to be a non-denominational, denominational or philosophical school and no state elementary school of that type exists in the municipality.",
+  "statement": "A private elementary school may be admitted only if the education authority finds that it serves a special pedagogical interest, or, on application of parents or guardians, if it is to be an interdenominational (Gemeinschaftsschule), denominational or philosophical school and no state elementary school of that type exists in the municipality.",
   "conditions": [
    "the education authority recognises a special pedagogical interest, or",
    "on application of persons entitled to bring up children: it is to be established as an interdenominational, denominational or philosophical school, and no state elementary school of that type exists in the municipality"
@@ -1132,7 +1132,7 @@
    "satz": ""
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "For outdoor assemblies, this right may be restricted by or pursuant to a statute.",
   "conditions": [
    "the assembly is held in the open air",
@@ -1398,7 +1398,7 @@
    "satz": "1"
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "Restrictions of this privacy may be ordered only pursuant to a statute.",
   "conditions": [
    "there is a statutory basis"
@@ -1431,7 +1431,7 @@
    "satz": "2"
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "If a restriction serves to protect the free democratic basic order or the existence or security of the Federation or a Land, the statute may provide that the person affected is not informed and that review by bodies and auxiliary bodies appointed by Parliament replaces recourse to the courts.",
   "conditions": [
    "the restriction serves to protect the free democratic basic order, or the existence or security of the Federation or a Land",
@@ -1557,7 +1557,7 @@
    "satz": "2"
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "The practice of an occupation may be regulated by or pursuant to a statute.",
   "conditions": [
    "the regulation is by or pursuant to a statute"
@@ -2372,7 +2372,7 @@
    "satz": "2"
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "Their content and limits are defined by the laws.",
   "conditions": [],
   "consequence": "The legislature defines the content and limits of property and inheritance.",
@@ -2434,7 +2434,7 @@
    "satz": "1-2"
   },
   "kind": "limitation",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "Expropriation is permissible only for the public good. It may be effected only by or pursuant to a statute that determines the nature and extent of compensation.",
   "conditions": [
    "for the public good",
@@ -2469,7 +2469,7 @@
    "satz": "3"
   },
   "kind": "duty",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "Compensation is determined by an equitable balance between the public interest and the interests of those affected.",
   "conditions": [],
   "consequence": "Compensation must be fixed by equitable balancing, not necessarily at market value.",
@@ -2533,7 +2533,7 @@
    "satz": "1"
   },
   "kind": "power",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "For the purpose of socialisation, land, natural resources and means of production may be transferred to public ownership or other forms of public enterprise by a statute that regulates the nature and extent of compensation.",
   "conditions": [
    "object: land, natural resources or means of production",
@@ -2568,7 +2568,7 @@
    "satz": "2"
   },
   "kind": "duty",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "Art. 14 Abs. 3 Satz 3 and 4 apply accordingly to the compensation.",
   "conditions": [],
   "consequence": "Compensation is fixed by equitable balancing, with recourse to the ordinary courts on its amount.",
@@ -2867,8 +2867,8 @@
      "GG-16a-1"
     ],
     "explicit": false,
-    "words": "Es wird vermutet, daß ein Ausländer aus einem solchen Staat nicht verfolgt wird",
-    "note": ""
+    "words": "Durch Gesetz, das der Zustimmung des Bundesrates bedarf, können Staaten bestimmt werden",
+    "note": "The statute designates the states; Satz 2 attaches the presumption that limits reliance on Abs. 1."
    }
   ],
   "goods": [],
@@ -3241,7 +3241,7 @@
    "satz": "1"
   },
   "kind": "duty",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "Insofar as, under the Basic Law, a basic right may be restricted by or pursuant to a statute, the statute must apply generally and not merely to a single case.",
   "conditions": [
    "a basic right may be restricted by or pursuant to a statute under the Basic Law"
@@ -3274,7 +3274,7 @@
    "satz": "2"
   },
   "kind": "duty",
-  "addressee": "the federal legislature",
+  "addressee": "the legislature (federal or Land, within its competence)",
   "statement": "In addition, the statute must name the basic right and the Article affected (Zitiergebot).",
   "conditions": [
    "the statute restricts a basic right under Satz 1"
@@ -4146,6 +4146,16 @@
     "explicit": false,
     "words": "Schadensersatz zu leisten",
     "note": ""
+   },
+   {
+    "rel": "rechtsfolge",
+    "target": [
+     "rule",
+     "BGB-831-2"
+    ],
+    "explicit": false,
+    "words": "Schadensersatz zu leisten",
+    "note": ""
    }
   ],
   "goods": [
@@ -4375,6 +4385,16 @@
     "explicit": false,
     "words": "wie wenn ihm Fahrlässigkeit zur Last fiele",
     "note": "The deemed negligence suffices for liability rules that require only negligence; it does not supply intent (§ 826)."
+   },
+   {
+    "rel": "fiktion",
+    "target": [
+     "rule",
+     "BGB-823-2-1"
+    ],
+    "explicit": false,
+    "words": "wie wenn ihm Fahrlässigkeit zur Last fiele",
+    "note": "Where the protective statute requires fault (§ 823 Abs. 2 Satz 2), deemed negligence supplies it."
    }
   ],
   "goods": [],
@@ -4868,14 +4888,14 @@
   "consequence": "No intent; liability for the intentional offence is excluded.",
   "edges": [
    {
-    "rel": "ausnahme",
+    "rel": "verweis",
     "target": [
      "rule",
      "StGB-15"
     ],
     "explicit": false,
     "words": "handelt nicht vorsätzlich",
-    "note": ""
+    "note": "Negates the intent that § 15 requires; not an exception to § 15."
    }
   ],
   "goods": [],
@@ -5015,14 +5035,14 @@
     "note": ""
    },
    {
-    "rel": "ausnahme",
+    "rel": "verweis",
     "target": [
      "rule",
      "StGB-17-1"
     ],
     "explicit": true,
     "words": "Konnte der Täter den Irrtum vermeiden",
-    "note": ""
+    "note": "The avoidable-mistake counterpart of Satz 1, not an exception to it."
    }
   ],
   "goods": [],

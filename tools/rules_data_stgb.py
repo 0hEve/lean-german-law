@@ -58,7 +58,8 @@ RULES = [
       ["at the time of the act", "unaware of a circumstance belonging to the statutory definition"],
       "No intent; liability for the intentional offence is excluded.",
       "Wer bei Begehung der Tat einen Umstand nicht kennt, der zum gesetzlichen Tatbestand gehört, handelt nicht vorsätzlich.",
-      [E("ausnahme", "StGB-15", "handelt nicht vorsätzlich", explicit=False)]),
+      [E("verweis", "StGB-15", "handelt nicht vorsätzlich", explicit=False,
+         note="Negates the intent that § 15 requires; not an exception to § 15.")]),
     R("StGB-16-1-2", PA("16", "abs:1", "2"), "saving", "courts",
       "Liability for negligent commission remains unaffected.",
       [],
@@ -86,7 +87,8 @@ RULES = [
       "Optional mitigation; guilt remains.",
       "Konnte der Täter den Irrtum vermeiden, so kann die Strafe nach § 49 Abs. 1 gemildert werden.",
       [E("strafmilderung", P49, "nach § 49 Abs. 1 gemildert"),
-       E("ausnahme", "StGB-17-1", "Konnte der Täter den Irrtum vermeiden")]),
+       E("verweis", "StGB-17-1", "Konnte der Täter den Irrtum vermeiden",
+         note="The avoidable-mistake counterpart of Satz 1, not an exception to it.")]),
 
     # ---------------------------------------------------------------- § 32
     R("StGB-32-1", PA("32", "abs:1"), "justification", "anyone acting in self-defence",

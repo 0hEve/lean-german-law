@@ -57,7 +57,7 @@ GG-7-4-2,edge2:gesetzesvorbehalt,gg,Art 7,abs:4,2,unterstehen den Landesgesetzen
 GG-7-4-3,quote,gg,Art 7,abs:4,3,"Die Genehmigung ist zu erteilen, wenn die privaten Schulen in ihren Lehrzielen und Einrichtungen sowie in der wissenschaftlichen Ausbildung ihrer Lehrkräfte nicht hinter den öffentlichen Schulen zurückstehen und eine Sonderung der Schüler nach den Besitzverhältnissen der Eltern nicht gefördert wird.",True,True
 GG-7-4-3,edge1:verweis,gg,Art 7,abs:4,3,Die Genehmigung ist zu erteilen,True,True
 GG-7-4-4,quote,gg,Art 7,abs:4,4,"Die Genehmigung ist zu versagen, wenn die wirtschaftliche und rechtliche Stellung der Lehrkräfte nicht genügend gesichert ist.",True,True
-GG-7-4-4,edge1:ausnahme,gg,Art 7,abs:4,4,Die Genehmigung ist zu versagen,True,True
+GG-7-4-4,edge1:beschraenkt,gg,Art 7,abs:4,4,Die Genehmigung ist zu versagen,True,True
 GG-7-5,quote,gg,Art 7,abs:5,,"Eine private Volksschule ist nur zuzulassen, wenn die Unterrichtsverwaltung ein besonderes pädagogisches Interesse anerkennt oder, auf Antrag von Erziehungsberechtigten, wenn sie als Gemeinschaftsschule, als Bekenntnis- oder Weltanschauungsschule errichtet werden soll und eine öffentliche Volksschule dieser Art in der Gemeinde nicht besteht.",True,True
 GG-7-5,edge1:verfassungsschranke,gg,Art 7,abs:5,,"ist nur zuzulassen, wenn",True,True
 GG-7-6,quote,gg,Art 7,abs:6,,Vorschulen bleiben aufgehoben.,True,True
@@ -168,7 +168,7 @@ GG-16a-2-2,edge1:verweis,gg,Art 16a,abs:2,2,die Voraussetzungen des Satzes 1,Tru
 GG-16a-2-3,quote,gg,Art 16a,abs:2,3,In den Fällen des Satzes 1 können aufenthaltsbeendende Maßnahmen unabhängig von einem hiergegen eingelegten Rechtsbehelf vollzogen werden.,True,True
 GG-16a-2-3,edge1:verweis,gg,Art 16a,abs:2,3,In den Fällen des Satzes 1,True,True
 GG-16a-3,quote,gg,Art 16a,abs:3,1-2,"Durch Gesetz, das der Zustimmung des Bundesrates bedarf, können Staaten bestimmt werden, bei denen auf Grund der Rechtslage, der Rechtsanwendung und der allgemeinen politischen Verhältnisse gewährleistet erscheint, daß dort weder politische Verfolgung noch unmenschliche oder erniedrigende Bestrafung oder Behandlung stattfindet. Es wird vermutet, daß ein Ausländer aus einem solchen Staat nicht verfolgt wird, solange er nicht Tatsachen vorträgt, die die Annahme begründen, daß er entgegen dieser Vermutung politisch verfolgt wird.",True,True
-GG-16a-3,edge1:qualifiziert,gg,Art 16a,abs:3,1-2,"Es wird vermutet, daß ein Ausländer aus einem solchen Staat nicht verfolgt wird",True,True
+GG-16a-3,edge1:qualifiziert,gg,Art 16a,abs:3,1-2,"Durch Gesetz, das der Zustimmung des Bundesrates bedarf, können Staaten bestimmt werden",True,True
 GG-16a-4,quote,gg,Art 16a,abs:4,1-2,"Die Vollziehung aufenthaltsbeendender Maßnahmen wird in den Fällen des Absatzes 3 und in anderen Fällen, die offensichtlich unbegründet sind oder als offensichtlich unbegründet gelten, durch das Gericht nur ausgesetzt, wenn ernstliche Zweifel an der Rechtmäßigkeit der Maßnahme bestehen; der Prüfungsumfang kann eingeschränkt werden und verspätetes Vorbringen unberücksichtigt bleiben. Das Nähere ist durch Gesetz zu bestimmen.",True,True
 GG-16a-4,edge1:verweis,gg,Art 16a,abs:4,1-2,in den Fällen des Absatzes 3,True,True
 GG-16a-5,quote,gg,Art 16a,abs:5,,"Die Absätze 1 bis 4 stehen völkerrechtlichen Verträgen von Mitgliedstaaten der Europäischen Gemeinschaften untereinander und mit dritten Staaten nicht entgegen, die unter Beachtung der Verpflichtungen aus dem Abkommen über die Rechtsstellung der Flüchtlinge und der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, deren Anwendung in den Vertragsstaaten sichergestellt sein muß, Zuständigkeitsregelungen für die Prüfung von Asylbegehren einschließlich der gegenseitigen Anerkennung von Asylentscheidungen treffen.",True,True
@@ -258,6 +258,7 @@ BGB-253-2,edge2:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,Tru
 BGB-253-2,edge3:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
 BGB-253-2,edge4:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
 BGB-253-2,edge5:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
+BGB-253-2,edge6:rechtsfolge,bgb,§ 253,abs:2,,Schadensersatz zu leisten,True,True
 BGB-823-1,quote,bgb,§ 823,abs:1,,"Wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt, ist dem anderen zum Ersatz des daraus entstehenden Schadens verpflichtet.",True,True
 BGB-823-2-1,quote,bgb,§ 823,abs:2,1,"Die gleiche Verpflichtung trifft denjenigen, welcher gegen ein den Schutz eines anderen bezweckendes Gesetz verstößt.",True,True
 BGB-823-2-1,edge1:entsprechend,bgb,§ 823,abs:2,1,Die gleiche Verpflichtung,True,True
@@ -271,6 +272,7 @@ BGB-827-1,edge3:haftungsausschluss,bgb,§ 827,,1,ist für den Schaden nicht vera
 BGB-827-2-1,quote,bgb,§ 827,,2,"Hat er sich durch geistige Getränke oder ähnliche Mittel in einen vorübergehenden Zustand dieser Art versetzt, so ist er für einen Schaden, den er in diesem Zustand widerrechtlich verursacht, in gleicher Weise verantwortlich, wie wenn ihm Fahrlässigkeit zur Last fiele",True,True
 BGB-827-2-1,edge1:ausnahme,bgb,§ 827,,2,in einen vorübergehenden Zustand dieser Art versetzt,True,True
 BGB-827-2-1,edge2:fiktion,bgb,§ 827,,2,wie wenn ihm Fahrlässigkeit zur Last fiele,True,True
+BGB-827-2-1,edge3:fiktion,bgb,§ 827,,2,wie wenn ihm Fahrlässigkeit zur Last fiele,True,True
 BGB-827-2-2,quote,bgb,§ 827,,2,"die Verantwortlichkeit tritt nicht ein, wenn er ohne Verschulden in den Zustand geraten ist",True,True
 BGB-827-2-2,edge1:ausnahme,bgb,§ 827,,2,die Verantwortlichkeit tritt nicht ein,True,True
 BGB-828-1,quote,bgb,§ 828,abs:1,,"Wer nicht das siebente Lebensjahr vollendet hat, ist für einen Schaden, den er einem anderen zufügt, nicht verantwortlich.",True,True
@@ -303,7 +305,7 @@ StGB-13-2,edge2:verweis,stgb,§ 13,abs:2,,Die Strafe,True,True
 StGB-15,quote,stgb,§ 15,,,"Strafbar ist nur vorsätzliches Handeln, wenn nicht das Gesetz fahrlässiges Handeln ausdrücklich mit Strafe bedroht.",True,True
 StGB-15,edge1:ausnahme,stgb,§ 15,,,wenn nicht das Gesetz fahrlässiges Handeln ausdrücklich mit Strafe bedroht,True,True
 StGB-16-1-1,quote,stgb,§ 16,abs:1,1,"Wer bei Begehung der Tat einen Umstand nicht kennt, der zum gesetzlichen Tatbestand gehört, handelt nicht vorsätzlich.",True,True
-StGB-16-1-1,edge1:ausnahme,stgb,§ 16,abs:1,1,handelt nicht vorsätzlich,True,True
+StGB-16-1-1,edge1:verweis,stgb,§ 16,abs:1,1,handelt nicht vorsätzlich,True,True
 StGB-16-1-2,quote,stgb,§ 16,abs:1,2,Die Strafbarkeit wegen fahrlässiger Begehung bleibt unberührt.,True,True
 StGB-16-1-2,edge1:unbeschadet,stgb,§ 16,abs:1,2,bleibt unberührt,True,True
 StGB-16-2,quote,stgb,§ 16,abs:2,,"Wer bei Begehung der Tat irrig Umstände annimmt, welche den Tatbestand eines milderen Gesetzes verwirklichen würden, kann wegen vorsätzlicher Begehung nur nach dem milderen Gesetz bestraft werden.",True,True
@@ -312,7 +314,7 @@ StGB-17-1,quote,stgb,§ 17,,1,"Fehlt dem Täter bei Begehung der Tat die Einsich
 StGB-17-1,edge1:entschuldigt,stgb,§ 17,,1,so handelt er ohne Schuld,True,True
 StGB-17-2,quote,stgb,§ 17,,2,"Konnte der Täter den Irrtum vermeiden, so kann die Strafe nach § 49 Abs. 1 gemildert werden.",True,True
 StGB-17-2,edge1:strafmilderung,stgb,§ 17,,2,nach § 49 Abs. 1 gemildert,True,True
-StGB-17-2,edge2:ausnahme,stgb,§ 17,,2,Konnte der Täter den Irrtum vermeiden,True,True
+StGB-17-2,edge2:verweis,stgb,§ 17,,2,Konnte der Täter den Irrtum vermeiden,True,True
 StGB-32-1,quote,stgb,§ 32,abs:1,,"Wer eine Tat begeht, die durch Notwehr geboten ist, handelt nicht rechtswidrig.",True,True
 StGB-32-1,edge1:rechtfertigt,stgb,§ 32,abs:1,,handelt nicht rechtswidrig,True,True
 StGB-32-1,edge2:verweis,stgb,§ 32,abs:1,,durch Notwehr geboten,True,True

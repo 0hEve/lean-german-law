@@ -97,7 +97,8 @@ def r_BGB_253_2 : Rule :=
       ⟨.rechtsfolge, .rule "BGB-823-1", false, "Schadensersatz zu leisten", ""⟩,
       ⟨.rechtsfolge, .rule "BGB-823-2-1", false, "Schadensersatz zu leisten", ""⟩,
       ⟨.rechtsfolge, .rule "BGB-826", false, "Schadensersatz zu leisten", ""⟩,
-      ⟨.rechtsfolge, .rule "BGB-831-1-1", false, "Schadensersatz zu leisten", ""⟩],
+      ⟨.rechtsfolge, .rule "BGB-831-1-1", false, "Schadensersatz zu leisten", ""⟩,
+      ⟨.rechtsfolge, .rule "BGB-831-2", false, "Schadensersatz zu leisten", ""⟩],
     goods := [.koerper, .gesundheit, .freiheit, .sexuelleSelbstbestimmung],
     culpa := .keine,
     quote := "Ist wegen einer Verletzung des Körpers, der Gesundheit, der Freiheit oder der sexuellen Selbstbestimmung Schadensersatz zu leisten, kann auch wegen des Schadens, der nicht Vermögensschaden ist, eine billige Entschädigung in Geld gefordert werden." }
@@ -182,7 +183,8 @@ def r_BGB_827_2_1 : Rule :=
     consequence := "Responsibility as for negligence (a deeming), notwithstanding Satz 1.",
     edges := [
       ⟨.ausnahme, .rule "BGB-827-1", true, "in einen vorübergehenden Zustand dieser Art versetzt", ""⟩,
-      ⟨.fiktion, .rule "BGB-823-1", false, "wie wenn ihm Fahrlässigkeit zur Last fiele", "The deemed negligence suffices for liability rules that require only negligence; it does not supply intent (§ 826)."⟩],
+      ⟨.fiktion, .rule "BGB-823-1", false, "wie wenn ihm Fahrlässigkeit zur Last fiele", "The deemed negligence suffices for liability rules that require only negligence; it does not supply intent (§ 826)."⟩,
+      ⟨.fiktion, .rule "BGB-823-2-1", false, "wie wenn ihm Fahrlässigkeit zur Last fiele", "Where the protective statute requires fault (§ 823 Abs. 2 Satz 2), deemed negligence supplies it."⟩],
     goods := [],
     culpa := .fahrlaessigkeit,
     quote := "Hat er sich durch geistige Getränke oder ähnliche Mittel in einen vorübergehenden Zustand dieser Art versetzt, so ist er für einen Schaden, den er in diesem Zustand widerrechtlich verursacht, in gleicher Weise verantwortlich, wie wenn ihm Fahrlässigkeit zur Last fiele" }
@@ -354,6 +356,11 @@ def restorableBy827 : List String :=
     (fun t => edgeExists rules "BGB-827-1" t .haftungsausschluss && culpaOf rules t != .vorsatz)
 
 theorem restorable_by_827 : restorableBy827 = ["BGB-823-1", "BGB-823-2-1"] := by decide +kernel
+
+/-- The deeming edges of § 827 S. 2 point at exactly the rules the
+    culpa computation says it can restore. -/
+theorem fiction_edges_match : targetsOf rules "BGB-827-2-1" .fiktion = restorableBy827 := by
+  decide +kernel
 
 /-- § 249 Abs. 1 supplies the consequence of every encoded liability
     rule. -/
