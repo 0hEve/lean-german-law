@@ -22,8 +22,7 @@ ABS_START = re.compile(r"^\((\d+[a-z]?)\)\s*")
 
 
 def data_dir():
-    return os.environ.get("DELAW_DATA") or os.path.expanduser(
-        "~/Documents/coding/lean-german-law-data")
+    return os.environ.get("DELAW_DATA") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 
 def norm_ws(s):

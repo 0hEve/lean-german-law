@@ -3,9 +3,9 @@
 Workstreams run in parallel and meet at these files. Change a
 contract only in its own PR, and say so in the PR title.
 
-All intermediate data lives outside the repository, in
-`$DELAW_DATA` (default `~/Documents/coding/lean-german-law-data`),
-so every git worktree shares one copy. Committed outputs go to
+All intermediate data is committed in the repository under
+`data/` (the default for `$DELAW_DATA`; set the variable to use
+another copy), so a clone has everything without re-fetching. Committed outputs go to
 `results/` (tables, summaries) and `Gen/` (Lean shards).
 
 ```

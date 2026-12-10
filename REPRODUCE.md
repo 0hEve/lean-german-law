@@ -1,8 +1,8 @@
 # Reproduce
 
-Exact commands, from a clone of this repository. Data lives outside
-the repository in `$DELAW_DATA` (default
-`~/Documents/coding/lean-german-law-data`), see docs/SCHEMA.md.
+Exact commands, from a clone of this repository. Data lives in
+`$DELAW_DATA` (default `data/` in this repository, committed, so
+step 1 can be skipped on a fresh clone), see docs/SCHEMA.md.
 
 ## Toolchain
 

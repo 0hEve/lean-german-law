@@ -45,5 +45,6 @@ result and file corrections (CORRECTIONS.md).
   executable numbers are kept apart.
 - Every fault class with more than a handful of rows gets a seeded
   random sample read in context, with verdicts committed.
-- Raw data never enters git. `$DELAW_DATA` is shared.
+- Raw data and the model are committed under `data/` (the
+  default `$DELAW_DATA`), so a clone needs no re-fetch.
 - Free sources only.

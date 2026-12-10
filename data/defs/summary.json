@@ -1,0 +1,29 @@
+{
+ "generatedBy": "tools/find_definitions.py",
+ "laws": 6153,
+ "lawsWithDefinitions": 2614,
+ "definitions": 20640,
+ "byKind": {
+  "abbrev": 299,
+  "begriff": 22,
+  "bracket": 6519,
+  "determiner": 892,
+  "fiction": 2264,
+  "fictionNeg": 257,
+  "folgend": 24,
+  "gehoeren": 672,
+  "listItem": 5093,
+  "scopeFirst": 37,
+  "scoped": 2522,
+  "titled": 2039
+ },
+ "byScope": {
+  "implicit": 12902,
+  "law": 5395,
+  "other": 467,
+  "provisions": 1569,
+  "section": 156,
+  "unit": 151
+ },
+ "seconds": 6.2
+}

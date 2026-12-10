@@ -36,8 +36,7 @@ UA = "lean-german-law/0.1 (research; open-source)"
 
 
 def data_dir():
-    d = os.environ.get("DELAW_DATA") or os.path.expanduser(
-        "~/Documents/coding/lean-german-law-data")
+    d = os.environ.get("DELAW_DATA") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
     return d
 
 
