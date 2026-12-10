@@ -1,0 +1,1148 @@
+{"slug": "_anlg", "key": ["", "para", "20"], "path": "abs:1", "keys": ["unternehmensgrupp"], "term": "Unternehmensgruppe", "from": "para:20/abs:1", "kind": "gehoeren"}
+{"slug": "_blg1dv_1", "key": ["", "para", "10"], "path": "abs:2", "keys": ["einnahm"], "term": "Einnahmen", "from": "para:10/abs:6", "kind": "gehoeren"}
+{"slug": "_blg_1", "key": ["", "para", "1"], "path": "abs:1/nr:2", "keys": ["aufwendung"], "term": "Aufwendungen", "from": "para:6/abs:1", "kind": "scoped"}
+{"slug": "abfkl_rv_2017", "key": ["", "para", "33"], "path": "abs:4", "keys": ["nachwei uber notifizierung", "nachwei"], "term": "Nachweise über Notifizierungen", "from": "para:33/abs:4", "kind": "scoped"}
+{"slug": "aeg_1994", "key": ["", "para", "5c"], "path": "abs:1", "keys": ["personenbezogen dat", "dat"], "term": "personenbezogene Daten", "from": "para:5c/abs:2", "kind": "scoped"}
+{"slug": "aentg_2009", "key": ["", "para", "2"], "path": "abs:1/nr:1", "keys": ["entlohnung"], "term": "Entlohnung", "from": "para:2a", "kind": "scoped"}
+{"slug": "aentg_2009", "key": ["", "para", "13c"], "path": "abs:7", "keys": ["gleich tatigkeit", "tatigkeit"], "term": "gleiche Tätigkeit", "from": "para:13c/abs:7", "kind": "scoped"}
+{"slug": "aentg_2009", "key": ["", "para", "14"], "path": "", "keys": ["mindestentgelt"], "term": "Mindestentgelt", "from": "para:14", "kind": "scoped"}
+{"slug": "afbg", "key": ["", "para", "9"], "path": "abs:2", "keys": ["abschlu"], "term": "Abschluss", "from": "para:9/abs:2", "kind": "scoped"}
+{"slug": "afivo", "key": ["", "para", "3"], "path": "abs:2", "keys": ["gemeind"], "term": "Gemeinden", "from": "para:3/abs:3", "kind": "scoped"}
+{"slug": "afwog", "key": ["", "para", "6"], "path": "abs:1", "keys": ["zulassig entgelt", "entgelt"], "term": "zulässiges Entgelt", "from": "para:6/abs:4", "kind": "fiction"}
+{"slug": "agrargeoschdg", "key": ["", "para", "6"], "path": "abs:1", "keys": ["anerkennungssystem"], "term": "Anerkennungssysteme", "from": "para:45/abs:8", "kind": "fiction"}
+{"slug": "agrarzahlverpflg", "key": ["", "para", "3"], "path": "abs:1", "keys": ["regio"], "term": "Region", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "agrarzahlverpflv", "key": ["", "para", "8"], "path": "abs:1", "keys": ["landschaftselement"], "term": "Landschaftselemente", "from": "para:8/abs:1", "kind": "scoped"}
+{"slug": "ahundv", "key": ["", "para", "21"], "path": "abs:1/nr:1", "keys": ["qualifiziert prufung", "prufung"], "term": "qualifizierte Prüfung", "from": "para:21/abs:2", "kind": "scoped"}
+{"slug": "aktg", "key": ["", "para", "80"], "path": "abs:1", "keys": ["geschaftsbrief"], "term": "Geschäftsbriefe", "from": "para:80/abs:3", "kind": "fiction"}
+{"slug": "aktg", "key": ["", "para", "107"], "path": "", "keys": ["geschaft"], "term": "Geschäfte", "from": "para:111a/abs:2", "kind": "fictionNeg"}
+{"slug": "aktg", "key": ["", "para", "111a"], "path": "", "keys": ["geschaft"], "term": "Geschäfte", "from": "para:111a/abs:2", "kind": "fictionNeg"}
+{"slug": "aktg", "key": ["", "para", "111b"], "path": "", "keys": ["geschaft"], "term": "Geschäfte", "from": "para:111a/abs:2", "kind": "fictionNeg"}
+{"slug": "aktg", "key": ["", "para", "111c"], "path": "", "keys": ["geschaft"], "term": "Geschäfte", "from": "para:111a/abs:2", "kind": "fictionNeg"}
+{"slug": "aktg", "key": ["", "para", "268"], "path": "abs:4", "keys": ["geschaftsbrief"], "term": "Geschäftsbriefe", "from": "para:268/abs:4", "kind": "fiction"}
+{"slug": "alg", "key": ["", "para", "90"], "path": "abs:1", "keys": ["beitrag"], "term": "Beiträge", "from": "para:90/abs:7", "kind": "fictionNeg"}
+{"slug": "alg", "key": ["", "para", "90"], "path": "abs:2", "keys": ["beitrag"], "term": "Beiträge", "from": "para:90/abs:7", "kind": "fictionNeg"}
+{"slug": "alg", "key": ["", "para", "90"], "path": "abs:3", "keys": ["beitrag"], "term": "Beiträge", "from": "para:90/abs:7", "kind": "fictionNeg"}
+{"slug": "alg", "key": ["", "para", "90"], "path": "abs:4", "keys": ["beitrag"], "term": "Beiträge", "from": "para:90/abs:7", "kind": "fictionNeg"}
+{"slug": "alg", "key": ["", "para", "90"], "path": "abs:5", "keys": ["beitrag"], "term": "Beiträge", "from": "para:90/abs:7", "kind": "fictionNeg"}
+{"slug": "alkstv", "key": ["", "para", "29"], "path": "abs:3", "keys": ["nachwei"], "term": "Nachweis", "from": "para:36/abs:7", "kind": "fiction"}
+{"slug": "alttzg_1996", "key": ["", "para", "8a"], "path": "abs:1", "keys": ["geeignet sicherungsmittel", "sicherungsmittel"], "term": "geeignete Sicherungsmittel", "from": "para:8a/abs:1", "kind": "fictionNeg"}
+{"slug": "am-nutzenv", "key": ["", "para", "2"], "path": "abs:1", "keys": ["unterlagenschutz"], "term": "Unterlagenschutz", "from": "para:2/abs:1", "kind": "scoped"}
+{"slug": "amg_1976", "key": ["", "para", "4"], "path": "abs:2", "keys": ["blutzubereitung"], "term": "Blutzubereitungen", "from": "para:4/abs:3", "kind": "fictionNeg"}
+{"slug": "amg_1976", "key": ["", "para", "20b"], "path": "abs:1", "keys": ["gewinnung"], "term": "Gewinnung", "from": "para:20b/abs:1", "kind": "scoped"}
+{"slug": "amg_1976", "key": ["", "para", "21"], "path": "", "keys": ["zulassung"], "term": "Zulassung", "from": "para:37/abs:1", "kind": "fiction"}
+{"slug": "antidhg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["kontaktperso"], "term": "Kontaktpersonen", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "ao1977_180abs2v", "key": ["", "para", "9"], "path": "", "keys": ["versicherung"], "term": "Versicherungen", "from": "para:9", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "42"], "path": "", "keys": ["missbrauch"], "term": "Missbrauch", "from": "para:64/abs:4", "kind": "fiction"}
+{"slug": "ao_1977", "key": ["", "para", "67a"], "path": "abs:4", "keys": ["sportlich veranstaltung", "veranstaltung"], "term": "sportliche Veranstaltung", "from": "para:67a/abs:4", "kind": "fiction"}
+{"slug": "ao_1977", "key": ["", "para", "138d"], "path": "abs:2/nr:3/bst:a", "keys": ["steuerlich vorteil", "vorteil"], "term": "steuerlicher Vorteil", "from": "para:138d/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138d"], "path": "abs:2/nr:3/bst:a", "keys": ["kennzeich"], "term": "Kennzeichen", "from": "para:138e/abs:1", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138d"], "path": "abs:2/nr:3/bst:b", "keys": ["kennzeich"], "term": "Kennzeichen", "from": "para:138e/abs:2", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:1", "keys": ["verbunden unternehm", "unternehm"], "term": "verbundenes Unternehmen", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:2", "keys": ["verbunden unternehm", "unternehm"], "term": "verbundenes Unternehmen", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:3", "keys": ["perso"], "term": "Person", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:3", "keys": ["perso"], "term": "Person", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:3", "keys": ["perso"], "term": "Person", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:3", "keys": ["perso"], "term": "Person", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:3", "keys": ["perso"], "term": "Person", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:3", "keys": ["perso"], "term": "Person", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138e"], "path": "abs:3", "keys": ["perso"], "term": "Person", "from": "para:138e/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "138d"], "path": "abs:2", "keys": ["grenzuberschreitend steuergestaltung", "steuergestaltung"], "term": "grenzüberschreitende Steuergestaltung", "from": "para:138f/abs:1", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "177"], "path": "abs:1", "keys": ["materiell fehler", "fehler"], "term": "materielle Fehler", "from": "para:177/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "177"], "path": "abs:2", "keys": ["materiell fehler", "fehler"], "term": "materielle Fehler", "from": "para:177/abs:3", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "170"], "path": "abs:2/nr:1", "keys": ["steuererklarung"], "term": "Steuererklärung", "from": "para:181/abs:1", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "241"], "path": "abs:1/nr:2", "keys": ["wertpapier"], "term": "Wertpapiere", "from": "para:241/abs:2", "kind": "scoped"}
+{"slug": "ao_1977", "key": ["", "para", "352"], "path": "abs:1/nr:2/bst:a", "keys": ["einspruchsbefugt"], "term": "Einspruchsbefugt", "from": "para:352/abs:2", "kind": "scoped"}
+{"slug": "aoeg_1977", "key": ["Art 97", "para", "11"], "path": "abs:4", "keys": ["haftungsbegrundender tatbestand", "tatbestand"], "term": "Haftungsbegründender Tatbestand", "from": "Art 97|para:11/abs:4", "kind": "scoped"}
+{"slug": "apasterg", "key": ["", "para", "5"], "path": "abs:1", "keys": ["ubergehend beschaftigt", "beschaftigt"], "term": "übergehende Beschäftigte", "from": "para:5/abs:2", "kind": "fiction"}
+{"slug": "apasterg", "key": ["", "para", "6"], "path": "abs:1", "keys": ["ubergehend beschaftigt", "beschaftigt"], "term": "übergehende Beschäftigte", "from": "para:6/abs:2", "kind": "fiction"}
+{"slug": "apog", "key": ["", "para", "8"], "path": "", "keys": ["vereinbarung"], "term": "Vereinbarungen", "from": "para:8", "kind": "fictionNeg"}
+{"slug": "apog", "key": ["", "para", "1"], "path": "", "keys": ["erlaubnis"], "term": "Erlaubnisse", "from": "para:26/abs:1", "kind": "fiction"}
+{"slug": "apog", "key": ["", "para", "16"], "path": "", "keys": ["erlaubnis"], "term": "Erlaubnisse", "from": "para:26/abs:2", "kind": "fiction"}
+{"slug": "archlg", "key": ["", "para", "1"], "path": "abs:1/nr:2", "keys": ["grundleistung"], "term": "Grundleistungen", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "archlg", "key": ["", "para", "1"], "path": "abs:1/nr:3", "keys": ["grundleistung"], "term": "Grundleistungen", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "aregv", "key": ["", "para", "10"], "path": "abs:1", "keys": ["nachhaltig anderung der versorgungsaufgab", "anderung", "nachhaltig anderung"], "term": "nachhaltige Änderung der Versorgungsaufgabe", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "aregv", "key": ["", "para", "11"], "path": "abs:2", "keys": ["wirksam verfahrensregulierung", "verfahrensregulierung"], "term": "wirksame Verfahrensregulierung", "from": "para:11/abs:2", "kind": "scoped"}
+{"slug": "aregv", "key": ["", "para", "11"], "path": "abs:2", "keys": ["wirksam verfahrensregulierung", "verfahrensregulierung"], "term": "wirksame Verfahrensregulierung", "from": "para:11/abs:2", "kind": "scoped"}
+{"slug": "arv_1991", "key": ["", "para", "2"], "path": "abs:2/nr:1", "keys": ["europa"], "term": "Europa", "from": "anlage:", "kind": "gehoeren"}
+{"slug": "asg", "key": ["", "para", "4"], "path": "abs:1/nr:1c", "keys": ["militarausrustung"], "term": "Militärausrüstung", "from": "para:4/abs:1", "kind": "scoped"}
+{"slug": "astg", "key": ["", "para", "1a"], "path": "", "keys": ["erheblich abweichung", "abweichung"], "term": "erhebliche Abweichung", "from": "para:1a", "kind": "scoped"}
+{"slug": "astg", "key": ["", "para", "2"], "path": "abs:1/nr:1", "keys": ["niedrig besteuerung", "besteuerung"], "term": "niedrige Besteuerung", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "astg", "key": ["", "para", "6"], "path": "abs:1", "keys": ["unbeschrankt steuerpflichtig", "steuerpflichtig"], "term": "Unbeschränkt Steuerpflichtige", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "astg", "key": ["", "para", "7"], "path": "abs:1", "keys": ["beherrschung"], "term": "Beherrschung", "from": "para:7/abs:2", "kind": "scoped"}
+{"slug": "atg", "key": ["", "para", "15"], "path": "abs:1", "keys": ["kernanlag"], "term": "Kernanlagen", "from": "para:15/abs:1", "kind": "scoped"}
+{"slug": "atzv", "key": ["", "para", "2"], "path": "abs:1", "keys": ["brutto- und nettobesoldung", "nettobesoldung"], "term": "Brutto- und Nettobesoldung", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "aufenthg_2004", "key": ["", "para", "49"], "path": "abs:3", "keys": ["massnahm"], "term": "Maßnahmen", "from": "para:49/abs:6", "kind": "scoped"}
+{"slug": "aufenthg_2004", "key": ["", "para", "49"], "path": "abs:4", "keys": ["massnahm"], "term": "Maßnahmen", "from": "para:49/abs:6", "kind": "scoped"}
+{"slug": "aufenthg_2004", "key": ["", "para", "49"], "path": "abs:5", "keys": ["massnahm"], "term": "Maßnahmen", "from": "para:49/abs:6", "kind": "scoped"}
+{"slug": "aufenthg_2004", "key": ["", "para", "49"], "path": "abs:5/nr:5", "keys": ["massnahm"], "term": "Maßnahmen", "from": "para:49/abs:6a", "kind": "scoped"}
+{"slug": "aufenthv", "key": ["", "para", "3"], "path": "abs:1", "keys": ["auswei"], "term": "Ausweisen", "from": "para:3/abs:3", "kind": "gehoeren"}
+{"slug": "ausglleistg", "key": ["", "para", "3"], "path": "abs:2", "keys": ["wiedereinricht"], "term": "Wiedereinrichter", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "ausglleistg", "key": ["", "para", "3"], "path": "abs:8", "keys": ["forstwirtschaftlich betrieb", "betrieb"], "term": "forstwirtschaftlicher Betrieb", "from": "para:3/abs:8", "kind": "fiction"}
+{"slug": "ausglleistg", "key": ["", "para", "3a"], "path": "abs:3", "keys": ["schad"], "term": "Schäden", "from": "para:3a/abs:3", "kind": "scoped"}
+{"slug": "ausglmechv_2015", "key": ["", "para", "4a"], "path": "abs:1", "keys": ["fernsteuerbar anlag", "anlag"], "term": "fernsteuerbare Anlagen", "from": "para:4a/abs:2", "kind": "scoped"}
+{"slug": "auslinvg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["investitio im ausland", "investitio"], "term": "Investitionen im Ausland", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "auslschuldabkag", "key": ["", "para", "42"], "path": "abs:3", "keys": ["ablehnung des anspruch", "ablehnung"], "term": "Ablehnung des Anspruchs", "from": "para:45/abs:1", "kind": "fiction"}
+{"slug": "auslwbgdv_3", "key": ["", "para", "3"], "path": "abs:1", "keys": ["autorisiert depotstell", "depotstell"], "term": "autorisierte Depotstellen", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "awsv", "key": ["", "para", "33"], "path": "", "keys": ["anlag"], "term": "Anlagen", "from": "para:33", "kind": "gehoeren"}
+{"slug": "awsv", "key": ["", "para", "70"], "path": "abs:1", "keys": ["prufung"], "term": "Prüfung", "from": "para:70/abs:1", "kind": "fiction"}
+{"slug": "awv_2013", "key": ["", "para", "55"], "path": "abs:1", "keys": ["erwerb"], "term": "Erwerb", "from": "para:55/abs:1a", "kind": "scoped"}
+{"slug": "awv_2013", "key": ["", "para", "55a"], "path": "abs:1/nr:2", "keys": ["branchenspezifisch softwar", "softwar"], "term": "branchenspezifische Software", "from": "para:55a/abs:2", "kind": "scoped"}
+{"slug": "awv_2013", "key": ["", "para", "60"], "path": "abs:1", "keys": ["erwerb"], "term": "Erwerb", "from": "para:60/abs:1a", "kind": "scoped"}
+{"slug": "awv_2013", "key": ["", "para", "70"], "path": "abs:1", "keys": ["geldinstitut"], "term": "Geldinstitute", "from": "para:70/abs:2", "kind": "scoped"}
+{"slug": "awv_2013", "key": ["", "anlage", "1"], "path": "", "keys": ["partikelgros"], "term": "Partikelgröße", "from": "anlage:1/nr:0008/nr:2", "kind": "scoped"}
+{"slug": "b_rsg_2007", "key": ["", "para", "50"], "path": "abs:9", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:50/abs:11", "kind": "scoped"}
+{"slug": "b_rsg_2007", "key": ["", "para", "50"], "path": "abs:10", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:50/abs:11", "kind": "scoped"}
+{"slug": "b_rsg_2007", "key": ["", "para", "51"], "path": "abs:1", "keys": ["zahlungsmittel"], "term": "Zahlungsmittel", "from": "para:51/abs:2", "kind": "fiction"}
+{"slug": "bapo", "key": ["", "para", "4"], "path": "abs:1/nr:4", "keys": ["ausbildung"], "term": "Ausbildung", "from": "para:14/abs:1a", "kind": "fiction"}
+{"slug": "baubetrv_1980", "key": ["", "para", "1"], "path": "abs:1", "keys": ["betrieb und betriebsabteilung", "betriebsabteilung"], "term": "Betriebe und Betriebsabteilungen", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "baubetrv_1980", "key": ["", "para", "1"], "path": "abs:1", "keys": ["betrieb und betriebsabteilung", "betriebsabteilung"], "term": "Betriebe und Betriebsabteilungen", "from": "para:1/abs:3", "kind": "scoped"}
+{"slug": "baubetrv_1980", "key": ["", "para", "1"], "path": "abs:1", "keys": ["betrieb und betriebsabteilung", "betriebsabteilung"], "term": "Betriebe und Betriebsabteilungen", "from": "para:1/abs:4", "kind": "scoped"}
+{"slug": "baunvo", "key": ["", "para", "11"], "path": "abs:3/nr:2", "keys": ["auswirkung"], "term": "Auswirkungen", "from": "para:11/abs:3", "kind": "scoped"}
+{"slug": "baunvo", "key": ["", "para", "11"], "path": "abs:3/nr:3", "keys": ["auswirkung"], "term": "Auswirkungen", "from": "para:11/abs:3", "kind": "scoped"}
+{"slug": "baunvo", "key": ["", "para", "14"], "path": "abs:1", "keys": ["untergeordnet nebenanlag und einrichtung", "einrichtung", "nebenanlag und einrichtung"], "term": "untergeordneten Nebenanlagen und Einrichtungen", "from": "para:14/abs:1", "kind": "gehoeren"}
+{"slug": "baunvo", "key": ["", "para", "19"], "path": "abs:3", "keys": ["grundstucksflach"], "term": "Grundstücksfläche", "from": "para:21a/abs:2", "kind": "scoped"}
+{"slug": "bausparkv_2015", "key": ["", "para", "2"], "path": "abs:4", "keys": ["betriebswirtschaftlich gros", "gros"], "term": "betriebswirtschaftlichen Größen", "from": "para:2/abs:4", "kind": "gehoeren"}
+{"slug": "bausparkv_2015", "key": ["", "para", "2"], "path": "abs:4/nr:10", "keys": ["teilbetriebsergebnis"], "term": "Teilbetriebsergebnis", "from": "para:2/abs:4", "kind": "scoped"}
+{"slug": "bausparkv_2015", "key": ["", "para", "2"], "path": "abs:4/nr:11", "keys": ["kollektiv zinsspan", "zinsspan"], "term": "kollektive Zinsspanne", "from": "para:2/abs:4", "kind": "scoped"}
+{"slug": "bausparkv_2015", "key": ["", "para", "2"], "path": "abs:4", "keys": ["durchschnittlich verzinsung der bauspardarleh", "verzinsung", "durchschnittlich verzinsung"], "term": "durchschnittliche Verzinsung der Bauspardarlehen", "from": "para:2/abs:4", "kind": "scoped"}
+{"slug": "bausparkv_2015", "key": ["", "para", "2"], "path": "abs:4", "keys": ["durchschnittlich verzinsung der bauspareinlag", "verzinsung", "durchschnittlich verzinsung"], "term": "durchschnittliche Verzinsung der Bauspareinlagen", "from": "para:2/abs:4", "kind": "scoped"}
+{"slug": "bbaug", "key": ["", "para", "151"], "path": "abs:1/nr:2", "keys": ["erwerbsvorgang"], "term": "Erwerbsvorgänge", "from": "para:151/abs:3", "kind": "scoped"}
+{"slug": "bbaug", "key": ["", "para", "193"], "path": "abs:5", "keys": ["erforderlich dat", "dat"], "term": "erforderlichen Daten", "from": "para:193/abs:5", "kind": "scoped"}
+{"slug": "bbaug", "key": ["", "para", "193"], "path": "abs:5", "keys": ["erforderlich dat", "dat"], "term": "erforderlichen Daten", "from": "para:193/abs:5", "kind": "scoped"}
+{"slug": "bbaug", "key": ["", "para", "249"], "path": "abs:10", "keys": ["hoh"], "term": "Höhe", "from": "para:249/abs:10", "kind": "scoped"}
+{"slug": "bbergg", "key": ["", "para", "86"], "path": "abs:1", "keys": ["vermogensnachteil"], "term": "Vermögensnachteilen", "from": "para:86/abs:2", "kind": "gehoeren"}
+{"slug": "bbergg", "key": ["", "para", "110"], "path": "abs:1", "keys": ["unternehmer"], "term": "Unternehmer", "from": "para:110/abs:2", "kind": "scoped"}
+{"slug": "bbergg", "key": ["", "para", "161"], "path": "abs:1", "keys": ["langenfeld"], "term": "Längenfeld", "from": "para:161/abs:2", "kind": "fiction"}
+{"slug": "bbesg", "key": ["", "para", "6"], "path": "abs:3", "keys": ["dienstbezug"], "term": "Dienstbezüge", "from": "para:6/abs:3", "kind": "scoped"}
+{"slug": "bbesg", "key": ["", "para", "8"], "path": "abs:1", "keys": ["dienstbezug"], "term": "Dienstbezüge", "from": "para:8/abs:3", "kind": "scoped"}
+{"slug": "bbg_2009", "key": ["", "para", "24"], "path": "abs:1", "keys": ["amter"], "term": "Ämter", "from": "para:24/abs:5", "kind": "scoped"}
+{"slug": "bbhv", "key": ["", "para", "2"], "path": "abs:2", "keys": ["ruhens- und anrechnungsvorschrift", "anrechnungsvorschrift"], "term": "Ruhens- und Anrechnungsvorschriften", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "bbhv", "key": ["", "para", "5"], "path": "abs:6", "keys": ["beihilfeberechtigt"], "term": "Beihilfeberechtigt", "from": "para:5/abs:6", "kind": "scoped"}
+{"slug": "bbhv", "key": ["", "para", "27"], "path": "abs:1", "keys": ["angemes"], "term": "Angemessen", "from": "para:27/abs:1", "kind": "scoped"}
+{"slug": "bbhv", "key": ["", "para", "34"], "path": "abs:1", "keys": ["anschlussheilbehandlung"], "term": "Anschlussheilbehandlung", "from": "para:34/abs:1", "kind": "scoped"}
+{"slug": "bbig_2005", "key": ["", "para", "4"], "path": "", "keys": ["ausbildungsberuf"], "term": "Ausbildungsberufe", "from": "para:103/abs:1", "kind": "fiction"}
+{"slug": "bdg", "key": ["", "para", "71"], "path": "abs:1/nr:2", "keys": ["erheblich"], "term": "Erheblich", "from": "para:71/abs:2", "kind": "scoped"}
+{"slug": "bdg", "key": ["", "para", "71"], "path": "abs:1/nr:2", "keys": ["neu"], "term": "Neu", "from": "para:71/abs:2", "kind": "scoped"}
+{"slug": "bdsg_2018", "key": ["", "para", "45"], "path": "", "keys": ["verhutung von straftat", "verhutung"], "term": "Verhütung von Straftaten", "from": "para:45", "kind": "scoped"}
+{"slug": "beamtstg", "key": ["", "para", "61"], "path": "", "keys": ["abordnung oder versetzung", "versetzung"], "term": "Abordnung oder Versetzung", "from": "para:61", "kind": "scoped"}
+{"slug": "beamtvg", "key": ["", "para", "55"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:55/abs:3", "kind": "fiction"}
+{"slug": "beamtvg", "key": ["", "para", "69e"], "path": "abs:3", "keys": ["ruhegehaltfahig dienstbezug", "dienstbezug"], "term": "ruhegehaltfähigen Dienstbezügen", "from": "para:69e/abs:3", "kind": "gehoeren"}
+{"slug": "beamtvg", "key": ["", "para", "70"], "path": "abs:1", "keys": ["allgemein anderung der dienstbezug", "anderung", "allgemein anderung"], "term": "allgemeine Änderung der Dienstbezüge", "from": "para:70/abs:2", "kind": "fiction"}
+{"slug": "beamtvg", "key": ["", "para", "107b"], "path": "abs:1", "keys": ["versorgungsbezug"], "term": "Versorgungsbezüge", "from": "para:107b/abs:2", "kind": "scoped"}
+{"slug": "bearbthg", "key": ["", "para", "1"], "path": "", "keys": ["erlaubnis"], "term": "Erlaubnis", "from": "para:8/abs:1", "kind": "fiction"}
+{"slug": "bedggstv", "key": ["", "para", "4"], "path": "abs:7", "keys": ["stoff"], "term": "Stoffe", "from": "para:4/abs:7", "kind": "scoped"}
+{"slug": "beg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["verfolgt"], "term": "Verfolgter", "from": "para:1/abs:3", "kind": "fiction"}
+{"slug": "beg", "key": ["", "para", "5"], "path": "abs:1", "keys": ["rechtsvorschrift"], "term": "Rechtsvorschriften", "from": "para:5/abs:1", "kind": "scoped"}
+{"slug": "beg", "key": ["", "para", "65"], "path": "", "keys": ["schad im beruflich fortkomm", "schad"], "term": "Schaden im beruflichen Fortkommen", "from": "para:115/abs:1", "kind": "fiction"}
+{"slug": "beherbstatg_2003", "key": ["", "para", "1"], "path": "", "keys": ["beherbergungsbetrieb"], "term": "Beherbergungsbetriebe", "from": "para:3/abs:1", "kind": "scoped"}
+{"slug": "beherbstatg_2003", "key": ["", "para", "6"], "path": "abs:3", "keys": ["existenzgrunder und existenzgrunder", "existenzgrunder"], "term": "Existenzgründer und Existenzgründerinnen", "from": "para:6/abs:4", "kind": "scoped"}
+{"slug": "belwertv", "key": ["", "para", "11"], "path": "abs:1", "keys": ["verwaltungskost"], "term": "Verwaltungskosten", "from": "para:11/abs:3", "kind": "scoped"}
+{"slug": "belwertv", "key": ["", "para", "11"], "path": "abs:1", "keys": ["instandhaltungskost"], "term": "Instandhaltungskosten", "from": "para:11/abs:4", "kind": "scoped"}
+{"slug": "belwertv", "key": ["", "para", "11"], "path": "abs:1", "keys": ["mietausfallwagnis"], "term": "Mietausfallwagnis", "from": "para:11/abs:5", "kind": "scoped"}
+{"slug": "belwertv", "key": ["", "para", "11"], "path": "abs:1", "keys": ["betriebskost"], "term": "Betriebskosten", "from": "para:11/abs:6", "kind": "scoped"}
+{"slug": "belwertv", "key": ["", "para", "13"], "path": "abs:1", "keys": ["gewohnlich kost", "kost"], "term": "gewöhnliche Kosten", "from": "para:13/abs:1", "kind": "scoped"}
+{"slug": "bergarbwof_gdv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["zumutbar bedingung", "bedingung"], "term": "zumutbare Bedingungen", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "berlinfg", "key": ["", "para", "6a"], "path": "abs:2/nr:1", "keys": ["berliner gew", "gew"], "term": "Berliner Gewinn", "from": "para:6b/abs:1", "kind": "fiction"}
+{"slug": "berlinfg", "key": ["", "para", "6a"], "path": "abs:2/nr:3", "keys": ["hinzurechnungsbetrag"], "term": "Hinzurechnungsbeträge", "from": "para:6b/abs:3", "kind": "scoped"}
+{"slug": "berlinfg", "key": ["", "para", "6a"], "path": "abs:2/nr:5", "keys": ["berliner zin", "zin"], "term": "Berliner Zinsen", "from": "para:6b/abs:5", "kind": "fiction"}
+{"slug": "berlinfg", "key": ["", "para", "6a"], "path": "abs:2/nr:6", "keys": ["berliner abschreibung", "abschreibung"], "term": "Berliner Abschreibungen", "from": "para:6b/abs:6", "kind": "fiction"}
+{"slug": "berlinfg", "key": ["", "para", "6a"], "path": "abs:2/nr:9", "keys": ["berliner vorleistung", "vorleistung"], "term": "Berliner Vorleistungen", "from": "para:6c/abs:1", "kind": "fiction"}
+{"slug": "berlinfg", "key": ["", "para", "14b"], "path": "abs:1", "keys": ["modernisierungsmassnahm"], "term": "Modernisierungsmaßnahmen", "from": "para:14b/abs:3", "kind": "scoped"}
+{"slug": "berlinfg", "key": ["", "para", "19"], "path": "abs:2/nr:1/bst:c/dbst:bb", "keys": ["kurzfristig"], "term": "Kurzfristig", "from": "para:19/abs:2", "kind": "scoped"}
+{"slug": "berlinfg", "key": ["", "para", "21"], "path": "", "keys": ["einkunft aus berl", "einkunft"], "term": "Einkünfte aus Berlin", "from": "para:23", "kind": "scoped"}
+{"slug": "bes_g", "key": ["", "para", "2"], "path": "abs:1", "keys": ["dienstbezug"], "term": "Dienstbezüge", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "besvng_2", "key": ["Art VII", "para", "1"], "path": "abs:1", "keys": ["allgemein anderung der dienstbezug", "anderung", "allgemein anderung"], "term": "allgemeine Änderung der Dienstbezüge", "from": "Art VII|para:1/abs:2", "kind": "fiction"}
+{"slug": "betravg", "key": ["", "para", "1b"], "path": "abs:1", "keys": ["zeitpunkt der erteilung der versorgungszusag", "zeitpunkt"], "term": "Zeitpunkt der Erteilung der Versorgungszusage", "from": "para:1b/abs:2", "kind": "fiction"}
+{"slug": "betravg", "key": ["", "para", "1b"], "path": "abs:1", "keys": ["zeitpunkt der erteilung der versorgungszusag", "zeitpunkt"], "term": "Zeitpunkt der Erteilung der Versorgungszusage", "from": "para:1b/abs:3", "kind": "fiction"}
+{"slug": "betravg", "key": ["", "para", "1"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "2"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "3"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "4"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "5"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "6"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "7"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "8"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "9"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "10"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "11"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "12"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "13"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "14"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "15"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betravg", "key": ["", "para", "16"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:17/abs:1", "kind": "scoped"}
+{"slug": "betrkv", "key": ["", "para", "1"], "path": "", "keys": ["betriebskost"], "term": "Betriebskosten", "from": "para:2", "kind": "scoped"}
+{"slug": "betrsichv_2015", "key": ["", "para", "18"], "path": "abs:1", "keys": ["anlag"], "term": "Anlage", "from": "para:18/abs:1", "kind": "gehoeren"}
+{"slug": "betrvg", "key": ["", "para", "37"], "path": "abs:3", "keys": ["betriebsbedingt grund", "grund"], "term": "betriebsbedingte Gründe", "from": "para:37/abs:6", "kind": "scoped"}
+{"slug": "betrvg", "key": ["", "para", "111"], "path": "", "keys": ["betriebsanderung"], "term": "Betriebsänderungen", "from": "para:111", "kind": "fiction"}
+{"slug": "bewg", "key": ["", "para", "95"], "path": "abs:1", "keys": ["gewerbebetrieb"], "term": "Gewerbebetrieb", "from": "para:95/abs:1", "kind": "fiction"}
+{"slug": "bewg", "key": ["", "para", "99"], "path": "abs:1/nr:1", "keys": ["betriebsgrundstuck"], "term": "Betriebsgrundstücke", "from": "para:99/abs:3", "kind": "scoped"}
+{"slug": "bewg", "key": ["", "para", "99"], "path": "abs:1/nr:2", "keys": ["betriebsgrundstuck"], "term": "Betriebsgrundstücke", "from": "para:99/abs:3", "kind": "scoped"}
+{"slug": "bewg", "key": ["", "para", "151"], "path": "abs:1/nr:1", "keys": ["gesondert festgestellt wert", "wert"], "term": "Gesondert festgestellte Werte", "from": "para:151/abs:3", "kind": "scoped"}
+{"slug": "bewg", "key": ["", "para", "151"], "path": "abs:1/nr:2", "keys": ["gesondert festgestellt wert", "wert"], "term": "Gesondert festgestellte Werte", "from": "para:151/abs:3", "kind": "scoped"}
+{"slug": "bewg", "key": ["", "para", "151"], "path": "abs:1/nr:3", "keys": ["gesondert festgestellt wert", "wert"], "term": "Gesondert festgestellte Werte", "from": "para:151/abs:3", "kind": "scoped"}
+{"slug": "bewg", "key": ["", "para", "151"], "path": "abs:1/nr:4", "keys": ["gesondert festgestellt wert", "wert"], "term": "Gesondert festgestellte Werte", "from": "para:151/abs:3", "kind": "scoped"}
+{"slug": "bewg", "key": ["", "para", "180"], "path": "abs:1", "keys": ["grundstuck"], "term": "Grundstück", "from": "para:180/abs:2", "kind": "fiction"}
+{"slug": "bewg", "key": ["", "para", "194"], "path": "abs:1", "keys": ["bodenwert des unbelastet grundstuck", "bodenwert"], "term": "Bodenwert des unbelasteten Grundstücks", "from": "para:194/abs:4", "kind": "scoped"}
+{"slug": "bezng", "key": ["", "para", "11"], "path": "nr:1", "keys": ["dienstlich grund", "grund"], "term": "dienstliche Gründe", "from": "para:11", "kind": "scoped"}
+{"slug": "bezng", "key": ["", "para", "11"], "path": "nr:2", "keys": ["dienstlich grund", "grund"], "term": "dienstliche Gründe", "from": "para:11", "kind": "scoped"}
+{"slug": "bfag", "key": ["", "para", "18"], "path": "abs:2", "keys": ["dienstbezug"], "term": "Dienstbezüge", "from": "para:18/abs:3", "kind": "scoped"}
+{"slug": "bgb", "key": ["", "para", "312b"], "path": "abs:1", "keys": ["geschaftsraum"], "term": "Geschäftsräume", "from": "para:312b/abs:2", "kind": "scoped"}
+{"slug": "bgb", "key": ["", "para", "312i"], "path": "abs:1/nr:3", "keys": ["bestellung und empfangsbestatigung", "empfangsbestatigung"], "term": "Bestellung und Empfangsbestätigung", "from": "para:312i/abs:1", "kind": "scoped"}
+{"slug": "bgb", "key": ["", "para", "994"], "path": "", "keys": ["notwendig verwendung", "verwendung"], "term": "notwendigen Verwendungen", "from": "para:995", "kind": "gehoeren"}
+{"slug": "bgbeg", "key": ["Art 233", "para", "12"], "path": "abs:1", "keys": ["zuteilungsfahig"], "term": "Zuteilungsfähig", "from": "Art 233|para:12/abs:3", "kind": "scoped"}
+{"slug": "bgbeg", "key": ["Art 233", "para", "12"], "path": "abs:2", "keys": ["zuteilungsfahig"], "term": "Zuteilungsfähig", "from": "Art 233|para:12/abs:3", "kind": "scoped"}
+{"slug": "bgbeg", "key": ["Art 246e", "para", "1"], "path": "abs:1", "keys": ["verletzung von verbraucherinteres im zusammenhang mit verbrauchervertrag", "verletzung"], "term": "Verletzung von Verbraucherinteressen im Zusammenhang mit Verbraucherverträgen", "from": "Art 246e|para:1/abs:2", "kind": "scoped"}
+{"slug": "bgg", "key": ["", "para", "7"], "path": "abs:1", "keys": ["benachteiligung"], "term": "Benachteiligung", "from": "para:12e/abs:2", "kind": "fiction"}
+{"slug": "bgsvvermg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["gesamthandsvermog"], "term": "Gesamthandsvermögen", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "bho", "key": ["", "para", "103"], "path": "abs:1", "keys": ["verwaltungsvorschrift"], "term": "Verwaltungsvorschriften", "from": "para:103/abs:2", "kind": "gehoeren"}
+{"slug": "bimschg", "key": ["", "para", "37a"], "path": "abs:1", "keys": ["inverkehrbring"], "term": "Inverkehrbringen", "from": "para:37a/abs:1", "kind": "fictionNeg"}
+{"slug": "bimschg", "key": ["", "para", "37a"], "path": "abs:1", "keys": ["inverkehrbring"], "term": "Inverkehrbringen", "from": "para:37a/abs:1", "kind": "fictionNeg"}
+{"slug": "bimschv_20_1998", "key": ["", "para", "11"], "path": "abs:1", "keys": ["ausnahm"], "term": "Ausnahmen", "from": "para:11/abs:3", "kind": "fiction"}
+{"slug": "bimschv_36", "key": ["", "para", "4"], "path": "", "keys": ["herstellererklarung"], "term": "Herstellererklärung", "from": "para:4", "kind": "fiction"}
+{"slug": "binschpersv", "key": ["", "para", "109"], "path": "abs:1", "keys": ["maschinist"], "term": "Maschinist", "from": "para:109/abs:2", "kind": "scoped"}
+{"slug": "binschprg", "key": ["", "para", "5h"], "path": "abs:1", "keys": ["gefahrlich guter", "guter"], "term": "gefährliche Güter", "from": "para:5h/abs:1", "kind": "scoped"}
+{"slug": "binschstro_2012", "key": ["", "para", "1.09"], "path": "", "keys": ["besonder umstand", "umstand"], "term": "besonderer Umstand", "from": "para:1.09/nr:4", "kind": "scoped"}
+{"slug": "binschstro_2012", "key": ["", "para", "10.02"], "path": "nr:1", "keys": ["verband"], "term": "Verband", "from": "para:10.02/nr:2", "kind": "fiction"}
+{"slug": "binschstro_2012", "key": ["", "para", "11.02"], "path": "nr:1", "keys": ["verband"], "term": "Verband", "from": "para:11.02/nr:2", "kind": "fiction"}
+{"slug": "binschstro_2012", "key": ["", "para", "13.02"], "path": "nr:1", "keys": ["verband"], "term": "Verband", "from": "para:13.02/nr:2", "kind": "fiction"}
+{"slug": "binschstro_2012", "key": ["", "para", "17.02"], "path": "nr:2", "keys": ["verband"], "term": "Verband", "from": "para:17.02/nr:3", "kind": "fiction"}
+{"slug": "binschstro_2012", "key": ["", "para", "20.02"], "path": "nr:1", "keys": ["verband"], "term": "Verband", "from": "para:20.02/nr:2", "kind": "fiction"}
+{"slug": "binschstro_2012", "key": ["", "para", "26.02"], "path": "", "keys": ["verband"], "term": "Verband", "from": "para:26.02/nr:3", "kind": "fiction"}
+{"slug": "binschuo_2018", "key": ["", "para", "37"], "path": "abs:3", "keys": ["ersatz"], "term": "Ersatz", "from": "para:37/abs:5", "kind": "fictionNeg"}
+{"slug": "biomassev", "key": ["", "para", "2"], "path": "abs:1", "keys": ["biomas"], "term": "Biomasse", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "biost-nachv_2021", "key": ["", "para", "6"], "path": "abs:1", "keys": ["zeitpunkt der inbetriebnahm der letzt schnittstell", "zeitpunkt"], "term": "Zeitpunkt der Inbetriebnahme der letzten Schnittstelle", "from": "para:6/abs:1", "kind": "scoped"}
+{"slug": "biost-nachv_2021", "key": ["", "para", "6"], "path": "abs:2", "keys": ["zeitpunkt der inbetriebnahm ein anlag", "zeitpunkt"], "term": "Zeitpunkt der Inbetriebnahme einer Anlage", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "biostoffv_2013", "key": ["", "para", "2"], "path": "abs:1", "keys": ["tox"], "term": "Toxine", "from": "para:2/abs:5", "kind": "scoped"}
+{"slug": "bkag_2018", "key": ["", "para", "3a"], "path": "abs:1/nr:1", "keys": ["schwerwiegend"], "term": "Schwerwiegend", "from": "para:3a/abs:3", "kind": "scoped"}
+{"slug": "bkag_2018", "key": ["", "para", "9"], "path": "abs:6", "keys": ["schwer straftat", "straftat"], "term": "schwere Straftat", "from": "para:9/abs:6", "kind": "fiction"}
+{"slug": "bmg", "key": ["", "para", "42"], "path": "abs:2", "keys": ["familienangehorig"], "term": "Familienangehörige", "from": "para:42/abs:3", "kind": "scoped"}
+{"slug": "bmg", "key": ["", "para", "50"], "path": "abs:2", "keys": ["altersjubila"], "term": "Altersjubiläen", "from": "para:50/abs:2", "kind": "scoped"}
+{"slug": "bnatschg_2009", "key": ["", "para", "19"], "path": "abs:1", "keys": ["art"], "term": "Arten", "from": "para:19/abs:2", "kind": "scoped"}
+{"slug": "bnatschg_2009", "key": ["", "para", "19"], "path": "abs:1", "keys": ["naturlich lebensraum", "lebensraum"], "term": "natürliche Lebensräume", "from": "para:19/abs:3", "kind": "scoped"}
+{"slug": "bndg", "key": ["", "para", "11b"], "path": "abs:1", "keys": ["besonder gewichtig rechtsgut", "rechtsgut"], "term": "Besonders gewichtige Rechtsgüter", "from": "para:11b/abs:1", "kind": "scoped"}
+{"slug": "bndg", "key": ["", "para", "21"], "path": "abs:1", "keys": ["vertraulichkeitsbeziehung"], "term": "Vertraulichkeitsbeziehungen", "from": "para:21/abs:1", "kind": "scoped"}
+{"slug": "bnoto", "key": ["", "para", "5b"], "path": "abs:1/nr:2", "keys": ["unterbrechung"], "term": "Unterbrechung", "from": "para:5b/abs:4", "kind": "fictionNeg"}
+{"slug": "bnv", "key": ["", "para", "4"], "path": "abs:1", "keys": ["vergutung"], "term": "Vergütung", "from": "para:4/abs:2", "kind": "fiction"}
+{"slug": "bodsch_tzg_2008", "key": ["", "para", "1"], "path": "", "keys": ["landwirtschaftlich nutzbar flach", "flach"], "term": "landwirtschaftlich nutzbaren Flächen", "from": "para:2/abs:1", "kind": "gehoeren"}
+{"slug": "bpersvg_2021", "key": ["", "para", "41"], "path": "abs:1/nr:1", "keys": ["angehorig"], "term": "Angehörige", "from": "para:41/abs:1", "kind": "scoped"}
+{"slug": "bpersvg_2021", "key": ["", "para", "4"], "path": "abs:1/nr:6", "keys": ["dienststell"], "term": "Dienststellen", "from": "para:112/abs:1", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "71"], "path": "", "keys": ["oberst dienstbehord", "dienstbehord"], "term": "oberste Dienstbehörde", "from": "para:114/abs:4", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "72"], "path": "", "keys": ["oberst dienstbehord", "dienstbehord"], "term": "oberste Dienstbehörde", "from": "para:114/abs:4", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "73"], "path": "", "keys": ["oberst dienstbehord", "dienstbehord"], "term": "oberste Dienstbehörde", "from": "para:114/abs:4", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "74"], "path": "", "keys": ["oberst dienstbehord", "dienstbehord"], "term": "oberste Dienstbehörde", "from": "para:114/abs:4", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "75"], "path": "", "keys": ["oberst dienstbehord", "dienstbehord"], "term": "oberste Dienstbehörde", "from": "para:114/abs:4", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "76"], "path": "", "keys": ["oberst dienstbehord", "dienstbehord"], "term": "oberste Dienstbehörde", "from": "para:114/abs:4", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "77"], "path": "", "keys": ["oberst dienstbehord", "dienstbehord"], "term": "oberste Dienstbehörde", "from": "para:114/abs:4", "kind": "fiction"}
+{"slug": "bpersvg_2021", "key": ["", "para", "4"], "path": "abs:1/nr:5", "keys": ["beschaftigt"], "term": "Beschäftigte", "from": "para:119/abs:2", "kind": "fictionNeg"}
+{"slug": "bpolbg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["polizeivollzugsbeamt"], "term": "Polizeivollzugsbeamte", "from": "para:1/abs:1", "kind": "scoped"}
+{"slug": "bpolg", "key": ["", "para", "41a"], "path": "abs:1/nr:3", "keys": ["gefahrgegenstandlich dat", "dat"], "term": "gefahrgegenständliche Daten", "from": "para:41a/abs:2", "kind": "scoped"}
+{"slug": "brao", "key": ["", "para", "46"], "path": "abs:2", "keys": ["anwaltlich tatigkeit", "tatigkeit"], "term": "anwaltliche Tätigkeit", "from": "para:46/abs:3", "kind": "scoped"}
+{"slug": "bsgav", "key": ["", "para", "7"], "path": "", "keys": ["vermogenswert"], "term": "Vermögenswerte", "from": "para:17/abs:6", "kind": "fictionNeg"}
+{"slug": "bsgav", "key": ["", "para", "8"], "path": "", "keys": ["vermogenswert"], "term": "Vermögenswerte", "from": "para:17/abs:6", "kind": "fictionNeg"}
+{"slug": "bshg_76dv", "key": ["", "para", "7"], "path": "abs:2/nr:4", "keys": ["erhaltungsaufwand"], "term": "Erhaltungsaufwand", "from": "para:7/abs:2", "kind": "gehoeren"}
+{"slug": "bswag", "key": ["", "para", "11c"], "path": "abs:1", "keys": ["hochleistungskorridor"], "term": "Hochleistungskorridore", "from": "para:11c/abs:2", "kind": "scoped"}
+{"slug": "bt_o", "key": ["", "para", "4"], "path": "abs:1/nr:4", "keys": ["ausbildung"], "term": "Ausbildung", "from": "para:4/abs:1a", "kind": "fiction"}
+{"slug": "bt_o", "key": ["", "para", "4"], "path": "abs:1a", "keys": ["kenntnis und fahigkeit", "fahigkeit"], "term": "Kenntnissen und Fähigkeiten", "from": "para:4/abs:1a", "kind": "gehoeren"}
+{"slug": "bt_o", "key": ["", "para", "4"], "path": "abs:1a", "keys": ["wesentlich unterschied", "unterschied"], "term": "wesentliche Unterschiede", "from": "para:4/abs:1b", "kind": "scoped"}
+{"slug": "btgo_2025", "key": ["", "para", "76"], "path": "", "keys": ["vorlag"], "term": "Vorlagen", "from": "para:75/abs:3", "kind": "fiction"}
+{"slug": "bverfgg", "key": ["", "para", "18"], "path": "abs:1/nr:2", "keys": ["tatigkeit"], "term": "Tätigkeit", "from": "para:18/abs:3", "kind": "fiction"}
+{"slug": "bvfg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["bestimmend wohnsitz", "wohnsitz"], "term": "bestimmender Wohnsitz", "from": "para:1/abs:1", "kind": "fiction"}
+{"slug": "bvg_31abs5dv", "key": ["", "para", "3"], "path": "abs:1", "keys": ["inner organsystem", "organsystem"], "term": "innere Organsysteme", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "bwahlg", "key": ["", "para", "12"], "path": "abs:2", "keys": ["wohnung oder gewohnlich aufenthalt", "aufenthalt", "oder gewohnlich aufenthalt"], "term": "Wohnung oder gewöhnlicher Aufenthalt", "from": "para:12/abs:2", "kind": "fiction"}
+{"slug": "bwahlg", "key": ["", "para", "12"], "path": "abs:1/nr:2", "keys": ["wohnung"], "term": "Wohnung", "from": "para:12/abs:4", "kind": "fiction"}
+{"slug": "bwahlg", "key": ["", "para", "12"], "path": "abs:2", "keys": ["wohnung"], "term": "Wohnung", "from": "para:12/abs:4", "kind": "fiction"}
+{"slug": "bwaldg", "key": ["", "para", "46"], "path": "abs:1", "keys": ["massnahm"], "term": "Maßnahmen", "from": "para:46/abs:1", "kind": "scoped"}
+{"slug": "chembioziddv", "key": ["", "para", "5"], "path": "", "keys": ["registriernummer"], "term": "Registriernummern", "from": "para:3/abs:1", "kind": "fiction"}
+{"slug": "covinsag", "key": ["", "para", "7"], "path": "", "keys": ["staatlich leistung", "leistung"], "term": "staatliche Leistungen", "from": "para:7", "kind": "scoped"}
+{"slug": "cw_ag", "key": ["", "para", "3a"], "path": "abs:1", "keys": ["bestimmt tatsach", "tatsach"], "term": "bestimmte Tatsachen", "from": "para:3a/abs:1", "kind": "scoped"}
+{"slug": "dbbatzv", "key": ["", "para", "2"], "path": "abs:1", "keys": ["altersteilzeit-bruttobesoldung", "bruttobesoldung"], "term": "Altersteilzeit-Bruttobesoldung", "from": "para:2/abs:2", "kind": "gehoeren"}
+{"slug": "derivatev_2013", "key": ["", "para", "21"], "path": "abs:1", "keys": ["sicherheit"], "term": "Sicherheiten", "from": "para:21/abs:4", "kind": "fiction"}
+{"slug": "derivatev_2013", "key": ["", "para", "21"], "path": "abs:2", "keys": ["sicherheit"], "term": "Sicherheiten", "from": "para:21/abs:4", "kind": "fiction"}
+{"slug": "derivatev_2013", "key": ["", "para", "21"], "path": "abs:3", "keys": ["sicherheit"], "term": "Sicherheiten", "from": "para:21/abs:4", "kind": "fiction"}
+{"slug": "digav", "key": ["", "para", "10"], "path": "abs:1", "keys": ["vergleichend studi", "studi"], "term": "vergleichende Studien", "from": "para:10/abs:1", "kind": "scoped"}
+{"slug": "dipav", "key": ["", "para", "11"], "path": "abs:1", "keys": ["vergleichend studi", "studi"], "term": "vergleichende Studien", "from": "para:11/abs:1", "kind": "scoped"}
+{"slug": "direktzahldurchfv", "key": ["", "para", "2a"], "path": "abs:1", "keys": ["umpflug"], "term": "Umpflügen", "from": "para:2a/abs:2", "kind": "fictionNeg"}
+{"slug": "direktzahldurchfv", "key": ["", "para", "2a"], "path": "abs:1", "keys": ["umpflug"], "term": "Umpflügen", "from": "para:2a/abs:3", "kind": "fictionNeg"}
+{"slug": "dpagpnubestv", "key": ["", "para", "2"], "path": "abs:1", "keys": ["beschaftigt"], "term": "Beschäftigt", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "ebarbschv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["anlag"], "term": "Anlagen", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "ebrg", "key": ["", "para", "37"], "path": "abs:1", "keys": ["wesentlich strukturanderung", "strukturanderung"], "term": "wesentliche Strukturänderungen", "from": "para:37/abs:1", "kind": "fiction"}
+{"slug": "eeg_2014", "key": ["", "para", "100"], "path": "abs:15", "keys": ["mehrerlo"], "term": "Mehrerlöse", "from": "para:100/abs:15", "kind": "fiction"}
+{"slug": "efbv_2017", "key": ["", "para", "9"], "path": "abs:1/nr:3", "keys": ["lehrgang"], "term": "Lehrgänge", "from": "para:31/abs:2", "kind": "fiction"}
+{"slug": "efbv_2017", "key": ["", "para", "9"], "path": "abs:3", "keys": ["lehrgang"], "term": "Lehrgänge", "from": "para:31/abs:2", "kind": "fiction"}
+{"slug": "egrecht_blv", "key": ["", "para", "4"], "path": "abs:1", "keys": ["erzeugnis"], "term": "Erzeugnisse", "from": "anlage:4", "kind": "scoped"}
+{"slug": "ehfg", "key": ["", "para", "10"], "path": "", "keys": ["schad"], "term": "Schaden", "from": "para:23", "kind": "fiction"}
+{"slug": "eimarktv", "key": ["", "para", "1a"], "path": "abs:1", "keys": ["erzeugungsgebiet"], "term": "Erzeugungsgebiet", "from": "para:1a/abs:2", "kind": "scoped"}
+{"slug": "einigvtr", "key": ["", "anlage", "I Kap IV B II"], "path": "", "keys": ["einkunft"], "term": "Einkünfte", "from": "anlage:I Kap IV B II/nr:13", "kind": "scoped"}
+{"slug": "einsatzuv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["psychisch storung", "storung"], "term": "psychische Störungen", "from": "para:1/abs:1", "kind": "scoped"}
+{"slug": "einsatzwvg", "key": ["", "para", "13"], "path": "abs:1", "keys": ["entgeltersatzleistung"], "term": "Entgeltersatzleistungen", "from": "para:13/abs:2", "kind": "scoped"}
+{"slug": "einsatzwvg", "key": ["", "para", "13"], "path": "abs:1", "keys": ["nettoentgelt"], "term": "Nettoentgelt", "from": "para:13/abs:3", "kind": "scoped"}
+{"slug": "einsig", "key": ["", "para", "8"], "path": "abs:2/nr:1/bst:b", "keys": ["betrag"], "term": "Beträge", "from": "para:8/abs:3", "kind": "scoped"}
+{"slug": "einsig", "key": ["", "para", "8"], "path": "abs:2/nr:1/bst:c", "keys": ["betrag"], "term": "Beträge", "from": "para:8/abs:4", "kind": "scoped"}
+{"slug": "elektrog_2015", "key": ["", "para", "2"], "path": "abs:1", "keys": ["elektro- und elektronikgerat", "elektronikgerat"], "term": "Elektro- und Elektronikgeräte", "from": "para:2/abs:1", "kind": "scoped"}
+{"slug": "elektrog_2015", "key": ["", "para", "17"], "path": "abs:1", "keys": ["verkaufsflach"], "term": "Verkaufsfläche", "from": "para:17/abs:2", "kind": "fiction"}
+{"slug": "energiestg", "key": ["", "para", "3a"], "path": "abs:1", "keys": ["arbeitsmasch und fahrzeug", "fahrzeug"], "term": "Arbeitsmaschinen und Fahrzeuge", "from": "para:3a/abs:2", "kind": "fiction"}
+{"slug": "energiestg", "key": ["", "para", "57"], "path": "abs:1/nr:2", "keys": ["arbeitsmasch oder sonderfahrzeug", "sonderfahrzeug"], "term": "Arbeitsmaschinen oder Sonderfahrzeuge", "from": "para:57/abs:3", "kind": "fiction"}
+{"slug": "energiestg", "key": ["", "para", "57"], "path": "abs:1/nr:3", "keys": ["arbeitsmasch oder sonderfahrzeug", "sonderfahrzeug"], "term": "Arbeitsmaschinen oder Sonderfahrzeuge", "from": "para:57/abs:3", "kind": "fiction"}
+{"slug": "energiestg", "key": ["", "para", "59"], "path": "abs:1", "keys": ["begunstigt"], "term": "Begünstigt", "from": "para:59/abs:2", "kind": "scoped"}
+{"slug": "enlag", "key": ["", "para", "2"], "path": "abs:1", "keys": ["erdkabel"], "term": "Erdkabel", "from": "para:2/abs:1", "kind": "fiction"}
+{"slug": "ensig_1975", "key": ["", "para", "18"], "path": "abs:2/nr:1", "keys": ["anteil"], "term": "Anteile", "from": "para:18/abs:2", "kind": "fiction"}
+{"slug": "entgfg", "key": ["", "para", "3"], "path": "abs:1", "keys": ["unverschuldet arbeitsunfahigkeit", "arbeitsunfahigkeit"], "term": "unverschuldete Arbeitsunfähigkeit", "from": "para:3/abs:2", "kind": "fiction"}
+{"slug": "entwhstg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["kapitalanlag in entwicklungslander", "kapitalanlag"], "term": "Kapitalanlagen in Entwicklungsländern", "from": "para:1/abs:3", "kind": "scoped"}
+{"slug": "entwhstg", "key": ["", "para", "1"], "path": "abs:2", "keys": ["kapitalanlag in entwicklungslander", "kapitalanlag"], "term": "Kapitalanlagen in Entwicklungsländern", "from": "para:1/abs:3", "kind": "scoped"}
+{"slug": "entwhstg", "key": ["", "para", "3"], "path": "abs:1", "keys": ["sacheinlag"], "term": "Sacheinlagen", "from": "para:3/abs:3", "kind": "scoped"}
+{"slug": "enwg_2005", "key": ["", "para", "14a"], "path": "abs:1", "keys": ["steuerbar verbrauchseinrichtung", "verbrauchseinrichtung"], "term": "steuerbare Verbrauchseinrichtungen", "from": "para:14a/abs:3", "kind": "fiction"}
+{"slug": "enwg_2005", "key": ["", "para", "14a"], "path": "abs:2", "keys": ["steuerbar verbrauchseinrichtung", "verbrauchseinrichtung"], "term": "steuerbare Verbrauchseinrichtungen", "from": "para:14a/abs:3", "kind": "fiction"}
+{"slug": "enwg_2005", "key": ["", "para", "15b"], "path": "abs:1", "keys": ["betroffen netzbetreiber", "netzbetreiber"], "term": "betroffene Netzbetreiber", "from": "para:15b/abs:1", "kind": "scoped"}
+{"slug": "enwg_2005", "key": ["", "para", "15c"], "path": "abs:4", "keys": ["betroffen netzbetreiber", "netzbetreiber"], "term": "betroffene Netzbetreiber", "from": "para:15c/abs:4", "kind": "scoped"}
+{"slug": "enwg_2005", "key": ["", "para", "41a"], "path": "abs:1", "keys": ["tarif"], "term": "Tarife", "from": "para:41a/abs:1", "kind": "scoped"}
+{"slug": "enwg_2005", "key": ["", "para", "41f"], "path": "abs:1", "keys": ["verhaltnismassigkeit ein unterbrechung", "verhaltnismassigkeit"], "term": "Verhältnismäßigkeit einer Unterbrechung", "from": "para:41f/abs:2", "kind": "scoped"}
+{"slug": "enwg_2005", "key": ["", "para", "49b"], "path": "abs:2", "keys": ["zustandig behord", "behord"], "term": "zuständige Behörde", "from": "para:49b/abs:7", "kind": "scoped"}
+{"slug": "erbstg_1974", "key": ["", "para", "13"], "path": "abs:1/nr:5", "keys": ["angemes"], "term": "Angemessen", "from": "para:13/abs:2", "kind": "scoped"}
+{"slug": "erbstg_1974", "key": ["", "para", "13"], "path": "abs:1/nr:12", "keys": ["angemes"], "term": "Angemessen", "from": "para:13/abs:2", "kind": "scoped"}
+{"slug": "erbstg_1974", "key": ["", "para", "21"], "path": "abs:1", "keys": ["auslandsvermog"], "term": "Auslandsvermögen", "from": "para:21/abs:2", "kind": "fiction"}
+{"slug": "erbstg_1974", "key": ["", "para", "14"], "path": "", "keys": ["fruher erwerb", "erwerb"], "term": "frühere Erwerbe", "from": "para:37a/abs:4", "kind": "fiction"}
+{"slug": "erbstg_1974", "key": ["", "para", "27"], "path": "", "keys": ["fruher erwerb desselb vermog", "vermog", "erwerb desselb vermog"], "term": "frühere Erwerbe desselben Vermögens", "from": "para:37a/abs:5", "kind": "fiction"}
+{"slug": "erd_lbevg_2012", "key": ["", "para", "13"], "path": "abs:1", "keys": ["erdolerzeugnis"], "term": "Erdölerzeugnis", "from": "para:13/abs:2", "kind": "fiction"}
+{"slug": "eregg", "key": ["", "para", "53"], "path": "abs:1", "keys": ["beteiligt"], "term": "Beteiligte", "from": "para:53/abs:1", "kind": "scoped"}
+{"slug": "eregg", "key": ["", "para", "72"], "path": "nr:1", "keys": ["teilweis ablehnung", "ablehnung"], "term": "teilweise Ablehnung", "from": "para:72", "kind": "fiction"}
+{"slug": "eregg", "key": ["", "para", "72"], "path": "nr:2", "keys": ["teilweis ablehnung", "ablehnung"], "term": "teilweise Ablehnung", "from": "para:72", "kind": "fiction"}
+{"slug": "eregg", "key": ["", "para", "72"], "path": "nr:3", "keys": ["teilweis ablehnung", "ablehnung"], "term": "teilweise Ablehnung", "from": "para:72", "kind": "fiction"}
+{"slug": "ersatzbaustoffv", "key": ["", "anlage", "2"], "path": "", "keys": ["gunstig eigenschaft der grundwasserdeckschicht", "eigenschaft", "gunstig eigenschaft"], "term": "günstige Eigenschaft der Grundwasserdeckschicht", "from": "para:19/abs:8", "kind": "scoped"}
+{"slug": "ersatzbaustoffv", "key": ["", "anlage", "3"], "path": "", "keys": ["gunstig eigenschaft der grundwasserdeckschicht", "eigenschaft", "gunstig eigenschaft"], "term": "günstige Eigenschaft der Grundwasserdeckschicht", "from": "para:19/abs:8", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "10"], "path": "abs:1a", "keys": ["aufwendung"], "term": "Aufwendungen", "from": "para:1a/abs:1/nr:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "3"], "path": "", "keys": ["unternehm des arbeitgeber", "unternehm"], "term": "Unternehmen des Arbeitgebers", "from": "para:3/nr:39", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "3"], "path": "", "keys": ["gleichgestellt"], "term": "Gleichgestellte", "from": "para:3/nr:6", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "3"], "path": "", "keys": ["verausserungsgew"], "term": "Veräußerungsgewinn", "from": "para:3/nr:71/bst:b", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "3c"], "path": "abs:4", "keys": ["betriebsvermogensminderung oder betriebsausgab", "betriebsausgab"], "term": "Betriebsvermögensminderungen oder Betriebsausgaben", "from": "para:3c/abs:4", "kind": "gehoeren"}
+{"slug": "estg", "key": ["", "para", "4"], "path": "abs:3", "keys": ["wirtschaftsgut des anlagevermog und wirtschaftsgut des umlaufvermog", "wirtschaftsgut"], "term": "Wirtschaftsgüter des Anlagevermögens und Wirtschaftsgüter des Umlaufvermögens", "from": "para:4/abs:3", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "6b"], "path": "abs:1", "keys": ["gew"], "term": "Gewinn", "from": "para:6b/abs:2", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "6b"], "path": "abs:8", "keys": ["erwerber"], "term": "Erwerber", "from": "para:6b/abs:8", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "9"], "path": "abs:4a", "keys": ["wohnung"], "term": "Wohnung", "from": "para:9/abs:4a", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "9"], "path": "abs:4a", "keys": ["wohnung"], "term": "Wohnung", "from": "para:9/abs:4a", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "10"], "path": "abs:1", "keys": ["aufwendung"], "term": "Aufwendungen", "from": "para:10/abs:1/nr:7", "kind": "gehoeren"}
+{"slug": "estg", "key": ["", "para", "10g"], "path": "abs:1", "keys": ["kulturgut"], "term": "Kulturgüter", "from": "para:10g/abs:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "13"], "path": "abs:1", "keys": ["einkunft"], "term": "Einkünften", "from": "para:13/abs:2", "kind": "gehoeren"}
+{"slug": "estg", "key": ["", "para", "13a"], "path": "abs:7/nr:1/bst:a", "keys": ["wirtschaftsgut"], "term": "Wirtschaftsgüter", "from": "para:13a/abs:7", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "15a"], "path": "abs:1a", "keys": ["nachtraglich einlag", "einlag"], "term": "nachträgliche Einlagen", "from": "para:15a/abs:1a", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "15b"], "path": "abs:1", "keys": ["steuerstundungsmodell"], "term": "Steuerstundungsmodell", "from": "para:15b/abs:2", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "16"], "path": "abs:1", "keys": ["verausserungsgew"], "term": "Veräußerungsgewinn", "from": "para:16/abs:2", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "17"], "path": "abs:1", "keys": ["verausserungsgew"], "term": "Veräußerungsgewinn", "from": "para:17/abs:2", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "17"], "path": "abs:2a", "keys": ["nachtraglich anschaffungskost", "anschaffungskost"], "term": "nachträglichen Anschaffungskosten", "from": "para:17/abs:2a", "kind": "gehoeren"}
+{"slug": "estg", "key": ["", "para", "17"], "path": "abs:1", "keys": ["verausserung"], "term": "Veräußerung", "from": "para:17/abs:4", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "17"], "path": "abs:1", "keys": ["anteil"], "term": "Anteile", "from": "para:17/abs:6", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "17"], "path": "abs:1", "keys": ["anteil"], "term": "Anteile", "from": "para:17/abs:7", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "18"], "path": "abs:1", "keys": ["angehorig ein frei beruf", "angehorig"], "term": "Angehöriger eines freien Berufs", "from": "para:18/abs:1/nr:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "18"], "path": "abs:1", "keys": ["angehorig ein frei beruf", "angehorig"], "term": "Angehöriger eines freien Berufs", "from": "para:18/abs:1/nr:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "19"], "path": "abs:2", "keys": ["sonderzahlung"], "term": "Sonderzahlung", "from": "para:19/abs:3", "kind": "fictionNeg"}
+{"slug": "estg", "key": ["", "para", "19a"], "path": "abs:1", "keys": ["unternehm des arbeitgeber", "unternehm"], "term": "Unternehmen des Arbeitgebers", "from": "para:19a/abs:1", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "20"], "path": "abs:2", "keys": ["verausserung"], "term": "Veräußerung", "from": "para:20/abs:2", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "20"], "path": "abs:2", "keys": ["gew"], "term": "Gewinn", "from": "para:20/abs:4", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "15b"], "path": "abs:2", "keys": ["vorgefertigt konzept", "konzept"], "term": "vorgefertigtes Konzept", "from": "para:20/abs:7", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "23"], "path": "abs:1/nr:1", "keys": ["verausserung"], "term": "Veräußerung", "from": "para:23/abs:1", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "2"], "path": "abs:1", "keys": ["einkunft"], "term": "Einkünften", "from": "para:24", "kind": "gehoeren"}
+{"slug": "estg", "key": ["", "para", "34c"], "path": "abs:1", "keys": ["auslandisch einkunft", "einkunft"], "term": "ausländische Einkünfte", "from": "para:34d", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "34c"], "path": "abs:2", "keys": ["auslandisch einkunft", "einkunft"], "term": "ausländische Einkünfte", "from": "para:34d", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "34c"], "path": "abs:3", "keys": ["auslandisch einkunft", "einkunft"], "term": "ausländische Einkünfte", "from": "para:34d", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "34c"], "path": "abs:4", "keys": ["auslandisch einkunft", "einkunft"], "term": "ausländische Einkünfte", "from": "para:34d", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "34c"], "path": "abs:5", "keys": ["auslandisch einkunft", "einkunft"], "term": "ausländische Einkünfte", "from": "para:34d", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "35"], "path": "abs:1", "keys": ["summ all positiv einkunft gewerblich einkunft", "einkunft", "all positiv einkunft"], "term": "Summe aller positiven Einkünfte Gewerbliche Einkünfte", "from": "para:35/abs:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "35"], "path": "abs:1", "keys": ["summ all positiv einkunft gewerblich einkunft", "einkunft", "all positiv einkunft"], "term": "Summe aller positiven Einkünfte Gewerbliche Einkünfte", "from": "para:35/abs:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "35c"], "path": "abs:1", "keys": ["energetisch massnahm", "massnahm"], "term": "energetische Maßnahmen", "from": "para:35c/abs:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "40a"], "path": "abs:7", "keys": ["kurzfristig tatigkeit", "tatigkeit"], "term": "kurzfristige Tätigkeit", "from": "para:40a/abs:7", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "43"], "path": "abs:1/nr:4", "keys": ["kapitalertrag"], "term": "Kapitalerträge", "from": "para:43/abs:3", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "43b"], "path": "abs:1", "keys": ["muttergesellschaft"], "term": "Muttergesellschaft", "from": "para:43b/abs:2", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "43b"], "path": "abs:1", "keys": ["tochtergesellschaft"], "term": "Tochtergesellschaft", "from": "para:43b/abs:2", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "43b"], "path": "abs:2", "keys": ["tochtergesellschaft"], "term": "Tochtergesellschaft", "from": "para:43b/abs:2", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "48"], "path": "abs:1", "keys": ["gegenleistung"], "term": "Gegenleistung", "from": "para:48/abs:3", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "17"], "path": "", "keys": ["ubertragung oder uberfuhrung von anteil", "uberfuhrung", "ubertragung oder uberfuhrung"], "term": "Übertragung oder Überführung von Anteilen", "from": "para:50i/abs:1", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "52"], "path": "abs:15", "keys": ["beg der herstellung", "beg"], "term": "Beginn der Herstellung", "from": "para:52/abs:15", "kind": "fiction"}
+{"slug": "estg", "key": ["", "para", "55"], "path": "abs:1", "keys": ["grund und bod", "bod"], "term": "Grund und Boden", "from": "para:55/abs:1", "kind": "gehoeren"}
+{"slug": "estg", "key": ["", "para", "50g"], "path": "abs:3/nr:5/bst:a/dbst:aa", "keys": ["unternehm"], "term": "Unternehmen", "from": "anlage:3/nr:1", "kind": "scoped"}
+{"slug": "estg", "key": ["", "para", "50g"], "path": "abs:3/nr:5/bst:a/dbst:cc", "keys": ["steuer"], "term": "Steuern", "from": "anlage:3/nr:2", "kind": "scoped"}
+{"slug": "eu-energiekbg", "key": ["", "para", "2"], "path": "abs:1", "keys": ["unternehm"], "term": "Unternehmen", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "eu-fahrgrbusg", "key": ["", "para", "6"], "path": "abs:1", "keys": ["streitigkeit"], "term": "Streitigkeiten", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "eu-fahrgrschg", "key": ["", "para", "6"], "path": "abs:1", "keys": ["streitigkeit"], "term": "Streitigkeiten", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "eu_ewrhwv_2016", "key": ["", "para", "2"], "path": "abs:2/nr:1", "keys": ["betriebsverantwortlich"], "term": "Betriebsverantwortliche", "from": "para:2/abs:3", "kind": "scoped"}
+{"slug": "eu_ewrhwv_2016", "key": ["", "para", "2"], "path": "abs:2/nr:2", "keys": ["betriebsverantwortlich"], "term": "Betriebsverantwortliche", "from": "para:2/abs:3", "kind": "scoped"}
+{"slug": "eu_ewrhwv_2016", "key": ["", "para", "2"], "path": "abs:2/nr:3", "keys": ["betriebsverantwortlich"], "term": "Betriebsverantwortliche", "from": "para:2/abs:3", "kind": "scoped"}
+{"slug": "euahig", "key": ["", "para", "7"], "path": "abs:10", "keys": ["landerbezogener bericht", "bericht"], "term": "Länderbezogener Bericht", "from": "para:2/abs:10", "kind": "scoped"}
+{"slug": "euahig", "key": ["", "para", "7"], "path": "abs:11", "keys": ["landerbezogener bericht", "bericht"], "term": "Länderbezogener Bericht", "from": "para:2/abs:10", "kind": "scoped"}
+{"slug": "euahig", "key": ["", "para", "7"], "path": "abs:12", "keys": ["landerbezogener bericht", "bericht"], "term": "Länderbezogener Bericht", "from": "para:2/abs:10", "kind": "scoped"}
+{"slug": "euahig", "key": ["", "para", "2"], "path": "abs:3", "keys": ["grenzuberschreitend transaktio", "transaktio"], "term": "grenzüberschreitende Transaktion", "from": "para:2/abs:7", "kind": "scoped"}
+{"slug": "euahig", "key": ["", "para", "2"], "path": "abs:4", "keys": ["grenzuberschreitend transaktio", "transaktio"], "term": "grenzüberschreitende Transaktion", "from": "para:2/abs:8", "kind": "scoped"}
+{"slug": "euahig", "key": ["", "para", "12"], "path": "abs:1", "keys": ["gleichzeitig prufung", "prufung"], "term": "gleichzeitige Prüfung", "from": "para:12/abs:2", "kind": "scoped"}
+{"slug": "euahig", "key": ["", "para", "12a"], "path": "abs:1", "keys": ["gemeinsam prufung", "prufung"], "term": "gemeinsame Prüfung", "from": "para:12a/abs:2", "kind": "scoped"}
+{"slug": "evo_2023", "key": ["", "para", "3"], "path": "abs:2", "keys": ["erheblich ermassigt beforderungsentgelt", "beforderungsentgelt"], "term": "erheblich ermäßigtes Beförderungsentgelt", "from": "para:3/abs:3", "kind": "scoped"}
+{"slug": "evo_2023", "key": ["", "para", "3"], "path": "abs:2", "keys": ["erheblich ermassigt beforderungsentgelt", "beforderungsentgelt"], "term": "erheblich ermäßigtes Beförderungsentgelt", "from": "para:3/abs:4", "kind": "fiction"}
+{"slug": "evzstiftg", "key": ["", "para", "11"], "path": "abs:1/nr:1", "keys": ["kennzeich fur ander haftstatt", "kennzeich"], "term": "Kennzeichen für andere Haftstätten", "from": "para:12/abs:1", "kind": "scoped"}
+{"slug": "evzstiftg", "key": ["", "para", "11"], "path": "", "keys": ["deutsch unternehm", "unternehm"], "term": "deutsche Unternehmen", "from": "para:12/abs:2", "kind": "scoped"}
+{"slug": "evzstiftg", "key": ["", "para", "16"], "path": "", "keys": ["deutsch unternehm", "unternehm"], "term": "deutsche Unternehmen", "from": "para:12/abs:2", "kind": "scoped"}
+{"slug": "ewpg", "key": ["", "para", "13"], "path": "abs:2/nr:1", "keys": ["verfugungsbeschrankung"], "term": "Verfügungsbeschränkung", "from": "para:26", "kind": "scoped"}
+{"slug": "ewpg", "key": ["", "para", "17"], "path": "abs:2/nr:1", "keys": ["verfugungsbeschrankung"], "term": "Verfügungsbeschränkung", "from": "para:26", "kind": "scoped"}
+{"slug": "ezulv_1976", "key": ["", "para", "3"], "path": "abs:4", "keys": ["rufbereitschaft"], "term": "Rufbereitschaft", "from": "para:3/abs:5", "kind": "scoped"}
+{"slug": "ezulv_1976", "key": ["", "para", "17"], "path": "abs:1", "keys": ["korperflussigkeit"], "term": "Körperflüssigkeit", "from": "para:17/abs:1", "kind": "fictionNeg"}
+{"slug": "ezulv_1976", "key": ["", "para", "22a"], "path": "abs:3", "keys": ["zusatzqualifikatio"], "term": "Zusatzqualifikation", "from": "para:22a/abs:3", "kind": "scoped"}
+{"slug": "fahrlg_2018", "key": ["", "para", "2"], "path": "abs:1/nr:4", "keys": ["unzuverlassig"], "term": "Unzuverlässig", "from": "para:2/abs:1", "kind": "scoped"}
+{"slug": "fahrlg_2018", "key": ["", "para", "18"], "path": "abs:1/nr:1", "keys": ["unzuverlassig"], "term": "Unzuverlässig", "from": "para:18/abs:1", "kind": "scoped"}
+{"slug": "fahrlg_2018", "key": ["", "para", "37"], "path": "abs:1/nr:1", "keys": ["unzuverlassig"], "term": "Unzuverlässig", "from": "para:37/abs:1", "kind": "scoped"}
+{"slug": "fahrlg_2018", "key": ["", "para", "37"], "path": "abs:1/nr:5", "keys": ["abdruck des ausbildungspla", "abdruck"], "term": "Abdruck des Ausbildungsplans", "from": "para:40/abs:2", "kind": "scoped"}
+{"slug": "fahrlpr_fv", "key": ["", "para", "4"], "path": "abs:1/nr:1", "keys": ["angehorig"], "term": "Angehörige", "from": "para:4/abs:2", "kind": "scoped"}
+{"slug": "feleg", "key": ["", "para", "10"], "path": "abs:1", "keys": ["bruttoarbeitsentgelt"], "term": "Bruttoarbeitsentgelt", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "fev_2010", "key": ["", "para", "4"], "path": "abs:3", "keys": ["nachwei"], "term": "Nachweis", "from": "para:22a/abs:7", "kind": "fiction"}
+{"slug": "fev_2010", "key": ["", "para", "48a"], "path": "abs:6/nr:2", "keys": ["wirkung"], "term": "Wirkung", "from": "para:48a/abs:6", "kind": "scoped"}
+{"slug": "fev_2010", "key": ["", "para", "55"], "path": "abs:2", "keys": ["hinwei"], "term": "Hinweise", "from": "para:55/abs:2", "kind": "fiction"}
+{"slug": "ffg_2025", "key": ["", "para", "129"], "path": "", "keys": ["kinofilm"], "term": "Kinofilm", "from": "para:126", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "130"], "path": "", "keys": ["kinofilm"], "term": "Kinofilm", "from": "para:126", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "131"], "path": "", "keys": ["kinofilm"], "term": "Kinofilm", "from": "para:126", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "132"], "path": "", "keys": ["kinofilm"], "term": "Kinofilm", "from": "para:126", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "133"], "path": "", "keys": ["kinofilm"], "term": "Kinofilm", "from": "para:126", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "134"], "path": "", "keys": ["kinofilm"], "term": "Kinofilm", "from": "para:126", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "135"], "path": "", "keys": ["kinofilm"], "term": "Kinofilm", "from": "para:126", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "128"], "path": "", "keys": ["nettoumsatz"], "term": "Nettoumsatz", "from": "para:127/abs:1", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "129"], "path": "", "keys": ["nettoumsatz"], "term": "Nettoumsatz", "from": "para:127/abs:1", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "130"], "path": "", "keys": ["nettoumsatz"], "term": "Nettoumsatz", "from": "para:127/abs:1", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "134"], "path": "", "keys": ["nettoumsatz"], "term": "Nettoumsatz", "from": "para:127/abs:1", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "135"], "path": "", "keys": ["nettoumsatz"], "term": "Nettoumsatz", "from": "para:127/abs:1", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "133"], "path": "", "keys": ["nettowerbeumsatz"], "term": "Nettowerbeumsatz", "from": "para:127/abs:2", "kind": "scoped"}
+{"slug": "ffg_2025", "key": ["", "para", "130"], "path": "", "keys": ["anbieter von videoabrufdienst", "anbieter"], "term": "Anbieter von Videoabrufdiensten", "from": "para:131/abs:1", "kind": "fiction"}
+{"slug": "ffg_2025", "key": ["", "para", "148"], "path": "abs:1", "keys": ["dat"], "term": "Daten", "from": "para:148/abs:1", "kind": "scoped"}
+{"slug": "fgo", "key": ["", "para", "48"], "path": "abs:1/nr:2/bst:a", "keys": ["klagebefugt"], "term": "Klagebefugt", "from": "para:48/abs:2", "kind": "scoped"}
+{"slug": "finausglg_2005", "key": ["", "para", "11"], "path": "abs:2", "keys": ["leistungsschwach"], "term": "Leistungsschwach", "from": "para:11/abs:2", "kind": "scoped"}
+{"slug": "finav", "key": ["", "para", "7"], "path": "abs:2", "keys": ["sort"], "term": "Sorten", "from": "para:7/abs:2/nr:2", "kind": "scoped"}
+{"slug": "finberg_ddr", "key": ["", "para", "1"], "path": "abs:1", "keys": ["vorschrift"], "term": "Vorschriften", "from": "para:2", "kind": "scoped"}
+{"slug": "findag", "key": ["", "para", "4"], "path": "abs:1a", "keys": ["missstand"], "term": "Missstand", "from": "para:4/abs:1a", "kind": "scoped"}
+{"slug": "findag", "key": ["", "para", "16j"], "path": "abs:5", "keys": ["wertpapier"], "term": "Wertpapiere", "from": "para:16j/abs:5", "kind": "scoped"}
+{"slug": "findag", "key": ["", "para", "16n"], "path": "abs:3", "keys": ["verhaltnis"], "term": "Verhältnisse", "from": "para:16n/abs:3", "kind": "scoped"}
+{"slug": "findag", "key": ["", "para", "17d"], "path": "abs:1", "keys": ["umlagepflichtig unternehm", "unternehm"], "term": "umlagepflichtige Unternehmen", "from": "para:17d/abs:1", "kind": "scoped"}
+{"slug": "findag", "key": ["", "para", "18a"], "path": "abs:2", "keys": ["ubergehend beschaftigt", "beschaftigt"], "term": "übergehende Beschäftigte", "from": "para:18a/abs:3", "kind": "fiction"}
+{"slug": "findag", "key": ["", "para", "18b"], "path": "abs:1", "keys": ["ubergehend beschaftigt", "beschaftigt"], "term": "übergehende Beschäftigte", "from": "para:18b/abs:2", "kind": "fiction"}
+{"slug": "findag", "key": ["", "para", "16f"], "path": "abs:1", "keys": ["wert"], "term": "Wert", "from": "para:23/abs:3/nr:3", "kind": "fiction"}
+{"slug": "finstabg", "key": ["", "para", "6"], "path": "abs:1", "keys": ["wirtschafts- und handelsdat", "handelsdat"], "term": "Wirtschafts- und Handelsdaten", "from": "para:6/abs:1", "kind": "scoped"}
+{"slug": "finvermv", "key": ["", "para", "17"], "path": "abs:1", "keys": ["zuwendung"], "term": "Zuwendungen", "from": "para:17/abs:2", "kind": "scoped"}
+{"slug": "fmsakostv", "key": ["", "para", "3"], "path": "abs:2", "keys": ["regelung"], "term": "Regelungen", "from": "para:12/abs:2", "kind": "fiction"}
+{"slug": "fmstfg", "key": ["", "para", "3a"], "path": "abs:2c", "keys": ["ubergehend beschaftigt", "beschaftigt"], "term": "übergehende Beschäftigte", "from": "para:3a/abs:2c", "kind": "fiction"}
+{"slug": "fmstfg", "key": ["", "para", "10"], "path": "abs:2c", "keys": ["neuabschlu"], "term": "Neuabschluss", "from": "para:10/abs:2c", "kind": "fiction"}
+{"slug": "fmstfg", "key": ["", "para", "6a"], "path": "abs:1", "keys": ["zweckgesellschaft"], "term": "Zweckgesellschaft", "from": "para:14b/abs:1", "kind": "scoped"}
+{"slug": "fmstfg", "key": ["", "para", "6b"], "path": "abs:2", "keys": ["auskehrung der zweckgesellschaft", "auskehrung"], "term": "Auskehrungen der Zweckgesellschaft", "from": "para:14c/abs:4", "kind": "scoped"}
+{"slug": "frg", "key": ["", "para", "5"], "path": "abs:1", "keys": ["arbeitsunfall"], "term": "Arbeitsunfälle", "from": "para:5/abs:2", "kind": "fictionNeg"}
+{"slug": "frg", "key": ["", "para", "15"], "path": "abs:1", "keys": ["gesetzlich rentenversicherung", "rentenversicherung"], "term": "gesetzliche Rentenversicherung", "from": "para:15/abs:2", "kind": "fiction"}
+{"slug": "fstrg", "key": ["", "para", "8"], "path": "", "keys": ["sondernutzung"], "term": "Sondernutzung", "from": "para:8a/abs:1", "kind": "fiction"}
+{"slug": "fstrg", "key": ["", "para", "17"], "path": "abs:1/nr:2", "keys": ["unselbstandig teil ein ausbaumassnahm", "teil", "unselbstandig teil"], "term": "unselbständiger Teil einer Ausbaumaßnahme", "from": "para:17/abs:1", "kind": "fiction"}
+{"slug": "futtmv_1981", "key": ["", "para", "17"], "path": "abs:4", "keys": ["betrieb"], "term": "Betriebe", "from": "para:17/abs:4", "kind": "scoped"}
+{"slug": "futtmv_1981", "key": ["", "para", "18"], "path": "abs:3", "keys": ["stoff"], "term": "Stoffe", "from": "para:18/abs:3", "kind": "scoped"}
+{"slug": "futtmv_1981", "key": ["", "para", "20"], "path": "", "keys": ["betrieb"], "term": "Betriebe", "from": "para:20", "kind": "scoped"}
+{"slug": "fzv_2023", "key": ["", "para", "3"], "path": "abs:3/nr:2/bst:a", "keys": ["anhanger"], "term": "Anhänger", "from": "para:3/abs:3", "kind": "scoped"}
+{"slug": "fzv_2023", "key": ["", "para", "3"], "path": "abs:3/nr:2/bst:b", "keys": ["anhanger"], "term": "Anhänger", "from": "para:3/abs:3", "kind": "scoped"}
+{"slug": "fzv_2023", "key": ["", "para", "3"], "path": "abs:3/nr:2/bst:c", "keys": ["anhanger"], "term": "Anhänger", "from": "para:3/abs:3", "kind": "scoped"}
+{"slug": "fzv_2023", "key": ["", "para", "12"], "path": "abs:4", "keys": ["ungestempelt kennzeich", "kennzeich"], "term": "ungestempeltes Kennzeichen", "from": "para:21/abs:3", "kind": "fiction"}
+{"slug": "fzv_2023", "key": ["", "para", "69"], "path": "abs:2", "keys": ["hinwei"], "term": "Hinweis", "from": "para:69/abs:2", "kind": "fiction"}
+{"slug": "fzv_2023", "key": ["", "para", "15"], "path": "abs:5", "keys": ["ortlich zustandig behord", "behord"], "term": "Örtlich zuständige Behörde", "from": "para:75/abs:3", "kind": "scoped"}
+{"slug": "fzv_2023", "key": ["", "para", "51"], "path": "abs:4", "keys": ["ortlich zustandig behord", "behord"], "term": "Örtlich zuständige Behörde", "from": "para:75/abs:3", "kind": "scoped"}
+{"slug": "fzv_2023", "key": ["", "anlage", "5"], "path": "", "keys": ["unzuverlassig"], "term": "Unzuverlässig", "from": "anlage:5/nr:1/bst:f", "kind": "scoped"}
+{"slug": "g_kgrkabotagev_2012", "key": ["", "para", "13"], "path": "nr:3/bst:a", "keys": ["nachstgelegen geeignet bahnhof", "bahnhof"], "term": "nächstgelegene geeignete Bahnhof", "from": "para:14/abs:1", "kind": "scoped"}
+{"slug": "gapdzv", "key": ["", "para", "3"], "path": "abs:1/nr:3", "keys": ["erhaltung ein landwirtschaftlich flach", "erhaltung"], "term": "Erhaltung einer landwirtschaftlichen Fläche", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "gapdzv", "key": ["", "para", "12"], "path": "abs:4/nr:6", "keys": ["agri-photovoltaik-anlag", "anlag"], "term": "Agri-Photovoltaik-Anlage", "from": "para:12/abs:5", "kind": "scoped"}
+{"slug": "gapfinischg", "key": ["", "para", "2"], "path": "abs:1", "keys": ["vorschrift"], "term": "Vorschriften", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "gapkondg", "key": ["", "para", "4"], "path": "abs:1", "keys": ["regio"], "term": "Region", "from": "para:4/abs:2", "kind": "scoped"}
+{"slug": "gaufzv_2017", "key": ["", "para", "1"], "path": "abs:3", "keys": ["vergleichsdat"], "term": "Vergleichsdaten", "from": "para:1/abs:3", "kind": "gehoeren"}
+{"slug": "gaufzv_2017", "key": ["", "para", "6"], "path": "abs:1", "keys": ["kleiner unternehm", "unternehm"], "term": "kleinere Unternehmen", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "gbo", "key": ["", "para", "2"], "path": "", "keys": ["amtlich verzeichnis der grundstuck", "verzeichnis", "amtlich verzeichnis"], "term": "amtliches Verzeichnis der Grundstücke", "from": "para:150/abs:1/nr:2", "kind": "scoped"}
+{"slug": "gefstoffv_2010", "key": ["", "para", "12"], "path": "abs:4", "keys": ["organisch peroxid", "peroxid"], "term": "organische Peroxide", "from": "para:2/abs:4", "kind": "scoped"}
+{"slug": "gefstoffv_2010", "key": ["", "para", "5a"], "path": "abs:1", "keys": ["gefahrstoff"], "term": "Gefahrstoffe", "from": "para:5a/abs:1", "kind": "scoped"}
+{"slug": "geg", "key": ["", "para", "3"], "path": "abs:1/nr:4a", "keys": ["biomas"], "term": "Biomasse", "from": "para:3/abs:3", "kind": "scoped"}
+{"slug": "geg", "key": ["", "para", "3"], "path": "abs:2/nr:5", "keys": ["biomas"], "term": "Biomasse", "from": "para:3/abs:4", "kind": "scoped"}
+{"slug": "geng", "key": ["", "para", "25a"], "path": "abs:1", "keys": ["geschaftsbrief"], "term": "Geschäftsbriefe", "from": "para:25a/abs:3", "kind": "fiction"}
+{"slug": "geng", "key": ["", "para", "94"], "path": "", "keys": ["wesentlich"], "term": "wesentlich", "from": "para:95/abs:1", "kind": "fiction"}
+{"slug": "gewstg", "key": ["", "para", "8"], "path": "", "keys": ["dauernd last", "last"], "term": "dauernde Last", "from": "para:8/nr:1/bst:b", "kind": "fictionNeg"}
+{"slug": "gflfleischv", "key": ["", "para", "2"], "path": "abs:1", "keys": ["direkt abgab klein meng geflugelfleisch", "geflugelfleisch", "klein meng geflugelfleisch"], "term": "direkte Abgabe kleiner Mengen Geflügelfleischs", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "glash_ttev", "key": ["", "para", "5"], "path": "nr:2", "keys": ["wesentlich herstellungsstuf", "herstellungsstuf"], "term": "wesentliche Herstellungsstufen", "from": "para:4/abs:1", "kind": "scoped"}
+{"slug": "gmbhg", "key": ["", "para", "35a"], "path": "abs:1", "keys": ["geschaftsbrief"], "term": "Geschäftsbriefe", "from": "para:35a/abs:3", "kind": "fiction"}
+{"slug": "gnotkg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["angelegenheit"], "term": "Angelegenheiten", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "goz_1987", "key": ["", "anlage", "1"], "path": "", "keys": ["massnahm"], "term": "Maßnahmen", "from": "anlage:1", "kind": "scoped"}
+{"slug": "grfdv", "key": ["", "para", "1"], "path": "abs:1/nr:1", "keys": ["personali"], "term": "Personalien", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "grfdv", "key": ["", "para", "1"], "path": "abs:1/nr:3", "keys": ["zusatzlich personeninformatio", "personeninformatio"], "term": "zusätzliche Personeninformationen", "from": "para:1/abs:4", "kind": "scoped"}
+{"slug": "gsg", "key": ["", "art", "23"], "path": "abs:1", "keys": ["verwaltungsausgab"], "term": "Verwaltungsausgaben", "from": "art:23/abs:4", "kind": "scoped"}
+{"slug": "gsg", "key": ["", "art", "23"], "path": "abs:2", "keys": ["verwaltungsausgab"], "term": "Verwaltungsausgaben", "from": "art:23/abs:4", "kind": "scoped"}
+{"slug": "gsgv_9", "key": ["", "para", "1"], "path": "abs:1/nr:1", "keys": ["masch"], "term": "Maschine", "from": "para:2/nr:2", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "20"], "path": "abs:3", "keys": ["unbillig behinderung", "behinderung"], "term": "unbillige Behinderung", "from": "para:20/abs:3", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "20"], "path": "abs:3", "keys": ["einstandsprei"], "term": "Einstandspreis", "from": "para:20/abs:3", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "20"], "path": "abs:3", "keys": ["unbillig behinderung", "behinderung"], "term": "unbillige Behinderung", "from": "para:20/abs:3a", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "33g"], "path": "", "keys": ["wettbewerbsbehord"], "term": "Wettbewerbsbehörden", "from": "para:89e/abs:1", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "89b"], "path": "", "keys": ["wettbewerbsbehord"], "term": "Wettbewerbsbehörden", "from": "para:89e/abs:1", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "89c"], "path": "", "keys": ["wettbewerbsbehord"], "term": "Wettbewerbsbehörden", "from": "para:89e/abs:1", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "89d"], "path": "", "keys": ["wettbewerbsbehord"], "term": "Wettbewerbsbehörden", "from": "para:89e/abs:1", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "97a"], "path": "abs:3/nr:2", "keys": ["verkehrsinfrastruktur"], "term": "Verkehrsinfrastruktur", "from": "para:97a/abs:4", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "100"], "path": "abs:1/nr:2/bst:a", "keys": ["besonder oder ausschliesslich recht", "recht", "oder ausschliesslich recht"], "term": "Besondere oder ausschließliche Rechte", "from": "para:100/abs:2", "kind": "scoped"}
+{"slug": "gwb", "key": ["", "para", "138"], "path": "abs:1", "keys": ["verbunden unternehm", "unternehm"], "term": "verbundenes Unternehmen", "from": "para:138/abs:2", "kind": "scoped"}
+{"slug": "gwg_2017", "key": ["", "para", "8"], "path": "abs:2", "keys": ["aufzeichnung"], "term": "Aufzeichnung", "from": "para:8/abs:2", "kind": "fiction"}
+{"slug": "gwg_2017", "key": ["", "para", "56"], "path": "abs:3/nr:2", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:56/abs:4", "kind": "scoped"}
+{"slug": "h_feo", "key": ["", "para", "13"], "path": "abs:1", "keys": ["verausserung"], "term": "Veräußerung", "from": "para:13/abs:1", "kind": "fictionNeg"}
+{"slug": "h_rtev", "key": ["", "para", "6"], "path": "abs:1", "keys": ["internat"], "term": "Internat", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "hdldlstatg", "key": ["", "para", "11"], "path": "abs:3", "keys": ["existenzgrunder und existenzgrunder", "existenzgrunder"], "term": "Existenzgründer und Existenzgründerinnen", "from": "para:11/abs:4", "kind": "scoped"}
+{"slug": "hdlklg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["erzeugnis"], "term": "Erzeugnisse", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "heilmwerbg", "key": ["", "para", "1"], "path": "abs:1/nr:2", "keys": ["gegenstand"], "term": "Gegenstände", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "heilvfv_2020", "key": ["", "para", "12"], "path": "abs:3/nr:4", "keys": ["angehorig"], "term": "Angehörige", "from": "para:12/abs:3", "kind": "scoped"}
+{"slug": "heilvfv_2020", "key": ["", "para", "18"], "path": "abs:1", "keys": ["entstand"], "term": "Entstanden", "from": "para:18/abs:1", "kind": "scoped"}
+{"slug": "heimmitwirkungsv", "key": ["", "para", "31"], "path": "abs:1", "keys": ["finanzierungsbeitrag"], "term": "Finanzierungsbeiträge", "from": "para:31/abs:2", "kind": "scoped"}
+{"slug": "heimsicherungsv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["leistung"], "term": "Leistungen", "from": "para:1/abs:2", "kind": "fiction"}
+{"slug": "heimsicherungsv", "key": ["", "para", "16"], "path": "abs:1", "keys": ["geeignet prufer", "prufer"], "term": "geeignete Prüfer", "from": "para:18/abs:1", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "37a"], "path": "abs:1", "keys": ["geschaftsbrief"], "term": "Geschäftsbriefe", "from": "para:37a/abs:3", "kind": "fiction"}
+{"slug": "hgb", "key": ["", "para", "289b"], "path": "abs:1", "keys": ["kapitalgesellschaft"], "term": "Kapitalgesellschaft", "from": "para:289b/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "289b"], "path": "abs:1", "keys": ["kapitalgesellschaft"], "term": "Kapitalgesellschaft", "from": "para:289b/abs:3", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "315b"], "path": "abs:1", "keys": ["mutterunternehm"], "term": "Mutterunternehmen", "from": "para:315b/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "315b"], "path": "abs:1", "keys": ["mutterunternehm"], "term": "Mutterunternehmen", "from": "para:315b/abs:3", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "334"], "path": "abs:2", "keys": ["abschlu"], "term": "Abschluss", "from": "para:334/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "334"], "path": "abs:2", "keys": ["abschlu"], "term": "Abschluss", "from": "para:334/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "334"], "path": "abs:3a/nr:2", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:334/abs:3b", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "335"], "path": "abs:1a/nr:2", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:335/abs:1b", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "340n"], "path": "abs:2", "keys": ["abschlu"], "term": "Abschluss", "from": "para:340n/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "340n"], "path": "abs:2", "keys": ["abschlu"], "term": "Abschluss", "from": "para:340n/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "340n"], "path": "abs:2", "keys": ["institut"], "term": "Institut", "from": "para:340n/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "340n"], "path": "abs:2", "keys": ["institut"], "term": "Institut", "from": "para:340n/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "340n"], "path": "abs:3a/nr:2", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:340n/abs:3b", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "341"], "path": "abs:1", "keys": ["versicherungsunternehm"], "term": "Versicherungsunternehmen", "from": "para:341/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "341n"], "path": "abs:2", "keys": ["abschlu"], "term": "Abschluss", "from": "para:341n/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "341n"], "path": "abs:2", "keys": ["abschlu"], "term": "Abschluss", "from": "para:341n/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "341n"], "path": "abs:3a/nr:2", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:341n/abs:3b", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "539"], "path": "abs:1", "keys": ["beforderung"], "term": "Beförderung", "from": "para:539/abs:4", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "574"], "path": "abs:1", "keys": ["schiff"], "term": "Schiff", "from": "para:574/abs:2", "kind": "fiction"}
+{"slug": "hgb", "key": ["", "para", "574"], "path": "abs:1", "keys": ["vermogensgegenstand"], "term": "Vermögensgegenstand", "from": "para:574/abs:2", "kind": "scoped"}
+{"slug": "hgb", "key": ["", "para", "578"], "path": "abs:2", "keys": ["unkost"], "term": "Unkosten", "from": "para:578/abs:2", "kind": "scoped"}
+{"slug": "hgbeg", "key": ["", "art", "57"], "path": "nr:2", "keys": ["drittstaat"], "term": "Drittstaat", "from": "art:57", "kind": "scoped"}
+{"slug": "hhg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["gewahrsam"], "term": "Gewahrsam", "from": "para:1/abs:5", "kind": "scoped"}
+{"slug": "hoheseeeinbrg", "key": ["", "para", "3"], "path": "abs:5", "keys": ["eingreif"], "term": "Eingreifen", "from": "para:3/abs:5", "kind": "scoped"}
+{"slug": "hopfv_2023", "key": ["", "para", "8"], "path": "abs:1", "keys": ["erforderlich unterlag", "unterlag"], "term": "erforderliche Unterlagen", "from": "para:8/abs:1", "kind": "scoped"}
+{"slug": "hwo", "key": ["", "para", "2"], "path": "nr:2", "keys": ["handwerklich nebenbetrieb", "nebenbetrieb"], "term": "handwerklicher Nebenbetrieb", "from": "para:3/abs:1", "kind": "scoped"}
+{"slug": "hwo", "key": ["", "para", "2"], "path": "nr:3", "keys": ["handwerklich nebenbetrieb", "nebenbetrieb"], "term": "handwerklicher Nebenbetrieb", "from": "para:3/abs:1", "kind": "scoped"}
+{"slug": "ifsg", "key": ["", "para", "5"], "path": "abs:1", "keys": ["feststellung"], "term": "Feststellung", "from": "para:5/abs:1", "kind": "fiction"}
+{"slug": "ifsg", "key": ["", "para", "14a"], "path": "abs:1", "keys": ["anwender"], "term": "Anwender", "from": "para:14a/abs:1", "kind": "scoped"}
+{"slug": "ifsg", "key": ["", "para", "42"], "path": "abs:1", "keys": ["lebensmittel"], "term": "Lebensmittel", "from": "para:42/abs:2", "kind": "scoped"}
+{"slug": "immowertv_2022", "key": ["", "para", "5"], "path": "abs:2", "keys": ["beitrag"], "term": "Beiträge", "from": "para:5/abs:2", "kind": "fiction"}
+{"slug": "immowertv_2022", "key": ["", "para", "12"], "path": "abs:2", "keys": ["geeignet"], "term": "Geeignet", "from": "para:12/abs:3", "kind": "scoped"}
+{"slug": "inso", "key": ["", "para", "3e"], "path": "abs:1", "keys": ["unternehmensgrupp"], "term": "Unternehmensgruppe", "from": "para:3e/abs:2", "kind": "fiction"}
+{"slug": "inso", "key": ["", "para", "104"], "path": "abs:1/nr:2", "keys": ["finanzinstrument"], "term": "Finanzinstrumente", "from": "para:104/abs:1", "kind": "scoped"}
+{"slug": "inso", "key": ["", "para", "104"], "path": "abs:1/nr:4", "keys": ["finanzinstrument"], "term": "Finanzinstrumente", "from": "para:104/abs:1", "kind": "scoped"}
+{"slug": "inso", "key": ["", "para", "110"], "path": "abs:1", "keys": ["verfugung"], "term": "Verfügung", "from": "para:110/abs:2", "kind": "scoped"}
+{"slug": "inso", "key": ["", "para", "209"], "path": "abs:1/nr:2", "keys": ["masseverbindlichkeit"], "term": "Masseverbindlichkeiten", "from": "para:209/abs:2", "kind": "fiction"}
+{"slug": "invekosv_2015", "key": ["", "para", "11a"], "path": "abs:3", "keys": ["rechtfertigend grund", "grund"], "term": "rechtfertigende Gründe", "from": "para:11a/abs:4", "kind": "scoped"}
+{"slug": "invstg_2018", "key": ["", "para", "1"], "path": "abs:3/nr:2", "keys": ["personengesellschaft"], "term": "Personengesellschaft", "from": "para:1/abs:3", "kind": "fictionNeg"}
+{"slug": "invstg_2018", "key": ["", "para", "56"], "path": "abs:6", "keys": ["anteil"], "term": "Anteile", "from": "para:56/abs:6", "kind": "scoped"}
+{"slug": "invstg_2018", "key": ["", "para", "56"], "path": "abs:6", "keys": ["anteil"], "term": "Anteile", "from": "para:56/abs:6", "kind": "scoped"}
+{"slug": "invstg_2018", "key": ["", "para", "56"], "path": "abs:6", "keys": ["anteil"], "term": "Anteile", "from": "para:56/abs:6", "kind": "scoped"}
+{"slug": "invstg_2018", "key": ["", "para", "56"], "path": "abs:6", "keys": ["anteil"], "term": "Anteile", "from": "para:56/abs:6", "kind": "scoped"}
+{"slug": "invstg_2018", "key": ["", "para", "56"], "path": "abs:6", "keys": ["anteil"], "term": "Anteile", "from": "para:56/abs:6", "kind": "scoped"}
+{"slug": "invzulg_2007", "key": ["", "para", "2"], "path": "abs:1/nr:2/bst:c", "keys": ["privatnutzung"], "term": "Privatnutzung", "from": "para:2/abs:1", "kind": "fiction"}
+{"slug": "invzulg_2010", "key": ["", "para", "2"], "path": "abs:1/nr:2/bst:c", "keys": ["privatnutzung"], "term": "Privatnutzung", "from": "para:2/abs:1", "kind": "fiction"}
+{"slug": "irg", "key": ["", "para", "59"], "path": "abs:1", "keys": ["rechtshilf"], "term": "Rechtshilfe", "from": "para:59/abs:2", "kind": "scoped"}
+{"slug": "irg", "key": ["", "para", "74"], "path": "abs:1", "keys": ["ersuch"], "term": "Ersuchen", "from": "para:74/abs:4", "kind": "fiction"}
+{"slug": "irg", "key": ["", "para", "74"], "path": "abs:2", "keys": ["ersuch"], "term": "Ersuchen", "from": "para:74/abs:4", "kind": "fiction"}
+{"slug": "irg", "key": ["", "para", "87"], "path": "abs:2", "keys": ["geldsanktio"], "term": "Geldsanktion", "from": "para:87/abs:3", "kind": "scoped"}
+{"slug": "istghg", "key": ["", "para", "47"], "path": "abs:1", "keys": ["rechtshilf"], "term": "Rechtshilfe", "from": "para:47/abs:2", "kind": "scoped"}
+{"slug": "kaeano", "key": ["", "para", "5"], "path": "abs:2", "keys": ["eigenkapital"], "term": "Eigenkapital", "from": "para:5/abs:3", "kind": "fiction"}
+{"slug": "kagb", "key": ["", "para", "1"], "path": "abs:19", "keys": ["grundstucksgleich recht", "recht"], "term": "grundstücksgleiche Rechte", "from": "para:1/abs:19/nr:21", "kind": "fiction"}
+{"slug": "kagb", "key": ["", "para", "30a"], "path": "", "keys": ["liquiditatsmanagementinstrument"], "term": "Liquiditätsmanagementinstrumente", "from": "para:1/abs:19/nr:25a", "kind": "scoped"}
+{"slug": "kagb", "key": ["", "para", "1"], "path": "abs:19/nr:33", "keys": ["semiprofessionell anleger", "anleger"], "term": "semiprofessioneller Anleger", "from": "para:1/abs:6/nr:2", "kind": "fiction"}
+{"slug": "kagb", "key": ["", "para", "21"], "path": "abs:2", "keys": ["vollstandig"], "term": "vollständig", "from": "para:21/abs:2", "kind": "fiction"}
+{"slug": "kagb", "key": ["", "para", "34"], "path": "abs:5/nr:3", "keys": ["unmittelbar beteiligung", "beteiligung"], "term": "unmittelbare Beteiligung", "from": "para:34/abs:5", "kind": "fiction"}
+{"slug": "kagb", "key": ["", "para", "222"], "path": "abs:1", "keys": ["reguliert mikrofinanzinstitut", "mikrofinanzinstitut"], "term": "regulierte Mikrofinanzinstitute", "from": "para:222/abs:1", "kind": "scoped"}
+{"slug": "kagb", "key": ["", "para", "243"], "path": "abs:1", "keys": ["immobili"], "term": "Immobilie", "from": "para:243/abs:2", "kind": "fiction"}
+{"slug": "kagb", "key": ["", "para", "98"], "path": "abs:2", "keys": ["aussergewohnlich umstand", "umstand"], "term": "außergewöhnliche Umstände", "from": "para:258/abs:1", "kind": "scoped"}
+{"slug": "kagb", "key": ["", "para", "261"], "path": "abs:1/nr:1", "keys": ["sachwert"], "term": "Sachwerte", "from": "para:261/abs:2", "kind": "scoped"}
+{"slug": "kagb", "key": ["", "para", "340"], "path": "abs:7", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:340/abs:8", "kind": "scoped"}
+{"slug": "kagb", "key": ["", "para", "343"], "path": "abs:3", "keys": ["neu aif", "aif"], "term": "neuer AIF", "from": "para:343/abs:3", "kind": "fiction"}
+{"slug": "kapresv", "key": ["", "para", "9"], "path": "abs:3", "keys": ["vergutung"], "term": "Vergütung", "from": "para:9/abs:3", "kind": "scoped"}
+{"slug": "kapresv", "key": ["", "para", "17"], "path": "abs:4/nr:3", "keys": ["dritt"], "term": "Dritte", "from": "para:17/abs:4", "kind": "scoped"}
+{"slug": "kapresv", "key": ["", "para", "25"], "path": "abs:1", "keys": ["strombor"], "term": "Strombörse", "from": "para:25/abs:1", "kind": "scoped"}
+{"slug": "kassensichv", "key": ["", "para", "11"], "path": "abs:3", "keys": ["schutzprofil"], "term": "Schutzprofile", "from": "para:11/abs:3", "kind": "scoped"}
+{"slug": "kgsg", "key": ["", "para", "42"], "path": "abs:3/nr:1", "keys": ["archaologisch kulturgut", "kulturgut"], "term": "archäologisches Kulturgut", "from": "para:42/abs:3", "kind": "fictionNeg"}
+{"slug": "khg", "key": ["", "para", "26e"], "path": "abs:2", "keys": ["pflegefachkraft"], "term": "Pflegefachkräfte", "from": "para:26e/abs:3", "kind": "scoped"}
+{"slug": "khg", "key": ["", "para", "26e"], "path": "abs:2", "keys": ["intensivpflegefachkraft"], "term": "Intensivpflegefachkräfte", "from": "para:26e/abs:3", "kind": "scoped"}
+{"slug": "klfzkv-binsch", "key": ["", "para", "8"], "path": "abs:2", "keys": ["auswei"], "term": "Ausweis", "from": "para:8/abs:3", "kind": "fiction"}
+{"slug": "klimabergv", "key": ["", "para", "13"], "path": "abs:1/nr:1", "keys": ["nachwei"], "term": "Nachweise", "from": "para:13/abs:3", "kind": "fiction"}
+{"slug": "kostrukstatg", "key": ["", "para", "5"], "path": "abs:3", "keys": ["existenzgrunder und existenzgrunder", "existenzgrunder"], "term": "Existenzgründer und Existenzgründerinnen", "from": "para:5/abs:4", "kind": "scoped"}
+{"slug": "koverstv", "key": ["", "para", "1"], "path": "", "keys": ["aufwendung"], "term": "Aufwendungen", "from": "para:3/abs:1", "kind": "scoped"}
+{"slug": "kraftstg", "key": ["", "para", "12a"], "path": "abs:1/nr:1", "keys": ["steuererklarung"], "term": "Steuererklärung", "from": "para:12a/abs:2", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["finanzinstrument"], "term": "Finanzinstrumente", "from": "para:1/abs:11", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "1"], "path": "abs:2", "keys": ["finanzinstrument"], "term": "Finanzinstrumente", "from": "para:1/abs:11", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "1"], "path": "abs:3", "keys": ["finanzinstrument"], "term": "Finanzinstrumente", "from": "para:1/abs:11", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "24b"], "path": "", "keys": ["system"], "term": "System", "from": "para:1/abs:16", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "1"], "path": "abs:29/nr:3/bst:a", "keys": ["spareinlag"], "term": "Spareinlagen", "from": "para:1/abs:29", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "2"], "path": "abs:6", "keys": ["institut"], "term": "Institut", "from": "para:2/abs:6/nr:18", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "15"], "path": "abs:1/nr:10", "keys": ["beteiligung"], "term": "Beteiligung", "from": "para:15/abs:1", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "15"], "path": "abs:1/nr:11", "keys": ["beteiligung"], "term": "Beteiligung", "from": "para:15/abs:1", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "14"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:19/abs:1", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "19"], "path": "abs:1", "keys": ["bilanzaktiva"], "term": "Bilanzaktiva", "from": "para:19/abs:1", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "15"], "path": "", "keys": ["aufsichtsorga"], "term": "Aufsichtsorgan", "from": "para:19/abs:4", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "17"], "path": "", "keys": ["aufsichtsorga"], "term": "Aufsichtsorgan", "from": "para:19/abs:4", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "14"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:20", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "15"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:1", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "16"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:1", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "17"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:1", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "18"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:1", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "15"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:2", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "16"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:2", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "17"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:2", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "18"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:2", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "18"], "path": "", "keys": ["kredit"], "term": "Kredite", "from": "para:21/abs:4", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "25a"], "path": "abs:3", "keys": ["grupp"], "term": "Gruppe", "from": "para:25a/abs:3", "kind": "gehoeren"}
+{"slug": "kredwg", "key": ["", "para", "46d"], "path": "abs:1", "keys": ["sanierungsmassnahm"], "term": "Sanierungsmaßnahmen", "from": "para:46d/abs:3", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "46d"], "path": "abs:2", "keys": ["sanierungsmassnahm"], "term": "Sanierungsmaßnahmen", "from": "para:46d/abs:3", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "51a"], "path": "abs:6", "keys": ["abzugspositio"], "term": "Abzugspositionen", "from": "para:51a/abs:6", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "51a"], "path": "abs:6", "keys": ["rucklag"], "term": "Rücklagen", "from": "para:51a/abs:7", "kind": "fiction"}
+{"slug": "kredwg", "key": ["", "para", "56"], "path": "abs:6a", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:56/abs:6e", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "56"], "path": "abs:6b/nr:2", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:56/abs:6e", "kind": "scoped"}
+{"slug": "kredwg", "key": ["", "para", "56"], "path": "abs:6c", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:56/abs:6e", "kind": "scoped"}
+{"slug": "krwaffkontrg", "key": ["", "para", "17"], "path": "abs:1", "keys": ["atomwaff"], "term": "Atomwaffen", "from": "para:17/abs:2", "kind": "scoped"}
+{"slug": "krwg", "key": ["", "para", "3"], "path": "abs:25a", "keys": ["abfall"], "term": "Abfälle", "from": "para:3/abs:25a", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "5"], "path": "abs:1", "keys": ["investierend mitglieder", "mitglieder"], "term": "investierende Mitglieder", "from": "para:5/abs:1/nr:10", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "8"], "path": "abs:3", "keys": ["rechtsfolg ein verdeckt gewinnausschuttung", "rechtsfolg"], "term": "Rechtsfolgen einer verdeckten Gewinnausschüttung", "from": "para:8/abs:7", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "8b"], "path": "abs:1", "keys": ["bezug"], "term": "Bezüge", "from": "para:8b/abs:1", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "8b"], "path": "abs:10", "keys": ["anteil"], "term": "Anteil", "from": "para:8b/abs:10", "kind": "fiction"}
+{"slug": "kstg_1977", "key": ["", "para", "8b"], "path": "abs:2", "keys": ["verausserungsgew"], "term": "Veräußerungsgewinn", "from": "para:8b/abs:2", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "8b"], "path": "abs:3", "keys": ["gewinnminderung"], "term": "Gewinnminderungen", "from": "para:8b/abs:3", "kind": "gehoeren"}
+{"slug": "kstg_1977", "key": ["", "para", "8b"], "path": "abs:1", "keys": ["bezug"], "term": "Bezüge", "from": "para:8b/abs:4", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "8c"], "path": "abs:1", "keys": ["still reserv", "reserv"], "term": "stille Reserven", "from": "para:8c/abs:1", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "14"], "path": "abs:4", "keys": ["minder- oder mehrabfuhrung", "mehrabfuhrung"], "term": "Minder- oder Mehrabführungen", "from": "para:14/abs:4", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "14"], "path": "abs:4", "keys": ["minder- oder mehrabfuhrung", "mehrabfuhrung"], "term": "Minder- oder Mehrabführungen", "from": "para:14/abs:4", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "22"], "path": "abs:1", "keys": ["uberschu"], "term": "Überschuss", "from": "para:22/abs:1", "kind": "scoped"}
+{"slug": "kstg_1977", "key": ["", "para", "36"], "path": "abs:7", "keys": ["positiv endbetrag", "endbetrag"], "term": "positiver Endbetrag", "from": "para:38/abs:1", "kind": "scoped"}
+{"slug": "ksvg", "key": ["", "para", "25"], "path": "abs:1", "keys": ["entgelt"], "term": "Entgelt", "from": "para:25/abs:3", "kind": "scoped"}
+{"slug": "ksvg", "key": ["", "para", "25"], "path": "abs:1", "keys": ["entgelt"], "term": "Entgelt", "from": "para:25/abs:4", "kind": "fiction"}
+{"slug": "kvbg", "key": ["", "para", "18"], "path": "abs:4", "keys": ["erforderlich"], "term": "Erforderlich", "from": "para:18/abs:4", "kind": "scoped"}
+{"slug": "kvlg_1989", "key": ["", "para", "2"], "path": "abs:1/nr:7", "keys": ["absicherung"], "term": "Absicherung", "from": "para:2/abs:6a", "kind": "fictionNeg"}
+{"slug": "kwkg_2016", "key": ["", "para", "7c"], "path": "abs:1", "keys": ["ersatz"], "term": "Ersatz", "from": "para:7c/abs:1", "kind": "scoped"}
+{"slug": "lag", "key": ["", "para", "11"], "path": "abs:1", "keys": ["bestimmend wohnsitz", "wohnsitz"], "term": "bestimmender Wohnsitz", "from": "para:11/abs:1", "kind": "fiction"}
+{"slug": "lag", "key": ["", "para", "12"], "path": "abs:2", "keys": ["vertreibungsgebiet"], "term": "Vertreibungsgebiet", "from": "para:12/abs:2", "kind": "scoped"}
+{"slug": "lag", "key": ["", "para", "13"], "path": "abs:1", "keys": ["kriegshandlung"], "term": "Kriegshandlungen", "from": "para:13/abs:2", "kind": "scoped"}
+{"slug": "lag", "key": ["", "para", "15"], "path": "abs:1", "keys": ["sparanlag"], "term": "Sparanlagen", "from": "para:15/abs:2", "kind": "scoped"}
+{"slug": "lag", "key": ["", "para", "230a"], "path": "abs:1/nr:1", "keys": ["deutsch staatsangehorig", "staatsangehorig"], "term": "deutsche Staatsangehörige", "from": "para:230a/abs:2", "kind": "fictionNeg"}
+{"slug": "lag", "key": ["", "para", "239"], "path": "abs:1", "keys": ["einkunft"], "term": "Einkünfte", "from": "para:239/abs:2", "kind": "fiction"}
+{"slug": "lag", "key": ["", "para", "317"], "path": "abs:1", "keys": ["behord"], "term": "Behörden", "from": "para:317/abs:1", "kind": "fiction"}
+{"slug": "larbwov", "key": ["", "para", "1"], "path": "", "keys": ["aufwendung"], "term": "Aufwendungen", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "lbg", "key": ["", "para", "4"], "path": "abs:1", "keys": ["vorkehrung"], "term": "Vorkehrungen", "from": "para:4/abs:2", "kind": "scoped"}
+{"slug": "lfgb", "key": ["", "para", "38a"], "path": "abs:1", "keys": ["dat"], "term": "Daten", "from": "para:38a/abs:2", "kind": "scoped"}
+{"slug": "lkw_berlstvausnv", "key": ["", "para", "6"], "path": "abs:2", "keys": ["umschlaggerat"], "term": "Umschlaggeräte", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "luftbodv_1_2008", "key": ["", "para", "9"], "path": "abs:1", "keys": ["dienstzeit"], "term": "Dienstzeiten", "from": "para:9/abs:7", "kind": "fictionNeg"}
+{"slug": "luftbodv_1_2008", "key": ["", "para", "9"], "path": "abs:2", "keys": ["dienstzeit"], "term": "Dienstzeiten", "from": "para:9/abs:7", "kind": "fictionNeg"}
+{"slug": "luftbodv_1_2008", "key": ["", "para", "9"], "path": "abs:3", "keys": ["dienstzeit"], "term": "Dienstzeiten", "from": "para:9/abs:7", "kind": "fictionNeg"}
+{"slug": "luftbodv_1_2008", "key": ["", "para", "9"], "path": "abs:4", "keys": ["dienstzeit"], "term": "Dienstzeiten", "from": "para:9/abs:7", "kind": "fictionNeg"}
+{"slug": "luftbodv_1_2008", "key": ["", "para", "9"], "path": "abs:5", "keys": ["dienstzeit"], "term": "Dienstzeiten", "from": "para:9/abs:7", "kind": "fictionNeg"}
+{"slug": "luftbodv_1_2008", "key": ["", "para", "9"], "path": "abs:6", "keys": ["dienstzeit"], "term": "Dienstzeiten", "from": "para:9/abs:7", "kind": "fictionNeg"}
+{"slug": "luftvstg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rechtsvorgang"], "term": "Rechtsvorgang", "from": "para:1/abs:2", "kind": "fiction"}
+{"slug": "marbv", "key": ["", "para", "3"], "path": "", "keys": ["mehrarbeitsstund"], "term": "Mehrarbeitsstunde", "from": "para:5/abs:1", "kind": "fiction"}
+{"slug": "marbv", "key": ["", "para", "4"], "path": "abs:1", "keys": ["mehrarbeitsstund"], "term": "Mehrarbeitsstunde", "from": "para:5/abs:1", "kind": "fiction"}
+{"slug": "marbv", "key": ["", "para", "4"], "path": "abs:2", "keys": ["mehrarbeitsstund"], "term": "Mehrarbeitsstunde", "from": "para:5/abs:1", "kind": "fiction"}
+{"slug": "marbv", "key": ["", "para", "4a"], "path": "", "keys": ["mehrarbeitsstund"], "term": "Mehrarbeitsstunde", "from": "para:5/abs:1", "kind": "fiction"}
+{"slug": "markeng", "key": ["", "para", "26"], "path": "", "keys": ["benutzung"], "term": "Benutzung", "from": "para:100", "kind": "fiction"}
+{"slug": "markeng", "key": ["", "para", "26"], "path": "", "keys": ["benutzung"], "term": "Benutzung", "from": "para:106b/abs:2", "kind": "fiction"}
+{"slug": "messeg", "key": ["", "para", "6"], "path": "abs:2", "keys": ["wesentlich anforderung", "anforderung"], "term": "wesentliche Anforderungen", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "mietrverbg", "key": ["Art 6", "para", "1"], "path": "abs:1", "keys": ["aufgab des wohnzweck", "aufgab"], "term": "Aufgabe des Wohnzweckes", "from": "Art 6|para:1/abs:1", "kind": "fiction"}
+{"slug": "milchpqv", "key": ["", "para", "29"], "path": "abs:2", "keys": ["flussigkeit"], "term": "Flüssigkeit", "from": "para:29/abs:2", "kind": "scoped"}
+{"slug": "milchquotv", "key": ["", "para", "16"], "path": "abs:3", "keys": ["einheitlich dat", "dat"], "term": "einheitlichen Daten", "from": "para:16/abs:3", "kind": "scoped"}
+{"slug": "milchquotv", "key": ["", "para", "22"], "path": "abs:4", "keys": ["nutzung"], "term": "Nutzung", "from": "para:22/abs:7", "kind": "scoped"}
+{"slug": "milchquotv", "key": ["", "para", "57"], "path": "abs:6", "keys": ["vormalig beschrankung", "beschrankung"], "term": "vormalige Beschränkungen", "from": "para:57/abs:7", "kind": "scoped"}
+{"slug": "miloaufzv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["eigenverantwortlich einteilung der arbeitszeit", "einteilung", "eigenverantwortlich einteilung"], "term": "eigenverantwortliche Einteilung der Arbeitszeit", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "min_lbewv_1988", "key": ["", "para", "7"], "path": "abs:1/nr:1", "keys": ["produkt"], "term": "Produkte", "from": "para:7/abs:1", "kind": "fiction"}
+{"slug": "min_lbewv_1988", "key": ["", "para", "7"], "path": "abs:1/nr:2", "keys": ["produkt"], "term": "Produkte", "from": "para:7/abs:1", "kind": "fiction"}
+{"slug": "minstg", "key": ["", "para", "5"], "path": "", "keys": ["ausgeschlossen einheit", "einheit"], "term": "ausgeschlossene Einheiten", "from": "para:4/abs:2", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "4"], "path": "abs:3", "keys": ["staatsfond"], "term": "Staatsfonds", "from": "para:4/abs:3", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "12"], "path": "abs:2", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:12/abs:2", "kind": "fiction"}
+{"slug": "minstg", "key": ["", "para", "12"], "path": "abs:2", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:12/abs:2", "kind": "fiction"}
+{"slug": "minstg", "key": ["", "para", "12"], "path": "abs:1", "keys": ["materiell vermogenswert", "vermogenswert"], "term": "materielle Vermögenswerte", "from": "para:12/abs:3", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "12"], "path": "abs:1", "keys": ["nettobuchwert"], "term": "Nettobuchwert", "from": "para:12/abs:4", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "30"], "path": "abs:3", "keys": ["gewin oder verlust", "verlust"], "term": "Gewinne oder Verluste", "from": "para:30/abs:5", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "41"], "path": "abs:1", "keys": ["sanierungsertrag"], "term": "Sanierungserträge", "from": "para:41/abs:2", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "4"], "path": "abs:8/nr:1", "keys": ["mindeststeuer-jahresuberschu oder mindeststeuer-jahresfehlbetrag ein betriebsstatt", "mindeststeuer-jahresfehlbetrag", "mindeststeuer-jahresuberschu oder mindeststeuer-jahresfehlbetrag", "jahresfehlbetrag"], "term": "Mindeststeuer-Jahresüberschuss oder Mindeststeuer-Jahresfehlbetrag einer Betriebsstätte", "from": "para:42/abs:1", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "4"], "path": "abs:8/nr:2", "keys": ["mindeststeuer-jahresuberschu oder mindeststeuer-jahresfehlbetrag ein betriebsstatt", "mindeststeuer-jahresfehlbetrag", "mindeststeuer-jahresuberschu oder mindeststeuer-jahresfehlbetrag", "jahresfehlbetrag"], "term": "Mindeststeuer-Jahresüberschuss oder Mindeststeuer-Jahresfehlbetrag einer Betriebsstätte", "from": "para:42/abs:1", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "4"], "path": "abs:8/nr:3", "keys": ["mindeststeuer-jahresuberschu oder mindeststeuer-jahresfehlbetrag ein betriebsstatt", "mindeststeuer-jahresfehlbetrag", "mindeststeuer-jahresuberschu oder mindeststeuer-jahresfehlbetrag", "jahresfehlbetrag"], "term": "Mindeststeuer-Jahresüberschuss oder Mindeststeuer-Jahresfehlbetrag einer Betriebsstätte", "from": "para:42/abs:1", "kind": "scoped"}
+{"slug": "minstg", "key": ["", "para", "63"], "path": "abs:3", "keys": ["teilung"], "term": "Teilung", "from": "para:63/abs:6", "kind": "scoped"}
+{"slug": "mpdg", "key": ["", "para", "99"], "path": "abs:4", "keys": ["begon"], "term": "Begonnen", "from": "para:99/abs:4", "kind": "scoped"}
+{"slug": "mpdg", "key": ["", "para", "99"], "path": "abs:5", "keys": ["begon"], "term": "Begonnen", "from": "para:99/abs:5", "kind": "scoped"}
+{"slug": "mpdg", "key": ["", "para", "100"], "path": "abs:3", "keys": ["begon"], "term": "Begonnen", "from": "para:100/abs:3", "kind": "scoped"}
+{"slug": "mpverfv", "key": ["", "para", "4"], "path": "abs:1/nr:3", "keys": ["angehorig"], "term": "Angehörige", "from": "para:4/abs:2", "kind": "scoped"}
+{"slug": "muschg_2018", "key": ["", "para", "11"], "path": "abs:1", "keys": ["unverantwortbar gefahrdung", "gefahrdung"], "term": "unverantwortbare Gefährdung", "from": "para:11/abs:1", "kind": "scoped"}
+{"slug": "muschg_2018", "key": ["", "para", "11"], "path": "abs:2", "keys": ["unverantwortbar gefahrdung", "gefahrdung"], "term": "unverantwortbare Gefährdung", "from": "para:11/abs:2", "kind": "scoped"}
+{"slug": "muschg_2018", "key": ["", "para", "12"], "path": "abs:1", "keys": ["unverantwortbar gefahrdung", "gefahrdung"], "term": "unverantwortbare Gefährdung", "from": "para:12/abs:1", "kind": "scoped"}
+{"slug": "muschg_2018", "key": ["", "para", "12"], "path": "abs:2", "keys": ["unverantwortbar gefahrdung", "gefahrdung"], "term": "unverantwortbare Gefährdung", "from": "para:12/abs:2", "kind": "scoped"}
+{"slug": "muschsoldv", "key": ["", "para", "2"], "path": "abs:1", "keys": ["zusatzlich dienst", "dienst"], "term": "Zusätzlicher Dienst", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "mv", "key": ["", "para", "3"], "path": "abs:1", "keys": ["honorar"], "term": "Honorare", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "nisv", "key": ["", "para", "4"], "path": "abs:3", "keys": ["bezugsdatum"], "term": "Bezugsdatum", "from": "anlage:3", "kind": "fiction"}
+{"slug": "nlv_2018", "key": ["", "para", "2"], "path": "abs:1", "keys": ["hochstgehalt"], "term": "Höchstgehalte", "from": "para:2/abs:1", "kind": "scoped"}
+{"slug": "nlv_2018", "key": ["", "para", "2"], "path": "abs:2", "keys": ["spezifikatio"], "term": "Spezifikationen", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "nmv_1970", "key": ["", "para", "24a"], "path": "abs:1", "keys": ["betriebskost"], "term": "Betriebskosten", "from": "para:24a/abs:1", "kind": "gehoeren"}
+{"slug": "notsang", "key": ["", "para", "2"], "path": "abs:3", "keys": ["wesentlich unterschied", "unterschied"], "term": "wesentliche Unterschiede", "from": "para:2/abs:3", "kind": "scoped"}
+{"slug": "ns-aufhg", "key": ["", "para", "1"], "path": "", "keys": ["entscheidung"], "term": "Entscheidungen", "from": "para:2", "kind": "scoped"}
+{"slug": "odv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["ortsbeweglich druckgerat", "druckgerat"], "term": "ortsbewegliche Druckgeräte", "from": "anlage:1", "kind": "scoped"}
+{"slug": "odv", "key": ["", "para", "1"], "path": "abs:2", "keys": ["ortsbeweglich druckgerat", "druckgerat"], "term": "ortsbewegliche Druckgeräte", "from": "anlage:2", "kind": "scoped"}
+{"slug": "offshorebergv", "key": ["", "para", "16"], "path": "abs:1", "keys": ["eignungsuntersuchung"], "term": "Eignungsuntersuchungen", "from": "para:16/abs:2", "kind": "fiction"}
+{"slug": "ogerzeugerorgdv_2022", "key": ["", "para", "14"], "path": "abs:1", "keys": ["erforderlich unterlag", "unterlag"], "term": "erforderliche Unterlagen", "from": "para:14/abs:1", "kind": "scoped"}
+{"slug": "owig_1968", "key": ["", "para", "33"], "path": "abs:3", "keys": ["gesetzlich verjahrungsfrist", "verjahrungsfrist"], "term": "gesetzliche Verjährungsfrist", "from": "para:33/abs:3", "kind": "fiction"}
+{"slug": "owig_1968", "key": ["", "para", "130"], "path": "abs:1", "keys": ["betrieb oder unternehm", "unternehm"], "term": "Betrieb oder Unternehmen", "from": "para:130/abs:2", "kind": "scoped"}
+{"slug": "owig_1968", "key": ["", "para", "36"], "path": "abs:1/nr:1", "keys": ["verwaltungsbehord"], "term": "Verwaltungsbehörde", "from": "para:131/abs:1", "kind": "scoped"}
+{"slug": "passv_2007", "key": ["", "para", "4"], "path": "abs:1", "keys": ["sicher verfahr", "verfahr"], "term": "sicheres Verfahren", "from": "para:4/abs:2", "kind": "scoped"}
+{"slug": "patanwaprv", "key": ["", "para", "62"], "path": "abs:2", "keys": ["anderung"], "term": "Änderung", "from": "para:62/abs:2", "kind": "fictionNeg"}
+{"slug": "patanwo", "key": ["", "para", "5"], "path": "abs:2/nr:4", "keys": ["patentanwalt"], "term": "Patentanwalt", "from": "para:5/abs:2", "kind": "fictionNeg"}
+{"slug": "patanwo", "key": ["", "para", "5"], "path": "abs:2", "keys": ["patentanwalt"], "term": "Patentanwalt", "from": "para:5/abs:2", "kind": "fictionNeg"}
+{"slug": "patanwo", "key": ["", "para", "41a"], "path": "abs:2", "keys": ["patentanwaltlich tatigkeit", "tatigkeit"], "term": "patentanwaltliche Tätigkeit", "from": "para:41a/abs:3", "kind": "scoped"}
+{"slug": "pauswv", "key": ["", "para", "5a"], "path": "abs:1", "keys": ["sicher verfahr", "verfahr"], "term": "sicheres Verfahren", "from": "para:5a/abs:2", "kind": "scoped"}
+{"slug": "pbefg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["beforderung von perso", "beforderung"], "term": "Beförderung von Personen", "from": "para:1/abs:1a", "kind": "scoped"}
+{"slug": "pbzugv", "key": ["", "para", "2"], "path": "abs:2/nr:1", "keys": ["zeitpunkt der antragstellung", "zeitpunkt"], "term": "Zeitpunkt der Antragstellung", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "pbzugv", "key": ["", "para", "2"], "path": "abs:2/nr:2", "keys": ["zeitpunkt der antragstellung", "zeitpunkt"], "term": "Zeitpunkt der Antragstellung", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "pfav", "key": ["", "para", "27"], "path": "abs:1/nr:5", "keys": ["kapital"], "term": "Kapital", "from": "para:27/abs:2", "kind": "scoped"}
+{"slug": "pfav", "key": ["", "para", "27"], "path": "abs:1/nr:6", "keys": ["kapital"], "term": "Kapital", "from": "para:27/abs:3", "kind": "scoped"}
+{"slug": "pfav", "key": ["", "para", "27"], "path": "abs:1/nr:7", "keys": ["kapital"], "term": "Kapital", "from": "para:27/abs:4", "kind": "scoped"}
+{"slug": "pfav", "key": ["", "para", "39"], "path": "abs:1", "keys": ["vereinbarung"], "term": "Vereinbarungen", "from": "para:39/abs:2", "kind": "gehoeren"}
+{"slug": "pflbg", "key": ["", "para", "4"], "path": "abs:1", "keys": ["pflegerisch aufgab", "aufgab"], "term": "pflegerischen Aufgaben", "from": "para:4/abs:2", "kind": "scoped"}
+{"slug": "pflbg", "key": ["", "para", "40"], "path": "abs:2", "keys": ["wesentlich unterschied", "unterschied"], "term": "wesentliche Unterschiede", "from": "para:40/abs:2", "kind": "scoped"}
+{"slug": "pflegearbbv_7", "key": ["", "para", "1"], "path": "abs:1", "keys": ["pflegebetrieb"], "term": "Pflegebetriebe", "from": "para:1/abs:1", "kind": "scoped"}
+{"slug": "pflegearbbv_7", "key": ["", "para", "2"], "path": "abs:1", "keys": ["pflegefachkraft"], "term": "Pflegefachkräfte", "from": "para:2/abs:3", "kind": "scoped"}
+{"slug": "pflschg_2012", "key": ["", "para", "13"], "path": "abs:2/nr:2", "keys": ["erheblich storung", "storung"], "term": "erhebliche Störung", "from": "para:13/abs:2", "kind": "scoped"}
+{"slug": "pkdbsa", "key": ["", "para", "16a"], "path": "abs:1/nr:1", "keys": ["versicherungsfahig einkomm", "einkomm"], "term": "versicherungsfähiges Einkommen", "from": "para:16a/abs:1/nr:2", "kind": "scoped"}
+{"slug": "postg_2024", "key": ["", "para", "34"], "path": "abs:1", "keys": ["kund"], "term": "Kunden", "from": "para:34/abs:1", "kind": "scoped"}
+{"slug": "preisstatg", "key": ["", "para", "7b"], "path": "abs:5", "keys": ["existenzgrunder"], "term": "Existenzgründer", "from": "para:7b/abs:6", "kind": "scoped"}
+{"slug": "prodgewstatg", "key": ["", "para", "9"], "path": "abs:2", "keys": ["existenzgrunder und existenzgrunder", "existenzgrunder"], "term": "Existenzgründer und Existenzgründerinnen", "from": "para:9/abs:3", "kind": "scoped"}
+{"slug": "psa-bv", "key": ["", "para", "1"], "path": "abs:2", "keys": ["personlich schutzausrustung", "schutzausrustung"], "term": "persönliche Schutzausrüstungen", "from": "para:1/abs:3", "kind": "fiction"}
+{"slug": "psychthg_2020", "key": ["", "para", "7"], "path": "abs:1", "keys": ["psychotherapeutisch versorgung", "versorgung"], "term": "psychotherapeutische Versorgung", "from": "para:7/abs:2", "kind": "scoped"}
+{"slug": "ra_g", "key": ["", "para", "1"], "path": "abs:1", "keys": ["verwaltungsaufgab"], "term": "Verwaltungsaufgaben", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "rag_10", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_10", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_11", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_11", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistungen", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_12", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_12", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistungen", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_13", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_13", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_14", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_14", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_15", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_15", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_16", "key": ["Art 1", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "Art 1|para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_16", "key": ["Art 1", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "Art 1|para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_17", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_17", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_18", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_18", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_19", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_19", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_2", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_20", "key": ["Art 1", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "Art 1|para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_20", "key": ["Art 1", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "Art 1|para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_21", "key": ["Art 1", "para", "1"], "path": "abs:1/nr:1", "keys": ["rent"], "term": "Renten", "from": "Art 1|para:1/abs:1", "kind": "gehoeren"}
+{"slug": "rag_21", "key": ["Art 1", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "Art 1|para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_21", "key": ["Art 1", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "Art 1|para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_3", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_4", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_5", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_6", "key": ["Art I", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "Art I|para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_6", "key": ["Art II", "para", "1"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "Art II|para:1/abs:3", "kind": "fiction"}
+{"slug": "rag_7", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_7", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_8", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_8", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rag_9", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "rag_9", "key": ["", "para", "9"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistung", "from": "para:9/abs:3", "kind": "fiction"}
+{"slug": "rennwlottg_2021", "key": ["", "para", "26"], "path": "abs:1", "keys": ["lotteri oder ausspielung", "ausspielung"], "term": "Lotterie oder Ausspielung", "from": "para:26/abs:2", "kind": "fiction"}
+{"slug": "rennwlottgabest", "key": ["", "para", "15"], "path": "abs:2", "keys": ["sport"], "term": "Sport", "from": "para:15/abs:3", "kind": "fiction"}
+{"slug": "rennwlottgabest", "key": ["", "para", "22"], "path": "abs:1", "keys": ["bestimmt pla", "pla"], "term": "bestimmter Plan", "from": "para:22/abs:2", "kind": "scoped"}
+{"slug": "rindhklv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["rinder"], "term": "Rinder", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "rstruktfg", "key": ["", "para", "4"], "path": "abs:5", "keys": ["neuabschlu"], "term": "Neuabschluss", "from": "para:4/abs:5", "kind": "fiction"}
+{"slug": "sachenrberg", "key": ["", "para", "5"], "path": "abs:3", "keys": ["nutzung"], "term": "Nutzung", "from": "para:5/abs:3", "kind": "scoped"}
+{"slug": "sachenrberg", "key": ["", "para", "11"], "path": "abs:1", "keys": ["wohngebiet"], "term": "Wohngebiete", "from": "para:11/abs:1", "kind": "scoped"}
+{"slug": "sachenrberg", "key": ["", "para", "70"], "path": "abs:1", "keys": ["nutzungsanderung"], "term": "Nutzungsänderung", "from": "para:70/abs:1", "kind": "scoped"}
+{"slug": "safleischwig", "key": ["", "para", "6"], "path": "abs:1", "keys": ["taglich arbeitszeit", "arbeitszeit"], "term": "tägliche Arbeitszeit", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "sag", "key": ["", "para", "125"], "path": "abs:5", "keys": ["auszahlung"], "term": "Auszahlung", "from": "para:125/abs:5", "kind": "fiction"}
+{"slug": "sag", "key": ["", "para", "172"], "path": "abs:3/nr:1", "keys": ["jahresnettoumsatz"], "term": "Jahresnettoumsatz", "from": "para:172/abs:4", "kind": "scoped"}
+{"slug": "satdsig", "key": ["", "para", "27"], "path": "", "keys": ["datum"], "term": "Datum", "from": "para:2/abs:1/nr:2", "kind": "scoped"}
+{"slug": "sbg_2016", "key": ["", "para", "27"], "path": "abs:1", "keys": ["berufsforderung"], "term": "Berufsförderung", "from": "para:27/abs:2", "kind": "scoped"}
+{"slug": "schfhwg", "key": ["", "para", "18"], "path": "abs:2", "keys": ["angehorig des bevollmachtigt bezirksschornsteinfeger", "angehorig"], "term": "Angehörige des bevollmächtigten Bezirksschornsteinfegers", "from": "para:18/abs:2", "kind": "scoped"}
+{"slug": "schsg", "key": ["", "para", "1"], "path": "abs:2", "keys": ["schiffssicherheitsregelung"], "term": "Schiffssicherheitsregelungen", "from": "para:1/abs:2", "kind": "gehoeren"}
+{"slug": "schvg", "key": ["", "para", "15"], "path": "abs:3", "keys": ["zweit versammlung", "versammlung"], "term": "zweite Versammlung", "from": "para:18/abs:4", "kind": "fiction"}
+{"slug": "seefischg", "key": ["", "para", "16"], "path": "abs:1", "keys": ["unterlag"], "term": "Unterlagen", "from": "para:16/abs:1", "kind": "scoped"}
+{"slug": "seefischg", "key": ["", "para", "16"], "path": "abs:1", "keys": ["unterlag"], "term": "Unterlagen", "from": "para:16/abs:1", "kind": "scoped"}
+{"slug": "seefiv", "key": ["", "para", "1"], "path": "", "keys": ["gebiet"], "term": "Gebiet", "from": "para:1", "kind": "scoped"}
+{"slug": "sektvo_2016", "key": ["", "para", "55"], "path": "abs:1", "keys": ["war"], "term": "Ware", "from": "para:55/abs:3", "kind": "fiction"}
+{"slug": "sgb2_48afkv", "key": ["", "para", "2"], "path": "abs:2/nr:3", "keys": ["aufnahm ein offentlich gefordert beschaftigung", "aufnahm"], "term": "Aufnahme einer öffentlich geförderten Beschäftigung", "from": "para:5/abs:1", "kind": "scoped"}
+{"slug": "sgb_1", "key": ["", "para", "56"], "path": "abs:1/nr:2", "keys": ["kinder"], "term": "Kinder", "from": "para:56/abs:2", "kind": "fiction"}
+{"slug": "sgb_1", "key": ["", "para", "56"], "path": "abs:1/nr:3", "keys": ["elter"], "term": "Eltern", "from": "para:56/abs:3", "kind": "fiction"}
+{"slug": "sgb_1", "key": ["", "para", "56"], "path": "abs:1/nr:4", "keys": ["haushaltsfuhrer"], "term": "Haushaltsführer", "from": "para:56/abs:4", "kind": "scoped"}
+{"slug": "sgb_10", "key": ["", "para", "16"], "path": "abs:1/nr:2", "keys": ["angehorig"], "term": "Angehörige", "from": "para:16/abs:5", "kind": "scoped"}
+{"slug": "sgb_10", "key": ["", "para", "16"], "path": "abs:1/nr:4", "keys": ["angehorig"], "term": "Angehörige", "from": "para:16/abs:5", "kind": "scoped"}
+{"slug": "sgb_11", "key": ["", "para", "40a"], "path": "abs:1", "keys": ["digital pflegeanwendung", "pflegeanwendung"], "term": "digitale Pflegeanwendungen", "from": "para:40a/abs:1a", "kind": "scoped"}
+{"slug": "sgb_11", "key": ["", "para", "55"], "path": "abs:3", "keys": ["elter"], "term": "Eltern", "from": "para:55/abs:4", "kind": "gehoeren"}
+{"slug": "sgb_11", "key": ["", "para", "72"], "path": "abs:3b/nr:6", "keys": ["pflegetypisch zuschlag", "zuschlag"], "term": "pflegetypische Zuschläge", "from": "para:72/abs:3b", "kind": "scoped"}
+{"slug": "sgb_12", "key": ["", "para", "13"], "path": "abs:1", "keys": ["einrichtung"], "term": "Einrichtungen", "from": "para:13/abs:2", "kind": "scoped"}
+{"slug": "sgb_12", "key": ["", "para", "45a"], "path": "abs:1", "keys": ["zustandig trager der sozialhilf", "trager", "zustandig trager"], "term": "Zuständiger Träger der Sozialhilfe", "from": "para:45a/abs:1", "kind": "scoped"}
+{"slug": "sgb_12", "key": ["", "para", "70"], "path": "abs:1", "keys": ["perso"], "term": "Personen", "from": "para:70/abs:3", "kind": "scoped"}
+{"slug": "sgb_12", "key": ["", "para", "108"], "path": "abs:1", "keys": ["schiedsstell"], "term": "Schiedsstelle", "from": "para:108/abs:2", "kind": "scoped"}
+{"slug": "sgb_14", "key": ["", "para", "13"], "path": "abs:1/nr:2", "keys": ["verhalt"], "term": "Verhalten", "from": "para:13/abs:2", "kind": "scoped"}
+{"slug": "sgb_14", "key": ["", "para", "95"], "path": "abs:1", "keys": ["geschadigt"], "term": "Geschädigten", "from": "para:95/abs:3", "kind": "scoped"}
+{"slug": "sgb_14", "key": ["", "para", "144"], "path": "abs:1", "keys": ["geldleistung"], "term": "Geldleistungen", "from": "para:144/abs:1", "kind": "scoped"}
+{"slug": "sgb_14", "key": ["", "para", "145"], "path": "abs:1", "keys": ["leistung"], "term": "Leistungen", "from": "para:145/abs:2", "kind": "scoped"}
+{"slug": "sgb_2", "key": ["", "para", "34"], "path": "abs:1", "keys": ["herbeifuhrung"], "term": "Herbeiführung", "from": "para:34/abs:1", "kind": "fiction"}
+{"slug": "sgb_3", "key": ["", "para", "104"], "path": "abs:3", "keys": ["zeit der unterbrechung", "zeit"], "term": "Zeiten der Unterbrechung", "from": "para:104/abs:4", "kind": "fictionNeg"}
+{"slug": "sgb_3", "key": ["", "para", "176"], "path": "", "keys": ["fachkundig stell", "stell"], "term": "fachkundige Stellen", "from": "para:177/abs:1", "kind": "scoped"}
+{"slug": "sgb_3", "key": ["", "para", "159"], "path": "abs:1/nr:1", "keys": ["beschaftigung"], "term": "Beschäftigungen", "from": "para:443/abs:2", "kind": "scoped"}
+{"slug": "sgb_3", "key": ["", "para", "159"], "path": "abs:1/nr:2", "keys": ["beschaftigung"], "term": "Beschäftigungen", "from": "para:443/abs:2", "kind": "scoped"}
+{"slug": "sgb_4", "key": ["", "para", "18a"], "path": "abs:1/nr:1", "keys": ["erwerbseinkomm"], "term": "Erwerbseinkommen", "from": "para:18a/abs:2", "kind": "scoped"}
+{"slug": "sgb_4", "key": ["", "para", "18a"], "path": "abs:2", "keys": ["arbeitseinkomm"], "term": "Arbeitseinkommen", "from": "para:18a/abs:2a", "kind": "scoped"}
+{"slug": "sgb_4", "key": ["", "para", "18a"], "path": "abs:1/nr:2", "keys": ["erwerbsersatzeinkomm"], "term": "Erwerbsersatzeinkommen", "from": "para:18a/abs:3", "kind": "scoped"}
+{"slug": "sgb_4", "key": ["", "para", "18a"], "path": "abs:1/nr:3", "keys": ["vermogenseinkomm"], "term": "Vermögenseinkommen", "from": "para:18a/abs:4", "kind": "scoped"}
+{"slug": "sgb_4", "key": ["", "para", "18b"], "path": "abs:1", "keys": ["monatlich einkomm", "einkomm"], "term": "monatliches Einkommen", "from": "para:18b/abs:2", "kind": "fiction"}
+{"slug": "sgb_4", "key": ["", "para", "18b"], "path": "abs:1", "keys": ["monatlich einkomm", "einkomm"], "term": "monatliches Einkommen", "from": "para:18b/abs:3", "kind": "fiction"}
+{"slug": "sgb_4", "key": ["", "para", "18b"], "path": "abs:1", "keys": ["monatlich einkomm", "einkomm"], "term": "monatliches Einkommen", "from": "para:18b/abs:4", "kind": "fiction"}
+{"slug": "sgb_4", "key": ["", "para", "23"], "path": "abs:1", "keys": ["arbeitsentgelt"], "term": "Arbeitsentgelt", "from": "para:23b/abs:2a", "kind": "fiction"}
+{"slug": "sgb_4", "key": ["", "para", "63"], "path": "abs:3a", "keys": ["personenbezogen dat", "dat"], "term": "personenbezogene Daten", "from": "para:63/abs:3a", "kind": "scoped"}
+{"slug": "sgb_4", "key": ["", "para", "63"], "path": "abs:3a", "keys": ["personenbezogen dat", "dat"], "term": "personenbezogene Daten", "from": "para:63/abs:3a", "kind": "scoped"}
+{"slug": "sgb_4", "key": ["", "para", "114"], "path": "abs:1/nr:2", "keys": ["erwerbsersatzeinkomm"], "term": "Erwerbsersatzeinkommen", "from": "para:114/abs:3", "kind": "scoped"}
+{"slug": "sgb_5", "key": ["", "para", "5"], "path": "abs:1/nr:13", "keys": ["absicherung"], "term": "Absicherung", "from": "para:5/abs:8a", "kind": "fictionNeg"}
+{"slug": "sgb_5", "key": ["", "para", "10"], "path": "abs:1", "keys": ["kinder"], "term": "Kinder", "from": "para:10/abs:4", "kind": "fiction"}
+{"slug": "sgb_5", "key": ["", "para", "10"], "path": "abs:2", "keys": ["kinder"], "term": "Kinder", "from": "para:10/abs:4", "kind": "fiction"}
+{"slug": "sgb_5", "key": ["", "para", "10"], "path": "abs:3", "keys": ["kinder"], "term": "Kinder", "from": "para:10/abs:4", "kind": "fiction"}
+{"slug": "sgb_5", "key": ["", "para", "10"], "path": "abs:4", "keys": ["stiefkinder"], "term": "Stiefkinder", "from": "para:10/abs:4", "kind": "scoped"}
+{"slug": "sgb_5", "key": ["", "para", "68a"], "path": "abs:1", "keys": ["digital innovatio", "innovatio"], "term": "digitale Innovationen", "from": "para:68a/abs:2", "kind": "scoped"}
+{"slug": "sgb_5", "key": ["", "para", "128"], "path": "abs:2", "keys": ["unzulassig zuwendung", "zuwendung"], "term": "unzulässige Zuwendungen", "from": "para:128/abs:2", "kind": "scoped"}
+{"slug": "sgb_5", "key": ["", "para", "186"], "path": "abs:7", "keys": ["semester"], "term": "Semester", "from": "para:186/abs:7", "kind": "fiction"}
+{"slug": "sgb_5", "key": ["", "para", "5"], "path": "abs:1/nr:1", "keys": ["beschaftigung"], "term": "Beschäftigungen", "from": "para:193/abs:4", "kind": "fictionNeg"}
+{"slug": "sgb_5", "key": ["", "para", "6"], "path": "abs:1/nr:3", "keys": ["beschaftigung"], "term": "Beschäftigungen", "from": "para:193/abs:4", "kind": "fictionNeg"}
+{"slug": "sgb_5", "key": ["", "para", "5"], "path": "abs:1/nr:1", "keys": ["beschaftigung"], "term": "Beschäftigung", "from": "para:193/abs:5", "kind": "fictionNeg"}
+{"slug": "sgb_5", "key": ["", "para", "6"], "path": "abs:1/nr:3", "keys": ["beschaftigung"], "term": "Beschäftigung", "from": "para:193/abs:5", "kind": "fictionNeg"}
+{"slug": "sgb_5", "key": ["", "para", "306"], "path": "abs:2/nr:3", "keys": ["anwendung"], "term": "Anwendungen", "from": "para:306/abs:4", "kind": "scoped"}
+{"slug": "sgb_5", "key": ["", "para", "340"], "path": "abs:1/nr:4", "keys": ["berechtigt"], "term": "Berechtigt", "from": "para:340/abs:1", "kind": "scoped"}
+{"slug": "sgb_6", "key": ["", "para", "3"], "path": "nr:2", "keys": ["wehrdienstleistend"], "term": "Wehrdienstleistende", "from": "para:1", "kind": "fiction"}
+{"slug": "sgb_6", "key": ["", "para", "3"], "path": "nr:2a", "keys": ["wehrdienstleistend"], "term": "Wehrdienstleistende", "from": "para:1", "kind": "fiction"}
+{"slug": "sgb_6", "key": ["", "para", "3"], "path": "", "keys": ["wehrdienstleistend"], "term": "Wehrdienstleistende", "from": "para:1", "kind": "fiction"}
+{"slug": "sgb_6", "key": ["", "para", "48"], "path": "abs:4", "keys": ["schulausbildung oder berufsausbildung", "berufsausbildung"], "term": "Schulausbildung oder Berufsausbildung", "from": "para:48/abs:4", "kind": "scoped"}
+{"slug": "sgb_6", "key": ["", "para", "96a"], "path": "abs:7", "keys": ["anderung"], "term": "Änderung", "from": "para:96a/abs:7", "kind": "scoped"}
+{"slug": "sgb_6", "key": ["", "para", "104"], "path": "abs:1", "keys": ["vergeh"], "term": "Vergehen", "from": "para:104/abs:1", "kind": "fictionNeg"}
+{"slug": "sgb_6", "key": ["", "para", "76g"], "path": "abs:2", "keys": ["grundrentenzeit"], "term": "Grundrentenzeiten", "from": "para:307e/abs:1", "kind": "scoped"}
+{"slug": "sgb_7", "key": ["", "para", "2"], "path": "abs:1/nr:5/bst:b", "keys": ["familienangehorig"], "term": "Familienangehörige", "from": "para:2/abs:4", "kind": "scoped"}
+{"slug": "sgb_7", "key": ["", "para", "7"], "path": "abs:1", "keys": ["versicherungsfall"], "term": "Versicherungsfall", "from": "para:12a/abs:1", "kind": "fiction"}
+{"slug": "sgb_7", "key": ["", "para", "33"], "path": "abs:1", "keys": ["krankenhauser und rehabilitationseinrichtung", "rehabilitationseinrichtung"], "term": "Krankenhäuser und Rehabilitationseinrichtungen", "from": "para:33/abs:2", "kind": "scoped"}
+{"slug": "sgb_7", "key": ["", "para", "67"], "path": "abs:3", "keys": ["schulausbildung oder berufsausbildung", "berufsausbildung"], "term": "Schulausbildung oder Berufsausbildung", "from": "para:67/abs:3", "kind": "scoped"}
+{"slug": "sgb_7", "key": ["", "para", "82"], "path": "abs:1", "keys": ["arbeitsentgelt"], "term": "Arbeitsentgelt", "from": "para:82/abs:3", "kind": "fictionNeg"}
+{"slug": "sgb_7", "key": ["", "para", "82"], "path": "abs:2", "keys": ["arbeitsentgelt"], "term": "Arbeitsentgelt", "from": "para:82/abs:3", "kind": "fictionNeg"}
+{"slug": "sgb_7", "key": ["", "para", "101"], "path": "abs:2", "keys": ["vergeh"], "term": "Vergehen", "from": "para:101/abs:2", "kind": "fictionNeg"}
+{"slug": "sgb_7", "key": ["", "para", "163"], "path": "abs:1", "keys": ["kustenfischerei"], "term": "Küstenfischerei", "from": "para:163/abs:3", "kind": "scoped"}
+{"slug": "sgb_7", "key": ["", "para", "177"], "path": "abs:3", "keys": ["neurent"], "term": "Neurenten", "from": "para:179/abs:1", "kind": "fictionNeg"}
+{"slug": "sgb_8", "key": ["", "para", "1"], "path": "abs:2", "keys": ["kind"], "term": "Kind", "from": "para:7/abs:3", "kind": "scoped"}
+{"slug": "sgb_8", "key": ["", "para", "24"], "path": "abs:4", "keys": ["werktag"], "term": "Werktage", "from": "para:7/abs:4", "kind": "scoped"}
+{"slug": "sgb_8", "key": ["", "para", "42a"], "path": "", "keys": ["werktag"], "term": "Werktage", "from": "para:7/abs:4", "kind": "scoped"}
+{"slug": "sgb_8", "key": ["", "para", "42b"], "path": "", "keys": ["werktag"], "term": "Werktage", "from": "para:7/abs:4", "kind": "scoped"}
+{"slug": "sgb_8", "key": ["", "para", "42c"], "path": "", "keys": ["werktag"], "term": "Werktage", "from": "para:7/abs:4", "kind": "scoped"}
+{"slug": "sgb_8", "key": ["", "para", "23"], "path": "abs:1", "keys": ["geeignet"], "term": "Geeignet", "from": "para:23/abs:3", "kind": "scoped"}
+{"slug": "sgb_8", "key": ["", "para", "43"], "path": "abs:2", "keys": ["geeignet"], "term": "Geeignet", "from": "para:43/abs:2", "kind": "scoped"}
+{"slug": "sgb_9_2018", "key": ["", "para", "113"], "path": "abs:6", "keys": ["vertraut bezugsperso", "bezugsperso"], "term": "vertraute Bezugspersonen", "from": "para:113/abs:6", "kind": "scoped"}
+{"slug": "sgb_9_2018", "key": ["", "para", "192"], "path": "abs:1", "keys": ["schwerbehindert mensch", "mensch"], "term": "schwerbehinderte Menschen", "from": "para:192/abs:2", "kind": "scoped"}
+{"slug": "sgb_9_2018", "key": ["", "para", "160"], "path": "abs:3", "keys": ["neubestimmung der ausgleichsabgab", "neubestimmung"], "term": "Neubestimmung der Ausgleichsabgabe", "from": "para:241/abs:9", "kind": "fictionNeg"}
+{"slug": "sgbxivbschav", "key": ["", "para", "3"], "path": "abs:1/nr:4", "keys": ["hochschulausbildung"], "term": "Hochschulausbildung", "from": "para:3/abs:3", "kind": "fiction"}
+{"slug": "sgbxivbschav", "key": ["", "para", "3"], "path": "abs:1/nr:5", "keys": ["hochschulausbildung"], "term": "Hochschulausbildung", "from": "para:3/abs:3", "kind": "fiction"}
+{"slug": "sgbxivbschav", "key": ["", "para", "4"], "path": "abs:1", "keys": ["angemessen besoldungsgrupp", "besoldungsgrupp"], "term": "angemessene Besoldungsgruppe", "from": "para:4/abs:2", "kind": "fiction"}
+{"slug": "sgbxivbschav", "key": ["", "para", "7"], "path": "", "keys": ["einkomm"], "term": "Einkommen", "from": "para:11", "kind": "gehoeren"}
+{"slug": "sichlvfinv_2016", "key": ["", "para", "1"], "path": "abs:1", "keys": ["versicherungstechnisch netto-ruckstellung", "netto-ruckstellung", "ruckstellung"], "term": "versicherungstechnische Netto-Rückstellungen", "from": "para:1/abs:3", "kind": "scoped"}
+{"slug": "slv_2021", "key": ["", "para", "3"], "path": "abs:1", "keys": ["gesamturteil"], "term": "Gesamturteil", "from": "para:3/abs:7", "kind": "fiction"}
+{"slug": "sokasig", "key": ["", "para", "1"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig", "key": ["", "para", "2"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig", "key": ["", "para", "3"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig", "key": ["", "para", "4"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig", "key": ["", "para", "5"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig", "key": ["", "para", "6"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig", "key": ["", "para", "7"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig", "key": ["", "para", "8"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "1"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "2"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "3"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "4"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "5"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "6"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "7"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "8"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "9"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "10"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "11"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "12"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "13"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "14"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "15"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "16"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "17"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "18"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "19"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "20"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "21"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "22"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "23"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "24"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "25"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "26"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "27"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "28"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "29"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "30"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "31"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "32"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "33"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "34"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "35"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "36"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "37"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "sokasig_2", "key": ["", "para", "38"], "path": "", "keys": ["arbeitnehmer"], "term": "Arbeitnehmer", "from": "para:40", "kind": "scoped"}
+{"slug": "solingenv", "key": ["", "para", "1"], "path": "", "keys": ["schneidwar"], "term": "Schneidwaren", "from": "para:3", "kind": "scoped"}
+{"slug": "sparsichsaargdv", "key": ["", "para", "2"], "path": "abs:2", "keys": ["einrichtung der wohlfahrtspfleg", "einrichtung"], "term": "Einrichtungen der Wohlfahrtspflege", "from": "para:2/abs:2", "kind": "fiction"}
+{"slug": "sprengv_1", "key": ["", "para", "2"], "path": "abs:1/nr:1", "keys": ["klein meng", "meng"], "term": "kleine Mengen", "from": "para:2/abs:1", "kind": "fiction"}
+{"slug": "sprengv_1", "key": ["", "para", "2"], "path": "abs:1/nr:2", "keys": ["klein meng", "meng"], "term": "kleine Mengen", "from": "para:2/abs:1", "kind": "fiction"}
+{"slug": "stabmechg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["notmassnahm"], "term": "Notmaßnahmen", "from": "para:1/abs:1", "kind": "scoped"}
+{"slug": "stberg", "key": ["", "para", "5"], "path": "abs:3", "keys": ["zustandig steuerberaterkammer", "steuerberaterkammer"], "term": "zuständige Steuerberaterkammer", "from": "para:5/abs:3", "kind": "scoped"}
+{"slug": "stberg", "key": ["", "para", "85a"], "path": "abs:2/nr:2", "keys": ["satzung"], "term": "Satzung", "from": "para:85a/abs:5", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "57a"], "path": "abs:1/nr:1", "keys": ["verbusst straf", "straf"], "term": "verbüßte Strafe", "from": "para:57a/abs:2", "kind": "fiction"}
+{"slug": "stgb", "key": ["", "para", "76a"], "path": "abs:4", "keys": ["straftat"], "term": "Straftaten", "from": "para:76a/abs:4", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "86"], "path": "abs:1", "keys": ["propagandamittel"], "term": "Propagandamittel", "from": "para:86/abs:3", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "87"], "path": "abs:1", "keys": ["sabotagehandlung"], "term": "Sabotagehandlungen", "from": "para:87/abs:2", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "127"], "path": "abs:1", "keys": ["rechtswidrig tat", "tat"], "term": "rechtswidrige Taten", "from": "para:127/abs:1", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "152a"], "path": "abs:1", "keys": ["zahlungskart und ander korperlich unbar zahlungsinstrument", "zahlungsinstrument", "korperlich unbar zahlungsinstrument"], "term": "Zahlungskarten und andere körperliche unbare Zahlungsinstrumente", "from": "para:152a/abs:4", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "152b"], "path": "abs:1", "keys": ["zahlungskart mit garantiefunktio", "zahlungskart"], "term": "Zahlungskarten mit Garantiefunktion", "from": "para:152b/abs:4", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "202a"], "path": "abs:1", "keys": ["dat"], "term": "Daten", "from": "para:202a/abs:2", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "264"], "path": "abs:8/nr:1", "keys": ["betrieb oder unternehm", "unternehm"], "term": "Betrieb oder Unternehmen", "from": "para:264/abs:8", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "264"], "path": "abs:1", "keys": ["subventionserheblich"], "term": "Subventionserheblich", "from": "para:264/abs:9", "kind": "scoped"}
+{"slug": "stgb", "key": ["", "para", "329"], "path": "abs:2", "keys": ["betrieblich anlag", "anlag"], "term": "betriebliche Anlage", "from": "para:329/abs:2", "kind": "scoped"}
+{"slug": "stpo", "key": ["", "para", "100a"], "path": "abs:1/nr:1", "keys": ["schwer straftat", "straftat"], "term": "schwere Straftaten", "from": "para:100a/abs:2", "kind": "scoped"}
+{"slug": "stpo", "key": ["", "para", "100b"], "path": "abs:1/nr:1", "keys": ["besonder schwer straftat", "straftat"], "term": "Besonders schwere Straftaten", "from": "para:100b/abs:2", "kind": "scoped"}
+{"slug": "stpo", "key": ["", "para", "100g"], "path": "abs:2", "keys": ["besonder schwer straftat", "straftat"], "term": "Besonders schwere Straftaten", "from": "para:100g/abs:2", "kind": "scoped"}
+{"slug": "stpo", "key": ["", "para", "373b"], "path": "abs:1", "keys": ["verletzt"], "term": "Verletzten", "from": "para:373b/abs:2", "kind": "scoped"}
+{"slug": "strabeg", "key": ["", "para", "1"], "path": "abs:1/nr:1", "keys": ["einnahm"], "term": "Einnahmen", "from": "para:1/abs:2", "kind": "fiction"}
+{"slug": "strabeg", "key": ["", "para", "1"], "path": "abs:1/nr:1", "keys": ["einnahm"], "term": "Einnahmen", "from": "para:1/abs:3", "kind": "fiction"}
+{"slug": "strabeg", "key": ["", "para", "1"], "path": "abs:1/nr:1", "keys": ["einnahm"], "term": "Einnahmen", "from": "para:1/abs:4", "kind": "fiction"}
+{"slug": "strabeg", "key": ["", "para", "1"], "path": "abs:1/nr:1", "keys": ["einnahm"], "term": "Einnahmen", "from": "para:1/abs:5", "kind": "fiction"}
+{"slug": "strbeg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["strafbefreiend erklarung", "erklarung"], "term": "strafbefreiende Erklärung", "from": "para:1/abs:3", "kind": "scoped"}
+{"slug": "strverksiv", "key": ["", "para", "4"], "path": "abs:1", "keys": ["kreisfrei stadt", "stadt"], "term": "kreisfreie Städte", "from": "para:4/abs:1", "kind": "fiction"}
+{"slug": "stvo_2013", "key": ["", "para", "23"], "path": "abs:1a", "keys": ["gerat"], "term": "Geräte", "from": "para:23/abs:1a", "kind": "scoped"}
+{"slug": "stvo_2013", "key": ["", "para", "30"], "path": "abs:3", "keys": ["feiertag"], "term": "Feiertage", "from": "para:30/abs:4", "kind": "scoped"}
+{"slug": "stvzoausnv_53", "key": ["", "para", "1"], "path": "abs:1", "keys": ["kombiniert verkehr", "verkehr"], "term": "Kombinierter Verkehr", "from": "para:1/abs:2", "kind": "scoped"}
+{"slug": "sug", "key": ["", "para", "33"], "path": "abs:1", "keys": ["personenbezogen dat", "dat"], "term": "personenbezogene Daten", "from": "para:33/abs:2", "kind": "scoped"}
+{"slug": "svg_2025", "key": ["", "para", "39"], "path": "abs:2", "keys": ["verwendung"], "term": "Verwendung", "from": "para:39/abs:2", "kind": "fiction"}
+{"slug": "svg_2025", "key": ["", "para", "71"], "path": "abs:1", "keys": ["rent"], "term": "Renten", "from": "para:71/abs:3", "kind": "fiction"}
+{"slug": "svg_2025", "key": ["", "para", "16"], "path": "", "keys": ["dienstbezug"], "term": "Dienstbezüge", "from": "para:104", "kind": "scoped"}
+{"slug": "svg_2025", "key": ["", "para", "19"], "path": "", "keys": ["dienstbezug"], "term": "Dienstbezüge", "from": "para:104", "kind": "scoped"}
+{"slug": "svg_2025", "key": ["", "para", "120"], "path": "abs:3", "keys": ["ruhegehaltfahig dienstbezug", "dienstbezug"], "term": "ruhegehaltfähigen Dienstbezügen", "from": "para:120/abs:3", "kind": "gehoeren"}
+{"slug": "svrv_1999", "key": ["", "para", "11"], "path": "abs:1", "keys": ["technisch anlag", "anlag"], "term": "technische Anlagen", "from": "para:11/abs:5", "kind": "scoped"}
+{"slug": "svrv_1999", "key": ["", "para", "11"], "path": "abs:2", "keys": ["technisch anlag", "anlag"], "term": "technische Anlagen", "from": "para:11/abs:5", "kind": "scoped"}
+{"slug": "svrv_1999", "key": ["", "para", "11"], "path": "abs:3", "keys": ["technisch anlag", "anlag"], "term": "technische Anlagen", "from": "para:11/abs:5", "kind": "scoped"}
+{"slug": "svrv_1999", "key": ["", "para", "11"], "path": "abs:4", "keys": ["technisch anlag", "anlag"], "term": "technische Anlagen", "from": "para:11/abs:5", "kind": "scoped"}
+{"slug": "t_hav_2025", "key": ["", "para", "10"], "path": "", "keys": ["klein meng", "meng"], "term": "kleine Menge", "from": "para:10", "kind": "scoped"}
+{"slug": "t_tov", "key": ["", "para", "1"], "path": "", "keys": ["stoff"], "term": "Stoffe", "from": "para:1", "kind": "scoped"}
+{"slug": "tappv", "key": ["", "para", "19"], "path": "", "keys": ["bestanden prufung", "prufung"], "term": "bestandene Prüfung", "from": "para:20/abs:2", "kind": "fiction"}
+{"slug": "tbelv", "key": ["", "para", "3"], "path": "abs:1/nr:2", "keys": ["wichtig grund", "grund"], "term": "wichtiger Grund", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "tehg_2025", "key": ["", "para", "34"], "path": "", "keys": ["antragsberechtigt"], "term": "Antragsberechtigt", "from": "para:34", "kind": "scoped"}
+{"slug": "tfv", "key": ["", "para", "3"], "path": "abs:1/nr:2", "keys": ["bescheinigung"], "term": "Bescheinigung", "from": "para:4/abs:3", "kind": "fictionNeg"}
+{"slug": "thamnv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["nachwei"], "term": "Nachweis", "from": "para:1/abs:3", "kind": "scoped"}
+{"slug": "thamnv", "key": ["", "para", "1"], "path": "abs:4", "keys": ["nachwei"], "term": "Nachweise", "from": "para:1/abs:5", "kind": "scoped"}
+{"slug": "thamnv", "key": ["", "para", "3"], "path": "abs:1", "keys": ["nachwei"], "term": "Nachweise", "from": "para:3/abs:1", "kind": "scoped"}
+{"slug": "tier-lmhv", "key": ["", "para", "20a"], "path": "abs:1", "keys": ["verfahr"], "term": "Verfahren", "from": "para:20a/abs:3", "kind": "scoped"}
+{"slug": "tier-lmhv", "key": ["", "para", "20a"], "path": "abs:2", "keys": ["verfahr"], "term": "Verfahren", "from": "para:20a/abs:3", "kind": "scoped"}
+{"slug": "tierimpfstv_2006", "key": ["", "para", "5"], "path": "abs:1/nr:1", "keys": ["abgelegt prufung", "prufung"], "term": "abgelegte Prüfung", "from": "para:5/abs:1", "kind": "fictionNeg"}
+{"slug": "tierimpfstv_2006", "key": ["", "para", "5"], "path": "abs:1", "keys": ["abgeschlossen hochschulstudi", "hochschulstudi"], "term": "abgeschlossenes Hochschulstudium", "from": "para:5/abs:1", "kind": "fictionNeg"}
+{"slug": "tierschlv_2013", "key": ["", "para", "4"], "path": "abs:8", "keys": ["klein meng", "meng"], "term": "kleine Mengen", "from": "para:4/abs:8", "kind": "scoped"}
+{"slug": "tierschversv", "key": ["", "para", "2"], "path": "abs:1/nr:1", "keys": ["raumlichkeit"], "term": "Räumlichkeiten", "from": "para:2/abs:1", "kind": "scoped"}
+{"slug": "tierschversv", "key": ["", "para", "34"], "path": "abs:1", "keys": ["anderung"], "term": "Änderung", "from": "para:34/abs:1", "kind": "scoped"}
+{"slug": "tkg_2021", "key": ["", "para", "228"], "path": "abs:7", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:228/abs:9", "kind": "scoped"}
+{"slug": "tkg_2021", "key": ["", "para", "228"], "path": "abs:8", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:228/abs:9", "kind": "scoped"}
+{"slug": "transprldv", "key": ["", "para", "2"], "path": "abs:1/nr:1", "keys": ["unmittelbar weisung", "weisung"], "term": "unmittelbare Weisung", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "transprldv", "key": ["", "para", "2"], "path": "abs:1/nr:1", "keys": ["mittelbar weisung", "weisung"], "term": "mittelbare Weisung", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "transprldv", "key": ["", "para", "18"], "path": "abs:1/nr:1", "keys": ["unmittelbar weisung", "weisung"], "term": "unmittelbare Weisung", "from": "para:18/abs:2", "kind": "scoped"}
+{"slug": "transprldv", "key": ["", "para", "18"], "path": "abs:1/nr:1", "keys": ["mittelbar weisung", "weisung"], "term": "mittelbare Weisung", "from": "para:18/abs:2", "kind": "scoped"}
+{"slug": "trzollg", "key": ["", "para", "17"], "path": "abs:2/nr:4", "keys": ["festgelegt rationsmeng", "rationsmeng"], "term": "festgelegte Rationsmengen", "from": "para:18/abs:1", "kind": "scoped"}
+{"slug": "uergg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["kreditinstitut"], "term": "Kreditinstitut", "from": "para:1/abs:2", "kind": "fiction"}
+{"slug": "uergg", "key": ["", "para", "30"], "path": "abs:1", "keys": ["verfugungsbeschrankung"], "term": "Verfügungsbeschränkung", "from": "para:30/abs:2", "kind": "fiction"}
+{"slug": "uergg", "key": ["", "para", "45"], "path": "abs:3/bst:a", "keys": ["fruher eigenkapital", "eigenkapital"], "term": "früheres Eigenkapital", "from": "para:46/abs:4", "kind": "fiction"}
+{"slug": "uergg", "key": ["", "para", "45"], "path": "abs:3/bst:b", "keys": ["fruher eigenkapital", "eigenkapital"], "term": "früheres Eigenkapital", "from": "para:46/abs:4", "kind": "fiction"}
+{"slug": "uergg", "key": ["", "para", "46"], "path": "abs:2", "keys": ["niederlassung"], "term": "Niederlassung", "from": "para:46/abs:5", "kind": "fiction"}
+{"slug": "uergg", "key": ["", "para", "46"], "path": "abs:3", "keys": ["niederlassung"], "term": "Niederlassung", "from": "para:46/abs:5", "kind": "fiction"}
+{"slug": "uig_2005", "key": ["", "para", "2"], "path": "abs:1/nr:2", "keys": ["kontroll"], "term": "Kontrolle", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "umstbausparkv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:1/abs:4", "kind": "fiction"}
+{"slug": "umstbausparkv", "key": ["", "para", "1"], "path": "abs:2", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:1/abs:4", "kind": "fiction"}
+{"slug": "umstbausparkv", "key": ["", "para", "1"], "path": "abs:3", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:1/abs:4", "kind": "fiction"}
+{"slug": "umstbausparkv", "key": ["", "para", "9"], "path": "abs:1", "keys": ["befristet forderung", "forderung"], "term": "befristete Forderung", "from": "para:9/abs:2", "kind": "fiction"}
+{"slug": "umstbausparkv", "key": ["", "para", "9"], "path": "abs:1", "keys": ["unterverzinslich"], "term": "Unterverzinslich", "from": "para:9/abs:3", "kind": "scoped"}
+{"slug": "umstgeldinstv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:1/abs:5", "kind": "fiction"}
+{"slug": "umstgeldinstv", "key": ["", "para", "1"], "path": "abs:2", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:1/abs:5", "kind": "fiction"}
+{"slug": "umstgeldinstv", "key": ["", "para", "1"], "path": "abs:3", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:1/abs:5", "kind": "fiction"}
+{"slug": "umstgeldinstv", "key": ["", "para", "1"], "path": "abs:4", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:1/abs:5", "kind": "fiction"}
+{"slug": "umstgeldinstv", "key": ["", "para", "13"], "path": "abs:1", "keys": ["befristet forderung", "forderung"], "term": "befristete Forderung", "from": "para:13/abs:2", "kind": "fiction"}
+{"slug": "umstgeldinstv", "key": ["", "para", "13"], "path": "abs:1", "keys": ["unterverzinslich"], "term": "Unterverzinslich", "from": "para:13/abs:3", "kind": "scoped"}
+{"slug": "umstgeldinstv", "key": ["", "para", "15"], "path": "abs:1", "keys": ["uberverzinslich"], "term": "Überverzinslich", "from": "para:15/abs:2", "kind": "scoped"}
+{"slug": "umstgeldinstv", "key": ["", "para", "1"], "path": "abs:1", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:28/nr:3", "kind": "scoped"}
+{"slug": "umstgeldinstv", "key": ["", "para", "1"], "path": "abs:2", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:28/nr:3", "kind": "scoped"}
+{"slug": "umstgeldinstv", "key": ["", "para", "1"], "path": "abs:3", "keys": ["ausgleichsforderung"], "term": "Ausgleichsforderungen", "from": "para:28/nr:3", "kind": "scoped"}
+{"slug": "umwg_1995", "key": ["", "para", "316"], "path": "abs:3", "keys": ["anhaltspunkt"], "term": "Anhaltspunkte", "from": "para:316/abs:3", "kind": "scoped"}
+{"slug": "umwg_1995", "key": ["", "para", "343"], "path": "abs:3", "keys": ["anhaltspunkt"], "term": "Anhaltspunkte", "from": "para:343/abs:3", "kind": "scoped"}
+{"slug": "umwstg_2006", "key": ["", "para", "2"], "path": "abs:5", "keys": ["negativ einkunft", "einkunft"], "term": "negative Einkünfte", "from": "para:2/abs:5", "kind": "fiction"}
+{"slug": "umwstg_2006", "key": ["", "para", "2"], "path": "abs:5", "keys": ["verausserung"], "term": "Veräußerung", "from": "para:2/abs:5", "kind": "fiction"}
+{"slug": "umwstg_2006", "key": ["", "para", "2"], "path": "abs:5", "keys": ["verausserung"], "term": "Veräußerung", "from": "para:2/abs:5", "kind": "fiction"}
+{"slug": "urhg", "key": ["", "para", "20a"], "path": "abs:1", "keys": ["satellitensendung"], "term": "Satellitensendung", "from": "para:20a/abs:3", "kind": "scoped"}
+{"slug": "urhg", "key": ["", "para", "20a"], "path": "abs:2", "keys": ["satellitensendung"], "term": "Satellitensendung", "from": "para:20a/abs:3", "kind": "scoped"}
+{"slug": "urhg", "key": ["", "para", "20b"], "path": "abs:1a", "keys": ["internetzugangsdienst"], "term": "Internetzugangsdienst", "from": "para:20b/abs:1b", "kind": "scoped"}
+{"slug": "urhg", "key": ["", "para", "26"], "path": "abs:1", "keys": ["verausserungserlo"], "term": "Veräußerungserlös", "from": "para:26/abs:1", "kind": "fiction"}
+{"slug": "urhg", "key": ["", "para", "27"], "path": "abs:2", "keys": ["verleih"], "term": "Verleihen", "from": "para:27/abs:2", "kind": "scoped"}
+{"slug": "urhg", "key": ["", "para", "60"], "path": "abs:1", "keys": ["angehorig"], "term": "Angehörige", "from": "para:60/abs:2", "kind": "scoped"}
+{"slug": "ustatg_2005", "key": ["", "para", "14"], "path": "abs:4", "keys": ["existenzgrunder und existenzgrunder", "existenzgrunder"], "term": "Existenzgründer und Existenzgründerinnen", "from": "para:14/abs:5", "kind": "scoped"}
+{"slug": "ustdv_1980", "key": ["", "para", "17a"], "path": "abs:1/nr:1", "keys": ["beleg"], "term": "Belege", "from": "para:17a/abs:2", "kind": "scoped"}
+{"slug": "ustdv_1980", "key": ["", "para", "17a"], "path": "abs:1/nr:2", "keys": ["beleg"], "term": "Belege", "from": "para:17a/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "1a"], "path": "abs:1/nr:2", "keys": ["erwerber"], "term": "Erwerber", "from": "para:1c/abs:1", "kind": "fictionNeg"}
+{"slug": "ustg_1980", "key": ["", "para", "1a"], "path": "abs:2", "keys": ["innergemeinschaftlich erwerb geg entgelt", "erwerb", "innergemeinschaftlich erwerb"], "term": "innergemeinschaftlicher Erwerb gegen Entgelt", "from": "para:1c/abs:2", "kind": "fiction"}
+{"slug": "ustg_1980", "key": ["", "para", "3"], "path": "abs:3a", "keys": ["elektronisch schnittstell", "schnittstell"], "term": "elektronische Schnittstelle", "from": "para:3/abs:3a", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "3"], "path": "abs:3a", "keys": ["elektronisch schnittstell", "schnittstell"], "term": "elektronische Schnittstelle", "from": "para:3/abs:3a", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "3"], "path": "abs:3a", "keys": ["fernverkauf"], "term": "Fernverkauf", "from": "para:3/abs:3a", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "3"], "path": "abs:3a", "keys": ["erwerber"], "term": "Erwerber", "from": "para:3/abs:3a", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "3a"], "path": "abs:3", "keys": ["kurzfristig"], "term": "kurzfristig", "from": "para:3a/abs:3/nr:2", "kind": "fiction"}
+{"slug": "ustg_1980", "key": ["", "para", "3c"], "path": "abs:1", "keys": ["erwerber"], "term": "Erwerber", "from": "para:3c/abs:1", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "3e"], "path": "abs:2", "keys": ["abgangsort"], "term": "Abgangsort", "from": "para:3e/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "3e"], "path": "abs:2", "keys": ["ankunftsort"], "term": "Ankunftsort", "from": "para:3e/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "4"], "path": "", "keys": ["kinder und jugendlich", "jugendlich"], "term": "Kinder und Jugendliche", "from": "para:4/nr:23", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "4"], "path": "", "keys": ["kinder und jugendlich", "jugendlich"], "term": "Kinder und Jugendliche", "from": "para:4/nr:23", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "4"], "path": "", "keys": ["inlandisch seehaf", "seehaf"], "term": "inländische Seehäfen", "from": "para:4/nr:6/bst:e", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "4c"], "path": "abs:1", "keys": ["europaisch einrichtung", "einrichtung"], "term": "europäische Einrichtungen", "from": "para:4c/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "6"], "path": "abs:1/nr:2", "keys": ["auslandisch abnehmer", "abnehmer"], "term": "Ausländischer Abnehmer", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "6"], "path": "abs:1/nr:3", "keys": ["auslandisch abnehmer", "abnehmer"], "term": "Ausländischer Abnehmer", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "7"], "path": "abs:1/nr:2", "keys": ["auslandisch auftraggeber", "auftraggeber"], "term": "Ausländischer Auftraggeber", "from": "para:7/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "7"], "path": "abs:1/nr:3", "keys": ["auslandisch auftraggeber", "auftraggeber"], "term": "Ausländischer Auftraggeber", "from": "para:7/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "15a"], "path": "abs:1", "keys": ["anderung der verhaltnis", "anderung"], "term": "Änderung der Verhältnisse", "from": "para:15a/abs:7", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "15a"], "path": "abs:2", "keys": ["anderung der verhaltnis", "anderung"], "term": "Änderung der Verhältnisse", "from": "para:15a/abs:7", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "15a"], "path": "abs:3", "keys": ["anderung der verhaltnis", "anderung"], "term": "Änderung der Verhältnisse", "from": "para:15a/abs:7", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "18h"], "path": "abs:1", "keys": ["teilnahm"], "term": "Teilnahme", "from": "para:18h/abs:1", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "22g"], "path": "abs:1", "keys": ["grenzuberschreitend zahlung", "zahlung"], "term": "grenzüberschreitende Zahlungen", "from": "para:22g/abs:2", "kind": "scoped"}
+{"slug": "ustg_1980", "key": ["", "para", "11"], "path": "abs:1", "keys": ["einkaufsprei der wert", "einkaufsprei"], "term": "Einkaufspreis der Wert", "from": "para:25a/abs:3", "kind": "fiction"}
+{"slug": "uvpg", "key": ["", "para", "14c"], "path": "abs:1", "keys": ["unselbststandig teil von ausbaumassnahm", "teil", "unselbststandig teil"], "term": "unselbstständige Teile von Ausbaumaßnahmen", "from": "para:14c/abs:1", "kind": "fiction"}
+{"slug": "uvpg", "key": ["", "para", "9"], "path": "", "keys": ["anderung"], "term": "Änderung", "from": "anlage:1", "kind": "fiction"}
+{"slug": "uvsv", "key": ["", "para", "4"], "path": "abs:4", "keys": ["fachpersonal"], "term": "Fachpersonal", "from": "para:10/abs:2", "kind": "fiction"}
+{"slug": "uwg_2004", "key": ["", "para", "5a"], "path": "abs:1", "keys": ["wesentlich"], "term": "wesentlich", "from": "para:5b/abs:4", "kind": "fiction"}
+{"slug": "uzwbwg", "key": ["", "para", "3"], "path": "abs:1", "keys": ["angehorig der verbundet streitkraft", "angehorig"], "term": "Angehörige der verbündeten Streitkräfte", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "vag_2016", "key": ["", "para", "9"], "path": "abs:5/nr:1", "keys": ["schwesterunternehm"], "term": "Schwesterunternehmen", "from": "para:9/abs:5", "kind": "scoped"}
+{"slug": "vag_2016", "key": ["", "para", "125"], "path": "abs:2", "keys": ["bilanzwert"], "term": "Bilanzwerte", "from": "para:125/abs:2", "kind": "scoped"}
+{"slug": "vag_2016", "key": ["", "para", "214"], "path": "abs:1/nr:4", "keys": ["kapital"], "term": "Kapital", "from": "para:214/abs:2", "kind": "scoped"}
+{"slug": "vag_2016", "key": ["", "para", "214"], "path": "abs:1/nr:5", "keys": ["kapital"], "term": "Kapital", "from": "para:214/abs:3", "kind": "scoped"}
+{"slug": "vag_2016", "key": ["", "para", "214"], "path": "abs:1/nr:6", "keys": ["kapital"], "term": "Kapital", "from": "para:214/abs:4", "kind": "scoped"}
+{"slug": "vag_2016", "key": ["", "para", "253"], "path": "abs:1", "keys": ["verhaltnismassig anteil", "anteil"], "term": "verhältnismäßige Anteil", "from": "para:253/abs:2", "kind": "scoped"}
+{"slug": "vag_2016", "key": ["", "para", "285"], "path": "abs:1/nr:3", "keys": ["aussergewohnlich massnahm", "massnahm"], "term": "außergewöhnliche Maßnahmen", "from": "para:285/abs:1", "kind": "fiction"}
+{"slug": "vag_2016", "key": ["", "para", "302"], "path": "abs:1", "keys": ["beteiligung"], "term": "Beteiligung", "from": "para:302/abs:2", "kind": "fiction"}
+{"slug": "vag_2016", "key": ["", "para", "351"], "path": "abs:1", "keys": ["zulassig versicherungsverpflichtung", "versicherungsverpflichtung"], "term": "zulässige Versicherungsverpflichtungen", "from": "para:351/abs:3", "kind": "fiction"}
+{"slug": "verdstatg", "key": ["", "para", "8"], "path": "abs:2", "keys": ["existenzgrunder und existenzgrunder", "existenzgrunder"], "term": "Existenzgründer und Existenzgründerinnen", "from": "para:8/abs:3", "kind": "scoped"}
+{"slug": "vereinsg", "key": ["", "para", "9"], "path": "abs:1", "keys": ["kennzeich"], "term": "Kennzeichen", "from": "para:9/abs:2", "kind": "scoped"}
+{"slug": "verkfing_1971", "key": ["Art 2", "para", "1"], "path": "abs:1", "keys": ["offentlich personennahverkehr", "personennahverkehr"], "term": "Öffentlicher Personennahverkehr", "from": "Art 2|para:1/abs:3", "kind": "scoped"}
+{"slug": "verkflberg", "key": ["", "para", "1"], "path": "abs:1", "keys": ["verwaltungsaufgab"], "term": "Verwaltungsaufgabe", "from": "para:2/abs:1", "kind": "scoped"}
+{"slug": "vermanlg", "key": ["", "para", "11"], "path": "abs:1", "keys": ["wichtig neu umstand", "umstand"], "term": "wichtiger neuer Umstand", "from": "para:11/abs:1", "kind": "scoped"}
+{"slug": "vermanlg", "key": ["", "para", "11a"], "path": "abs:1", "keys": ["tatsach"], "term": "Tatsache", "from": "para:11a/abs:1", "kind": "scoped"}
+{"slug": "vermbg_2", "key": ["", "para", "2"], "path": "abs:1/nr:2", "keys": ["wertpapier-kaufvertrag", "kaufvertrag"], "term": "Wertpapier-Kaufvertrag", "from": "para:5/abs:1", "kind": "scoped"}
+{"slug": "vermbg_2", "key": ["", "para", "2"], "path": "abs:1/nr:3", "keys": ["beteiligungs-vertrag", "vertrag"], "term": "Beteiligungs-Vertrag", "from": "para:6/abs:1", "kind": "scoped"}
+{"slug": "vermbg_2", "key": ["", "para", "2"], "path": "abs:1/nr:3", "keys": ["beteiligungs-kaufvertrag", "kaufvertrag"], "term": "Beteiligungs-Kaufvertrag", "from": "para:7/abs:1", "kind": "scoped"}
+{"slug": "vermbg_2", "key": ["", "para", "2"], "path": "abs:1/nr:6", "keys": ["sparvertrag"], "term": "Sparvertrag", "from": "para:8/abs:1", "kind": "scoped"}
+{"slug": "vermbg_2", "key": ["", "para", "2"], "path": "abs:1/nr:7", "keys": ["kapitalversicherungsvertrag"], "term": "Kapitalversicherungsvertrag", "from": "para:9/abs:1", "kind": "scoped"}
+{"slug": "vermg", "key": ["", "para", "3"], "path": "abs:1", "keys": ["berechtigt"], "term": "Berechtigter", "from": "para:3/abs:1", "kind": "scoped"}
+{"slug": "vermg", "key": ["", "para", "18"], "path": "abs:2", "keys": ["einheit"], "term": "Einheit", "from": "para:18/abs:2", "kind": "fiction"}
+{"slug": "verpackdg", "key": ["", "para", "20"], "path": "abs:4", "keys": ["angemes"], "term": "Angemessen", "from": "para:20/abs:4", "kind": "scoped"}
+{"slug": "verpackdg", "key": ["", "para", "22"], "path": "abs:3", "keys": ["angemes"], "term": "Angemessen", "from": "para:22/abs:3", "kind": "scoped"}
+{"slug": "verpackdg", "key": ["", "para", "50"], "path": "abs:2", "keys": ["kost"], "term": "Kosten", "from": "para:50/abs:3", "kind": "scoped"}
+{"slug": "verpackdg", "key": ["", "para", "50"], "path": "abs:2", "keys": ["gemeinkost"], "term": "Gemeinkosten", "from": "para:53/abs:1", "kind": "scoped"}
+{"slug": "verpackdg", "key": ["", "para", "51"], "path": "abs:2", "keys": ["gemeinkost"], "term": "Gemeinkosten", "from": "para:53/abs:1", "kind": "scoped"}
+{"slug": "verpackdg", "key": ["", "para", "59"], "path": "abs:1", "keys": ["massnahm"], "term": "Maßnahmen", "from": "para:59/abs:2", "kind": "scoped"}
+{"slug": "versansprreglg", "key": ["", "para", "11e"], "path": "", "keys": ["versicherungsnehmer"], "term": "Versicherungsnehmer", "from": "para:11e", "kind": "fiction"}
+{"slug": "versstg", "key": ["", "para", "12"], "path": "abs:3", "keys": ["vertragsschlu"], "term": "Vertragsschluss", "from": "para:12/abs:3", "kind": "fiction"}
+{"slug": "verstromg_3", "key": ["", "para", "17"], "path": "abs:3", "keys": ["bestandteil des prei", "bestandteil"], "term": "Bestandteil des Preises", "from": "para:17/abs:3", "kind": "fictionNeg"}
+{"slug": "vgv_2016", "key": ["", "para", "10a"], "path": "abs:4", "keys": ["strategisch aspekt der beschaffung", "aspekt", "strategisch aspekt"], "term": "strategische Aspekte der Beschaffung", "from": "para:10a/abs:4", "kind": "scoped"}
+{"slug": "vig", "key": ["", "para", "2"], "path": "abs:1", "keys": ["stell"], "term": "Stelle", "from": "para:2/abs:2", "kind": "scoped"}
+{"slug": "vig", "key": ["", "para", "2"], "path": "abs:2", "keys": ["stell"], "term": "Stellen", "from": "para:2/abs:3", "kind": "gehoeren"}
+{"slug": "vrg", "key": ["", "para", "3"], "path": "abs:1", "keys": ["bruttoarbeitsentgelt"], "term": "Bruttoarbeitsentgelt", "from": "para:3/abs:2", "kind": "scoped"}
+{"slug": "vrg", "key": ["", "para", "3"], "path": "abs:1/nr:2", "keys": ["beitragsanteil des arbeitgeber zur gesetzlich rentenversicherung", "beitragsanteil"], "term": "Beitragsanteil des Arbeitgebers zur gesetzlichen Rentenversicherung", "from": "para:3/abs:3", "kind": "fiction"}
+{"slug": "vrg", "key": ["", "para", "3"], "path": "abs:1/nr:2", "keys": ["beitragsanteil des arbeitgeber zur gesetzlich krankenversicherung", "beitragsanteil"], "term": "Beitragsanteil des Arbeitgebers zur gesetzlichen Krankenversicherung", "from": "para:3/abs:4", "kind": "fiction"}
+{"slug": "vstg_1974", "key": ["", "para", "11"], "path": "abs:1", "keys": ["auslandsvermog"], "term": "Auslandsvermögen", "from": "para:11/abs:2", "kind": "fiction"}
+{"slug": "vwvfg", "key": ["", "para", "20"], "path": "abs:1/nr:2", "keys": ["angehorig"], "term": "Angehörige", "from": "para:20/abs:5", "kind": "scoped"}
+{"slug": "vwvfg", "key": ["", "para", "20"], "path": "abs:1/nr:4", "keys": ["angehorig"], "term": "Angehörige", "from": "para:20/abs:5", "kind": "scoped"}
+{"slug": "wd_ngv", "key": ["", "para", "2"], "path": "nr:3", "keys": ["ubernahm"], "term": "Übernahme", "from": "para:2", "kind": "scoped"}
+{"slug": "wdo_2025", "key": ["", "para", "133"], "path": "abs:1/nr:2", "keys": ["erheblich"], "term": "Erheblich", "from": "para:133/abs:2", "kind": "scoped"}
+{"slug": "wdo_2025", "key": ["", "para", "133"], "path": "abs:1/nr:2", "keys": ["neu"], "term": "Neu", "from": "para:133/abs:2", "kind": "scoped"}
+{"slug": "wein_v_2026", "key": ["", "para", "2"], "path": "abs:1", "keys": ["vorschriftswidrig"], "term": "Vorschriftswidrig", "from": "para:2/abs:1", "kind": "scoped"}
+{"slug": "weing_1994", "key": ["", "para", "22a"], "path": "", "keys": ["kontroll"], "term": "Kontrollen", "from": "para:22a", "kind": "scoped"}
+{"slug": "weing_1994", "key": ["", "para", "43"], "path": "abs:1/nr:2", "keys": ["abgab"], "term": "Abgabe", "from": "para:43/abs:1/nr:2", "kind": "scoped"}
+{"slug": "wgsvg", "key": ["", "para", "1"], "path": "", "keys": ["versichert"], "term": "Versicherte", "from": "para:17a/abs:1", "kind": "fiction"}
+{"slug": "whg_2009", "key": ["", "para", "36"], "path": "abs:1", "keys": ["anlag"], "term": "Anlagen", "from": "para:36/abs:1", "kind": "scoped"}
+{"slug": "whg_2009", "key": ["", "para", "51"], "path": "abs:1", "keys": ["festgesetzt wasserschutzgebiet", "wasserschutzgebiet"], "term": "festgesetzte Wasserschutzgebiete", "from": "para:106/abs:1", "kind": "fiction"}
+{"slug": "whg_2009", "key": ["", "para", "53"], "path": "abs:4", "keys": ["festgesetzt heilquellenschutzgebiet", "heilquellenschutzgebiet"], "term": "festgesetzte Heilquellenschutzgebiete", "from": "para:106/abs:2", "kind": "fiction"}
+{"slug": "whg_2009", "key": ["", "para", "76"], "path": "abs:2", "keys": ["festgesetzt oder vorlaufig gesichert uberschwemmungsgebiet", "uberschwemmungsgebiet", "vorlaufig gesichert uberschwemmungsgebiet"], "term": "festgesetzte oder vorläufig gesicherte Überschwemmungsgebiete", "from": "para:106/abs:3", "kind": "fiction"}
+{"slug": "whg_2009", "key": ["", "para", "76"], "path": "abs:3", "keys": ["festgesetzt oder vorlaufig gesichert uberschwemmungsgebiet", "uberschwemmungsgebiet", "vorlaufig gesichert uberschwemmungsgebiet"], "term": "festgesetzte oder vorläufig gesicherte Überschwemmungsgebiete", "from": "para:106/abs:3", "kind": "fiction"}
+{"slug": "windbg", "key": ["", "para", "6"], "path": "abs:1", "keys": ["windenergiegebiet"], "term": "Windenergiegebiete", "from": "para:6/abs:2", "kind": "scoped"}
+{"slug": "windseeg", "key": ["", "para", "5"], "path": "abs:2b", "keys": ["umweltauswirkung"], "term": "Umweltauswirkungen", "from": "para:5/abs:2b", "kind": "scoped"}
+{"slug": "windseeg", "key": ["", "para", "5"], "path": "abs:2b/nr:1", "keys": ["besonder sensibl gebiet", "gebiet"], "term": "Besonders sensible Gebiete", "from": "para:5/abs:2b", "kind": "scoped"}
+{"slug": "wipro", "key": ["", "para", "28"], "path": "abs:4/nr:1", "keys": ["berufsangehorig"], "term": "Berufsangehörige", "from": "para:28/abs:4", "kind": "fiction"}
+{"slug": "wisig_1965", "key": ["", "para", "1"], "path": "abs:1", "keys": ["war der gewerblich wirtschaft", "war"], "term": "Waren der gewerblichen Wirtschaft", "from": "para:1/abs:1", "kind": "scoped"}
+{"slug": "woeigg", "key": ["", "para", "3"], "path": "abs:1", "keys": ["raum"], "term": "Räume", "from": "para:3/abs:1", "kind": "fiction"}
+{"slug": "wogg", "key": ["", "para", "24"], "path": "abs:2", "keys": ["zeitpunkt der antragstellung", "zeitpunkt"], "term": "Zeitpunkt der Antragstellung", "from": "para:17a/abs:3", "kind": "fiction"}
+{"slug": "wopdv", "key": ["", "para", "13"], "path": "", "keys": ["wohnungs- und siedlungsunternehm", "siedlungsunternehm"], "term": "Wohnungs- und Siedlungsunternehmen", "from": "para:14", "kind": "scoped"}
+{"slug": "wopg", "key": ["", "para", "1"], "path": "", "keys": ["aufwendung zur forderung des wohnungsbau", "aufwendung"], "term": "Aufwendungen zur Förderung des Wohnungsbaus", "from": "para:2/abs:1", "kind": "fiction"}
+{"slug": "wopg", "key": ["", "para", "2"], "path": "abs:2/nr:1", "keys": ["wohnungsbau"], "term": "Wohnungsbau", "from": "para:2/abs:2", "kind": "fiction"}
+{"slug": "wopg", "key": ["", "para", "2"], "path": "abs:2/nr:2", "keys": ["wohnungsbau"], "term": "Wohnungsbau", "from": "para:2/abs:2", "kind": "fiction"}
+{"slug": "wp_g", "key": ["", "para", "60"], "path": "abs:4", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:60/abs:6", "kind": "scoped"}
+{"slug": "wphg", "key": ["", "para", "32"], "path": "abs:1", "keys": ["geeignet prufer", "prufer"], "term": "geeignete Prüfer", "from": "para:32/abs:2", "kind": "scoped"}
+{"slug": "wphg", "key": ["", "para", "99"], "path": "", "keys": ["finanztermingeschaft"], "term": "Finanztermingeschäfte", "from": "para:99", "kind": "scoped"}
+{"slug": "wphg", "key": ["", "para", "100"], "path": "", "keys": ["finanztermingeschaft"], "term": "Finanztermingeschäfte", "from": "para:99", "kind": "scoped"}
+{"slug": "wphg", "key": ["", "para", "101"], "path": "", "keys": ["finanztermingeschaft"], "term": "Finanztermingeschäfte", "from": "para:99", "kind": "scoped"}
+{"slug": "wpig", "key": ["", "para", "83"], "path": "abs:6", "keys": ["gesamtumsatz"], "term": "Gesamtumsatz", "from": "para:83/abs:9", "kind": "scoped"}
+{"slug": "wrackbkostdg", "key": ["", "para", "1"], "path": "", "keys": ["zustandig behord", "behord"], "term": "zuständige Behörde", "from": "para:3", "kind": "scoped"}
+{"slug": "wrackbkostdg", "key": ["", "para", "2"], "path": "", "keys": ["zustandig behord", "behord"], "term": "zuständige Behörde", "from": "para:3", "kind": "scoped"}
+{"slug": "wusolvv", "key": ["", "para", "16"], "path": "abs:11", "keys": ["investmentanteil"], "term": "Investmentanteil", "from": "para:16/abs:11", "kind": "scoped"}
+{"slug": "wusolvv", "key": ["", "para", "47"], "path": "abs:1", "keys": ["risikopositio"], "term": "Risikopositionen", "from": "para:47/abs:1", "kind": "fiction"}
+{"slug": "wusolvv", "key": ["", "para", "49"], "path": "abs:2", "keys": ["forderungsgedeckt geldmarktpapierprogramm", "geldmarktpapierprogramm"], "term": "forderungsgedecktes Geldmarktpapierprogramm", "from": "para:49/abs:2", "kind": "scoped"}
+{"slug": "zensg_2011", "key": ["", "para", "14"], "path": "abs:3", "keys": ["begehung"], "term": "Begehung", "from": "para:14/abs:3", "kind": "scoped"}
+{"slug": "zensvorbg_2021", "key": ["", "para", "10"], "path": "abs:2", "keys": ["begehung"], "term": "Begehung", "from": "para:10/abs:2", "kind": "scoped"}
+{"slug": "zollvg", "key": ["", "para", "1"], "path": "abs:4", "keys": ["gleichgestellt zahlungsmittel", "zahlungsmittel"], "term": "gleichgestellte Zahlungsmittel", "from": "para:1/abs:4", "kind": "scoped"}
+{"slug": "zollvg", "key": ["", "para", "12a"], "path": "abs:1", "keys": ["gesamtwert"], "term": "Gesamtwert", "from": "para:12a/abs:1", "kind": "scoped"}
+{"slug": "zpo", "key": ["", "para", "903"], "path": "abs:1", "keys": ["bescheinigung"], "term": "Bescheinigung", "from": "para:904/abs:5", "kind": "fiction"}
+{"slug": "zpo", "key": ["", "para", "903"], "path": "abs:1", "keys": ["bescheinigung"], "term": "Bescheinigung", "from": "para:905", "kind": "fiction"}
+{"slug": "zvalg", "key": ["", "para", "2"], "path": "abs:2", "keys": ["betrieb"], "term": "Betrieb", "from": "para:2/abs:2", "kind": "fiction"}
