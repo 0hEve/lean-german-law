@@ -91,8 +91,7 @@ ART_HEADING = re.compile(r"^(Artikel|Art\.?|Unterartikel)\s+\S")
 
 
 def data_dir():
-    return os.environ.get("DELAW_DATA") or os.path.expanduser(
-        "~/Documents/coding/lean-german-law-data")
+    return os.environ.get("DELAW_DATA") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 
 # Block-level elements: their text is separated by a space from its

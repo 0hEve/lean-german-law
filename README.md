@@ -288,8 +288,8 @@ python3 tools/lean_check_faults.py      # theorems == CSV files
 ```
 
 Python 3 standard library and core Lean 4 (v4.23.0) only, no Mathlib.
-Data goes to `$DELAW_DATA` (default
-`~/Documents/coding/lean-german-law-data`), outside the repository.
+Data goes to `$DELAW_DATA` (default `data/` in this repository,
+where the fetched sources and intermediate model are committed).
 
 ## Sources
 

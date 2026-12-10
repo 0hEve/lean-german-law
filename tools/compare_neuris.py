@@ -94,8 +94,7 @@ BENIGN = {"gii-model-gap", "stand-differs", "anlage", "designation",
 
 
 def data_dir():
-    return os.environ.get("DELAW_DATA") or os.path.expanduser(
-        "~/Documents/coding/lean-german-law-data")
+    return os.environ.get("DELAW_DATA") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 
 # ---------- normalisation ----------

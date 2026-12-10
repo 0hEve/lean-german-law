@@ -51,8 +51,7 @@ FIELDS = ["kind", "statement", "conditions", "consequence", "addressee", "edges"
 SAMPLE_CSV = os.path.join(ROOT, "results", "verify-rules-sample.csv")
 VERDICTS = os.path.join(ROOT, "results", "verify-rules-verdicts.json")
 SUMMARY = os.path.join(ROOT, "results", "verify-rules-summary.json")
-DATA = os.environ.get("DELAW_DATA") or os.path.expanduser(
-    "~/Documents/coding/lean-german-law-data")
+DATA = os.environ.get("DELAW_DATA") or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
 
 def implicit(r):

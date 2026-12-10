@@ -4,6 +4,3 @@
 __pycache__/
 *.pyc
 .DS_Store
-# raw downloads and the intermediate model live outside the repo
-# (see docs/SOURCES.md); never commit them
-/data/raw/
